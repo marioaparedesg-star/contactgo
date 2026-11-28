@@ -4,8 +4,9 @@ export default function robots(): MetadataRoute.Robots {
   const privatePaths = ['/admin', '/M1Alexander', '/checkout', '/cart', '/cuenta', '/confirmacion', '/recibo', '/azul-retorno', '/api/']
   return {
     rules: [
-      { userAgent: '*', allow: '/', disallow: privatePaths },
-      { userAgent: ['Googlebot', 'Googlebot-Image'], allow: ['/api/feed/google', '/'], disallow: privatePaths },
+      // Feed de reseñas para Merchant Center: explícitamente permitido (la regla más específica gana).
+      { userAgent: '*', allow: ['/api/feeds/', '/'], disallow: privatePaths },
+      { userAgent: ['Googlebot', 'Googlebot-Image'], allow: ['/api/feed/google', '/api/feeds/', '/'], disallow: privatePaths },
       // Crawlers de búsqueda y respuestas: permitir indexación; excluir crawlers de entrenamiento general.
       { userAgent: 'OAI-SearchBot', allow: '/', disallow: privatePaths },
       { userAgent: 'ChatGPT-User', allow: '/', disallow: privatePaths },
