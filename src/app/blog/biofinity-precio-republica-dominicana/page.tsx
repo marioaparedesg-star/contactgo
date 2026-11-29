@@ -48,14 +48,14 @@ export default function Page() {
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-15", "dateModified": "2026-11-24",
             "url": "https://www.contactgo.net/blog/biofinity-precio-republica-dominicana", "inLanguage": "es-DO" },
+          // Este artículo compara productos; no es una ficha de producto.
+          // Los datos Product/Offer completos viven en las páginas canónicas individuales.
           { "@context": "https://schema.org", "@type": "ItemList",
             "name": "Precios Biofinity en República Dominicana",
             "itemListElement": LINEA.map((p, i) => ({
               "@type": "ListItem", "position": i + 1,
-              "item": { "@type": "Product", "name": p.nombre, "brand": { "@type": "Brand", "name": "CooperVision" },
-                "offers": { "@type": "Offer", "price": p.precio.toString(), "priceCurrency": "DOP",
-                  "availability": "https://schema.org/InStock",
-                  "url": `https://www.contactgo.net/producto/${p.slug}` } }
+              "name": p.nombre,
+              "url": `https://www.contactgo.net/producto/${p.slug}`
             })) },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": FAQS.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })) },
