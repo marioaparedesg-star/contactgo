@@ -12,13 +12,14 @@ function getSb() {
 const BASE = 'https://www.contactgo.net'
 
 function escapeXml(value: unknown): string {
-  return String(value ?? '').replace(/[<>&"']/g, (char) => ({
+  const entities: Record<string, string> = {
     '<': '&lt;',
     '>': '&gt;',
     '&': '&amp;',
     '"': '&quot;',
     "'": '&apos;',
-  })[char]!)
+  }
+  return String(value ?? '').replace(/[<>&"']/g, (char) => entities[char] ?? char)
 }
 
 // CDATA evita tener que escapar texto descriptivo; se divide si el contenido
@@ -50,7 +51,7 @@ function normalizeGtin(value: unknown): string | null {
     weight = weight === 3 ? 1 : 3
   }
   const expected = (10 - (sum % 10)) % 10
-  if (expected !== Number(digits.at(-1))) return null
+  if (expected !== Number(digits[digits.length - 1])) return null
 
   // No publicar códigos restringidos/de uso interno ni cupones como GTIN.
   if (digits.startsWith('02') || digits.startsWith('04') ||
