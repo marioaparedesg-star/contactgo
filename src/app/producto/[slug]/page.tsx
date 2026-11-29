@@ -197,8 +197,16 @@ export default async function ProductoPage(
     "sku": product.sku ? String(product.sku) : String(product.id),
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
-      const raw = String((product as any).gtin ?? (product as any).ean ?? (product as any).upc ?? '').replace(/[^0-9]/g, '')
-      if (![8, 12, 13, 14].includes(raw.length)) return {}
+      const candidates = [(product as any).gtin, (product as any).ean, (product as any).upc]
+      const raw = candidates.map(value => String(value ?? '').replace(/[^0-9]/g, '')).find(value => {
+        if (![8, 12, 13, 14].includes(value.length)) return false
+        const digits = value.split('').map(Number)
+        const check = digits.pop()!
+        const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
+        const expected = (10 - (sum % 10)) % 10
+        return check === expected && !value.startsWith('02') && !value.startsWith('04') && !value.startsWith('2') && !value.startsWith('98') && !value.startsWith('99')
+      })
+      if (!raw) return {}
       const digits = raw.split('').map(Number)
       const check = digits.pop()!
       const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
