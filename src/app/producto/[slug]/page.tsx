@@ -214,8 +214,7 @@ export default async function ProductoPage(
         ? "https://schema.org/InStock"
         : "https://schema.org/OutOfStock",
       "seller": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net" },
-      ...(!esTorico ? {
-        "hasMerchantReturnPolicy": {
+      "hasMerchantReturnPolicy": {
           "@type": "MerchantReturnPolicy",
           "applicableCountry": "DO",
           "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
@@ -223,26 +222,32 @@ export default async function ProductoPage(
           "returnMethod": "https://schema.org/ReturnByMail",
           "returnFees": "https://schema.org/FreeReturn",
           "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
-          "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en empaque original. No aplica a productos excluidos en la política publicada."
-        }
-      } : {}),
-      "shippingDetails": [{
-        "@type": "OfferShippingDetails",
-        "shippingDestination": {
-          "@type": "DefinedRegion",
-          "addressCountry": "DO"
+          "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en empaque original. Pedidos tóricos: corrección o cancelación dentro de 48 horas desde la confirmación del pedido. No aplica a productos excluidos en la política publicada."
         },
-        "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
-        "deliveryTime": {
-          "@type": "ShippingDeliveryTime",
-          "transitTime": {
-            "@type": "QuantitativeValue",
-            "minValue": entregaInfo.dias_min,
-            "maxValue": entregaInfo.dias_max,
-            "unitCode": "DAY"
+      "shippingDetails": [
+        {
+          "@type": "OfferShippingDetails",
+          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
+          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
+          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+          }
+        },
+        {
+          "@type": "OfferShippingDetails",
+          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
+          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
+          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
           }
         }
-      }],
+      ],
       "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color al día siguiente; esféricos 24–48 h en Santo Domingo y Santiago, 24–72 h en el interior; multifocales 1–5 días; tóricos 25–45 días; soluciones y gotas 24 h. Consulta https://www.contactgo.net/ayuda/envios."
     }
   }
