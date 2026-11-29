@@ -3,6 +3,13 @@ import { notFound } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
+
+const SITE_URL = 'https://www.contactgo.net'
+
+function absoluteImageUrl(value: string | null | undefined): string | null {
+  if (!value) return null
+  try { return new URL(value, SITE_URL).toString() } catch { return null }
+}
 export const revalidate = 300
 // Regeneración de la ficha: se vuelve a construir al desplegar para tomar la imagen actual del producto.
 
@@ -121,10 +128,10 @@ export async function generateMetadata(
       url,
       images: (() => {
       const colImgs = (data as any).imagenes_por_color as Record<string,string> | undefined
-      const firstColorImg = colImgs && Object.values(colImgs)[0]
-        ? `https://www.contactgo.net${Object.values(colImgs)[0]}`
+      const firstColorImg = colImgs
+        ? Object.values(colImgs).map(absoluteImageUrl).find(Boolean) ?? null
         : null
-      const ogImgUrl = firstColorImg ?? data.imagen_url ?? 'https://www.contactgo.net/og-1200x630.jpg'
+      const ogImgUrl = firstColorImg ?? absoluteImageUrl(data.imagen_url) ?? `${SITE_URL}/og-1200x630.jpg`
       return [{ url: ogImgUrl, width: 800, height: 800, alt: data.nombre }]
     })(),
       locale: 'es_DO',
@@ -134,7 +141,7 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: `${data.nombre} — RD$${Number(data.precio).toLocaleString()} | ContactGo`,
       description: desc,
-      images: data.imagen_url ? [data.imagen_url] : ['https://www.contactgo.net/og-1200x630.jpg'],
+      images: absoluteImageUrl(data.imagen_url) ? [absoluteImageUrl(data.imagen_url)!] : [`${SITE_URL}/og-1200x630.jpg`],
     },
     other: {
       'product:price:amount': String(data.precio),
@@ -170,6 +177,14 @@ export default async function ProductoPage(
   const entregaInfo = getEntrega(product.tipo, product.nombre)
   const esTorico = product.tipo === 'torico' || product.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(product.nombre)
 
+  // Desglosar preparación y transporte para que su suma coincida con la promesa comercial.
+  const esMultifocal = product.tipo === 'multifocal' && !esTorico
+  const esEntrega24h = product.tipo === 'solucion' || product.tipo === 'gota'
+  const handlingMin = esTorico ? Math.max(0, entregaInfo.dias_min - 1) : esMultifocal ? 1 : esEntrega24h ? 1 : 0
+  const handlingMax = esTorico ? Math.max(0, entregaInfo.dias_max - 2) : esMultifocal ? 3 : esEntrega24h ? 1 : 1
+  const transitMin = esTorico ? 1 : esMultifocal || esEntrega24h ? 0 : 1
+  const transitMax = esTorico ? 2 : esMultifocal ? 2 : esEntrega24h ? 0 : 2
+
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {
     "@context": "https://schema.org",
@@ -177,13 +192,12 @@ export default async function ProductoPage(
     "@id": `https://www.contactgo.net/producto/${product.slug}#product`,
     "name": product.nombre,
     "description": product.descripcion ?? `${product.nombre} disponible en ContactGo República Dominicana.`,
-    "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
+    "image": absoluteImageUrl(product.imagen_url) ?? `${SITE_URL}/icon-512.png`,
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
-    "sku": product.id,
-    "mpn": product.sku ? String(product.sku) : `CG-${String(product.id).slice(0,8).toUpperCase()}`,
+    "sku": product.sku ? String(product.sku) : String(product.id),
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
-      const raw = String((product as any).gtin ?? (product as any).ean ?? '').replace(/[^0-9]/g, '')
+      const raw = String((product as any).gtin ?? (product as any).ean ?? (product as any).upc ?? '').replace(/[^0-9]/g, '')
       if (![8, 12, 13, 14].includes(raw.length)) return {}
       const digits = raw.split('').map(Number)
       const check = digits.pop()!
@@ -200,8 +214,10 @@ export default async function ProductoPage(
     // ── Imagen con color: primera imagen disponible para el schema ─────────────
     ...(() => {
       const colImgs = (product as any).imagenes_por_color as Record<string,string> | undefined
-      if (!colImgs || !Object.values(colImgs)[0]) return {}
-      return { "image": [`https://www.contactgo.net${Object.values(colImgs)[0]}`, product.imagen_url].filter(Boolean) }
+      const colorImages = Object.values(colImgs ?? {}).map(absoluteImageUrl).filter((url): url is string => Boolean(url))
+      const mainImage = absoluteImageUrl(product.imagen_url)
+      const images = [...new Set([...colorImages, ...(mainImage ? [mainImage] : [])])]
+      return images.length ? { "image": images } : {}
     })(),
     "url": `https://www.contactgo.net/producto/${product.slug}`,
     "offers": {
@@ -232,8 +248,8 @@ export default async function ProductoPage(
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
           }
         },
         {
@@ -243,8 +259,8 @@ export default async function ProductoPage(
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
           }
         }
       ],
