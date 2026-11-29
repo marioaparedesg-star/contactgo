@@ -104,7 +104,7 @@ export async function GET() {
 
       const tipo = mapProductType(p.tipo)
       const description = (p.descripcion ?? `${tipo} ${p.marca ?? ''} en República Dominicana.`).slice(0, 5000)
-      const gtin = normalizeGtin(p.gtin || p.ean || p.upc)
+      const gtin = [p.gtin, p.ean, p.upc].map(normalizeGtin).find(Boolean) ?? null
       const imageUrl = absoluteUrl(p.imagen_url)
       const productUrl = `${BASE}/producto/${encodeURIComponent(slug)}`
       const price = Number(p.precio)
