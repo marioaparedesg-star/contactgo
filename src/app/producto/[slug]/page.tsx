@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
@@ -112,7 +112,9 @@ export async function generateMetadata(
   const data = await getProduct(slug)
   if (!data) return { title: 'Producto no encontrado' }
 
-  const url = `https://www.contactgo.net/producto/${slug}`
+  // Las URL históricas con UUID deben consolidarse en el slug canónico del producto.
+  const canonicalSlug = data.slug || slug
+  const url = `${SITE_URL}/producto/${canonicalSlug}`
   const desc = data.descripcion
     ? data.descripcion.slice(0, 155)
     : `${data.nombre} — Compra ${data.nombre} en ContactGo República Dominicana. Consulta el plazo de entrega según el tipo de lente. ${data.marca ? 'Marca: ' + data.marca + '.' : ''}`
@@ -158,6 +160,10 @@ export default async function ProductoPage(
   const { slug } = await params
   const product = await getProduct(slug)
   if (!product) notFound()
+  // Evita duplicados: enlaces históricos por UUID redirigen a la ficha con slug.
+  if (product.slug && product.slug !== slug) {
+    permanentRedirect(`/producto/${product.slug}`)
+  }
 
   // Reseñas con aprobación editorial y texto, asociadas al producto.
   // La consulta trae solo las columnas reales de product_reviews; no contiene orden_id.
