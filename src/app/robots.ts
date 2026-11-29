@@ -1,7 +1,10 @@
 import type { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
-  const privatePaths = ['/admin', '/M1Alexander', '/checkout', '/cart', '/cuenta', '/confirmacion', '/recibo', '/azul-retorno', '/api/']
+  // Mantener bloqueadas solo rutas administrativas, APIs y recibos con token.
+  // Las páginas de flujo público reciben X-Robots-Tag: noindex y deben poder rastrearse
+  // para que Google lea esa directiva en lugar de indexar solo la URL bloqueada.
+  const privatePaths = ['/admin', '/M1Alexander', '/recibo', '/api/']
   return {
     rules: [
       // Feed de reseñas para Merchant Center: explícitamente permitido (la regla más específica gana).
