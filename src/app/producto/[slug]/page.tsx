@@ -238,40 +238,34 @@ export default async function ProductoPage(
         ? "https://schema.org/InStock"
         : "https://schema.org/OutOfStock",
       "seller": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net" },
-      "hasMerchantReturnPolicy": {
-          "@type": "MerchantReturnPolicy",
-          "applicableCountry": "DO",
-          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-          "merchantReturnDays": 7,
-          "returnMethod": "https://schema.org/ReturnByMail",
-          "returnFees": "https://schema.org/FreeReturn",
-          "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
-          "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en empaque original. Pedidos tóricos: corrección o cancelación dentro de 48 horas desde la confirmación del pedido. No aplica a productos excluidos en la política publicada."
-        },
-      "shippingDetails": [
-        {
-          "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
-          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
-          "deliveryTime": {
-            "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
+      "hasMerchantReturnPolicy": esTorico
+        ? {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "DO",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
+            "description": "Producto tórico solicitado bajo graduación. Puede cancelarse con reembolso completo dentro de las 48 horas posteriores a la confirmación; después de ese plazo no admite cancelación ni devolución."
           }
-        },
-        {
-          "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
-          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
-          "deliveryTime": {
-            "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
-          }
+        : {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "DO",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnDays": 7,
+            "returnFees": "https://schema.org/FreeReturn",
+            "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
+            "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en su empaque original. La devolución se coordina sin costo adicional. No aplica a productos excluidos en la política publicada."
+          },
+      "shippingDetails": [{
+        "@type": "OfferShippingDetails",
+        "shippingRate": { "@type": "MonetaryAmount", "maxValue": 350, "currency": "DOP" },
+        "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
+        "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
+          "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
         }
-      ],
+      }],
       "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: lentes esféricos y de colores 24–72 horas en todo el país; multifocales 1–5 días; tóricos bajo pedido 25–45 días; soluciones y gotas 24 horas. Consulta https://www.contactgo.net/ayuda/envios."
     }
   }
