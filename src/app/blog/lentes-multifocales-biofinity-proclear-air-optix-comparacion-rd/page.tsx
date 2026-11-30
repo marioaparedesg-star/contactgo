@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -13,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Presbicia',
   faq: [
     { q: '¿Cuál lente multifocal es el más económico?',
-      a: 'Proclear Multifocal es el más económico de los tres: RD$5,400 la caja de 6, frente a RD$6,500 de Air Optix plus HydraGlyde Multifocal y RD$7,000 de Biofinity Multifocal.' },
+      a: 'Los precios vigentes se consultan en las fichas del catálogo. Ten en cuenta que Proclear Multifocal Toric Toric está diseñado para corregir presbicia y astigmatismo a la vez, por lo que no es equivalente a los modelos multifocales esféricos.' },
     { q: '¿Los lentes multifocales tardan en adaptarse?',
       a: 'Sí, es normal — el cerebro necesita un período de adaptación (generalmente 1-2 semanas) para acostumbrarse a los distintos anillos de potencia del lente multifocal. Si después de varias semanas sigues sintiendo molestia, consulta con tu optometrista.' },
     { q: '¿Qué pasa si además tengo astigmatismo?',
@@ -48,13 +49,13 @@ export default function Page() {
 
       <table>
         <thead>
-          <tr><th>Característica</th><th>Biofinity® Multifocal</th><th>Proclear® Multifocal</th><th>Air Optix® HydraGlyde® Multifocal</th></tr>
+          <tr><th>Característica</th><th>Biofinity® Multifocal</th><th>Proclear® Multifocal Toric Toric</th><th>Air Optix® HydraGlyde® Multifocal</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$7,000</td><td>RD$5,400</td><td>RD$6,500</td></tr>
-          <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></td><td><BlogCatalogPrice slug="proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" /></td><td><BlogCatalogPrice slug="air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" /></td></tr>
+          <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr><tr><td>Plazo de entrega</td><td>1 a 5 días</td><td>25 a 45 días</td><td>1 a 5 días</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>CooperVision</td><td>Alcon</td></tr>
-          <tr><td>Versión tórico-multifocal</td><td>No disponible</td><td>Sí (Proclear Multifocal Toric)</td><td>No disponible</td></tr>
+          <tr><td>Corrección de astigmatismo</td><td>No es versión tórica</td><td>Sí · multifocal tórico</td><td>No es versión tórica</td></tr>
           <tr><td>Enfoque especial</td><td>Alta transmisión de oxígeno</td><td>Comodidad en ojo seco (PC Technology)</td><td>Anti-depósitos (SmartShield)</td></tr>
         </tbody>
       </table>
@@ -63,9 +64,9 @@ export default function Page() {
 
       <p>A diferencia de un lente esférico normal, un multifocal tiene <strong>varias zonas de potencia distinta dentro del mismo lente</strong> — una para visión de lejos, otra para visión de cerca, y a veces una intermedia. El cerebro aprende a usar automáticamente la zona correcta según lo que estés mirando. Por eso el período de adaptación inicial es normal y esperado.</p>
 
-      <h2>¿Cuándo elegir Proclear Multifocal?</h2>
+      <h2>¿Cuándo considerar Proclear Multifocal Toric?</h2>
       <ul>
-        <li>✅ Buscas la opción más económica de las tres (RD$1,600 menos que Biofinity)</li>
+        <li>✅ Necesitas corrección multifocal y tórica (presbicia y astigmatismo) en un mismo lente</li>
         <li>✅ Además tienes tendencia a resequedad ocular — PC Technology fue diseñada para eso</li>
         <li>✅ Necesitas corregir astigmatismo Y presbicia a la vez (única con versión tórica)</li>
       </ul>
@@ -86,7 +87,7 @@ export default function Page() {
       <p>Si tu presbicia es más avanzada o combinas alta graduación con presbicia, <strong>Proclear XR Multifocal</strong> está disponible para casos de graduación extendida — consulta con nuestro equipo si tu receta indica valores fuera del rango estándar.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Para la mayoría de clientes que prueban multifocales por primera vez, recomendamos empezar por <strong>Proclear Multifocal</strong> — es la opción más económica para validar si te adaptas bien al concepto de lente multifocal, antes de invertir en las opciones de mayor precio. Si después de 1-2 cajas sientes que necesitas más nitidez en condiciones específicas (pantallas, poca luz), ahí vale la pena probar Biofinity o Air Optix.</p>
+      <p>No existe un multifocal que sea el mejor para todos. Biofinity y Air Optix multifocales son opciones esféricas; Proclear Multifocal Toric está destinado a quienes también necesitan corrección de astigmatismo. La elección requiere receta y adaptación profesional.</p>
 
       <p>¿Quieres ver las tres opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>
