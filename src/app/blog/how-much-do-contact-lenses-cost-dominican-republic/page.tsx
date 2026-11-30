@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 const meta: BlogMeta = {
   slug: 'how-much-do-contact-lenses-cost-dominican-republic',
   title: 'How Much Do Contact Lenses Cost in the Dominican Republic?',
   h1: 'How much do contact lenses cost in the Dominican Republic?',
-  description: 'A real pricing breakdown by lens type, so you know what to expect before you order — no surprises.',
+  description: 'A current catalog-based price guide by lens type. Prices are shown per product box and may change when the catalog is updated.',
   publishedAt: '2026-09-10',
   readMinutes: 5,
   category: 'Para turistas',
@@ -34,28 +35,28 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>If you\u2019re trying to budget for contact lenses while visiting or living in the Dominican Republic, here\u2019s a real pricing breakdown by category, based on current catalog prices — no guessing required.</p>
+      <p>If you\u2019re trying to budget for contact lenses while visiting or living in the Dominican Republic, here\u2019s a real pricing breakdown by category, with prices displayed from the live ContactGo catalog.</p>
 
       <h2>Daily disposable lenses</h2>
       <p>A box of 30 (roughly one month of daily wear per eye) typically runs <strong>RD$3,000\u20133,350</strong>, depending on brand. Popular options in this range include PRECISION1, clariti 1 day, and 1-DAY ACUVUE Moist.</p>
 
       <h2>Biweekly lenses</h2>
-      <p>A box of 6 (about 3 months of wear with biweekly replacement) typically runs <strong>RD$3,350</strong> for standard spherical prescriptions, such as ACUVUE Oasys.</p>
+      <p>For biweekly replacement, ACUVUE Oasys is listed in a box of 6. Current catalog price: <strong><BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></strong>.</p>
 
       <h2>Monthly lenses</h2>
-      <p>A box of 6 (about 3 months of wear with monthly replacement) ranges from <strong>RD$3,000 to RD$4,200</strong> depending on brand — Avaira Vitality on the lower end, Biofinity XR on the higher end.</p>
+      <p>Monthly options in the catalog include Avaira Vitality — <strong><BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></strong>, Biofinity — <strong><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></strong>, and Air Optix HydraGlyde — <strong><BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></strong>.</p>
 
       <h2>Astigmatism (toric) lenses</h2>
-      <p>These run higher than standard spherical lenses due to more complex manufacturing — typically <strong>RD$3,900 to RD$9,400</strong> depending on brand, modality, and whether your cylinder/axis combination is a standard stock parameter or requires special-order fabrication.</p>
+      <p>Toric options include ACUVUE Oasys for Astigmatism — <strong><BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /></strong>, Biofinity Toric — <strong><BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></strong>, and Avaira Vitality Toric — <strong><BlogCatalogPrice slug="avaira-vitality-toric-lentes-astigmatismo-dominicana" /></strong>. Special parameters may require a longer lead time.</p>
 
       <h2>Multifocal lenses (for presbyopia)</h2>
       <p>Similarly priced above standard spherical, typically <strong>RD$5,400 to RD$12,550</strong> depending on brand and whether it\u2019s combined with astigmatism correction.</p>
 
       <h2>Cosmetic color lenses</h2>
-      <p>AIR OPTIX Colors, available with or without prescription, typically runs around <strong>RD$2,000</strong> per box.</p>
+      <p>Air Optix COLORS is listed as a box of 2 lenses. Current catalog price: <strong><BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>.</p>
 
       <h2>Solution and accessories</h2>
-      <p>A bottle of multipurpose solution (enough for roughly 3-4 weeks of daily use) typically costs around <strong>RD$650</strong>.</p>
+      <p>Opti-Free PureMoist is listed in the catalog at <strong><BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" /></strong>. Check the product page for the current presentation and use instructions.</p>
 
       <h2>Delivery</h2>
       <p>Delivery is calculated separately based on your location, added at checkout — generally fastest and most affordable within Santo Domingo and Santiago.</p>
