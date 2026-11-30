@@ -14,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Bausch+Lomb ULTRA?',
-      a: 'Consulta los precios actuales en las fichas: Air Optix HydraGlyde — <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />; Bausch+Lomb ULTRA — <BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" />.' },
+      a: 'Los precios pueden cambiar. Consulta las fichas del catálogo para comparar los importes vigentes de Air Optix HydraGlyde y Bausch+Lomb ULTRA.' },
     { q: '¿Alguno es mejor para quienes usan maquillaje?',
       a: 'Air Optix tiene ventaja aquí — su tecnología SmartShield está diseñada específicamente para repeler depósitos de grasa y maquillaje de la superficie del lente.' },
     { q: '¿Cuál retiene mejor la humedad durante el día?',
