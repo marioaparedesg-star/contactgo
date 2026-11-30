@@ -63,19 +63,19 @@ export default function Page() {
 
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>La sequedad ocular es la queja más común entre usuarios de lentes de contacto en República Dominicana, especialmente en oficinas con aire acondicionado o al pasar horas frente a pantallas. La buena noticia: hay soluciones concretas para cada nivel de sequedad.</p>
+          <p>Las molestias de sequedad pueden aparecer en algunas personas que usan lentes de contacto. El ambiente, el tiempo frente a pantallas, ciertos medicamentos, la película lagrimal y el ajuste del lente pueden influir. La causa y el manejo dependen de cada persona.</p>
 
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Por qué se secan los ojos con lentes?</h2>
-            <p>Los lentes de contacto absorben parte de la película lagrimal que lubrica el ojo. Además, el parpadeo se reduce un 50% al trabajar frente a pantallas, y el aire acondicionado evapora la humedad. Resultado: ojos rojos, irritados y sensación de arenilla.</p>
+            <p>El uso de pantallas puede reducir la frecuencia del parpadeo y favorecer molestias; el aire acondicionado y los ambientes secos también pueden influir. Sin embargo, la sequedad no tiene una sola causa y no debe atribuirse automáticamente al lente.</p>
           </div>
 
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Lentes diseñados para ojos secos</h2>
             {[
-              { nombre: 'ACUVUE® OASYS® with HYDRACLEAR®', detalle: 'Tecnología HYDRACLEAR PLUS — la más avanzada de J&J. Retiene la humedad incluso después de 10+ horas de uso.', href: '/producto/acuvue-oasys-lentes-contacto-silicona-hidrogel-dominicana' },
-              { nombre: 'Bausch+Lomb ULTRA®', detalle: 'Tecnología MoistureSeal — mantiene el 95% de la humedad durante 16 horas. Ideal para trabajadores de oficina.', href: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
-              { nombre: 'AIR OPTIX® plus HydraGlyde®', detalle: 'Capa HydraGlyde que forma una película de agua en la superficie del lente. Excelente para ambientes secos.', href: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+              { nombre: 'ACUVUE® OASYS® with HYDRACLEAR®', detalle: 'Tecnología HYDRACLEAR PLUS. La comodidad varía según la persona y la adaptación; consulta las características del producto y la indicación de tu profesional.', href: '/producto/acuvue-oasys-lentes-contacto-silicona-hidrogel-dominicana' },
+              { nombre: 'Bausch+Lomb ULTRA®', detalle: 'Tecnología MoistureSeal. La comodidad depende de factores individuales, del ajuste y de las condiciones de uso.', href: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
+              { nombre: 'AIR OPTIX® plus HydraGlyde®', detalle: 'Tecnología HydraGlyde. Revisa las indicaciones del fabricante y confirma con tu profesional si este lente es adecuado para ti.', href: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
             ].map(p => (
               <div key={p.nombre} className="bg-white border border-gray-100 rounded-2xl p-4 mb-3">
                 <h3 className="font-bold text-gray-900 mb-1">{p.nombre}</h3>
@@ -87,11 +87,11 @@ export default function Page() {
 
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Gotas para usar con lentes de contacto</h2>
-            <p className="mb-3 text-sm">No todas las gotas son compatibles con lentes de contacto. Asegúrate de usar gotas específicamente formuladas para uso con lentes:</p>
+            <p className="mb-3 text-sm">Las gotas no son intercambiables: revisa el etiquetado y las instrucciones del fabricante. Utiliza únicamente productos cuya compatibilidad con tus lentes esté indicada o confirmada por tu profesional.</p>
             {[
-              { nombre: 'Systane Ultra', desc: 'Formulada para uso con lentes blandos. Alivia la sequedad rápidamente.', href: '/catalogo' },
-              { nombre: 'Prolub Ofteno', desc: 'Gotas lubricantes compatibles con lentes de contacto. Muy popular en RD.', href: '/catalogo' },
-              { nombre: 'Refresh Optive Advanced', desc: 'Triple acción: hidrata, lubrica y protege. Para sequedad moderada a severa.', href: '/catalogo' },
+              { nombre: 'Systane Ultra', desc: 'Confirma en el envase la compatibilidad con tu tipo de lente y sigue las instrucciones del fabricante.', href: '/catalogo' },
+              { nombre: 'Prolub Ofteno', desc: 'Verifica la compatibilidad indicada en el envase antes de usarla con los lentes puestos.', href: '/catalogo' },
+              { nombre: 'Refresh Optive Advanced', desc: 'Consulta las indicaciones del fabricante y de tu profesional para determinar si corresponde a tu caso.', href: '/catalogo' },
             ].map(g => (
               <div key={g.nombre} className="flex items-start gap-3 p-4 bg-gray-50 rounded-xl mb-2">
                 <span className="text-2xl">💧</span>
@@ -109,10 +109,10 @@ export default function Page() {
             <ol className="space-y-2 text-sm list-none">
               {[
                 'Parpadea conscientemente cada 20 minutos al trabajar frente a pantalla',
-                'Aplica gotas lubricantes antes de ponerte los lentes, no solo cuando sientas molestia',
+                'Utiliza gotas únicamente si son adecuadas para tus lentes y según las instrucciones del producto o de tu profesional',
                 'Mantén humidificadores en tu oficina o habitación con AC',
                 'No uses lentes más horas de las recomendadas — respeta el horario de tu tipo de lente',
-                'Descansa de los lentes al menos 1-2 días por semana si usas mensuales o quincenales',
+                'Respeta el horario de uso y reemplazo indicado para tu lente; no prolongues su uso para compensar días de descanso',
               ].map((h, i) => (
                 <li key={i} className="flex items-start gap-2">
                   <span className="w-6 h-6 bg-teal-50 text-primary-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">{i + 1}</span>
@@ -135,19 +135,13 @@ export default function Page() {
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "Comité de Optometría de ContactGo",
-        "url": "https://www.contactgo.net/autor/equipo-contactgo"
-      },
-      "specialty": "Optometry",
+        "dateModified": "2026-11-30",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"},
         "inLanguage": "es-DO",
         "url": "https://www.contactgo.net/blog/ojos-secos-lentes-contacto"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Nota informativa; no atribuir revisión clínica no documentada. */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
