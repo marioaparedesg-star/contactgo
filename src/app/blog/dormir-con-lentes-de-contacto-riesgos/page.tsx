@@ -81,7 +81,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optometrista certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
 
@@ -396,7 +396,7 @@ export default function Page() {
             </div>
             <div className="text-sm">
               <p className="font-bold text-gray-900 mb-0.5">Información médica verificada</p>
-              <p className="text-gray-600">Basado en información del <a href="https://www.cdc.gov/contact-lens/about/" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">CDC</a> y la <a href="https://www.aao.org/eye-health/tips-prevention/contact-lens-safety" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">Academia Americana de Oftalmología</a>. Revisado por Equipo ContactGo, junio 2026.</p>
+              <p className="text-gray-600">Fuentes de consulta: <a href="https://www.cdc.gov/contact-lens/about/" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">CDC</a> y <a href="https://www.aao.org/eye-health/tips-prevention/contact-lens-safety" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">Academia Americana de Oftalmología</a>. Contenido informativo del equipo editorial de ContactGo.</p>
             </div>
           </div>
         </div>
