@@ -80,7 +80,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Precios actualizados junio 2026</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Precios actualizados junio 2026</p>
           </div>
         </div>
 

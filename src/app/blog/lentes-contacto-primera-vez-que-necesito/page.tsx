@@ -21,7 +21,7 @@ export default function Page() {
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Qué necesito para usar lentes de contacto por primera vez? Guía completa</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 9 min · Julio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Equipo editorial · 9 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>Empezar con lentes de contacto por primera vez puede generar muchas dudas. Esta guía responde exactamente qué necesitas, cómo elegir tu primer lente y qué esperar en las primeras semanas — pensada para usuarios en República Dominicana.</p>
