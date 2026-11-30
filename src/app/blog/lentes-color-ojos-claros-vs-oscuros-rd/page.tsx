@@ -14,7 +14,7 @@ const meta: BlogMeta = {
   faq: [
     { q: '¿Los lentes de color se ven bien en ojos oscuros?', a: 'Sí — AIR OPTIX Colors usa tecnología de 3 capas específicamente pensada para dar cobertura completa incluso sobre ojos color café oscuro, el tono más común en RD.' },
     { q: '¿Qué color se ve más natural si tengo ojos color café?', a: 'Avellana (Hazel) y Miel (Honey) suelen verse más naturales sobre ojos oscuros que tonos muy claros como el Azul Ártico, que contrastan más fuerte.' },
-    { q: '¿Necesito graduación para usarlos?', a: 'No necesariamente — están disponibles con graduación o en versión "plano" (solo efecto de color, sin corrección visual).' },
+    { q: '¿Necesito graduación para usarlos?', a: 'Algunos modelos ofrecen versión con graduación o plano, pero ContactGo solicita receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los cosméticos sin graduación.' },
   ],
   relatedSlugs: [
     'air-optix-colors-precio-republica-dominicana',
@@ -55,7 +55,7 @@ export default function Page() {
       <p>La luz donde te vas a ver con más frecuencia importa. Bajo luz artificial de interior, los tonos con base dorada (Miel, Avellana) suelen verse más favorecedores. Bajo luz natural de día, los tonos con base fría (Gris, Azul) resaltan más.</p>
 
       <h2>¿Con o sin graduación?</h2>
-      <p>AIR OPTIX Colors está disponible en versión &quot;plano&quot; (solo el efecto de color, sin corrección) y con graduación completa si también necesitas corregir tu visión — ambas usan exactamente la misma tecnología de color de 3 capas.</p>
+      <p>AIR OPTIX Colors puede ofrecer opciones plano (sin corrección visual) y con graduación, según disponibilidad. ContactGo solicita receta vigente y adaptación profesional para ambas opciones; un lente plano también requiere ajuste y cuidado adecuados.</p>
 
       <p>¿No estás segura de cuál tono elegir? Escríbenos por WhatsApp al <strong>(809) 694-2268</strong> con una foto de tus ojos y te recomendamos el tono que mejor se va a ver, o revisa los <Link href="/catalogo?tipo=color">12 tonos disponibles</Link> en el catálogo.</p>
     </BlogArticle>
