@@ -14,13 +14,13 @@ const meta: BlogMeta = {
   category: 'Guías',
   faq: [
     { q: '¿Cuánto tiempo tarda uno en acostumbrarse a los lentes de contacto?',
-      a: 'La mayoría se adapta en 3-7 días. Empieza usándolos 2-3 horas el primer día e incrementa 1-2 horas diarias. En una semana ya deberías poder usarlos 8+ horas sin molestia significativa. Si después de 2 semanas sigues muy incómodo, consulta con un óptico — puede ser que necesites otra marca o graduación.' },
+      a: 'La adaptación varía según la persona y el lente. Sigue el horario de uso indicado por tu profesional y las instrucciones del fabricante. Si sientes dolor, enrojecimiento o visión borrosa, retira los lentes y consulta.' },
     { q: '¿Duele ponerse los lentes de contacto por primera vez?',
-      a: 'No duele — pero es raro al principio. Sientes el lente como una pestaña extraña por unos segundos hasta que el ojo se acostumbra. Con práctica de 3-4 días, no lo sientes en absoluto. Si sientes dolor real (no molestia), retira el lente inmediatamente: puede estar al revés o tener una impureza.' },
+      a: 'Puede sentirse extraño al principio, pero no debe causar dolor. Si aparece dolor, irritación o visión borrosa, retira el lente y consulta con un profesional.' },
     { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
       a: 'Sí. Necesitas una receta vigente específica para lentes de contacto y una adaptación profesional. La receta de gafas no la sustituye. Si nunca has usado lentes de contacto, consulta con un optometrista u oftalmólogo.' },
     { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para comparar opciones, consulta el precio vigente de 1-DAY ACUVUE Moist — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />; Biofinity mensual — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />; y Opti-Free PureMoist — <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />. El costo total depende de la frecuencia de reemplazo y los productos que necesites.' },
+      a: 'Los precios cambian según la marca, presentación y tipo de lente. Consulta el catálogo para ver los importes vigentes y considera también el costo de la solución cuando corresponda.' },
   ],
   relatedSlugs: [
     'primeros-pasos-lentes-contacto-rd',
@@ -88,11 +88,11 @@ export default function Page() {
       </ul>
       <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. El gasto mensual y anual depende del precio vigente, del número de cajas y de la solución necesaria.</p>
 
-      <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
+      <p><strong>La elección entre lentes diarios y mensuales depende de tu receta, adaptación, rutina y presupuesto. Consulta con tu profesional antes de cambiar de modalidad.</p>
 
       <h2>Paso 3: Elige la marca correcta</h2>
 
-      <p>Para principiantes en RD, estas son las opciones ganadoras según categoría:</p>
+      <p>Para principiantes en RD, estas son algunas opciones del catálogo según la categoría de lente:</p>
 
       <h3>Sin astigmatismo (esféricos simples)</h3>
       <ul>
