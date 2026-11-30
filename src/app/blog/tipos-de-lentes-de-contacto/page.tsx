@@ -1,8 +1,9 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 // canonical
 export const metadata = {
@@ -97,7 +98,7 @@ export default function Page() {
               tipo: 'Lentes de Color',
               emoji: '🌈',
               para: 'Cambio estético de color de ojos',
-              descripcion: 'Disponibles con y sin graduación. Cambian o realzan el color natural de tus ojos. Perfectos si quieres un cambio de look.',
+              descripcion: 'Algunos modelos ofrecen opciones con o sin graduación, según la ficha del producto. Todos los lentes de contacto, incluidos los cosméticos, requieren receta vigente y adaptación profesional.',
               ejemplos: ['FreshLook Colorblends', 'Air Optix Colors'],
               href: '/catalogo?tipo=color',
             },
@@ -125,8 +126,8 @@ export default function Page() {
 
           <div className="bg-green-50 border border-green-200 rounded-2xl p-5 text-center">
             <p className="font-bold text-gray-900 mb-2">¿No sabes cuál necesitas?</p>
-            <p className="text-sm text-gray-600 mb-4">Ingresa tu receta y te mostramos los lentes correctos automáticamente.</p>
-            <Link href="/receta" className="inline-block bg-teal-500 text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-teal-600 transition-colors">
+            <p className="text-sm text-gray-600 mb-4">Consulta la ficha de los productos según tu receta de lentes de contacto. La guía no sustituye una evaluación ni determina la adaptación.</p>
+            <Link href="/blog/como-leer-receta-optica-rd" className="inline-block bg-teal-500 text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-teal-600 transition-colors">
               Buscar por mi receta →
             </Link>
           </div>
@@ -191,9 +192,9 @@ export default function Page() {
         <div className="mt-6 p-4 bg-gray-50 rounded-2xl">
           <p className="text-sm font-bold text-gray-900 mb-3">Productos recomendados en ContactGo</p>
           <div className="grid gap-2">
-            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,350</Link>
-            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual alto oxígeno desde RD$3,650</Link>
-            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$4,375</Link>
+            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal · <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></Link>
+            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual · <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></Link>
+            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual · <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></Link>
           </div>
         </div>
       </main>
