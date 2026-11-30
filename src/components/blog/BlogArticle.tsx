@@ -116,7 +116,7 @@ export default function BlogArticle({ meta, children }: { meta: BlogMeta; childr
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo®</p>
-            <p className="text-xs text-gray-500">Especialistas exclusivos en lentes de contacto · República Dominicana</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general sobre lentes de contacto</p>
           </div>
         </div>
 
@@ -124,6 +124,8 @@ export default function BlogArticle({ meta, children }: { meta: BlogMeta; childr
         <article className="prose prose-sm md:prose-base max-w-none prose-headings:font-display prose-headings:font-bold prose-headings:text-gray-900 prose-h2:text-xl prose-h2:mt-8 prose-h2:mb-3 prose-h3:text-lg prose-h3:mt-6 prose-h3:mb-2 prose-p:text-gray-700 prose-p:leading-relaxed prose-a:text-primary-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-strong:font-bold prose-ul:my-3 prose-li:my-1 prose-li:text-gray-700">
           {children}
         </article>
+
+        <p className="mt-8 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-900">Contenido informativo: no sustituye una evaluación, adaptación ni indicación de un profesional de la salud visual. La elección y el uso de lentes de contacto deben basarse en una prescripción y adaptación vigentes.</p>
 
         {/* FAQ */}
         {meta.faq && meta.faq.length > 0 && (
@@ -148,7 +150,7 @@ export default function BlogArticle({ meta, children }: { meta: BlogMeta; childr
           <h3 className="font-display text-lg md:text-xl font-black text-gray-900 mb-2">
             ¿Listo para tus lentes de contacto?
           </h3>
-          <p className="text-sm text-gray-600 mb-4">Marcas originales, entrega a domicilio en toda RD y pago seguro con AZUL.</p>
+          <p className="text-sm text-gray-600 mb-4">Consulta el catálogo, verifica la disponibilidad y revisa las condiciones de entrega antes de comprar.</p>
           <div className="flex flex-col sm:flex-row gap-2 justify-center">
             <Link href="/catalogo" className="bg-teal-500 hover:bg-teal-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-colors">
               Ver catálogo
