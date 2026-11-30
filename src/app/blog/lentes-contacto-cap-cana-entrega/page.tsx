@@ -20,7 +20,7 @@ export default function Page() {
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto en Cap Cana — Entrega 24h</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 5 min · Julio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Equipo editorial · 5 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>ContactGo entrega lentes de contacto certificados directamente en tu hotel, residencia o negocio en Cap Cana en 24-72 horas. ACUVUE, Biofinity, Air Optix — directo del fabricante y sellados de fabrica.</p>
