@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'guia-marcas-lentes-contacto-republica-dominicana-cual-elegir',
   title: 'Todas las Marcas de Lentes de Contacto en RD Explicadas (Guía 2026)',
   h1: 'Marcas de lentes de contacto en República Dominicana: la guía completa',
-  description: 'ACUVUE, Air Optix, Bausch+Lomb y CooperVision explicadas a fondo — qué línea de cada una elegir según tu necesidad, con enlaces a todas nuestras comparativas detalladas. Precios reales RD 2026.',
+  description: 'ACUVUE, Air Optix, Bausch+Lomb y CooperVision explicadas a fondo — qué línea de cada una elegir según tu necesidad, con enlaces a todas nuestras comparativas detalladas. Consulta los precios vigentes del catálogo.',
   publishedAt: '2026-09-03',
   readMinutes: 12,
   category: 'Guías',
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>En ContactGo trabajamos con cuatro fabricantes globales de lentes de contacto: <strong>ACUVUE (Johnson &amp; Johnson Vision)</strong>, <strong>Air Optix (Alcon)</strong>, <strong>Bausch+Lomb</strong> y <strong>CooperVision</strong> (Biofinity, Avaira, Proclear, clariti). Todas certificadas, todas adquiridas directo del fabricante o su distribuidor autorizado en el país — nada de importaciones paralelas. Esta guía te explica qué distingue a cada una y a cuál de nuestras comparativas ir según lo que estés decidiendo.</p>
+      <p>En ContactGo trabajamos con cuatro fabricantes globales de lentes de contacto: <strong>ACUVUE (Johnson &amp; Johnson Vision)</strong>, <strong>Air Optix (Alcon)</strong>, <strong>Bausch+Lomb</strong> y <strong>CooperVision</strong> (Biofinity, Avaira, Proclear, clariti). Consulta la marca, presentación y disponibilidad de cada producto en el catálogo. Verifica el empaque, lote y fecha de vencimiento al recibir tu pedido. Esta guía te explica qué distingue a cada una y a cuál de nuestras comparativas ir según lo que estés decidiendo.</p>
 
       <h2>Las cuatro marcas, en una tabla</h2>
 
@@ -51,10 +52,10 @@ export default function Page() {
           <tr><th>Fabricante</th><th>Línea insignia</th><th>Punto fuerte</th><th>Desde</th></tr>
         </thead>
         <tbody>
-          <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Marca #1 más vendida a nivel mundial</td><td>RD$3,350</td></tr>
-          <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield, anti-depósitos</td><td>RD$2,000</td></tr>
-          <tr><td>Bausch+Lomb</td><td>ULTRA</td><td>MoistureSeal, retención de humedad</td><td>RD$3,750</td></tr>
-          <tr><td>CooperVision</td><td>Biofinity / Proclear / clariti / Avaira</td><td>Mayor variedad de líneas y tecnologías</td><td>RD$3,000</td></tr>
+          <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Modelos diarios y quincenales</td><td>Consultar precios por modelo</td></tr>
+          <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield y HydraGlyde según ficha del fabricante</td><td><BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></td></tr>
+          <tr><td>Bausch+Lomb</td><td>ULTRA</td><td>MoistureSeal según ficha del fabricante</td><td><BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td></tr>
+          <tr><td>CooperVision</td><td>Biofinity / Proclear / clariti / Avaira</td><td>Varias líneas y presentaciones en catálogo</td><td><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
         </tbody>
       </table>
 
