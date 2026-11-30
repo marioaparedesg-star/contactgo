@@ -6,11 +6,11 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Las mejores gotas para ojos secos en RD 2026 — Guía completa',
-  description: 'Comparativa de las mejores gotas para ojos secos disponibles en República Dominicana. Prolub Hyfresh y recomendaciones generales para el cuidado ocular.',
+  description: 'Información general sobre gotas oftálmicas para ojos secos. Verifica la disponibilidad de cada producto y su compatibilidad con lentes de contacto.',
   alternates: { canonical: 'https://www.contactgo.net/blog/gotas-para-ojos-secos-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Las mejores gotas para ojos secos en República Dominicana 2026',
-    description: 'Comparativa de las mejores gotas para ojos secos disponibles en República Dominicana. Prolub Hyfresh y recomendaciones generales para el cuidado ocular.',
+    description: 'Información general sobre gotas para ojos secos disponibles en República Dominicana. Prolub Hyfresh y recomendaciones generales para el cuidado ocular.',
     url: 'https://www.contactgo.net/blog/gotas-para-ojos-secos-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/gotas-para-ojos-secos-republica-dominicana.webp', width: 1200, height: 630, alt: 'Las mejores gotas para ojos secos en República Dominicana 2026' }],
@@ -135,7 +135,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar gotas para ojos secos con lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, pero debes verificar que la etiqueta indique &quot;compatible con lentes de contacto&quot;. Refresh Optive, Refresh Tears y Prolub Hyfresh son compatibles. Manzanilla Sophia también puede usarse, aunque algunos especialistas prefieren gotas específicamente formuladas para lentes.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, pero debes verificar que la etiqueta indique &quot;compatible con lentes de contacto&quot;. No asumas que una gota es compatible con lentes de contacto: revisa la etiqueta y consulta a un profesional. Prolub Hyfresh es una solución multipropósito para lentes, no una gota oftálmica.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Con qué frecuencia puedo usar gotas lubricantes?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -143,7 +143,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar gotas para ojos secos con entrega en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo tienes disponibles Refresh Optive Advanced, Refresh Optive Lubricant, Refresh Tears, Manzanilla Sophia y Prolub Hyfresh con entrega en 24 horas en toda República Dominicana. Pago seguro con AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive Advanced, Refresh Optive Lubricant, Refresh Tears y Manzanilla Sophia no aparecen en el catálogo activo consultado. Prolub Hyfresh sí figura, pero es una solución multipropósito para lentes de contacto, no una gota para ojos secos. Confirma disponibilidad y consulta a un profesional.</p>
           </details>
             </div>
           </section>
