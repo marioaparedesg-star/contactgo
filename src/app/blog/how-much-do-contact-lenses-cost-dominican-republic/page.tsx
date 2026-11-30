@@ -38,7 +38,7 @@ export default function Page() {
       <p>If you\u2019re trying to budget for contact lenses while visiting or living in the Dominican Republic, here\u2019s a real pricing breakdown by category, with prices displayed from the live ContactGo catalog.</p>
 
       <h2>Daily disposable lenses</h2>
-      <p>A box of 30 (roughly one month of daily wear per eye) typically runs <strong>RD$3,000\u20133,350</strong>, depending on brand. Popular options in this range include PRECISION1, clariti 1 day, and 1-DAY ACUVUE Moist.</p>
+      <p>A box of 30 lenses is commonly used for daily replacement. Current catalog examples: 1-DAY ACUVUE Moist — <strong><BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></strong>; clariti 1 day — <strong><BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></strong>.</p>
 
       <h2>Biweekly lenses</h2>
       <p>For biweekly replacement, ACUVUE Oasys is listed in a box of 6. Current catalog price: <strong><BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></strong>.</p>
@@ -50,7 +50,7 @@ export default function Page() {
       <p>Toric options include ACUVUE Oasys for Astigmatism — <strong><BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /></strong>, Biofinity Toric — <strong><BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></strong>, and Avaira Vitality Toric — <strong><BlogCatalogPrice slug="avaira-vitality-toric-lentes-astigmatismo-dominicana" /></strong>. Special parameters may require a longer lead time.</p>
 
       <h2>Multifocal lenses (for presbyopia)</h2>
-      <p>Similarly priced above standard spherical, typically <strong>RD$5,400 to RD$12,550</strong> depending on brand and whether it\u2019s combined with astigmatism correction.</p>
+      <p>Multifocal options currently listed include Air Optix HydraGlyde Multifocal — <strong><BlogCatalogPrice slug="air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" /></strong> and Biofinity Multifocal — <strong><BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></strong>.</p>
 
       <h2>Cosmetic color lenses</h2>
       <p>Air Optix COLORS is listed as a box of 2 lenses. Current catalog price: <strong><BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>.</p>
