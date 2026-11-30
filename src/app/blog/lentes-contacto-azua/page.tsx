@@ -88,7 +88,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en Azua?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Azua', desc: 'Al hacer checkout, ingresa tu dirección exacta en Azua de Compostela y el sur occidental.' },
                 { paso: '3', titulo: 'Paga con tarjeta de crédito o débito mediante el checkout', desc: 'Tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
                 { paso: '4', titulo: 'Recibe según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
@@ -105,7 +105,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Preguntas frecuentes — Entrega en Azua</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Hacen entrega en Azua?', a: 'Sí. ContactGo entrega pedidos en la zona indicada.. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.' },
+                { q: '¿Hacen entrega en Azua?', a: 'Sí. ContactGo entrega pedidos en la zona indicada. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.' },
                 { q: '¿Necesito receta para pedir?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
                 { q: '¿Cuánto tarda la entrega en Azua?', a: 'El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Confirma el plazo para tu destino.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
