@@ -41,8 +41,8 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Puedo comprar lentes de contacto en RD con receta de mi país de origen?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La notación de graduación (SPH, CYL, AXIS, BC, DIA) es estándar internacional, así que tu receta de Estados Unidos, Canadá o Europa funciona igual en República Dominicana." } },
               { "@type": "Question", "name": "¿Necesito hacerme un examen de la vista de nuevo en RD?", "acceptedAnswer": { "@type": "Answer", "text": "No es obligatorio si ya tienes tu receta vigente de tu país. Solo se recomienda un nuevo examen si tu receta tiene más de un año o has notado cambios en tu visión." } },
-              { "@type": "Question", "name": "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, en 24-72 horas según la ubicación exacta." } },
-              { "@type": "Question", "name": "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, el sistema de pago acepta tarjetas VISA y Mastercard internacionales a través de AZUL/Banco Popular." } }
+              { "@type": "Question", "name": "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Gestionamos entregas en distintas zonas del país. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días." } },
+              { "@type": "Question", "name": "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", "acceptedAnswer": { "@type": "Answer", "text": "Puedes pagar con tarjeta de crédito o débito mediante la pasarela disponible en el checkout. La aceptación depende del banco emisor y de la validación de la transacción." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -126,7 +126,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana en 24-48h</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana según el tipo de lente y destino</h3>
           <p className="text-sm text-gray-500 mb-4">Consulta las fichas del catálogo · Pago con tarjeta de crédito o débito</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo →</a>
