@@ -20,7 +20,7 @@ export default function Page() {
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto vs gafas — ¿Cuál es mejor para ti?</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 8 min · Julio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Equipo editorial · 8 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>¿Gafas o lentes de contacto? Es una de las preguntas más comunes en salud visual. La respuesta honesta es que no hay una opción universalmente mejor — cada una tiene ventajas claras según tu estilo de vida, presupuesto y necesidades. Esta guía te da los datos para decidir.</p>

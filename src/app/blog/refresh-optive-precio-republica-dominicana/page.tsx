@@ -53,7 +53,7 @@ export default function Page() {
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
           <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-          <p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 7 min · Actualizado 2026-06-28</p></div>
+          <p className="text-xs text-gray-500">Equipo editorial · ⏱ 7 min · Actualizado 2026-06-28</p></div>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
