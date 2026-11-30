@@ -1,7 +1,6 @@
 export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -16,7 +15,7 @@ const meta: BlogMeta = {
     { q: '¿Cuál es la mejor marca de lentes de contacto en RD?',
       a: 'No existe una "mejor" marca universal — depende de tu graduación, sensibilidad ocular y presupuesto. ACUVUE y AIR OPTIX son las más reconocidas mundialmente; CooperVision (Biofinity, clariti) ofrece muy buena relación calidad-precio; Bausch+Lomb es sólida para ojo seco. Lo ideal es probar y ver cuál se adapta mejor a ti.' },
     { q: '¿Cuánto cuestan los lentes de contacto en RD en 2026?',
-      a: 'Los precios dependen de la marca, el diseño y la presentación. Como ejemplos del catálogo: 1-DAY ACUVUE Moist — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />; Air Optix COLORS — <BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" />; Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />. Consulta la ficha para confirmar el precio vigente.' },
+      a: 'Los precios dependen de la marca, el diseño y la presentación. Consulta el catálogo para ver los importes vigentes de cada producto antes de realizar tu pedido.' },
     { q: '¿Es mejor comprar lentes de contacto en óptica física o en línea en RD?',
       a: 'Ambas opciones son válidas. Una óptica física ofrece examen visual presencial; una tienda online especializada suele tener mejores precios (menos costos fijos de local) y comodidad de entrega a domicilio. Lo importante es que ambas trabajen con distribuidores autorizados de marcas originales.' },
   ],
