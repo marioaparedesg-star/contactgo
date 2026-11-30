@@ -16,7 +16,7 @@ const meta: BlogMeta = {
     { q: '¿Avaira Vitality y Biofinity son de la misma marca?',
       a: 'Sí, ambos son fabricados por CooperVision — pero son líneas de producto distintas, con materiales y tecnologías diferentes, pensadas para necesidades y presupuestos distintos.' },
     { q: '¿Cuál es más económico, Avaira Vitality o Biofinity?',
-      a: 'Consulta los precios vigentes en las fichas: Avaira Vitality — <BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" />; Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />.' },
+      a: 'Consulta las fichas del catálogo para comparar los precios vigentes de Avaira Vitality y Biofinity antes de realizar tu pedido.' },
     { q: '¿Puedo cambiar de Biofinity a Avaira Vitality sin problema?',
       a: 'En muchos casos sí, si tu graduación está disponible en ambas líneas — pero cualquier cambio de marca de lentes de contacto debería confirmarse con tu receta actual, ya que la curva base y otros parámetros pueden variar ligeramente entre marcas.' },
   ],
