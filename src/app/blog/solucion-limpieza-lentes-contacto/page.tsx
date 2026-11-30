@@ -17,7 +17,7 @@ export const metadata = {
   },
   alternates: { canonical: 'https://www.contactgo.net/blog/solucion-limpieza-lentes-contacto' },
   title: 'Cómo elegir la mejor solución para lentes de contacto — ContactGo',
-  description: 'Guía completa sobre soluciones de limpieza para lentes de contacto en RD. Opti-Free, ReNu, Prolub — cuál usar y cómo limpiar correctamente.',
+  description: 'Guía de soluciones multipropósito para lentes de contacto en RD. Compara las presentaciones de Opti-Free PureMoist, Prolub Hyfresh y Dream Eye disponibles en el catálogo.',
 }
 
 export default function Page() {
@@ -69,8 +69,7 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las soluciones disponibles en ContactGo</h2>
             {[
-              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />, desc: 'Consulta las indicaciones del fabricante y verifica la compatibilidad con tu tipo de lente.', ideal: 'Silicona hidrogel', href: '/catalogo' },
-              { nombre: '', marca: 'Bausch+Lomb', precio: <BlogCatalogPrice slug="prolub-hyfresh-solucion-multiproposito-dominicana" />, desc: 'Fórmula HydraGlyde para alta hidratación. Compatible con todos los lentes blandos. Precio muy accesible.', ideal: 'Todos los lentes blandos', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
+              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />, desc: 'Consulta las indicaciones del fabricante y verifica la compatibilidad con tu tipo de lente.', ideal: 'Silicona hidrogel', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
               { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: <BlogCatalogPrice slug="prolub-hyfresh-solucion-multiproposito-dominicana" />, desc: 'Solución multipropósito para limpieza, enjuague, desinfección y conservación de lentes blandos.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
               { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: <BlogCatalogPrice slug="dream-eye-solucion-lentes-contacto-dominicana" />, desc: 'Presentación de 80 ml. Revisa las indicaciones de uso y compatibilidad en la ficha.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
             ].map(s => (
@@ -169,7 +168,7 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué solución multipropósito es mejor para lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Para uso general, Opti-Free Puremoist de Alcon es una de las mejores opciones: limpia, desinfecta, aclara y lubrica en un solo paso. Para ojos secos, Prolub Hyfresh ofrece mayor hidratación. Ambas disponibles en ContactGo.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Opti-Free PureMoist y Prolub Hyfresh son soluciones multipropósito para el cuidado de lentes de contacto. No sustituyen las gotas oftálmicas para tratar el ojo seco. Revisa las instrucciones del fabricante y la compatibilidad con tu lente.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar agua para limpiar los lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
