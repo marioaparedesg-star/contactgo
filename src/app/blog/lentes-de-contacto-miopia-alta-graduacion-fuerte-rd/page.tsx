@@ -20,7 +20,7 @@ const meta: BlogMeta = {
     { q: '¿Puedo usar lentes de contacto con -10.00 o -12.00 en RD?',
       a: 'Biofinity XR aparece en el catálogo para graduaciones esféricas altas, con disponibilidad según el valor exacto. Consulta la ficha y confirma el parámetro con tu receta de lentes de contacto.' },
     { q: '¿Son más caros los lentes de contacto para miopía alta?',
-      a: 'El precio depende del modelo y de la graduación. Biofinity XR — <BlogCatalogPrice slug="biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana" />; Biofinity estándar — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />. Consulta la ficha para confirmar disponibilidad y precio.' },
+      a: 'El precio depende del modelo y de la graduación. Consulta las fichas del catálogo para conocer los importes vigentes de Biofinity XR y Biofinity estándar.' },
   ],
   relatedSlugs: [
     'biofinity-xr-precio-republica-dominicana',
@@ -136,7 +136,7 @@ export default function Page() {
         <li>Recibes tu pedido con el costo de envío calculado según el destino. El envío gratis aplica a partir del mínimo publicado en el sitio.</li>
       </ol>
 
-      <p>Si aún no tienes claro qué graduación de lentes te corresponde a partir de tu receta de gafas, prueba nuestra <Link href="/receta">calculadora gratuita</Link>.</p>
+      <p>Si no tienes una receta vigente específica para lentes de contacto, consulta a un optometrista u oftalmólogo. La receta de gafas no sustituye la adaptación para lentes de contacto.</p>
     </BlogArticle>
   )
 }
