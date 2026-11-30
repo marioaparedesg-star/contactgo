@@ -1,24 +1,25 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto de colores precio en RD 2026 — ContactGo',
-  description: 'Air Optix Colors y Lunare precio en República Dominicana. Desde RD$2,000. Con y sin graduación. Entrega 24 a 72 horas. Originales de Alcon y CooperVision.',
+  description: 'Air Optix COLORS en República Dominicana: colores disponibles, presentación, precio vigente del catálogo y recomendaciones generales de cuidado.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-colores-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
     title: 'Lentes de contacto de colores precio en RD 2026',
-    description: 'Air Optix Colors y Lunare precio en RD. Con y sin graduación. Entrega 24 a 72 horas.',
+    description: 'Air Optix COLORS: consulta la presentación, el precio actual y la disponibilidad en el catálogo.',
     url: 'https://www.contactgo.net/blog/lentes-contacto-colores-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/lentes-colores-precio-rd.webp', width: 1200, height: 630, alt: 'Lentes de contacto de colores precio República Dominicana' }],
   },
 }
 
-export default function Page() {
+export default async function Page() {
   return (
     <>
       <Navbar />
@@ -26,13 +27,13 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto de colores precio en República Dominicana 2026",
-            "description": "Precios de Air Optix Colors y Lunare Tri-Kolor en RD. Con y sin graduación.",
+            "description": "Información sobre Air Optix COLORS, sus colores disponibles y el precio vigente en el catálogo.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
             "url": "https://www.contactgo.net/blog/lentes-contacto-colores-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo los Air Optix COLORS cuestan RD$2,625 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor RD$2,250. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.'}},{"@type":"Question","name":'¿Los lentes de contacto de colores necesitan receta?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes de color sin graduación (plano) no necesitan receta médica. Los lentes de color con graduación sí requieren prescripción. En ContactGo puedes comprar ambas versiones de Air Optix COLORS: con o sin graduación.'}},{"@type":"Question","name":'¿Los lentes de color dañan los ojos?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes de color certificados, usados correctamente, son seguros. El riesgo surge con lentes falsificados o de venta informal sin control de calidad. En ContactGo todos los lentes son directo del fabricante y certificados.'}},{"@type":"Question","name":'¿Cuánto duran los lentes de contacto de colores?',"acceptedAnswer":{"@type":"Answer","text":'Los Air Optix COLORS y Lunare Tri-Kolor son de uso mensual — duran 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.'}},{"@type":"Question","name":'¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?',"acceptedAnswer":{"@type":"Answer","text":'Sí. ContactGo entrega Air Optix COLORS y Lunare Tri-Kolor en toda la República Dominicana en 24 a 72 horas. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.'}},{"@type":"Question","name":'¿Air Optix Colors o Lunare — cuál elegir?',"acceptedAnswer":{"@type":"Answer","text":'Air Optix COLORS de Alcon ofrece 12 colores y silicona hidrogel de alta calidad (Dk/t 138), ideal para uso diario hasta 16 horas. Lunare Tri-Kolor es la opción más accesible para uso ocasional. Si usas lentes frecuentemente, Air Optix COLORS es la mejor inversión.'}}] },
+            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'El precio vigente de Air Optix COLORS se consulta en su ficha de producto. La presentación publicada en el catálogo es una caja con 2 lentes; confirma disponibilidad y plazo antes de comprar.'}},{"@type":"Question","name":'¿Los lentes de contacto de colores necesitan receta?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes cosméticos requieren orientación profesional y un ajuste adecuado, incluso cuando no tienen graduación. Confirma en la ficha del producto qué opciones están disponibles.'}},{"@type":"Question","name":'¿Los lentes de color dañan los ojos?',"acceptedAnswer":{"@type":"Answer","text":'El uso inadecuado de lentes cosméticos puede causar irritación o lesiones. Sigue las indicaciones del fabricante y de tu profesional de salud visual; no compartas lentes ni los uses fuera del periodo indicado.'}},{"@type":"Question","name":'¿Cuánto duran los lentes de contacto de colores?',"acceptedAnswer":{"@type":"Answer","text":'Air Optix COLORS figura en el catálogo como lente de reemplazo mensual. Sigue el calendario de reemplazo y las instrucciones de cuidado indicadas para el producto. Deben retirarse al dormir y almacenarse en solución multipropósito.'}},{"@type":"Question","name":'¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?',"acceptedAnswer":{"@type":"Answer","text":'ContactGo gestiona pedidos en línea con entrega según la disponibilidad del producto y el destino. Consulta el plazo vigente antes de confirmar tu pedido.'}},{"@type":"Question","name":'¿Air Optix Colors o Lunare — cuál elegir?',"acceptedAnswer":{"@type":"Answer","text":'Air Optix COLORS tiene 12 colores publicados en la ficha de ContactGo. La elección debe considerar el ajuste, la graduación y la frecuencia de reemplazo indicados por un profesional.'}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -54,7 +55,7 @@ export default function Page() {
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-purple-50 border border-purple-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios actualizados junio 2026 · Con y sin graduación</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Información general · Consulta precio y disponibilidad en el catálogo</p></div>
         </div>
 
         <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-5 mb-6">
@@ -67,15 +68,9 @@ export default function Page() {
                 <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="font-medium text-primary-600 hover:underline text-sm">AIR OPTIX® COLORS 2u</Link>
                 <span className="ml-2 text-[10px] bg-teal-50 text-primary-600 px-1.5 py-0.5 rounded-full font-bold">12 colores · Mensual</span>
               </td>
-              <td className="py-3 text-right font-black text-gray-900">RD$2,625</td>
+              <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /></td>
             </tr>
-            <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-              <td className="py-3 pr-3">
-                <Link href="/producto/lunare-tri-kolor-lentes-contacto-color-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Lunare Tri-Kolor 2u</Link>
-                <span className="ml-2 text-[10px] bg-teal-50 text-primary-600 px-1.5 py-0.5 rounded-full font-bold">Accesible · Mensual</span>
-              </td>
-              <td className="py-3 text-right font-black text-gray-900">RD$2,250</td>
-            </tr>
+            
 
             </tbody>
           </table>
@@ -113,23 +108,19 @@ export default function Page() {
             </div>
           </section>
 
-          <section>
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Lunare Tri-Kolor — La opción más accesible</h2>
-            <p>Los <strong>Lunare Tri-Kolor</strong> son lentes de color mensuales disponibles exclusivamente en ContactGo para el mercado dominicano. Con un precio de RD$2,250 la caja de 2 lentes, son la alternativa más accesible para quienes quieren experimentar con lentes de color.</p>
-            <p className="mt-3">Perfectos para uso ocasional o para quienes se inician en los lentes de color. Disponibles en los tonos más solicitados en República Dominicana.</p>
-          </section>
+          <section><h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Cómo elegir lentes de color</h2><p>Los lentes cosméticos también requieren una evaluación y adaptación adecuadas. No los elijas únicamente por el color: verifica que la graduación, el ajuste y el reemplazo correspondan a tus necesidades.</p></section>
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Con o sin graduación?</h2>
-            <p>Los Air Optix COLORS están disponibles en dos versiones:</p>
+            <p>La ficha de Air Optix COLORS indica las opciones disponibles. Confirma la graduación y el ajuste antes de realizar tu pedido:</p>
             <div className="grid md:grid-cols-2 gap-3 mt-3">
               <div className="border border-green-100 rounded-xl p-4 bg-green-50/30">
                 <h3 className="font-bold text-gray-900 mb-2 text-sm">✅ Plano (sin graduación)</h3>
                 <ul className="text-sm space-y-1 text-gray-600">
-                  <li>→ No necesitas receta médica</li>
-                  <li>→ SPH = 0.00 (plano)</li>
+                  <li>→ Confirma con tu profesional de salud visual si esta opción es adecuada para ti</li>
+                  <li>→ Opción sin graduación, sujeta a disponibilidad</li>
                   <li>→ Solo para cambiar el color del ojo</li>
-                  <li>→ Mismo precio: RD$2,625</li>
+                  <li>→ Consulta el precio vigente en la ficha del producto</li>
                 </ul>
               </div>
               <div className="border border-blue-100 rounded-xl p-4 bg-blue-50/30">
@@ -149,8 +140,8 @@ export default function Page() {
             <p>Los lentes de contacto de color requieren el mismo cuidado que los lentes transparentes. Como son mensuales, necesitas solución multipropósito para limpiarlos y almacenarlos:</p>
             <div className="space-y-2 mt-3">
               {[
-                { nombre: 'Opti-Free Puremoist 90ml', precio: 'RD$750', slug: 'opti-free-puremoist-solucion-multiproposito-dominicana' },
-                { nombre: 'Dream Eye Solución 80ml', precio: 'RD$750', slug: 'dream-eye-solucion-lentes-contacto-dominicana' },
+                { nombre: 'Opti-Free Puremoist 90ml', precio: <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />, slug: 'opti-free-puremoist-solucion-multiproposito-dominicana' },
+                { nombre: 'Dream Eye Solución 80ml', precio: <BlogCatalogPrice slug="dream-eye-solucion-lentes-contacto-dominicana" />, slug: 'dream-eye-solucion-lentes-contacto-dominicana' },
               ].map(s => (
                 <Link key={s.slug} href={`/producto/${s.slug}`} className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all">
                   <p className="text-sm font-medium text-primary-600">{s.nombre}</p>
