@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-astigmatismo-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto para astigmatismo — Precios en RD 2026',
-    description: 'Todos los lentes tóricos con precio en República Dominicana 2026. ACUVUE, Biofinity Toric, clariti, Avaira. Desde RD$4,150. Entrega de 25 a 45 días.',
+    description: 'Guía de lentes tóricos disponibles en ContactGo. Consulta precios y disponibilidad vigentes en el catálogo. Entrega de 25 a 45 días.',
     url: 'https://www.contactgo.net/blog/lentes-astigmatismo-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/lentes-astigmatismo-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Lentes de contacto para astigmatismo — Precios en RD 2026' }],
@@ -115,27 +115,27 @@ export default function Page() {
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">1-DAY ACUVUE® MOIST® for Astigmatism 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Diario J&J</span></td>
-                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /></td>
-              </tr>
-              <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Mensual premium</span></td>
                 <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day toric 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Diario accesible</span></td>
+                <td className="py-3 pr-3"><Link href="/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Mensual premium</span></td>
                 <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Avaira Vitality® Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Mejor precio mensual</span></td>
+                <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day toric 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Diario accesible</span></td>
                 <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Opción económica</span></td>
+                <td className="py-3 pr-3"><Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Avaira Vitality® Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Mejor precio mensual</span></td>
                 <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="avaira-vitality-toric-lentes-astigmatismo-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® XR Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Astigmatismo severo</span></td>
+                <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Opción económica</span></td>
                 <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" /></td>
+              </tr>
+              <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
+                <td className="py-3 pr-3"><Link href="/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® XR Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Astigmatismo severo</span></td>
+                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="biofinity-xr-toric-lentes-alta-graduacion-dominicana" /></td>
               </tr>
 
                 </tbody>
@@ -182,7 +182,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar lentes de color si tengo astigmatismo?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los Air Optix COLORS no están disponibles en versión tórica. Para astigmatismo con corrección de color, es necesario combinar lentes tóricos con cirugía láser o usar gafas. Consulta a tu especialista.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Air Optix COLORS no aparece en el catálogo como lente tórico. Consulta a tu profesional de salud visual sobre las alternativas adecuadas para tu graduación.</p>
           </details>
 
             </div>
