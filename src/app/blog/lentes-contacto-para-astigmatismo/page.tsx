@@ -91,7 +91,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Precios consultados el 24 de noviembre de 2026</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Precios consultados el 24 de noviembre de 2026</p>
           </div>
         </div>
 
@@ -335,7 +335,7 @@ export default function Page() {
             </div>
             <div className="text-sm">
               <p className="font-bold text-gray-900 mb-0.5">Información verificada</p>
-              <p className="text-gray-600">Escrito por el <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · Revisado el 24 de noviembre de 2026</p>
+              <p className="text-gray-600">Escrito por el <strong>Equipo ContactGo</strong>, Equipo editorial · Revisado el 24 de noviembre de 2026</p>
             </div>
           </div>
         </div>
