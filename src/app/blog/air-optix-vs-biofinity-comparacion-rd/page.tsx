@@ -14,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Biofinity?',
-      a: 'Ambos tienen precios que pueden cambiar. Consulta las fichas vigentes: Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />; Air Optix HydraGlyde — <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />.' },
+      a: 'Ambos tienen precios que pueden cambiar. Consulta las fichas vigentes del catálogo para comparar los importes antes de realizar tu pedido.' },
     { q: '¿Cuál tiene mejor transmisión de oxígeno?',
       a: 'Ambos son lentes de silicona hidrogel, pero utilizan materiales y tecnologías diferentes. Sigue el horario de uso indicado para el modelo específico y tu adaptación.' },
     { q: '¿Alguno es mejor si uso pantallas todo el día?',
