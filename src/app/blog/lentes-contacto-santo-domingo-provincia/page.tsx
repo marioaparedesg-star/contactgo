@@ -104,9 +104,9 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Hacen entrega en Santo Domingo (provincia)?', a: 'Sí. ContactGo entrega lentes de contacto en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra) en según el tipo de lente y destino para lentes esféricos.' },
-                { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
+                { q: '¿Necesito receta para pedir?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
                 { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. El transporte estimado en Santo Domingo es de 24 a 48 horas.' },
-                { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
+                { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">{item.q}<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
