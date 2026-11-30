@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Bausch+Lomb ULTRA®</th><th>ACUVUE® Oasys®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,750</td><td>RD$3,350</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td><td><BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año</td><td>12 (una por mes)</td><td>24 (dos por mes)</td></tr>
           <tr><td>Tecnología destacada</td><td>MoistureSeal®</td><td>HYDRACLEAR® Plus</td></tr>
