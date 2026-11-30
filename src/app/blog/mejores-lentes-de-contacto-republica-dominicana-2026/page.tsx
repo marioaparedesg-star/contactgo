@@ -82,7 +82,7 @@ export default function Page() {
       <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (mensual) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo Systane Ultra durante el día.</p>
 
       <h3>Si haces deporte o actividades físicas intensas</h3>
-      <p>Prioriza estabilización. <strong>ACUVUE Oasys 1-Day</strong> es imbatible. Si tienes astigmatismo, ve directo por <strong>ACUVUE Oasys for Astigmatism</strong>. Ambos tienen tecnología Blink Stabilized que mantiene el lente en posición durante saltos, giros y movimientos rápidos.</p>
+      <p>Prioriza un lente cuyo diseño tórico o esférico corresponda a tu receta y que haya sido adaptado por un profesional. ACUVUE Oasys for Astigmatism es una opción tórica quincenal del catálogo; verifica si sus parámetros coinciden con los tuyos.</p>
 
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
       <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o <strong>DAILIES Total1</strong> si prefieres diarios. Consulta las características de cada modelo en la ficha del fabricante y la recomendación de tu profesional.</p>
@@ -94,7 +94,7 @@ export default function Page() {
       <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. Confirma la disponibilidad de la graduación exacta antes de realizar el pedido.</p>
 
       <h2>¿Marca original o &quot;genérica&quot;?</h2>
-      <p>En el mercado dominicano circulan lentes de contacto de origen incierto vendidos en tiendas online y redes sociales a precios sospechosamente bajos (RD$500-1,500 por &quot;caja de 6&quot;). <strong>No los uses.</strong></p>
+      <p>En el mercado dominicano circulan lentes de contacto de origen incierto vendidos en tiendas online y redes sociales a precios muy por debajo de los importes vigentes publicados en el catálogo. <strong>No los uses.</strong></p>
 
       <p>Los lentes de contacto requieren receta y adaptación profesional. Al comprar, verifica que el producto tenga identificación clara, lote y fecha de vencimiento. Un producto de origen incierto puede implicar riesgos como:</p>
       <ul>
@@ -119,6 +119,8 @@ export default function Page() {
         <li><strong>Biofinity Toric</strong> — <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /> (caja 6)</li>
         <li><strong>ACUVUE Oasys for Astigmatism</strong> — <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /> (caja 6)</li>
         <li><strong>Biofinity Multifocal</strong> — <BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /> (caja 6)</li>
+        <li><strong>Biofinity XR</strong> — <BlogCatalogPrice slug="biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana" /> (caja 6)</li>
+        <li><strong>Proclear Multifocal Toric</strong> — <BlogCatalogPrice slug="proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" /> (caja 6)</li>
         <li><strong>AIR OPTIX COLORS</strong> — <BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /> (caja 2)</li>
       </ul>
 
