@@ -150,7 +150,7 @@ export default function Page() {
         "url": "https://www.contactgo.net/blog/biofinity-vs-acuvue-comparacion"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Equipo editorial */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
