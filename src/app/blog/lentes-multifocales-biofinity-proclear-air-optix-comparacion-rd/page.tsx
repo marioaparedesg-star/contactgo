@@ -14,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Presbicia',
   faq: [
     { q: '¿Cuál lente multifocal es el más económico?',
-      a: 'Los precios vigentes se consultan en las fichas del catálogo. Ten en cuenta que Proclear Multifocal Toric Toric está diseñado para corregir presbicia y astigmatismo a la vez, por lo que no es equivalente a los modelos multifocales esféricos.' },
+      a: 'Los precios vigentes se consultan en las fichas del catálogo. Ten en cuenta que Proclear Multifocal Toric está diseñado para corregir presbicia y astigmatismo a la vez, por lo que no es equivalente a los modelos multifocales esféricos.' },
     { q: '¿Los lentes multifocales tardan en adaptarse?',
       a: 'Sí, es normal — el cerebro necesita un período de adaptación (generalmente 1-2 semanas) para acostumbrarse a los distintos anillos de potencia del lente multifocal. Si después de varias semanas sigues sintiendo molestia, consulta con tu optometrista.' },
     { q: '¿Qué pasa si además tengo astigmatismo?',
@@ -49,7 +49,7 @@ export default function Page() {
 
       <table>
         <thead>
-          <tr><th>Característica</th><th>Biofinity® Multifocal</th><th>Proclear® Multifocal Toric Toric</th><th>Air Optix® HydraGlyde® Multifocal</th></tr>
+          <tr><th>Característica</th><th>Biofinity® Multifocal</th><th>Proclear® Multifocal Toric</th><th>Air Optix® HydraGlyde® Multifocal</th></tr>
         </thead>
         <tbody>
           <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></td><td><BlogCatalogPrice slug="proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" /></td><td><BlogCatalogPrice slug="air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" /></td></tr>
