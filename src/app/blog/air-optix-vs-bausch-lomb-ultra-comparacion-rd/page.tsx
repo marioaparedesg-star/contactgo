@@ -1,19 +1,20 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'air-optix-vs-bausch-lomb-ultra-comparacion-rd',
   title: 'Air Optix HydraGlyde vs Bausch+Lomb ULTRA — Comparación RD 2026',
   h1: 'Air Optix HydraGlyde vs Bausch+Lomb ULTRA: Alcon vs Bausch+Lomb',
-  description: 'Dos fabricantes históricos, dos mensuales premium casi al mismo precio. Comparamos tecnología, comodidad y para quién es cada uno. Precios reales RD 2026.',
+  description: 'Comparación general entre dos líneas mensuales de silicona hidrogel. Consulta las fichas del catálogo para ver los precios vigentes.',
   publishedAt: '2026-09-04',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Bausch+Lomb ULTRA?',
-      a: 'Air Optix plus HydraGlyde es ligeramente más económico: RD$3,700 la caja de 6, frente a RD$3,750 de ULTRA — una diferencia de solo RD$50.' },
+      a: 'Consulta los precios actuales en las fichas: Air Optix HydraGlyde — <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />; Bausch+Lomb ULTRA — <BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" />.' },
     { q: '¿Alguno es mejor para quienes usan maquillaje?',
       a: 'Air Optix tiene ventaja aquí — su tecnología SmartShield está diseñada específicamente para repeler depósitos de grasa y maquillaje de la superficie del lente.' },
     { q: '¿Cuál retiene mejor la humedad durante el día?',
@@ -44,7 +45,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Air Optix® plus HydraGlyde®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,700</td><td>RD$3,750</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></td><td><BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>SmartShield® + HydraGlyde® Moisture Matrix</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>Alcon</td><td>Bausch+Lomb</td></tr>
