@@ -14,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, clariti 1 day o ACUVUE Moist?',
-      a: 'Consulta los precios vigentes en las fichas: clariti 1 day — <BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" />; 1-DAY ACUVUE Moist — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />.' },
+      a: 'Los precios pueden cambiar. Consulta las fichas del catálogo para comparar los importes vigentes de clariti 1 day y 1-DAY ACUVUE Moist.' },
     { q: '¿Cuál tiene mejor hidratación?',
       a: 'Ambos están diseñados específicamente para mantener hidratación durante el día. ACUVUE Moist usa tecnología LACREON, clariti usa silicona hidrogel con alto contenido de agua. La diferencia se siente distinto según cada persona — algunos prefieren uno, algunos el otro.' },
     { q: '¿Puedo alternar entre las dos marcas?',
