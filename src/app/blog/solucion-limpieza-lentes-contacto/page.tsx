@@ -1,8 +1,9 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 // canonical
 export const metadata = {
@@ -68,10 +69,10 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las soluciones disponibles en ContactGo</h2>
             {[
-              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: 'RD$900', desc: 'La más recomendada para lentes de silicona hidrogel (Biofinity, Air Optix, ACUVUE Oasys). Tecnología POLYQUAD + ALDOX sin mercurio.', ideal: 'Silicona hidrogel', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
-              { nombre: 'ReNu Advanced', marca: 'Bausch+Lomb', precio: 'RD$850', desc: 'Fórmula HydraGlyde para alta hidratación. Compatible con todos los lentes blandos. Precio muy accesible.', ideal: 'Todos los lentes blandos', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
-              { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: 'RD$900', desc: 'La solución más popular en el mercado dominicano. Multipropósito — limpia, enjuaga, desinfecta y conserva. Precio competitivo.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
-              { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: 'RD$800', desc: 'Opción económica para uso diario. Funciona bien con lentes de hidrogel convencional.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
+              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />, desc: 'Consulta las indicaciones del fabricante y verifica la compatibilidad con tu tipo de lente.', ideal: 'Silicona hidrogel', href: '/catalogo' },
+              { nombre: '', marca: 'Bausch+Lomb', precio: <BlogCatalogPrice slug="prolub-hyfresh-solucion-multiproposito-dominicana" />, desc: 'Fórmula HydraGlyde para alta hidratación. Compatible con todos los lentes blandos. Precio muy accesible.', ideal: 'Todos los lentes blandos', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
+              { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: <BlogCatalogPrice slug="prolub-hyfresh-solucion-multiproposito-dominicana" />, desc: 'Solución multipropósito para limpieza, enjuague, desinfección y conservación de lentes blandos.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
+              { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: <BlogCatalogPrice slug="dream-eye-solucion-lentes-contacto-dominicana" />, desc: 'Presentación de 80 ml. Revisa las indicaciones de uso y compatibilidad en la ficha.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
             ].map(s => (
               <div key={s.nombre} className="bg-white border border-gray-100 rounded-2xl p-4 mb-3">
                 <div className="flex justify-between items-start gap-2 mb-1">
