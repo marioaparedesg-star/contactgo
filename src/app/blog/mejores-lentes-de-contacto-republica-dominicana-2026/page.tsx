@@ -85,7 +85,7 @@ export default function Page() {
       <p>Prioriza un lente cuyo diseño tórico o esférico corresponda a tu receta y que haya sido adaptado por un profesional. ACUVUE Oasys for Astigmatism es una opción tórica quincenal del catálogo; verifica si sus parámetros coinciden con los tuyos.</p>
 
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
-      <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o <strong>DAILIES Total1</strong> si prefieres diarios. Consulta las características de cada modelo en la ficha del fabricante y la recomendación de tu profesional.</p>
+      <p>Si tienes molestias por sequedad, consulta con tu profesional antes de elegir un lente. La causa puede no resolverse cambiando de marca o material.</p>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
       <p><strong>Avaira Vitality</strong> (CooperVision) — mismo fabricante de Biofinity pero en un tier más económico. Precio vigente: <strong><BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></strong>. Consulta si corresponde a tus parámetros.</p>
