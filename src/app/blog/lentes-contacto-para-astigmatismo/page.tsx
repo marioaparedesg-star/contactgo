@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto para astigmatismo en RD — Precios 2026',
-  description: 'Los mejores lentes tóricos para astigmatismo en República Dominicana. Precios actualizados, guía de marcas y entrega estimada de 25 a 45 días laborables. ACUVUE, Biofinity, Air Optix.',
+  description: 'Los mejores lentes tóricos para astigmatismo en República Dominicana. Precios actualizados, guía de marcas y entrega de 25 a 45 días. ACUVUE, Biofinity, Air Optix.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-para-astigmatismo' },
   openGraph: {
     type: 'article',
@@ -22,13 +23,13 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const productos = [
-    { nombre: 'ACUVUE Oasys for Astigmatism 6u', freq: 'Quincenal', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
-    { nombre: '1-DAY ACUVUE Moist for Astigmatism 30u', freq: 'Diario', precio: 6250, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
-    { nombre: 'Biofinity Toric 6u', freq: 'Mensual', precio: 5750, link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
-    { nombre: 'Biofinity XR Toric 6u', freq: 'Mensual', precio: 12000, link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
-    { nombre: 'clariti 1 day toric 30u', freq: 'Diario', precio: 5750, link: '/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
-    { nombre: 'Avaira Vitality Toric 6u', freq: 'Mensual', precio: 4875, link: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana' },
-    { nombre: 'BL ULTRA for Astigmatism 6u', freq: 'Mensual', precio: 4000, link: '/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana' },
+    { nombre: 'ACUVUE Oasys for Astigmatism 6u', freq: 'Quincenal', precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
+    { nombre: '1-DAY ACUVUE Moist for Astigmatism 30u', freq: 'Diario', precio: <BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" />, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
+    { nombre: 'Biofinity Toric 6u', freq: 'Mensual', precio: <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" />, link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
+    { nombre: 'Biofinity XR Toric 6u', freq: 'Mensual', precio: <BlogCatalogPrice slug="biofinity-xr-toric-lentes-alta-graduacion-dominicana" />, link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
+    { nombre: 'clariti 1 day toric 30u', freq: 'Diario', precio: <BlogCatalogPrice slug="clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" />, link: '/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
+    { nombre: 'Avaira Vitality Toric 6u', freq: 'Mensual', precio: <BlogCatalogPrice slug="avaira-vitality-toric-lentes-astigmatismo-dominicana" />, link: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana' },
+    { nombre: 'BL ULTRA for Astigmatism 6u', freq: 'Mensual', precio: <BlogCatalogPrice slug="bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" />, link: '/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana' },
   ]
 
   return (
@@ -54,7 +55,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Qué son los lentes de contacto para astigmatismo?", "acceptedAnswer": { "@type": "Answer", "text": "Son lentes tóricos, un tipo especial de lentes de contacto diseñados para corregir el astigmatismo. Tienen una forma diferente a los lentes esféricos y un sistema de estabilización que los mantiene en la orientación correcta sobre el ojo." } },
-              { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde RD$4,500 (BL Ultra Astigmatismo) hasta RD$9,400 (Biofinity XR Toric para alta graduación). Los más populares como ACUVUE Oasys for Astigmatism y Biofinity Toric están en RD$4,800-5,800." } },
+              { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde precio vigente en la ficha del producto (BL Ultra Astigmatismo) hasta RD$9,400 (Biofinity XR Toric para alta graduación). Los más populares como ACUVUE Oasys for Astigmatism y Biofinity Toric están en precio vigente en la ficha del producto-5,800." } },
               { "@type": "Question", "name": "¿Cómo sé si tengo astigmatismo en mi receta?", "acceptedAnswer": { "@type": "Answer", "text": "Mira tu receta: si tiene un valor CYL (cilindro) diferente de 0 y un valor AXIS (eje), tienes astigmatismo y necesitas lentes tóricos. Si solo tienes SPH, tus lentes son esféricos normales." } },
               { "@type": "Question", "name": "¿Los lentes para astigmatismo son más caros?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes, porque su diseño y fabricación es más compleja. Pero en ContactGo los precios son competitivos con plazo estimado de 25 a 45 días laborables; el envío se calcula por separado." } }
             ]
@@ -114,7 +115,7 @@ export default function Page() {
         {/* Quick answer */}
         <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-5 mb-8">
           <p className="text-xs font-bold text-purple-700 uppercase tracking-wide mb-2">Respuesta directa</p>
-          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">RD$4,150 hasta RD$12,000</strong> según la marca y el tipo. Los más populares son ACUVUE Oasys for Astigmatism (RD$5,800), Biofinity Toric (RD$4,800) y BL Ultra Astigmatismo (RD$4,500). Todos disponibles con entrega estimada de 25 a 45 días laborables.</p>
+          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">consulta los precios vigentes en las fichas del catálogo</strong> según la marca y el tipo. Los más populares son ACUVUE Oasys for Astigmatism (precio vigente en la ficha del producto), Biofinity Toric (RD$4,800) y BL Ultra Astigmatismo (RD$4,500). Todos disponibles con entrega estimada de 25 a 45 días laborables.</p>
           <Link href="/toricos" className="mt-3 inline-flex items-center gap-2 bg-purple-600 text-white font-bold px-5 py-2.5 rounded-xl hover:bg-purple-700 transition-colors text-sm">
             Ver todos los tóricos disponibles →
           </Link>
@@ -172,7 +173,7 @@ export default function Page() {
                       <td className="p-3 border border-gray-100 text-center">
                         <span className={`text-xs px-2 py-0.5 rounded-full font-bold ${freq === 'Diario' ? 'bg-green-100 text-green-700' : freq === 'Quincenal' ? 'bg-blue-100 text-blue-700' : 'bg-purple-100 text-purple-700'}`}>{freq}</span>
                       </td>
-                      <td className="p-3 border border-gray-100 text-right font-black text-primary-600">RD${precio.toLocaleString()}</td>
+                      <td className="p-3 border border-gray-100 text-right font-black text-primary-600">{precio}</td>
                       <td className="p-3 border border-gray-100 text-center">
                         <Link href={link} className="text-xs bg-teal-500 text-white px-3 py-1.5 rounded-lg font-bold hover:bg-teal-600 transition-colors">Ver →</Link>
                       </td>
@@ -181,7 +182,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">Precios de productos; el envío se calcula aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000.</p>
+            <p className="text-xs text-gray-400 mt-2">Precios de productos; el envío se calcula aparte: RD$250 en Santo Domingo y RD$350 en el interior. Envío gratis desde RD$8,000.</p>
           </section>
 
           {/* Guía por necesidad */}
@@ -216,7 +217,7 @@ export default function Page() {
                 {
                   perfil: 'Tengo astigmatismo muy alto (CYL > -2.75)',
                   recomendacion: 'Biofinity XR Toric',
-                  precio: 'RD$12,000',
+                  precio: 'precio vigente en la ficha del producto',
                   razon: 'Diseñado para astigmatismos severos que no se pueden corregir con tóricos estándar.',
                   link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana',
                   color: 'border-blue-200 bg-blue-50',
@@ -267,9 +268,9 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    ['Diarios (30u)', '30 lentes', '1 mes', '24 cajas', 'RD$138,000-150,000'],
-                    ['Quincenales (6u)', '6 lentes', '3 meses', '8 cajas', 'RD$46,000-50,000'],
-                    ['Mensuales (6u)', '6 lentes', '6 meses', '4 cajas', 'RD$16,000-24,000'],
+                    ['Diarios (30u)', '30 lentes', '1 mes', '24 cajas', 'consulta de precios en catálogo'],
+                    ['Quincenales (6u)', '6 lentes', '3 meses', '8 cajas', 'consulta de precios en catálogo'],
+                    ['Mensuales (6u)', '6 lentes', '6 meses', '4 cajas', 'consulta de precios en catálogo'],
                   ].map(([tipo, cont, dur, cajas, gasto], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{tipo}</td>
@@ -342,7 +343,7 @@ export default function Page() {
         <div className="mt-10 bg-gradient-to-br from-purple-50 to-blue-50 border border-purple-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Lentes para astigmatismo — entrega estimada de 25 a 45 días laborables</h3>
           <p className="text-sm text-gray-600 mb-1">7 modelos tóricos disponibles según catálogo. Trabajamos con canales de distribución autorizados y enviamos a toda RD.</p>
-          <p className="text-xs text-gray-400 mb-4">Desde RD$4,150 · Pago seguro AZUL · Sin salir de casa</p>
+          <p className="text-xs text-gray-400 mb-4">Consulta precios vigentes en el catálogo · Pago seguro AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/toricos" className="inline-flex items-center justify-center gap-2 bg-purple-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-purple-700 transition-colors text-sm">
               Ver todos los tóricos →
