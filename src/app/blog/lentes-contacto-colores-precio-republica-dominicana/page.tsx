@@ -160,7 +160,7 @@ export default async function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de contacto de colores necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los lentes de color sin graduación (plano) no necesitan receta médica. Los lentes de color con graduación sí requieren prescripción. En ContactGo puedes comprar ambas versiones de Air Optix COLORS: con o sin graduación.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">ContactGo solicita receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los cosméticos sin graduación. Consulta la ficha de Air Optix COLORS para confirmar las opciones disponibles.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de color dañan los ojos?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -194,8 +194,8 @@ export default async function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-purple-50 to-teal-50 border border-purple-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">¿Listo para comprar? Recibe en 24 a 72 horas</h3>
-          <p className="text-sm text-gray-600 mb-4">Directo del fabricante · Directo del fabricante · Pago seguro con AZUL · Entrega en toda República Dominicana</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">¿Listo para comprar? Consulta el plazo de entrega según el producto</h3>
+          <p className="text-sm text-gray-600 mb-4">Consulta la ficha del producto · Pago con tarjeta de crédito o débito mediante el checkout · Entrega según tipo de lente y destino</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/color" className="inline-flex items-center justify-center gap-2 bg-purple-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-purple-700 transition-colors text-sm">
               Ver lentes de color →
@@ -210,7 +210,7 @@ export default async function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24 a 72 horas en toda República Dominicana</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Consulta el plazo de entrega según el producto y destino</h3>
           <p className="text-sm text-gray-500 mb-4">Información del catálogo · Pago con tarjeta de crédito o débito mediante la pasarela del checkout</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
