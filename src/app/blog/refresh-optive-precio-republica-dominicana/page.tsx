@@ -130,15 +130,7 @@ export default function Page() {
           <p className="mt-3 text-sm text-gray-500">Frecuencia recomendada: 1-4 veces al día según necesidad, o según indicación de tu especialista.</p>
         </section>
 
-          <section>
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Disponibilidad del producto</h2>
-            <p className="text-sm text-gray-600">Refresh Optive no aparece en el catálogo activo consultado. No sustituyas gotas oftálmicas por soluciones multipropósito para lentes de contacto.</p><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$900</span></Link>
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Advanced</p><p className="text-xs text-gray-500">Gotas lubricantes triple acción</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$1,000</span></Link>
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Tears Lubricant</p><p className="text-xs text-gray-500">Lágrimas artificiales básicas</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$800</span></Link>
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Manzanilla Sophia</p><p className="text-xs text-gray-500">Gotas naturales para ojos</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$600</span></Link>
-            </div>
-            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
-          </section>
+          <section><h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Disponibilidad del producto</h2><p className="text-sm text-gray-600">Refresh Optive Lubricant y Refresh Optive Advanced no figuran en el catálogo activo consultado. Confirma su disponibilidad con el proveedor antes de buscar este producto. No sustituyas gotas oftálmicas por soluciones multipropósito para lentes de contacto.</p></section>
 
           <section id="faq">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
