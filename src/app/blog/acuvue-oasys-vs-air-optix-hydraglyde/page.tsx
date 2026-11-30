@@ -1,7 +1,8 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -26,8 +27,8 @@ export default function Page() {
     ['Dk/t (oxígeno)', '147', '138'],
     ['Contenido agua', '38%', '33%'],
     ['Tecnología hidrat.', 'HYDRACLEAR® Plus', 'HydraGlyde® + SmartShield®'],
-    ['Precio en RD (6u)', 'RD$3,350', 'RD$3,700'],
-    ['Precio por día', '~RD$80', '~RD$21 ⭐'],
+    ['Precio en RD (6u)', <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />, <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />],
+    ['Frecuencia de reemplazo', 'Quincenal', 'Mensual'],
     ['Disponible tórico', '✅ Oasys Astig', '❌ No disponible'],
     ['Disponible multi', '✅ Oasys Multi', '✅ Air Optix Multi'],
     ['Disponible color', '❌ No', '✅ Air Optix Colors'],
@@ -46,7 +47,7 @@ export default function Page() {
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
             "url": "https://www.contactgo.net/blog/acuvue-oasys-vs-air-optix-hydraglyde", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfACUVUE Oasys o Air Optix HydraGlyde \u2014 cu\u00e1l es mejor?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del uso. Air Optix HydraGlyde tiene mayor Dk/t (138 vs 147 \u2014 diferencia m\u00ednima) y es mensual con menor costo por d\u00eda (~RD$21 vs ~RD$80). ACUVUE Oasys es quincenal, con tecnolog\u00eda HYDRACLEAR Plus ideal para pantallas. Para uso diario intensivo, Air Optix. Para renovaci\u00f3n m\u00e1s frecuente o uso con pantallas, ACUVUE Oasys."}}, {"@type": "Question", "name": "\u00bfCu\u00e1l es m\u00e1s barato: ACUVUE Oasys o Air Optix HydraGlyde?", "acceptedAnswer": {"@type": "Answer", "text": "Por precio de caja, ACUVUE Oasys es m\u00e1s barato (RD$3,350 vs RD$3,700). Pero por costo por d\u00eda de uso, Air Optix HydraGlyde gana: ~RD$21/d\u00eda mensual vs ~RD$80/d\u00eda quincenal."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda de hidrataci\u00f3n es mejor, HYDRACLEAR Plus o HydraGlyde?", "acceptedAnswer": {"@type": "Answer", "text": "Son diferentes enfoques. HYDRACLEAR Plus de J&J incorpora un agente humectante interno en la matriz del lente. HydraGlyde de Alcon aplica una capa molecular en la superficie exterior que previene la deshidrataci\u00f3n y la adherencia de dep\u00f3sitos. Ambas son excelentes; el resultado depende de la qu\u00edmica individual de cada ojo."}}, {"@type": "Question", "name": "\u00bfPuedo cambiar de ACUVUE Oasys a Air Optix HydraGlyde?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed, siempre que la graduaci\u00f3n (SPH) est\u00e9 disponible en Air Optix HydraGlyde. Los par\u00e1metros base son ligeramente diferentes (BC 8.6 en ambos, DIA 14.2 en ambos) as\u00ed que la compatibilidad suele ser buena. Te recomendamos consultar a tu optometrista antes del cambio."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfACUVUE Oasys o Air Optix HydraGlyde \u2014 cu\u00e1l es mejor?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del uso. Air Optix HydraGlyde tiene diseño de material distinto (138 vs 147 \u2014 diferencia m\u00ednima) y es mensual con menor costo por d\u00eda ( vs ). ACUVUE Oasys es quincenal, con tecnolog\u00eda HYDRACLEAR Plus ideal para pantallas. Para uso diario intensivo, Air Optix. Para renovaci\u00f3n m\u00e1s frecuente o uso con pantallas, ACUVUE Oasys."}}, {"@type": "Question", "name": "\u00bfCu\u00e1l es m\u00e1s barato: ACUVUE Oasys o Air Optix HydraGlyde?", "acceptedAnswer": {"@type": "Answer", "text": "Por precio de caja, ACUVUE Oasys es m\u00e1s barato (precio vigente en la ficha del producto vs precio vigente en la ficha del producto). Pero por costo por d\u00eda de uso, Air Optix HydraGlyde gana: ~RD$21/d\u00eda mensual vs ~RD$80/d\u00eda quincenal."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda de hidrataci\u00f3n es mejor, HYDRACLEAR Plus o HydraGlyde?", "acceptedAnswer": {"@type": "Answer", "text": "Son diferentes enfoques. HYDRACLEAR Plus de J&J incorpora un agente humectante interno en la matriz del lente. HydraGlyde de Alcon aplica una capa molecular en la superficie exterior que previene la deshidrataci\u00f3n y la adherencia de dep\u00f3sitos. Ambas son excelentes; el resultado depende de la qu\u00edmica individual de cada ojo."}}, {"@type": "Question", "name": "\u00bfPuedo cambiar de ACUVUE Oasys a Air Optix HydraGlyde?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed, siempre que la graduaci\u00f3n (SPH) est\u00e9 disponible en Air Optix HydraGlyde. Los par\u00e1metros base son ligeramente diferentes (BC 8.6 en ambos, DIA 14.2 en ambos) as\u00ed que la compatibilidad suele ser buena. Te recomendamos consultar a tu optometrista antes del cambio."}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -121,7 +122,7 @@ export default function Page() {
                 <p className="font-bold text-gray-900">ACUVUE® Oasys® 6u</p>
                 <p className="text-xs text-gray-500 mt-0.5">Quincenal · 14 días</p>
                 <p className="text-2xl font-black text-gray-900 mt-2">RD$3,350</p>
-                <p className="text-xs text-gray-500">~RD$80/día de uso</p>
+                <p className="text-xs text-gray-500">Quincenal · 6 lentes</p>
                 <p className="text-xs text-red-600 font-semibold mt-2">Ver producto →</p>
               </Link>
               <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="border-2 border-teal-100 rounded-2xl p-4 hover:border-teal-300 hover:shadow-sm transition-all">
@@ -129,7 +130,7 @@ export default function Page() {
                 <p className="font-bold text-gray-900">Air Optix® HydraGlyde® 6u</p>
                 <p className="text-xs text-gray-500 mt-0.5">Mensual · 30 días</p>
                 <p className="text-2xl font-black text-gray-900 mt-2">RD$3,700</p>
-                <p className="text-xs text-gray-500">~RD$21/día ⭐ Menor costo</p>
+                <p className="text-xs text-gray-500">Mensual · 6 lentes</p>
                 <p className="text-xs text-teal-600 font-semibold mt-2">Ver producto →</p>
               </Link>
             </div>
@@ -141,13 +142,13 @@ export default function Page() {
               <div className="border border-red-100 rounded-xl p-4 bg-red-50/30">
                 <h3 className="font-bold text-gray-900 mb-2">Elige ACUVUE Oasys si...</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
-                  {['Trabajas muchas horas con pantallas (Dk/t 147)','Tu optometrista lo recomendó específicamente','Prefieres cambiar el lente cada 2 semanas','Tienes astigmatismo (hay versión Oasys Astig)','Tienes presbicia (hay versión Oasys Multi)'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-red-500">✓</span>{item}</li>)}
+                  {['Trabajas muchas horas con pantallas (características técnicas del fabricante)','Tu optometrista lo recomendó específicamente','Prefieres cambiar el lente cada 2 semanas','Tienes astigmatismo (hay versión Oasys Astig)','Tienes presbicia (hay versión Oasys Multi)'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-red-500">✓</span>{item}</li>)}
                 </ul>
               </div>
               <div className="border border-teal-100 rounded-xl p-4 bg-teal-50/30">
                 <h3 className="font-bold text-gray-900 mb-2">Elige Air Optix HydraGlyde si...</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
-                  {['Quieres el menor costo por día (~RD$2,000)','Prefieres lente mensual (menos cambios)','Tienes ojos secos moderados','Quieres lentes de color (hay Air Optix Colors)','Usas los lentes hasta 16 horas diarias'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-teal-500">✓</span>{item}</li>)}
+                  {['Quieres el menor costo por día (~RD$2,000)','Prefieres lente mensual (menos cambios)','Tienes ojos secos moderados','Quieres lentes de color (hay Air Optix Colors)','Tu profesional ha indicado ese diseño para tu uso diario'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-teal-500">✓</span>{item}</li>)}
                 </ul>
               </div>
             </div>
