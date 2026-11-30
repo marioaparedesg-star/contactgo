@@ -27,7 +27,7 @@ export default async function Page() {
   ]
 
   const FAQS = [
-    { q: '¿Cuánto cuestan los Air Optix HydraGlyde en República Dominicana?', a: 'En ContactGo los Air Optix Plus HydraGlyde esféricos cuestan consulta la ficha del producto para ver el precio vigente de la caja de 6 lentes. La versión Multifocal está disponible desde RD$6,500.' },
+    { q: '¿Cuánto cuestan los Air Optix HydraGlyde en República Dominicana?', a: 'En ContactGo los Air Optix Plus HydraGlyde esféricos cuestan consulta la ficha del producto para ver el precio vigente de la caja de 6 lentes. Consulta el precio vigente de la versión Multifocal en su ficha de producto.' },
     { q: '¿Dónde comprar Air Optix HydraGlyde certificados en RD?', a: 'ContactGo los ofrece a través de canales de distribución autorizados. El transporte es de 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Pago seguro con AZUL/Banco Popular.' },
     { q: '¿Air Optix HydraGlyde es bueno para ojos secos?', a: 'Sí. La tecnología HydraGlyde® de Alcon incorpora una capa molecular de lubricante en la superficie del lente que mantiene la hidratación hasta 16 horas de uso continuo, ideal para personas con ojos secos moderados.' },
     { q: '¿Cuánto tiempo dura un lente Air Optix HydraGlyde?', a: 'Son lentes de reemplazo mensual — se usan máximo 30 días y luego se descartan. Con uso diario de 8 horas, una caja de 6 lentes dura aproximadamente 3 meses por ojo.' },
