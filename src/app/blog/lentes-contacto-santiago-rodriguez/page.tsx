@@ -74,7 +74,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Santiago Rodríguez nunca fue tan fácil. ContactGo entrega directamente en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas — sin necesidad de visitar ninguna óptica física. Una de las provincias con menos opciones de ópticas físicas — por eso la entrega a domicilio tiene más sentido aquí. Más de 30 productos de las marcas más reconocidas del mundo, disponible en el catálogo, con pago 100% seguro.</p>
+          <p>Comprar lentes de contacto en Santiago Rodríguez nunca fue tan fácil. ContactGo entrega directamente en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas — sin necesidad de visitar ninguna óptica física. Una de las provincias con menos opciones de ópticas físicas — por eso la entrega a domicilio tiene más sentido aquí. Productos de varias marcas disponibles en el catálogo de las marcas más reconocidas del mundo, disponible en el catálogo, con pago 100% seguro.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Santiago Rodríguez</h2>
@@ -86,7 +86,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en Santiago Rodríguez?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Santiago Rodríguez', desc: 'Al hacer checkout, ingresa tu dirección exacta en Santiago Rodríguez (Sabaneta y alrededores).' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
