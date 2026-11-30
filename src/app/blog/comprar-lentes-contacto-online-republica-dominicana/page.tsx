@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Comprar lentes de contacto online en RD — Guía segura 2026',
-  description: 'Cómo comprar lentes de contacto online en República Dominicana de forma segura. Marcas reconocidas, pago con AZUL y Entrega según tipo de lente y destino. Guía 2026.',
+  description: 'Cómo comprar lentes de contacto online en República Dominicana con receta vigente, información clara del producto y plazos de entrega según el tipo de lente.',
   alternates: { canonical: 'https://www.contactgo.net/blog/comprar-lentes-contacto-online-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const FAQS = [
-    { q: '¿Es seguro comprar lentes de contacto por internet en República Dominicana?', a: 'Sí, siempre que compres en una tienda especializada con garantía de autenticidad. ContactGo trabaja con marcas reconocidas y canales de distribución autorizados, con pago mediante AZUL/Banco Popular y transporte de 24 a 72 horas en todo el país para lentes esféricos. El plazo total depende del tipo de lente.' },
-    { q: '¿Necesito receta para comprar lentes de contacto online?', a: 'Para lentes graduados sí. Necesitas los valores de tu receta (SPH, CYL, AXIS, ADD según el tipo). Para lentes de color sin graduación, no es necesaria. Puedes usar nuestra calculadora de receta gratuita si no tienes la tuya a mano.' },
-    { q: '¿Cómo sé que los lentes son certificados?', a: 'Los lentes certificados vienen en empaque directo del fabricante con código de autenticidad verificable con el fabricante. En ContactGo trabajamos con canales de distribución autorizados y entregamos los productos sellados en su empaque original.' },
+    { q: '¿Es seguro comprar lentes de contacto por internet en República Dominicana?', a: 'Comprar online puede ser conveniente si verificas la información del producto, la presentación, el proveedor y que corresponda a tu receta vigente. ContactGo publica los productos activos en su catálogo y acepta tarjeta de crédito o débito mediante el checkout. El plazo depende del tipo de lente y destino.' },
+    { q: '¿Necesito receta para comprar lentes de contacto online?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los cosméticos sin graduación. La receta debe ser específica para lentes de contacto; una receta de gafas no la sustituye.' },
+    { q: '¿Cómo sé que los lentes son identificables?', a: 'Revisa que el empaque identifique claramente la marca, el modelo, el lote y la fecha de vencimiento. Compara el producto recibido con la ficha del fabricante y consulta al proveedor si detectas diferencias.' },
     { q: '¿Cuánto tarda la entrega de lentes de contacto en RD?', a: 'En ContactGo la entrega es en 24 a 72 horas en todo el país para lentes esféricos.' },
     { q: '¿Puedo devolver los lentes si no son los correctos?', a: 'Sí. ContactGo acepta devoluciones de productos sellados no abiertos dentro de los 7 días de recibidos, siempre que no se haya roto el sello. Consulta nuestra política de devoluciones para más detalles.' },
-    { q: '¿Cuál es la forma de pago para comprar lentes online en RD?', a: 'En ContactGo aceptamos tarjeta de crédito y débito (VISA y Mastercard) a través de AZUL/Banco Popular, el procesador de pagos más utilizado en República Dominicana.' },
+    { q: '¿Cuál es la forma de pago para comprar lentes online en RD?', a: 'En ContactGo puedes pagar con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
   ]
 
   return (
@@ -69,7 +69,7 @@ export default function Page() {
 
         <div className="bg-teal-50 border-2 border-primary-200 rounded-2xl p-5 mb-6">
           <p className="text-sm font-bold text-primary-800 mb-1">⚡ Respuesta directa</p>
-          <p className="text-sm text-primary-700 mb-3">Compra lentes de contacto online en RD en <strong>ContactGo</strong>, tienda especializada en lentes de contacto. Marcas reconocidas, transporte según destino y tipo de lente, y pago seguro con AZUL.</p>
+          <p className="text-sm text-primary-700 mb-3">Compra lentes de contacto online en RD en <strong>ContactGo</strong>. Consulta las marcas y presentaciones activas, los precios del catálogo y los plazos según el tipo de lente.</p>
           <div className="flex gap-2">
             <Link href="/catalogo" className="flex-1 bg-teal-500 text-white font-bold px-4 py-2.5 rounded-xl text-xs text-center hover:bg-teal-600 transition-colors">Ver catálogo completo →</Link>
             <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="flex-1 bg-[#25D366] text-white font-bold px-4 py-2.5 rounded-xl text-xs text-center">Comprar por WhatsApp</a>
@@ -95,9 +95,9 @@ export default function Page() {
                 { icono: '⏱️', titulo: 'Ahorra tiempo', desc: 'Sin desplazamientos, sin citas, sin esperas. Compras en menos de 3 minutos desde tu teléfono y recibes en casa.' },
                 { icono: '💰', titulo: 'Precios más competitivos', desc: 'Sin costos de local ni personal en sala, los precios online suelen ser más accesibles con el mismo producto original.' },
                 { icono: '📦', titulo: 'Mayor disponibilidad de stock', desc: 'En tiendas físicas el stock es limitado. Online tienes acceso a toda la línea de marcas: ACUVUE, Biofinity, Air Optix, BL Ultra y más.' },
-                { icono: '🔁', titulo: 'Recompra fácil', desc: 'Tu receta y dirección quedan guardadas. La próxima vez, repites pedido en un clic sin volver a ingresar datos.' },
+                { icono: '🔁', titulo: 'Recompra fácil', desc: 'Puedes revisar la información de tu cuenta y repetir pedidos; confirma siempre que la receta de lentes de contacto siga vigente y que tus parámetros no hayan cambiado.' },
                 { icono: '🚀', titulo: 'Entrega según tipo de lente', desc: 'Esféricos y colores: 24 a 72 horas; multifocales: 1 a 5 días; tóricos bajo pedido: 25 a 45 días.' },
-                { icono: '💳', titulo: 'Pago seguro', desc: 'Pago con tarjeta mediante AZUL/Banco Popular, el procesador más utilizado y confiable en República Dominicana.' },
+                { icono: '💳', titulo: 'Pago seguro', desc: 'Pago con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
               ].map(({ icono, titulo, desc }, i) => (
                 <div key={i} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <span className="text-xl shrink-0">{icono}</span>
@@ -111,12 +111,12 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Cómo comprar lentes de contacto online en RD — Paso a paso</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Ten tu receta óptica actualizada', desc: 'Para lentes graduados necesitas los valores de tu última receta (no mayor a 1-2 años). Necesitarás: SPH (poder esférico), y si tienes astigmatismo: CYL y AXIS. Para presbicia además: ADD.' },
-                { paso: '2', titulo: 'Usa la calculadora de receta si tienes dudas', desc: 'Si no estás seguro de qué tipo de lente necesitas, la calculadora gratuita de ContactGo te ayuda a identificarlo en segundos basándose en tu prescripción.' },
+                { paso: '1', titulo: 'Ten tu receta vigente de lentes de contacto', desc: 'Necesitas una receta específica para lentes de contacto y los parámetros que correspondan: SPH, CYL, AXIS, ADD, BC y DIA. La vigencia y la necesidad de nueva evaluación dependen de tu profesional.' },
+                { paso: '2', titulo: 'Consulta cómo interpretar tu receta', desc: 'Si tienes dudas sobre los valores o parámetros, consulta a tu optometrista u oftalmólogo. Una calculadora o guía informativa no determina la adaptación ni sustituye la receta de lentes de contacto.' },
                 { paso: '3', titulo: 'Elige tu marca y producto', desc: 'Explora el catálogo por marca (ACUVUE, Biofinity, Air Optix, etc.) o por categoría (esféricos, tóricos, multifocales, color). Cada producto tiene su descripción completa y especificaciones.' },
                 { paso: '4', titulo: 'Selecciona tu graduación', desc: 'Ingresa el SPH (y CYL/AXIS si aplica) de cada ojo. Si los dos ojos tienen diferente graduación, puedes seleccionarlas por separado.' },
                 { paso: '5', titulo: 'Completa el checkout en menos de 2 minutos', desc: 'Ingresa tu nombre, teléfono y dirección de entrega. El sistema guarda estos datos para futuros pedidos.' },
-                { paso: '6', titulo: 'Paga con tu tarjeta de forma segura', desc: 'Acepta VISA y Mastercard a través de AZUL/Banco Popular. La transacción es 100% segura con cifrado SSL.' },
+                { paso: '6', titulo: 'Paga con tu tarjeta de forma segura', desc: 'Puedes pagar con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
                 { paso: '7', titulo: 'Recibe tu pedido según el destino', desc: 'El mensajero te contacta para coordinar la entrega. Sin necesidad de estar en un lugar fijo.' },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-4 bg-gray-50 rounded-xl">
@@ -128,7 +128,7 @@ export default function Page() {
           </section>
 
           <section id="que-verificar">
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Cómo verificar que los lentes son certificados</h2>
+            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Cómo revisar la información del producto</h2>
             <p>El riesgo real al comprar lentes de contacto online no es el pago — es recibir un producto falsificado que puede dañar la salud ocular. Aquí están las señales que distinguen una tienda confiable:</p>
             <div className="space-y-3 mt-4">
               {[
@@ -175,7 +175,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-sm text-gray-600">¿No tienes tu receta? <Link href="/receta" className="text-primary-600 font-semibold hover:underline">Usa nuestra calculadora gratuita</Link> — te ayudamos a identificar el lente correcto. También puedes consultarnos por <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold hover:underline">WhatsApp</a>.</p>
+            <p className="mt-3 text-sm text-gray-600">¿No tienes una receta de lentes de contacto vigente? Consulta con un optometrista u oftalmólogo para una evaluación y adaptación. La receta de gafas no sustituye la receta de lentes de contacto. También puedes consultarnos por <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold hover:underline">WhatsApp</a>.</p>
           </section>
 
           <section id="entrega">
@@ -192,11 +192,11 @@ export default function Page() {
                   {[
                     ['Santo Domingo y Gran Santo Domingo', '24 horas'],
                     ['Santiago de los Caballeros', '24 a 72 horas'],
-                    ['La Romana, San Pedro, San Cristóbal', '24-72 horas'],
-                    ['Punta Cana / Bávaro / Cap Cana', '24-72 horas'],
-                    ['Higüey, La Altagracia', '24-72 horas'],
-                    ['Norte: Puerto Plata, Moca, SFM', '24-72 horas'],
-                    ['Sur: Barahona, Azua, Baní', '24-72 horas'],
+                    ['La Romana, San Pedro, San Cristóbal', 'Según el tipo de lente: esféricos 24–72 h, multifocales 1–5 días, tóricos 25–45 días'],
+                    ['Punta Cana / Bávaro / Cap Cana', 'Según el tipo de lente: esféricos 24–72 h, multifocales 1–5 días, tóricos 25–45 días'],
+                    ['Higüey, La Altagracia', 'Según el tipo de lente: esféricos 24–72 h, multifocales 1–5 días, tóricos 25–45 días'],
+                    ['Norte: Puerto Plata, Moca, SFM', 'Según el tipo de lente: esféricos 24–72 h, multifocales 1–5 días, tóricos 25–45 días'],
+                    ['Sur: Barahona, Azua, Baní', 'Según el tipo de lente: esféricos 24–72 h, multifocales 1–5 días, tóricos 25–45 días'],
                     ['Otras zonas del país', '48-72 horas (consultar)'],
                   ].map(([zona, tiempo], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -243,11 +243,11 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">La tienda de lentes de contacto online en RD</h3>
-          <p className="text-sm text-gray-600 mb-1">Productos sellados · Transporte según destino · Pago seguro con AZUL</p>
+          <p className="text-sm text-gray-600 mb-1">Consulta ficha del producto · Plazos según tipo de lente · Pago con tarjeta de crédito o débito</p>
           <p className="text-xs text-gray-400 mb-4">Más de 30 productos disponibles de ACUVUE, Biofinity, Air Optix y más</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
-            <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta gratis</Link>
+            <Link href="/blog/como-leer-receta-optica-rd" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Cómo leer mi receta</Link>
             <a href="https://wa.me/18096942268?text=Hola%2C%20quiero%20comprar%20lentes%20de%20contacto%20en%20RD" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Comprar por WhatsApp</a>
           </div>
         </div>
