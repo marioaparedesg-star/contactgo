@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -15,7 +16,7 @@ const meta: BlogMeta = {
     { q: '¿Avaira Vitality y Biofinity son de la misma marca?',
       a: 'Sí, ambos son fabricados por CooperVision — pero son líneas de producto distintas, con materiales y tecnologías diferentes, pensadas para necesidades y presupuestos distintos.' },
     { q: '¿Cuál es más económico, Avaira Vitality o Biofinity?',
-      a: 'Avaira Vitality es más económico — cuesta RD$3,100 la caja de 6 lentes, comparado con RD$3,650 de Biofinity. La diferencia es de RD$550 por caja (3 meses de uso).' },
+      a: 'Consulta los precios vigentes en las fichas: Avaira Vitality — <BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" />; Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />.' },
     { q: '¿Puedo cambiar de Biofinity a Avaira Vitality sin problema?',
       a: 'En muchos casos sí, si tu graduación está disponible en ambas líneas — pero cualquier cambio de marca de lentes de contacto debería confirmarse con tu receta actual, ya que la curva base y otros parámetros pueden variar ligeramente entre marcas.' },
   ],
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,100</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></td><td><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (enfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Posicionamiento</td><td>Línea económica de CooperVision</td><td>Línea insignia de CooperVision</td></tr>
@@ -70,7 +71,7 @@ export default function Page() {
         <li>✅ Buscas la mejor relación costo-beneficio dentro de CooperVision</li>
         <li>✅ Tienes ojos &quot;normales&quot;, sin sensibilidad particular</li>
         <li>✅ Es tu primera vez probando lentes mensuales y no quieres invertir de más antes de confirmar que te adaptas bien</li>
-        <li>✅ El ahorro de RD$550 por caja (RD$2,200 al año, considerando 4 cajas) es significativo para tu presupuesto</li>
+        <li>✅ compara los precios vigentes y las características de cada lente antes de decidir</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
