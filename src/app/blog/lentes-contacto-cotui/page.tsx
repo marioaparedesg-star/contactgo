@@ -43,7 +43,7 @@ export default function Page() {
             "about": { "@type": "Place", "name": "Cotuí", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Cotuí?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Cotuí y toda la provincia El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.. El proceso es 100% online y el pago con tarjeta de crédito o débito mediante la pasarela del checkout." } },
+              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Cotuí?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Cotuí y toda la provincia. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. El proceso es 100% online y el pago con tarjeta de crédito o débito mediante la pasarela del checkout." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Cotuí?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Cotuí se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Cotuí?", "acceptedAnswer": { "@type": "Answer", "text": "El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Cotuí?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a productos de varias marcas de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, disponibles en el catálogo de ContactGo." } }
@@ -74,7 +74,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Cotuí nunca fue tan fácil. ContactGo entrega directamente en Cotuí y toda la provincia El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. — sin necesidad de visitar ninguna tienda. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.</p>
+          <p>Comprar lentes de contacto en Cotuí nunca fue tan fácil. ContactGo entrega directamente en Cotuí y toda la provincia. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. — sin necesidad de visitar ninguna tienda. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Cotuí</h2>
@@ -89,7 +89,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Cotuí', desc: 'Al hacer checkout, ingresa tu dirección exacta en Cotuí y toda la provincia.' },
                 { paso: '3', titulo: 'Paga con tarjeta de crédito o débito mediante el checkout', desc: 'Tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
-                { paso: '4', titulo: 'Recibe en según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
+                { paso: '4', titulo: 'Recibe según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
@@ -103,7 +103,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Preguntas frecuentes — Entrega en Cotuí</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Hacen entrega en Cotuí?', a: 'Sí. ContactGo entrega pedidos en la zona indicada. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.' },
+                { q: '¿Hacen entrega en Cotuí?', a: 'Sí. ContactGo entrega pedidos en la zona indicada.. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.' },
                 { q: '¿Necesito receta para pedir?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
                 { q: '¿Cuánto tarda la entrega en Cotuí?', a: 'El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Confirma el plazo para tu destino.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
@@ -125,8 +125,8 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Cotuí en según el tipo de lente y destino</h3>
-          <p className="text-sm text-gray-500 mb-4">disponible en el catálogo · Consulta la ficha del producto · Pago seguro con AZUL · Sin salir de casa</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Cotuí según el tipo de lente y destino</h3>
+          <p className="text-sm text-gray-500 mb-4">disponible en el catálogo · Consulta la ficha del producto · Pago con tarjeta de crédito o débito · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/blog/como-leer-receta-optica-rd" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Ver cómo leer mi receta</a>
