@@ -152,7 +152,7 @@ export default function Page() {
             <div className="text-sm">
               <p className="font-bold text-gray-900 mb-0.5">Información general</p>
               <p className="text-gray-600 leading-relaxed">
-                Escrito por <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · · <span className="text-gray-400"> Última revisión: mayo 2026</span>
+                Elaborado por el equipo editorial de ContactGo.
               </p>
             </div>
           </div>
