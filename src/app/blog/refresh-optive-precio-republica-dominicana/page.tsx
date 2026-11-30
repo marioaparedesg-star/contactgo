@@ -1,19 +1,19 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Refresh Optive precio en República Dominicana 2026',
-  description: 'Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. Desde RD$900. Entrega 24 horas en toda República Dominicana.',
+  title: 'Refresh Optive: información y disponibilidad en República Dominicana',
+  description: 'Información general sobre Refresh Optive, sus presentaciones y consideraciones de uso. La disponibilidad actual debe confirmarse en el catálogo.',
   alternates: { canonical: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana' },
   openGraph: {
-    type: 'article', title: 'Refresh Optive precio en República Dominicana — Guía 2026',
-    description: 'Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. Desde RD$900. Entrega 24 horas en toda República Dominicana.',
+    type: 'article', title: 'Refresh Optive: información y disponibilidad en República Dominicana',
+    description: 'Información general sobre Refresh Optive y disponibilidad del producto en República Dominicana.',
     url: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
-    images: [{ url: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Refresh Optive precio en República Dominicana — Guía 2026' }],
+    images: [{ url: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Refresh Optive: información y disponibilidad en República Dominicana' }],
   },
 }
 
@@ -25,14 +25,14 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Refresh Optive precio en República Dominicana — Guía 2026",
-            "description": "Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. Desde RD$900. Entrega 24 horas en toda República Dominicana.",
+            "description": "Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. La disponibilidad actual debe confirmarse en el catálogo.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-28", "dateModified": "2026-06-28",
             "url": "https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana", "inLanguage": "es-DO",
             "keywords": "refresh optive precio república dominicana" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuesta el Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo el Refresh Optive Lubricant cuesta RD$900 y el Refresh Optive Advanced RD$1,000. Entrega en 24 horas en toda la República Dominicana con pago seguro mediante AZUL/Banco Popular.'}},{"@type":"Question","name":'¿Para qué sirve el Refresh Optive?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive es una solución lubricante ocular de Allergan (AbbVie) indicada para el alivio sintomático del ojo seco. Hidrata y lubrica la superficie ocular, reduciendo la sensación de ardor, irritación y sequedad. Es compatible con lentes de contacto blandos.'}},{"@type":"Question","name":'¿Refresh Optive o Refresh Tears — cuál es mejor?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive Advanced es la formulación más completa: lubrica las tres capas de la película lagrimal (acuosa, mucinosa y lipídica) con mayor duración. Refresh Tears es más simple y económico, ideal para uso ocasional. Para ojos secos moderados o severos, Refresh Optive Advanced es la mejor opción.'}},{"@type":"Question","name":'¿Se puede usar Refresh Optive con lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Sí, Refresh Optive es compatible con lentes de contacto blandos. Puedes aplicar las gotas mientras llevas los lentes puestos para refrescamiento durante el día. Asegúrate de que las gotas estén indicadas como "compatibles con lentes de contacto" en el envase.'}},{"@type":"Question","name":'¿Dónde comprar Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo disponemos de Refresh Optive Lubricant y Refresh Optive Advanced con entrega en 24 horas en toda la República Dominicana. Pago seguro con tarjeta a través de AZUL/Banco Popular.'}}] },
+            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuesta el Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive Lubricant y Refresh Optive Advanced no aparecen en el catálogo activo consultado. Confirma su disponibilidad con el proveedor y revisa las indicaciones del envase.'}},{"@type":"Question","name":'¿Para qué sirve el Refresh Optive?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive es una solución lubricante ocular de Allergan (AbbVie) indicada para el alivio sintomático del ojo seco. Hidrata y lubrica la superficie ocular, reduciendo la sensación de ardor, irritación y sequedad. No todas las gotas son compatibles con lentes de contacto; verifica siempre la etiqueta del producto.'}},{"@type":"Question","name":'¿Refresh Optive o Refresh Tears — cuál es mejor?',"acceptedAnswer":{"@type":"Answer","text":'Las diferencias entre formulaciones dependen de sus ingredientes y de la necesidad ocular. Revisa la información del fabricante y consulta con un profesional cuál es adecuada para tu caso.'}},{"@type":"Question","name":'¿Se puede usar Refresh Optive con lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Sí, Refresh Optive es compatible con lentes de contacto blandos. Puedes aplicar las gotas mientras llevas los lentes puestos para refrescamiento durante el día. Asegúrate de que las gotas estén indicadas como "compatibles con lentes de contacto" en el envase.'}},{"@type":"Question","name":'¿Dónde comprar Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive no aparece actualmente en el catálogo activo de ContactGo. Consulta la disponibilidad antes de realizar un pedido.'}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -77,23 +77,16 @@ export default function Page() {
           <p className="mt-3">Está especialmente recomendada para personas que usan lentes de contacto, trabajan frente a pantallas, viven en ambientes secos o con aire acondicionado, o sufren irritación ocular frecuente.</p>
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
             <p className="font-bold text-blue-800 mb-1">💡 Compatibilidad con lentes de contacto</p>
-            <p className="text-blue-700">Refresh Optive es compatible con lentes de contacto blandos, incluyendo los de silicona hidrogel. Puedes aplicar las gotas directamente con los lentes puestos para refrescamiento instantáneo durante el día.</p>
+            <p className="text-blue-700">La compatibilidad depende de la presentación específica. Revisa las indicaciones del envase y consulta a un profesional antes de aplicar gotas con los lentes puestos.</p>
           </div>
         </section>
 
         <section id="versiones">
-          <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Versiones disponibles y precios en RD</h2>
+          <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Disponibilidad en el catálogo</h2>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
-              <thead><tr className="bg-gray-50"><th className="p-3 text-left border border-gray-100 font-bold">Producto</th><th className="p-3 text-center border border-gray-100 font-bold">Fórmula</th><th className="p-3 text-right border border-gray-100 font-bold">Precio RD$</th></tr></thead>
-              <tbody>
-                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Optive Lubricant</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Doble acción</td><td className="p-3 border border-gray-100 text-right font-black">RD$900</td></tr>
-                <tr className="bg-gray-50"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Optive Advanced</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Triple acción</td><td className="p-3 border border-gray-100 text-right font-black">RD$1,000</td></tr>
-                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Tears</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Fórmula básica</td><td className="p-3 border border-gray-100 text-right font-black">RD$800</td></tr>
-              </tbody>
-            </table>
+            <p className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Refresh Optive Lubricant y Refresh Optive Advanced no figuran actualmente en el catálogo activo consultado. Verifica la disponibilidad con el proveedor antes de buscar este producto.</p>
           </div>
-          <p className="text-xs text-gray-400 mt-2">*Precios actualizados junio 2026. Incluyen entrega en toda República Dominicana.</p>
+          <p className="text-xs text-gray-400 mt-2">No se muestran precios porque el producto no figura en el catálogo activo consultado.</p>
         </section>
 
         <section id="diferencias">
@@ -138,9 +131,8 @@ export default function Page() {
         </section>
 
           <section>
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Productos disponibles en ContactGo</h2>
-            <div className="space-y-2">
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Lubricant</p><p className="text-xs text-gray-500">Gotas lubricantes doble acción</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$900</span></Link>
+            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Disponibilidad del producto</h2>
+            <p className="text-sm text-gray-600">Refresh Optive no aparece en el catálogo activo consultado. No sustituyas gotas oftálmicas por soluciones multipropósito para lentes de contacto.</p><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$900</span></Link>
             <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Advanced</p><p className="text-xs text-gray-500">Gotas lubricantes triple acción</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$1,000</span></Link>
             <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Tears Lubricant</p><p className="text-xs text-gray-500">Lágrimas artificiales básicas</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$800</span></Link>
             <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Manzanilla Sophia</p><p className="text-xs text-gray-500">Gotas naturales para ojos</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$600</span></Link>
@@ -153,7 +145,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta el Refresh Optive en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo el Refresh Optive Lubricant cuesta RD$900 y el Refresh Optive Advanced RD$1,000. Entrega en 24 horas en toda la República Dominicana con pago seguro mediante AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive no aparece en el catálogo activo consultado. Confirma la disponibilidad y la presentación con el proveedor.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Para qué sirve el Refresh Optive?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -169,7 +161,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Refresh Optive en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo disponemos de Refresh Optive Lubricant y Refresh Optive Advanced con entrega en 24 horas en toda la República Dominicana. Pago seguro con tarjeta a través de AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive no aparece actualmente en el catálogo activo de ContactGo.</p>
           </details>
             </div>
           </section>
