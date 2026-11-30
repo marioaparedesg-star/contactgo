@@ -104,9 +104,9 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Hacen entrega en Mao?', a: 'Sí. ContactGo entrega lentes de contacto en Mao y la provincia de Valverde en según el tipo de lente y destino.' },
-                { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Mao?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
-                { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
+                { q: '¿Necesito receta para pedir?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
+                { q: '¿Cuánto tarda la entrega en Mao?', a: 'El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Confirma el plazo para tu destino.' },
+                { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">{item.q}<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
