@@ -1,25 +1,26 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'mejores-lentes-de-contacto-republica-dominicana-2026',
   title: 'Mejores Lentes de Contacto en República Dominicana 2026 — Guía Completa',
   h1: 'Los mejores lentes de contacto en República Dominicana en 2026',
-  description: 'Ranking actualizado de los mejores lentes de contacto disponibles en RD por categoría: diarios, mensuales, tóricos, multifocales y de color. Con precios reales y recomendaciones.',
+  description: 'Guía de lentes de contacto disponibles en RD por categoría: diarios, mensuales, tóricos, multifocales y de color. Precios consultados directamente del catálogo.',
   publishedAt: '2026-07-30',
   readMinutes: 9,
   category: 'Guías',
   faq: [
     { q: '¿Cuál es la mejor marca de lentes de contacto en República Dominicana?',
-      a: 'No hay una única "mejor marca" — depende de tu tipo de uso. Para diario y comodidad máxima, ACUVUE Oasys 1-Day. Para uso mensual económico, Biofinity. Para astigmatismo, ACUVUE Oasys for Astigmatism o Biofinity Toric. Para presbicia, Biofinity Multifocal. Para color, AIR OPTIX Colors es la única opción realmente disponible en RD hoy.' },
-    { q: '¿Los lentes de marca original valen la pena vs los baratos?',
-      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos que están en contacto directo con tu córnea. Marcas originales garantizan control de calidad estricto, materiales aprobados por FDA y trazabilidad. Los "lentes baratos" de origen incierto pueden causar infecciones graves y úlceras corneales.' },
+      a: 'No hay una única marca ideal para todos. La selección depende de la receta, los parámetros, la adaptación y la frecuencia de reemplazo. En el catálogo hay opciones diarias, quincenales, mensuales, tóricas, multifocales y de color.' },
+    { q: '¿Cómo elegir un proveedor y verificar el producto?',
+      a: 'Elige productos identificables de fabricantes reconocidos y proveedores confiables. Verifica marca, modelo, lote, fecha de vencimiento y que el producto coincida con tu receta. Evita comprar lentes sin receta ni adaptación profesional.' },
     { q: '¿Qué lentes de contacto duran más tiempo?',
-      a: 'Los lentes mensuales duran hasta 30 días de uso diario con limpieza nocturna con solución multipropósito. Los quincenales duran 14 días. Los diarios se descartan cada día. En términos de material, los lentes de hidrogel de silicona (Biofinity, ACUVUE Oasys, Air Optix HydraGlyde) permiten mayor paso de oxígeno y mejor durabilidad que los hidrogeles convencionales.' },
+      a: 'Los lentes diarios se desechan después de cada uso; los quincenales y mensuales siguen el calendario de reemplazo indicado por el fabricante y el profesional. No prolongues su uso más allá del plazo establecido.' },
     { q: '¿Cuánto cuesta el mejor lente de contacto en RD?',
-      a: 'Los mejores lentes esféricos cuestan entre RD$3,200 y RD$5,500 por caja de 6 unidades (mensuales) o RD$1,500-RD$2,200 por caja de 30 (diarios). Los tóricos suben a RD$4,000-RD$9,775. Los multifocales van de RD$5,400 a RD$18,500 según marca y complejidad de graduación.' },
+      a: 'Los precios dependen del modelo, la presentación y los parámetros de la receta. Consulta el catálogo para ver los importes vigentes de cada producto.' },
   ],
   relatedSlugs: [
     'cuanto-cuestan-lentes-contacto-rd',
@@ -47,35 +48,35 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p><strong>¿Estás por comprar tus primeros lentes de contacto o quieres cambiar de marca?</strong> Esta guía actualizada a 2026 te ayuda a decidir cuál es el lente ideal para ti según tu tipo de uso, tu graduación y tu presupuesto — todo con marcas disponibles y precios reales en República Dominicana.</p>
+      <p><strong>¿Estás por comprar tus primeros lentes de contacto o quieres cambiar de marca?</strong> Esta guía te ayuda a comparar las categorías disponibles según tu receta, tu rutina y la orientación de tu profesional, con precios consultados del catálogo.</p>
 
-      <p>En ContactGo trabajamos exclusivamente con lentes de contacto (no vendemos ni monturas ni gafas), por lo que probamos, comparamos y conocemos a fondo cada marca que llega a RD. Estas son nuestras recomendaciones para 2026.</p>
+      <p>ContactGo se especializa en lentes de contacto. A continuación resumimos las características de algunos productos que figuran en el catálogo; la selección debe realizarse con receta y adaptación profesional.</p>
 
       <h2>Los mejores lentes de contacto por categoría (2026)</h2>
 
-      <h3>🥇 Mejor lente diario: 1-DAY ACUVUE Moist</h3>
-      <p>Ganador indiscutible en la categoría &quot;diarios&quot; para uso general. El material HydraClear Plus lo hace muy cómodo durante todo el día y su filtro UV Clase 1 protege tus ojos. Cajas de 30 lentes desde <strong>RD$1,850</strong>. Ideal si tienes ojos ligeramente sensibles o si viajas mucho — no necesitas cargar solución.</p>
-      <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,000) pero excelente para uso en aire acondicionado o pantallas.</p>
+      <h3>Opción diaria: 1-DAY ACUVUE Moist</h3>
+      <p>Es un lente desechable diario en caja de 30 unidades. No requiere solución multipropósito para conservarlo después del uso. Precio vigente: <strong><BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></strong>. Sigue las indicaciones del fabricante y tu profesional.</p>
+      <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Precio vigente: <BlogCatalogPrice slug="precision1-lentes-contacto-diarios-dominicana" />. La elección depende de tu receta y adaptación.</p>
 
-      <h3>🥇 Mejor lente mensual: Biofinity de CooperVision</h3>
-      <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilm (hidrogel de silicona) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$4,025</strong>. Muy buen ratio calidad/precio.</p>
-      <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Un poco más caro (RD$3,350) pero superior en confort para usuarios de pantallas o entornos secos.</p>
+      <h3>Opción mensual: Biofinity de CooperVision</h3>
+      <p>Biofinity es un lente mensual de silicona hidrogel en caja de 6 lentes. Consulta el precio vigente: <strong><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></strong>. Sigue el calendario de reemplazo y las indicaciones del fabricante.</p>
+      <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Precio vigente: <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />. ACUVUE Oasys es quincenal, no mensual.</p>
 
-      <h3>🥇 Mejor lente para astigmatismo: Biofinity Toric</h3>
-      <p>Estabilización óptica excelente gracias a su diseño &quot;Optimized Toric Lens Design&quot;. Cubre graduaciones hasta CYL -2.25 y prácticamente todos los ejes. Mensual, cómodo, se mantiene estable incluso al parpadear o mirar hacia arriba. Caja de 6 desde <strong>RD$5,750</strong>.</p>
-      <p><em>Alternativa premium:</em> ACUVUE Oasys for Astigmatism, con tecnología Blink Stabilized. Superior en actividades dinámicas (correr, deportes).</p>
+      <h3>Opción tórica para astigmatismo: Biofinity Toric</h3>
+      <p>Biofinity Toric es un lente mensual tórico en caja de 6. Consulta el precio vigente: <strong><BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></strong>. Los parámetros de cilindro y eje deben coincidir con tu receta.</p>
+      <p><em>Alternativa premium:</em> ACUVUE Oasys for Astigmatism, con tecnología Blink Stabilized. También es una opción tórica quincenal; consulta la ficha para conocer el diseño y sus parámetros.</p>
 
-      <h3>🥇 Mejor lente multifocal (presbicia): Biofinity Multifocal</h3>
-      <p>Diseño de anillos concéntricos con zonas D (dominante) y N (no dominante) que se adapta a distintos estilos visuales. Excelente para presbicia moderada (ADD +1.00 a +2.50). Caja de 6 desde <strong>RD$8,900</strong>.</p>
-      <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
+      <h3>Opción multifocal para presbicia: Biofinity Multifocal</h3>
+      <p>Biofinity Multifocal es una opción mensual para presbicia, en caja de 6 lentes. Precio vigente: <strong><BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></strong>. La adición debe coincidir con tu receta.</p>
+      <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Consulta la ficha y a tu profesional para determinar si este diseño corresponde a tu receta.</p>
 
-      <h3>🥇 Mejor lente de color: AIR OPTIX COLORS</h3>
-      <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Disponible en versión plano (sin graduación, <strong>RD$2,100</strong>) o graduado (<strong>RD$2,500</strong>). Mensual.</p>
+      <h3>Opción de color: AIR OPTIX COLORS</h3>
+      <p>AIR OPTIX COLORS ofrece 12 tonos publicados en su ficha y una caja con 2 lentes de reemplazo mensual. Precio vigente: <strong><BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>. ContactGo solicita receta vigente y adaptación profesional, incluso para lentes cosméticos sin graduación.</p>
 
       <h2>Ranking según tu tipo de usuario</h2>
 
       <h3>Si es tu primera vez usando lentes de contacto</h3>
-      <p>Empieza con <strong>1-DAY ACUVUE Moist</strong>. Los diarios son más higiénicos, no necesitas rutina de limpieza y si algo sale mal simplemente tiras el lente. Cuando ya tengas hábito (2-3 meses), evalúa pasar a mensuales para ahorrar dinero.</p>
+      <p>Los lentes diarios pueden simplificar la rutina porque se desechan después de cada uso. Pregunta a tu profesional si este tipo de reemplazo es adecuado para ti.</p>
 
       <h3>Si trabajas frente a pantallas 8+ horas al día</h3>
       <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (mensual) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo Systane Ultra durante el día.</p>
@@ -84,18 +85,18 @@ export default function Page() {
       <p>Prioriza estabilización. <strong>ACUVUE Oasys 1-Day</strong> es imbatible. Si tienes astigmatismo, ve directo por <strong>ACUVUE Oasys for Astigmatism</strong>. Ambos tienen tecnología Blink Stabilized que mantiene el lente en posición durante saltos, giros y movimientos rápidos.</p>
 
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
-      <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o <strong>DAILIES Total1</strong> si prefieres diarios. Ambos mantienen humedad significativamente más tiempo que la competencia.</p>
+      <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o <strong>DAILIES Total1</strong> si prefieres diarios. Consulta las características de cada modelo en la ficha del fabricante y la recomendación de tu profesional.</p>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
-      <p><strong>Avaira Vitality</strong> (CooperVision) — mismo fabricante de Biofinity pero en un tier más económico. Caja de 6 desde <strong>RD$3,600</strong>. Calidad muy buena para su precio.</p>
+      <p><strong>Avaira Vitality</strong> (CooperVision) — mismo fabricante de Biofinity pero en un tier más económico. Precio vigente: <strong><BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></strong>. Consulta si corresponde a tus parámetros.</p>
 
       <h3>Si tienes graduación alta (más de -6.00)</h3>
-      <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. Requiere ordenarse (2-3 semanas de espera).</p>
+      <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. Confirma la disponibilidad de la graduación exacta antes de realizar el pedido.</p>
 
       <h2>¿Marca original o &quot;genérica&quot;?</h2>
       <p>En el mercado dominicano circulan lentes de contacto de origen incierto vendidos en tiendas online y redes sociales a precios sospechosamente bajos (RD$500-1,500 por &quot;caja de 6&quot;). <strong>No los uses.</strong></p>
 
-      <p>Los lentes de contacto son <strong>dispositivos médicos regulados</strong>. Un lente sin certificación puede tener:</p>
+      <p>Los lentes de contacto requieren receta y adaptación profesional. Al comprar, verifica que el producto tenga identificación clara, lote y fecha de vencimiento. Un producto de origen incierto puede implicar riesgos como:</p>
       <ul>
         <li>Materiales no aprobados que causan reacciones alérgicas o daño corneal</li>
         <li>Parámetros incorrectos (curvatura, diámetro) que no calzan bien</li>
@@ -103,26 +104,26 @@ export default function Page() {
         <li>Falta de trazabilidad — no puedes reclamar si algo sale mal</li>
       </ul>
 
-      <p>Las marcas legítimas (ACUVUE, Biofinity, Air Optix, Bausch+Lomb, Precision1) tienen distribuidores autorizados en RD y sus productos cuestan lo que cuestan por una razón. En ContactGo trabajamos exclusivamente con estos distribuidores.</p>
+      <p>En ContactGo puedes consultar marcas y presentaciones activas en el catálogo. Verifica siempre que el producto recibido coincida con la ficha y conserva su empaque.</p>
 
       <h2>Comparativa rápida de precios (2026)</h2>
-      <p>Precios de referencia en pesos dominicanos por caja de 6 lentes (mensuales) o 30 lentes (diarios):</p>
+      <p>Precios vigentes consultados en el catálogo. Las presentaciones pueden variar:</p>
       <ul>
-        <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,350 (caja 30)</li>
-        <li><strong>Precision1</strong> — RD$3,000 (caja 30)</li>
-        <li><strong>DAILIES Total1</strong> — RD$2,400 (caja 30)</li>
-        <li><strong>Avaira Vitality</strong> — RD$3,000 (caja 6)</li>
-        <li><strong>Biofinity</strong> — RD$3,650 (caja 6)</li>
-        <li><strong>ACUVUE Oasys</strong> — RD$3,350 (caja 6)</li>
-        <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (caja 6)</li>
-        <li><strong>Biofinity Toric</strong> — RD$5,750 (caja 6)</li>
-        <li><strong>ACUVUE Oasys Astigmatism</strong> — RD$3,350 (caja 6)</li>
-        <li><strong>Biofinity Multifocal</strong> — RD$8,900 (caja 6)</li>
-        <li><strong>AIR OPTIX COLORS</strong> — RD$2,100 plano / RD$2,500 graduado (caja 2)</li>
+        <li><strong>1-DAY ACUVUE Moist</strong> — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /> (caja 30)</li>
+        <li><strong>Precision1</strong> — <BlogCatalogPrice slug="precision1-lentes-contacto-diarios-dominicana" /> (caja 30)</li>
+        
+        <li><strong>Avaira Vitality</strong> — <BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /> (caja 6)</li>
+        <li><strong>Biofinity</strong> — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /> (caja 6)</li>
+        <li><strong>ACUVUE Oasys</strong> — <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /> (caja 6)</li>
+        <li><strong>Bausch+Lomb Ultra</strong> — <BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /> (caja 6)</li>
+        <li><strong>Biofinity Toric</strong> — <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /> (caja 6)</li>
+        <li><strong>ACUVUE Oasys for Astigmatism</strong> — <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /> (caja 6)</li>
+        <li><strong>Biofinity Multifocal</strong> — <BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /> (caja 6)</li>
+        <li><strong>AIR OPTIX COLORS</strong> — <BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /> (caja 2)</li>
       </ul>
 
       <h2>¿Cómo elegir el tuyo?</h2>
-      <p>Usa nuestra <Link href="/receta">calculadora gratuita</Link> — pones tu graduación de gafas y en 2 minutos te decimos qué lentes de contacto compatibles tenemos, ordenados por precio y por recomendación. También puedes escribirnos por WhatsApp al <strong>(809) 694-2268</strong> y un especialista te asesora personalmente.</p>
+      <p>Obtén una receta vigente específica para lentes de contacto y una adaptación profesional. La receta de gafas no la sustituye. Luego puedes consultar el catálogo o escribirnos por WhatsApp al <strong>(809) 694-2268</strong> para resolver dudas sobre el pedido.</p>
     </BlogArticle>
   )
 }
