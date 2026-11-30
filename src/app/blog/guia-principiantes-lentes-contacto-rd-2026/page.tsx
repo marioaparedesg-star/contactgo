@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -17,9 +18,9 @@ const meta: BlogMeta = {
     { q: '¿Duele ponerse los lentes de contacto por primera vez?',
       a: 'No duele — pero es raro al principio. Sientes el lente como una pestaña extraña por unos segundos hasta que el ojo se acostumbra. Con práctica de 3-4 días, no lo sientes en absoluto. Si sientes dolor real (no molestia), retira el lente inmediatamente: puede estar al revés o tener una impureza.' },
     { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
-      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. Cuesta RD$800-1,500 la consulta.' },
+      a: 'Sí. Necesitas una receta vigente específica para lentes de contacto y una adaptación profesional. La receta de gafas no la sustituye. Si nunca has usado lentes de contacto, consulta con un optometrista u oftalmólogo.' },
     { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$1,850 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$4,025 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) RD$750-1,200 y un estuche de lentes RD$150.' },
+      a: 'Para comparar opciones, consulta el precio vigente de 1-DAY ACUVUE Moist — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />; Biofinity mensual — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />; y Opti-Free PureMoist — <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />. El costo total depende de la frecuencia de reemplazo y los productos que necesites.' },
   ],
   relatedSlugs: [
     'primeros-pasos-lentes-contacto-rd',
@@ -48,18 +49,18 @@ export default function Page() {
 
       <p>Esta guía te lleva paso a paso desde antes de comprar hasta convertirte en usuario experto — con la realidad del mercado dominicano (marcas, precios, disponibilidad).</p>
 
-      <h2>Paso 1: Consigue tu receta óptica</h2>
+      <h2>Paso 1: Consigue tu receta de lentes de contacto</h2>
 
-      <p>Antes de nada. Los lentes de contacto son <strong>dispositivos médicos</strong> y necesitas una receta óptica vigente. La receta de gafas <em>casi</em> sirve — pero para lentes de contacto necesitas dos parámetros extra que la receta de gafas no siempre trae:</p>
+      <p>Los lentes de contacto son <strong>dispositivos médicos</strong>. Necesitas una receta vigente específica para lentes de contacto y una adaptación profesional. La receta de gafas no sirve como sustituto: los lentes de contacto requieren parámetros y medidas adicionales, como BC y DIA.</p>
 
       <ul>
         <li><strong>Curvatura base (BC):</strong> qué tan curvo es tu ojo. Suele ser 8.4, 8.6 o 8.8.</li>
         <li><strong>Diámetro (DIA):</strong> tamaño del lente. Suele ser 14.0 a 14.5.</li>
       </ul>
 
-      <p>Si tienes receta reciente de gafas (menos de 12 meses), puedes usarla temporalmente asumiendo curvatura estándar. Pero lo ideal es visitar un óptico para una &quot;adaptación&quot; formal de lentes de contacto — cuesta RD$800-1,500 en RD y toma 30 minutos.</p>
+      <p>No uses una receta de gafas para comprar lentes de contacto ni asumas una curvatura estándar. Un profesional debe evaluar y adaptar el lente adecuado para tus ojos.</p>
 
-      <p>Si ya tienes tu receta de gafas y quieres saber qué lentes de contacto corresponden, usa nuestra <Link href="/receta">calculadora gratuita</Link>: ingresas tu graduación y te dice los productos compatibles con precios reales.</p>
+      <p>Si ya tienes una receta de lentes de contacto, puedes <Link href="/blog/como-leer-receta-optica-rd">consultar cómo interpretar sus valores</Link>. Esta guía no sustituye la evaluación ni determina qué lente se adapta a tus ojos.</p>
 
       <h2>Paso 2: Decide diarios o mensuales</h2>
 
@@ -74,7 +75,7 @@ export default function Page() {
         <li>❌ Más caros a largo plazo</li>
         <li>❌ Más residuo plástico</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 30 lentes = 15 días de uso. Un mes ~ RD$3,700. Un año ~ RD$44,000.</p>
+      <p><strong>Costo:</strong> caja de 30 lentes = 15 días de uso. El gasto mensual y anual depende del precio vigente y de cuántas cajas necesites.</p>
 
       <h3>Lentes mensuales</h3>
       <ul>
@@ -85,7 +86,7 @@ export default function Page() {
         <li>❌ Necesitas comprar solución multipropósito</li>
         <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,340. Un año ~ RD$16,100 + solución RD$12,000 = <strong>RD$28,100 anuales</strong>.</p>
+      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. El gasto mensual y anual depende del precio vigente, del número de cajas y de la solución necesaria.</p>
 
       <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
 
@@ -95,19 +96,19 @@ export default function Page() {
 
       <h3>Sin astigmatismo (esféricos simples)</h3>
       <ul>
-        <li><strong>Diario:</strong> 1-DAY ACUVUE Moist (RD$3,350)</li>
-        <li><strong>Mensual:</strong> Biofinity (RD$3,650)</li>
+        <li><strong>Diario:</strong> 1-DAY ACUVUE Moist (<BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />)</li>
+        <li><strong>Mensual:</strong> Biofinity (<BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />)</li>
       </ul>
 
       <h3>Con astigmatismo (necesitas tóricos)</h3>
       <ul>
-        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$2,400)</li>
-        <li><strong>Mensual:</strong> Biofinity Toric (RD$5,750)</li>
+        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (<BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" />)</li>
+        <li><strong>Mensual:</strong> Biofinity Toric (<BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" />)</li>
       </ul>
 
       <h3>Con presbicia (+40 años)</h3>
       <ul>
-        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$8,900)</li>
+        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (<BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" />)</li>
       </ul>
 
       <h2>Paso 4: Aprende a ponerlos correctamente</h2>
@@ -174,7 +175,7 @@ export default function Page() {
 
       <h2>Checklist para tu primer par</h2>
       <ul>
-        <li>☐ Receta óptica vigente (menos de 12 meses)</li>
+        <li>☐ Receta vigente específica para lentes de contacto y parámetros de adaptación</li>
         <li>☐ Caja de lentes (marca recomendada según tu caso)</li>
         <li>☐ Solución multipropósito (si vas mensual)</li>
         <li>☐ Estuche de lentes (viene incluido con la solución generalmente)</li>
@@ -182,7 +183,7 @@ export default function Page() {
         <li>☐ Toalla limpia sin pelusa para las manos</li>
       </ul>
 
-      <p>¿Listo para comprar tus primeros lentes? Empieza por nuestra <Link href="/receta">calculadora</Link> — solo necesitas tu receta de gafas. Si tienes dudas específicas, escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te asesoramos.</p>
+      <p>¿Listo para comprar tus primeros lentes? Primero obtén una receta específica y una adaptación profesional. Luego puedes revisar las opciones del catálogo o escribirnos por WhatsApp al <strong>(809) 694-2268</strong> para consultar el proceso de pedido.</p>
     </BlogArticle>
   )
 }
