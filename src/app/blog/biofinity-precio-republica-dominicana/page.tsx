@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import { getBlogProduct, formatBlogPrice } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Biofinity precio en República Dominicana 2026 — ContactGo',
-  description: 'Precio de Biofinity en RD: desde precio vigente en el catálogo la caja de 6 lentes. Biofinity Toric, Multifocal y XR disponibles. Originales CooperVision. Entrega según el tipo de lente y el destino.',
+  description: 'Precio de Biofinity en RD: desde consulta la ficha del producto para conocer el precio actual la caja de 6 lentes. Biofinity Toric, Multifocal y XR disponibles. Productos CooperVision. Entrega según el tipo de lente y el destino.',
   alternates: { canonical: 'https://www.contactgo.net/blog/biofinity-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -20,21 +21,21 @@ export const metadata: Metadata = {
 }
 
 export default async function Page() {
-  const blogProducts = (await Promise.all(["biofinity-lentes-contacto-mensuales-coopervision-dominicana","biofinity-toric-lentes-astigmatismo-coopervision-dominicana","biofinity-multifocal-lentes-presbicia-coopervision-dominicana","biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana"].map(getBlogProduct))).filter(Boolean)
+  const blogProducts = (await Promise.all(["biofinity-lentes-contacto-mensuales-coopervision-dominicana","biofinity-toric-lentes-astigmatismo-coopervision-dominicana","biofinity-multifocal-lentes-presbicia-coopervision-dominicana","biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana","biofinity-xr-toric-lentes-alta-graduacion-dominicana"].map(getBlogProduct))).filter(Boolean)
   const LINEA = [
-    { nombre: 'Biofinity® 6u', tipo: 'Esférico mensual', precio: 3650, slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tag: 'El más popular', color: 'bg-blue-600' },
-    { nombre: 'Biofinity® XR 6u', tipo: 'Esférico alta graduación', precio: 4200, slug: 'biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana', tag: 'Graduaciones XR', color: 'bg-indigo-600' },
-    { nombre: 'Biofinity® Toric 6u', tipo: 'Tórico mensual', precio: 4800, slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana', tag: 'Astigmatismo', color: 'bg-purple-600' },
-    { nombre: 'Biofinity® XR Toric 6u', tipo: 'Tórico alta graduación', precio: 9400, slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana', tag: 'Astig. severo', color: 'bg-pink-600' },
-    { nombre: 'Biofinity® Multifocal 6u', tipo: 'Multifocal mensual', precio: 5900, slug: 'biofinity-multifocal-lentes-presbicia-coopervision-dominicana', tag: 'Presbicia', color: 'bg-teal-600' },
+    { nombre: 'Biofinity® 6u', tipo: 'Esférico mensual', precio: <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tag: 'El más popular', color: 'bg-blue-600' },
+    { nombre: 'Biofinity® XR 6u', tipo: 'Esférico alta graduación', precio: <BlogCatalogPrice slug="biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana" />, slug: 'biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana', tag: 'Graduaciones XR', color: 'bg-indigo-600' },
+    { nombre: 'Biofinity® Toric 6u', tipo: 'Tórico mensual', precio: <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" />, slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana', tag: 'Astigmatismo', color: 'bg-purple-600' },
+    { nombre: 'Biofinity® XR Toric 6u', tipo: 'Tórico alta graduación', precio: <BlogCatalogPrice slug="biofinity-xr-toric-lentes-alta-graduacion-dominicana" />, slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana', tag: 'Astig. severo', color: 'bg-pink-600' },
+    { nombre: 'Biofinity® Multifocal 6u', tipo: 'Multifocal mensual', precio: <BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" />, slug: 'biofinity-multifocal-lentes-presbicia-coopervision-dominicana', tag: 'Presbicia', color: 'bg-teal-600' },
   ]
 
   const FAQS = [
-    { q: '¿Cuánto cuestan los Biofinity en República Dominicana?', a: 'En ContactGo los Biofinity esféricos cuestan precio vigente en el catálogo la caja de 6 lentes. La línea Biofinity incluye también Toric desde precio vigente en el catálogo XR desde precio vigente en el catálogo XR Toric desde precio vigente en el catálogo y Multifocal desde precio vigente en el catálogo.' },
+    { q: '¿Cuánto cuestan los Biofinity en República Dominicana?', a: 'En ContactGo los Biofinity esféricos cuestan consulta la ficha del producto para conocer el precio actual la caja de 6 lentes. La línea Biofinity incluye también Toric desde consulta la ficha del producto para conocer el precio actual XR desde consulta la ficha del producto para conocer el precio actual XR Toric desde consulta la ficha del producto para conocer el precio actual y Multifocal desde consulta la ficha del producto para conocer el precio actual.' },
     { q: '¿Son los Biofinity buenos lentes de contacto?', a: 'Sí, Biofinity es una de las marcas más reconocidas de CooperVision. Son lentes mensuales de silicona hidrogel con tecnología Aquaform® que proporciona un Dk/t de 160, uno de los más altos del mercado, lo que significa excelente transmisión de oxígeno.' },
     { q: '¿Cuánto duran los lentes Biofinity?', a: 'Los Biofinity son lentes de reemplazo mensual — se usan hasta 30 días consecutivos y luego se descartan. Una caja de 6 lentes es suficiente para 3 meses de uso por un ojo (6 meses si es para un solo ojo).' },
-    { q: '¿Biofinity sirve para astigmatismo?', a: 'No el Biofinity estándar, pero sí el Biofinity Toric, diseñado específicamente para corregir el astigmatismo. Disponible en ContactGo desde precio vigente en el catálogo la caja de 6 lentes, con plazo de 25 a 45 días para la versión tórica.' },
-    { q: '¿Dónde comprar Biofinity certificados en RD?', a: 'En ContactGo trabajamos con canales de distribución autorizados y entregamos los productos sellados. El plazo estimado es de 25 a 45 días para Biofinity Toric y de 1 a 5 días para Biofinity Multifocal; los esféricos dependen del destino. Pago seguro mediante AZUL/Banco Popular.' },
+    { q: '¿Biofinity sirve para astigmatismo?', a: 'No el Biofinity estándar, pero sí el Biofinity Toric, diseñado específicamente para corregir el astigmatismo. Disponible en ContactGo desde consulta la ficha del producto para conocer el precio actual la caja de 6 lentes, con plazo de 25 a 45 días para la versión tórica.' },
+    { q: '¿Dónde comprar Biofinity disponibles en RD?', a: 'En ContactGo trabajamos con canales de distribución autorizados y entregamos los productos sellados. El plazo estimado es de 25 a 45 días para Biofinity Toric y de 1 a 5 días para Biofinity Multifocal; los esféricos dependen del destino. Pago seguro mediante AZUL/Banco Popular.' },
     { q: '¿Biofinity o ACUVUE Oasys — cuál es mejor?', a: 'Depende del uso. Biofinity es mensual con mayor Dk/t (160 vs 147) y menor costo por día de uso. ACUVUE Oasys es quincenal, con tecnología HYDRACLEAR Plus ideal para pantallas. Para uso intensivo diario, Biofinity suele ser más económico. Para renovación frecuente, ACUVUE Oasys.' },
   ]
 
@@ -104,12 +105,12 @@ export default async function Page() {
                 </div>
               </div>
               <div className="text-right shrink-0 ml-3">
-                <p className="font-black text-gray-900">RD${precio.toLocaleString()}</p>
+                <p className="font-black text-gray-900">{precio}</p>
                 <p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p>
               </div>
             </Link>
           ))}
-          <p className="text-xs text-gray-400 text-center">Los precios son del producto; el envío se calcula aparte: precio vigente en el catálogo en Santo Domingo y precio vigente en el catálogo en el interior. Gratis desde precio vigente en el catálogo.</p>
+          <p className="text-xs text-gray-400 text-center">Los precios son del producto; el envío se calcula aparte: consulta la ficha del producto para conocer el precio actual en Santo Domingo y consulta la ficha del producto para conocer el precio actual en el interior. Gratis desde consulta la ficha del producto para conocer el precio actual.</p>
         </div>
 
         <div className="bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-200 rounded-2xl p-4 mb-6">
@@ -157,11 +158,11 @@ export default async function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">La línea Biofinity explicada — ¿Cuál necesito?</h2>
             <div className="space-y-4">
               {[
-                { nombre: 'Biofinity® Esférico', precio: 3650, para: 'Miopía e hipermetropía sin astigmatismo', rangos: 'SPH: +4.00 a -12.00', desc: 'El Biofinity estándar es para personas con miopía o hipermetropía que no tienen astigmatismo. Es el más popular y el más económico de la línea.', link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
-                { nombre: 'Biofinity® XR', precio: 4200, para: 'Miopía o hipermetropía alta (XR = Extended Range)', rangos: 'SPH: +8.50 a +15.00 / -12.50 a -20.00', desc: 'Para personas con graduaciones muy altas que los lentes estándar no cubren. Si tu SPH es mayor de -12 o mayor de +4, probablemente necesitas la versión XR.', link: '/producto/biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana' },
-                { nombre: 'Biofinity® Toric', precio: 4800, para: 'Astigmatismo moderado', rangos: 'CYL: -0.75, -1.25, -1.75, -2.25', desc: 'Diseñado específicamente para el astigmatismo. El estabilizador de orientación Optimised Toric Lens Geometry (OTLG) de CooperVision mantiene el lente estable en el ojo para una visión nítida.', link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
-                { nombre: 'Biofinity® XR Toric', precio: 9400, para: 'Astigmatismo severo con alta graduación', rangos: 'CYL: -2.75 a -5.75', desc: 'Para personas con astigmatismo severo que el Biofinity Toric estándar no puede corregir. Es el lente más especializado de la línea.', link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
-                { nombre: 'Biofinity® Multifocal', precio: 5900, para: 'Presbicia (vista cansada)', rangos: 'ADD: +1.00 a +4.00 en adición', desc: 'Para personas mayores de 40 años con presbicia que necesitan ver bien tanto de cerca como de lejos. Disponible en tres variantes de ADD: D, N y EN según el patrón de dominancia ocular.', link: '/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana' },
+                { nombre: 'Biofinity® Esférico', precio: <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, para: 'Miopía e hipermetropía sin astigmatismo', rangos: 'SPH: +4.00 a -12.00', desc: 'El Biofinity estándar es para personas con miopía o hipermetropía que no tienen astigmatismo. Es el más popular y el más económico de la línea.', link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
+                { nombre: 'Biofinity® XR', precio: <BlogCatalogPrice slug="biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana" />, para: 'Miopía o hipermetropía alta (XR = Extended Range)', rangos: 'SPH: +8.50 a +15.00 / -12.50 a -20.00', desc: 'Para personas con graduaciones muy altas que los lentes estándar no cubren. Si tu SPH es mayor de -12 o mayor de +4, probablemente necesitas la versión XR.', link: '/producto/biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana' },
+                { nombre: 'Biofinity® Toric', precio: <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" />, para: 'Astigmatismo moderado', rangos: 'CYL: -0.75, -1.25, -1.75, -2.25', desc: 'Diseñado específicamente para el astigmatismo. El estabilizador de orientación Optimised Toric Lens Geometry (OTLG) de CooperVision mantiene el lente estable en el ojo para una visión nítida.', link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
+                { nombre: 'Biofinity® XR Toric', precio: <BlogCatalogPrice slug="biofinity-xr-toric-lentes-alta-graduacion-dominicana" />, para: 'Astigmatismo severo con alta graduación', rangos: 'CYL: -2.75 a -5.75', desc: 'Para personas con astigmatismo severo que el Biofinity Toric estándar no puede corregir. Es el lente más especializado de la línea.', link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
+                { nombre: 'Biofinity® Multifocal', precio: <BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" />, para: 'Presbicia (vista cansada)', rangos: 'ADD: +1.00 a +4.00 en adición', desc: 'Para personas mayores de 40 años con presbicia que necesitan ver bien tanto de cerca como de lejos. Disponible en tres variantes de ADD: D, N y EN según el patrón de dominancia ocular.', link: '/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana' },
               ].map(({ nombre, precio, para, rangos, desc, link }) => (
                 <div key={nombre} className="border border-blue-100 rounded-2xl p-4">
                   <div className="flex items-start justify-between gap-3 mb-2">
@@ -204,8 +205,8 @@ export default async function Page() {
                     ['Material', 'Comfilcon A', 'Senofilcon A'],
                     ['Dk/t (oxígeno)', '160 ⭐', '147'],
                     ['Agua', '48%', '38%'],
-                    ['Precio en RD (6u)', 'precio vigente en el catálogo', 'precio vigente en el catálogo'],
-                    ['Precio por día', '~precio vigente en el catálogo ⭐', '~precio vigente en el catálogo'],
+                    ['Precio en RD (6u)', <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />],
+                    ['Costo diario', 'Depende de la frecuencia de uso', 'Depende de la frecuencia de uso'],
                     ['Disponible tórico', '✅ Biofinity Toric', '✅ Oasys Astig'],
                     ['Disponible multifocal', '✅ Biofinity Multi', '✅ Oasys Multi'],
                   ].map(([c, bio, acu], i) => (
@@ -220,7 +221,7 @@ export default async function Page() {
             </div>
             <div className="bg-gray-50 rounded-xl p-4 mt-4 text-sm">
               <p className="font-bold text-gray-900 mb-1">💡 Cuándo elegir Biofinity</p>
-              <p>Biofinity gana en <strong>mayor oxígeno (Dk/t 160)</strong> y <strong>menor precio por caja (precio vigente en el catálogo)</strong>. Es la elección lógica si usas los lentes todo el día y quieres el máximo cuidado corneal al menor costo de uso.</p>
+              <p>Biofinity gana en <strong>mayor oxígeno (Dk/t 160)</strong> y <strong>precio vigente consultable en la ficha del producto</strong>. Es la elección lógica si usas los lentes todo el día y quieres el máximo cuidado corneal al menor costo de uso.</p>
               <p className="mt-2">Elige ACUVUE Oasys si tu optometrista lo ha recomendado específicamente o prefieres el cambio quincenal por mayor higiene.</p>
             </div>
             <Link href="/blog/biofinity-vs-acuvue-comparacion" className="mt-3 inline-block text-xs text-primary-600 font-semibold hover:underline">→ Ver comparativa completa Biofinity vs ACUVUE</Link>
