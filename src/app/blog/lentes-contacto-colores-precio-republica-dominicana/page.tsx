@@ -81,7 +81,7 @@ export default async function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Los <strong>lentes de contacto de colores</strong> son una de las categorías más buscadas en República Dominicana. Ya sea para cambiar el color natural de los ojos o simplemente intensificarlo, en ContactGo ofrecemos las dos marcas más confiables disponibles en el mercado dominicano: <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="text-primary-600 font-semibold hover:underline">Air Optix® COLORS</Link> de Alcon y <Link href="/producto/lunare-tri-kolor-lentes-contacto-color-dominicana" className="text-primary-600 hover:underline"></Link>, ambos directo del fabricante con entrega en 24 a 72 horas.</p>
+          <p>Los <strong>lentes de contacto de colores</strong> permiten modificar o intensificar la apariencia del color natural de los ojos. En ContactGo está disponible <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="text-primary-600 font-semibold hover:underline">Air Optix® COLORS</Link> de Alcon. Consulta la ficha para confirmar las opciones, el precio vigente y el plazo de entrega.</p>
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Air Optix® COLORS — La mejor opción de color en RD</h2>
