@@ -32,11 +32,11 @@ export default async function Page() {
 
   const FAQS = [
     { q: '¿Cuánto cuestan los Biofinity en República Dominicana?', a: 'En ContactGo los Biofinity esféricos cuestan consulta la ficha del producto para conocer el precio actual la caja de 6 lentes. La línea Biofinity incluye también Toric desde consulta la ficha del producto para conocer el precio actual XR desde consulta la ficha del producto para conocer el precio actual XR Toric desde consulta la ficha del producto para conocer el precio actual y Multifocal desde consulta la ficha del producto para conocer el precio actual.' },
-    { q: '¿Son los Biofinity buenos lentes de contacto?', a: 'Sí, Biofinity es una de las marcas más reconocidas de CooperVision. Son lentes mensuales de silicona hidrogel con tecnología Aquaform® que proporciona un Dk/t de 160, uno de los más altos del mercado, lo que significa excelente transmisión de oxígeno.' },
+    { q: '¿Son los Biofinity buenos lentes de contacto?', a: 'Biofinity es una línea mensual de silicona hidrogel de CooperVision. Consulta la ficha del fabricante para conocer las características y los parámetros de cada versión.' },
     { q: '¿Cuánto duran los lentes Biofinity?', a: 'Los Biofinity son lentes de reemplazo mensual — se usan hasta 30 días consecutivos y luego se descartan. Una caja de 6 lentes es suficiente para 3 meses de uso por un ojo (6 meses si es para un solo ojo).' },
     { q: '¿Biofinity sirve para astigmatismo?', a: 'No el Biofinity estándar, pero sí el Biofinity Toric, diseñado específicamente para corregir el astigmatismo. Disponible en ContactGo desde consulta la ficha del producto para conocer el precio actual la caja de 6 lentes, con plazo de 25 a 45 días para la versión tórica.' },
     { q: '¿Dónde comprar Biofinity disponibles en RD?', a: 'En ContactGo trabajamos con canales de distribución autorizados y entregamos los productos sellados. El plazo estimado es de 25 a 45 días para Biofinity Toric y de 1 a 5 días para Biofinity Multifocal; los esféricos dependen del destino. Pago seguro mediante AZUL/Banco Popular.' },
-    { q: '¿Biofinity o ACUVUE Oasys — cuál es mejor?', a: 'Depende del uso. Biofinity es mensual con mayor Dk/t (160 vs 147) y menor costo por día de uso. ACUVUE Oasys es quincenal, con tecnología HYDRACLEAR Plus ideal para pantallas. Para uso intensivo diario, Biofinity suele ser más económico. Para renovación frecuente, ACUVUE Oasys.' },
+    { q: '¿Biofinity o ACUVUE Oasys — cuál es mejor?', a: 'Depende de tu receta, adaptación y preferencia de reemplazo. Biofinity es mensual y ACUVUE Oasys es quincenal. Tu profesional de salud visual puede orientarte sobre cuál corresponde a tus parámetros.' },
   ]
 
   return (
@@ -136,12 +136,12 @@ export default async function Page() {
 
           <section id="que-es">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Qué son los lentes de contacto Biofinity</h2>
-            <p>Biofinity es la línea premium de lentes de contacto mensuales de <strong>CooperVision</strong>, fabricados con el material patentado <strong>Comfilcon A</strong>, un tipo de silicona hidrogel de tercera generación que ofrece un Dk/t de 160 — uno de los más altos del mercado en lentes de reemplazo mensual.</p>
+            <p>Biofinity es una línea de lentes de contacto mensuales de <strong>CooperVision</strong>, fabricados con <strong>Comfilcon A</strong>, un material de silicona hidrogel. Revisa la ficha del fabricante para consultar sus especificaciones técnicas.</p>
             <div className="grid grid-cols-2 gap-3 mt-4">
               {[
                 { label: 'Material', value: 'Comfilcon A (silicona hidrogel)' },
                 { label: 'Reemplazo', value: 'Mensual (30 días)' },
-                { label: 'Dk/t (oxígeno)', value: '160 — muy alto' },
+                { label: 'Material', value: 'Comfilcon A · silicona hidrogel' },
                 { label: 'Contenido de agua', value: '48%' },
                 { label: 'Radio de curvatura', value: '8.6 mm' },
                 { label: 'Diámetro', value: '14.0 mm' },
@@ -180,10 +180,10 @@ export default async function Page() {
 
           <section id="aquaform">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Tecnología Aquaform® — Lo que diferencia a Biofinity</h2>
-            <p>La tecnología <strong>Aquaform®</strong> de CooperVision es la razón por la que Biofinity puede tener un contenido de agua del 48% (relativamente alto para silicona hidrogel) y al mismo tiempo un Dk/t de 160 (muy alto). Normalmente más agua significa menos silicona y por lo tanto menos oxígeno — Aquaform resuelve ese compromiso.</p>
+            <p>La tecnología <strong>Aquaform®</strong> forma parte de las características de Biofinity descritas por CooperVision. Consulta la documentación del fabricante para conocer los detalles técnicos y las indicaciones de uso.</p>
             <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
-              <p className="font-bold text-blue-900 mb-1">¿Qué significa Dk/t = 160 para ti?</p>
-              <p className="text-blue-800">Un Dk/t de 160 significa que la córnea recibe prácticamente el mismo oxígeno que si no llevaras ningún lente. El mínimo recomendado por la FDA para uso diario es 24 Dk/t. Biofinity está muy por encima — lo que se traduce en ojos más sanos a largo plazo.</p>
+              <p className="font-bold text-blue-900 mb-1">¿Por qué importan las especificaciones del lente?</p>
+              <p className="text-blue-800">La permeabilidad al oxígeno es una de las especificaciones que se consideran al evaluar un lente. No garantiza por sí sola un resultado clínico; la selección y el horario de uso deben seguir la indicación de tu profesional.</p>
             </div>
           </section>
 
@@ -203,7 +203,7 @@ export default async function Page() {
                     ['Fabricante', 'CooperVision', 'Johnson & Johnson'],
                     ['Reemplazo', 'Mensual (30 días)', 'Quincenal (14 días)'],
                     ['Material', 'Comfilcon A', 'Senofilcon A'],
-                    ['Dk/t (oxígeno)', '160 ⭐', '147'],
+                    ['Especificaciones técnicas', 'Consultar fabricante', 'Consultar fabricante'],
                     ['Agua', '48%', '38%'],
                     ['Precio en RD (6u)', <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />],
                     ['Costo diario', 'Depende de la frecuencia de uso', 'Depende de la frecuencia de uso'],
@@ -221,7 +221,7 @@ export default async function Page() {
             </div>
             <div className="bg-gray-50 rounded-xl p-4 mt-4 text-sm">
               <p className="font-bold text-gray-900 mb-1">💡 Cuándo elegir Biofinity</p>
-              <p>Biofinity gana en <strong>mayor oxígeno (Dk/t 160)</strong> y <strong>precio vigente consultable en la ficha del producto</strong>. Es la elección lógica si usas los lentes todo el día y quieres el máximo cuidado corneal al menor costo de uso.</p>
+              <p>Biofinity y ACUVUE Oasys tienen frecuencias de reemplazo distintas. La elección debe basarse en tu receta, ajuste y recomendación profesional.</p>
               <p className="mt-2">Elige ACUVUE Oasys si tu optometrista lo ha recomendado específicamente o prefieres el cambio quincenal por mayor higiene.</p>
             </div>
             <Link href="/blog/biofinity-vs-acuvue-comparacion" className="mt-3 inline-block text-xs text-primary-600 font-semibold hover:underline">→ Ver comparativa completa Biofinity vs ACUVUE</Link>
@@ -292,7 +292,7 @@ export default async function Page() {
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
             <p>Los Biofinity son una de las mejores opciones de lentes de contacto mensuales disponibles en República Dominicana — y en ContactGo los encuentras en toda su línea: esférico, XR, Toric, XR Toric y Multifocal, con precios vigentes visibles en el catálogo y plazos de entrega según el tipo de lente y destino.</p>
-            <p className="mt-3">Su Dk/t de 160 y la tecnología Aquaform® los posicionan como uno de los lentes con mejor relación calidad-precio por día de uso disponibles en el mercado dominicano.</p>
+            <p className="mt-3">La tecnología Aquaform® y el material Comfilcon A son características descritas por el fabricante. Consulta la ficha del producto para conocer presentación y precio vigentes.</p>
           </section>
         </div>
 
@@ -303,7 +303,7 @@ export default async function Page() {
 
         <div className="mt-8 bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Biofinity: precios y plazos de entrega por tipo</h3>
-          <p className="text-sm text-gray-600 mb-4">Toda la línea Biofinity disponible · CooperVision certificados · Pago seguro con AZUL</p>
+          <p className="text-sm text-gray-600 mb-4">Consulta disponibilidad en el catálogo · CooperVision · Pago con tarjeta de crédito o débito</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/marca/coopervision" className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-blue-700 transition-colors text-sm">Ver todos los Biofinity →</Link>
             <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-blue-200 text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm">Calcular mi receta</Link>
