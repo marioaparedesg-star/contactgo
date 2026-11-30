@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -13,9 +14,9 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Biofinity?',
-      a: 'Son prácticamente iguales en precio: Biofinity cuesta RD$3,650 la caja de 6 y Air Optix plus HydraGlyde RD$3,700 — una diferencia de solo RD$50.' },
+      a: 'Ambos tienen precios que pueden cambiar. Consulta las fichas vigentes: Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />; Air Optix HydraGlyde — <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />.' },
     { q: '¿Cuál tiene mejor transmisión de oxígeno?',
-      a: 'Ambos usan materiales de silicona hidrogel de alta transmisión de oxígeno de última generación — Air Optix usa lotrafilcon B y Biofinity usa comfilcon A. Ambos son aptos para uso prolongado.' },
+      a: 'Ambos son lentes de silicona hidrogel, pero utilizan materiales y tecnologías diferentes. Sigue el horario de uso indicado para el modelo específico y tu adaptación.' },
     { q: '¿Alguno es mejor si uso pantallas todo el día?',
       a: 'Ambos están diseñados para mantener hidratación durante horas frente a pantallas, por tecnologías distintas (HydraGlyde Moisture Matrix vs Aquaform Technology). La respuesta suele ser individual — vale la pena probar ambas si tienes dudas.' },
   ],
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Air Optix® plus HydraGlyde®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,700</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></td><td><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (lotrafilcon B)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Tecnología destacada</td><td>SmartShield® + HydraGlyde® Moisture Matrix</td><td>Aquaform Technology</td></tr>
@@ -61,7 +62,7 @@ export default function Page() {
 
       <h2>¿En qué se diferencian realmente?</h2>
 
-      <p>Air Optix apuesta por un enfoque de dos capas: <strong>SmartShield</strong> crea una barrera en la superficie del lente para repeler depósitos (grasa, proteína, maquillaje), mientras que <strong>HydraGlyde Moisture Matrix</strong> añade una capa de humectante que se libera gradualmente. Es, en esencia, un lente pensado para mantenerse “limpio” tanto como hidratado durante todo el mes de uso.</p>
+      <p>El fabricante describe SmartShield y HydraGlyde como tecnologías de superficie y humectación. Consulta sus especificaciones oficiales y sigue las instrucciones de cuidado del producto.</p>
 
       <p>Biofinity, con su <strong>Aquaform Technology</strong>, integra el agua directamente en la estructura del material en toda su composición — no es una capa añadida, es parte del polímero mismo. El resultado es un lente con muy buena transmisión de oxígeno y comodidad consistente, sin necesidad de recubrimientos adicionales.</p>
 
