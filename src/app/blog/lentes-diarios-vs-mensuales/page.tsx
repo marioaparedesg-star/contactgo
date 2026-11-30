@@ -1,18 +1,19 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 export const metadata: Metadata = {
   title: 'Lentes diarios vs mensuales: cuál elegir en RD 2026',
-  description: 'Comparativa completa: lentes de contacto diarios vs mensuales en República Dominicana. Precios reales, coste anual y cuál es mejor para ti según tu vida.',
+  description: 'Comparativa completa: lentes de contacto diarios vs mensuales en República Dominicana. Precios vigentes del catálogo y criterios de comparación y cuál es mejor para ti según tu vida.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-diarios-vs-mensuales' },
   openGraph: {
     type: 'article',
     title: 'Lentes de contacto diarios vs mensuales — RD 2026',
-    description: 'Comparativa completa con precios reales en RD. Cuál es mejor para tu estilo de vida.',
+    description: 'Comparativa completa con precios consultados del catálogo. Cuál es mejor para tu estilo de vida.',
     url: 'https://www.contactgo.net/blog/lentes-diarios-vs-mensuales',
     siteName: 'ContactGo',
     locale: 'es_DO',
@@ -44,7 +45,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Son mejores los lentes diarios o mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (no necesitan limpieza), ideales para uso 4-5 días por semana o personas con alergias. Los mensuales tienen menor coste diario y son ideales para uso diario intensivo." } },
-              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,050-3,350 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. El coste anual de los diarios suele ser 4-5 veces mayor que los mensuales." } },
+              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre El precio depende de la marca y la presentación. Consulta los precios vigentes de cada producto en el catálogo; el gasto anual también depende de la frecuencia de uso." } },
               { "@type": "Question", "name": "¿Los lentes diarios son más saludables?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en general. Al usar un lente nuevo cada día, eliminamos la acumulación de depósitos de proteínas y bacterias. Son especialmente recomendados para personas con alergias, ojos secos o tendencia a infecciones." } }
             ]
           },
@@ -128,11 +129,11 @@ export default function Page() {
                   {[
                     ['Duración', '1 día (se descartan)', '30 días de uso'],
                     ['Limpieza necesaria', '❌ No', '✅ Sí, cada noche'],
-                    ['Necesita solución', '❌ No', '✅ Sí (RD$650+/mes)'],
+                    ['Necesita solución', '❌ No', '✅ Sí; costo según solución y consumo'],
                     ['Necesita estuche', '❌ No', '✅ Sí'],
                     ['Higiene', '⭐⭐⭐⭐⭐ Máxima', '⭐⭐⭐⭐ Muy buena'],
-                    ['Coste/caja', 'RD$3,050-3,350 (30u)', 'RD$3,000-3,750 (6u)'],
-                    ['Coste anual estimado', 'RD$73,200-80,400', 'RD$14,600-18,000'],
+                    ['Precio por caja', 'Consultar fichas de lentes diarios', 'Consultar fichas de lentes mensuales'],
+                    ['Coste anual estimado', 'Depende del uso y producto', 'Depende del uso y producto'],
                     ['Ideal para alergias', '✅ Muy recomendado', '⚠️ Aceptable'],
                     ['Para ojos secos', '✅ Buena opción', '✅ Silicona hidrogel buena'],
                     ['Para uso ocasional', '⭐⭐⭐⭐⭐ Perfecto', '⚠️ Sale más caro por uso'],
@@ -156,9 +157,8 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mt-5 mb-3">Lentes diarios disponibles en ContactGo:</h3>
             <div className="space-y-2">
               {[
-                { nombre: '1-DAY ACUVUE Moist 30u', precio: 3875, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
-                { nombre: 'clariti 1 day 30u (CooperVision)', precio: 4375, link: '/producto/clariti-1-day-lentes-contacto-diarios-dominicana' },
-                { nombre: 'Biotrue ONEday 30u (Bausch+Lomb)', precio: 3500, link: '/producto/biotrue-oneday-lentes-contacto-diarios-dominicana' },
+                { nombre: '1-DAY ACUVUE Moist 30u', precio: <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
+                { nombre: 'clariti 1 day 30u (CooperVision)', precio: <BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" />, link: '/producto/clariti-1-day-lentes-contacto-diarios-dominicana' },
               ].map(({ nombre, precio, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-green-100 bg-green-50 rounded-xl hover:border-green-300 transition-all">
                   <div>
@@ -166,8 +166,8 @@ export default function Page() {
                     <p className="text-xs text-gray-500">30 lentes diarios — 1 mes por ojo</p>
                   </div>
                   <div className="text-right">
-                    <p className="font-black text-green-700">RD${precio.toLocaleString()}</p>
-                    <p className="text-[10px] text-gray-400">{Math.round(precio/30)} RD$/día</p>
+                    <p className="font-black text-green-700">{precio}</p>
+                    <p className="text-[10px] text-gray-400">Precio de caja consultable en el catálogo</p>
                   </div>
                 </Link>
               ))}
@@ -176,10 +176,9 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mt-5 mb-3">Lentes mensuales disponibles en ContactGo:</h3>
             <div className="space-y-2">
               {[
-                { nombre: 'Biofinity 6u (CooperVision)', precio: 4750, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
-                { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: 4375, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Bausch+Lomb ULTRA 6u', precio: 4500, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Proclear Sphere 6u (CooperVision)', precio: 3200, meses: 6, link: '/producto/proclear-sphere-lentes-contacto-mensuales-dominicana' },
+                { nombre: 'Biofinity 6u (CooperVision)', precio: <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
+                { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+                { nombre: 'Bausch+Lomb ULTRA 6u', precio: <BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" />, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
               ].map(({ nombre, precio, meses, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-purple-100 bg-purple-50 rounded-xl hover:border-purple-300 transition-all">
                   <div>
@@ -188,7 +187,7 @@ export default function Page() {
                   </div>
                   <div className="text-right">
                     <p className="font-black text-purple-700">RD${precio.toLocaleString()}</p>
-                    <p className="text-[10px] text-gray-400">{Math.round(precio/meses/30)} RD$/día</p>
+                    <p className="text-[10px] text-gray-400">Precio de caja consultable en el catálogo</p>
                   </div>
                 </Link>
               ))}
@@ -197,8 +196,8 @@ export default function Page() {
             <div className="mt-5 bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm">
               <p className="font-bold text-amber-800 mb-2">💰 Coste anual estimado para 2 ojos:</p>
               <div className="space-y-1.5 text-amber-700">
-                <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,350 = <strong>~RD$80,400/año</strong></p>
-                <p><strong>Mensuales</strong> (Biofinity): 4 cajas × RD$3,650 + solución 12 meses ≈ <strong>~RD$17,200/año</strong></p>
+                <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): el costo se calcula con el precio vigente de la ficha y la cantidad de cajas consumidas al año.</p>
+                <p><strong>Mensuales</strong> (Biofinity): el costo depende del precio actual, el consumo de cajas y la solución necesaria.</p>
                 <p className="text-amber-800 font-bold mt-2">Los mensuales pueden ser hasta 3x más económicos anualmente que los diarios.</p>
               </div>
             </div>
@@ -298,7 +297,7 @@ export default function Page() {
               <li className="flex items-start gap-2"><span className="text-amber-500">-</span> Algunos usuarios olvidan cuándo cambiarlos</li>
             </ul>
             <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="mt-3 inline-flex items-center gap-2 border border-blue-200 text-blue-700 px-4 py-2 rounded-xl text-sm font-bold hover:bg-blue-50 transition-colors">
-              ACUVUE Oasys quincenal — RD$3,350 →
+              ACUVUE Oasys quincenal — consulta el precio vigente →
             </Link>
           </section>
 
@@ -333,10 +332,10 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Son mejores los lentes diarios o mensuales?', a: 'Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (sin mantenimiento), mientras que los mensuales tienen un coste anual mucho menor. Si usas lentes todos los días, los mensuales son más económicos. Si los usas ocasionalmente, los diarios pueden ser más rentables.' },
-                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'El coste anual de los diarios puede ser 2-3 veces mayor que los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~RD$80,400/año para 2 ojos; mensuales (Biofinity) cuestan ~RD$14,600/año para 2 ojos (sin contar solución).' },
+                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'El coste anual de los diarios puede ser 2-3 veces mayor que los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~el gasto anual depende del número de cajas y del uso; consulta las fichas para los precios actuales.' },
                 { q: '¿Puedo cambiar de diarios a mensuales?', a: 'Sí, pero necesitas que tu prescripción sea compatible con el modelo mensual que quieres. Algunos parámetros (BC, DIA) pueden variar entre marcas. Consulta con tu especialista si tienes dudas.' },
                 { q: '¿Los lentes mensuales son peligrosos si no los limpio bien?', a: 'No son peligrosos si se limpian correctamente. El riesgo aumenta cuando no se sigue el protocolo de limpieza, se reutiliza la solución, o se usan más tiempo del indicado. Siguiendo las instrucciones, son completamente seguros.' },
-                { q: '¿Qué necesito comprar además de los lentes mensuales?', a: 'Para lentes mensuales necesitas solución multipropósito (como Opti-Free Puremoist o Dream Eye, disponibles en ContactGo desde RD$650) y un estuche para almacenarlos cada noche. Los diarios no necesitan nada adicional.' },
+                { q: '¿Qué necesito comprar además de los lentes mensuales?', a: 'Para lentes mensuales necesitas solución multipropósito (como Opti-Free Puremoist o Dream Eye, disponibles en ContactGo según el precio vigente en el catálogo) y un estuche para almacenarlos cada noche. Los diarios no necesitan nada adicional.' },
               ].map(({ q, a }, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">
