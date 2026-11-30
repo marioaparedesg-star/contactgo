@@ -86,7 +86,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en República Dominicana?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en República Dominicana', desc: 'Al hacer checkout, ingresa tu dirección exacta en Entrega a todas las provincias y municipios de RD.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe en casa: plazos según el tipo de lente', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },

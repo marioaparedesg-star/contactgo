@@ -74,7 +74,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Salcedo nunca fue tan fácil. ContactGo entrega directamente en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) según el tipo de lente y destino para lentes esféricos — sin necesidad de visitar ninguna óptica física. Cubrimos toda la región del Cibao oriental sin que tengas que viajar a Santiago o Santo Domingo. Más de 30 productos de las marcas más reconocidas del mundo, disponible en el catálogo, con pago 100% seguro.</p>
+          <p>Comprar lentes de contacto en Salcedo nunca fue tan fácil. ContactGo entrega directamente en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) según el tipo de lente y destino para lentes esféricos — sin necesidad de visitar ninguna óptica física. Cubrimos toda la región del Cibao oriental sin que tengas que viajar a Santiago o Santo Domingo. Productos de varias marcas disponibles en el catálogo de las marcas más reconocidas del mundo, disponible en el catálogo, con pago 100% seguro.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Salcedo</h2>
@@ -86,7 +86,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en Salcedo?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Salcedo', desc: 'Al hacer checkout, ingresa tu dirección exacta en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia).' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe según el tipo de lente y destino para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
