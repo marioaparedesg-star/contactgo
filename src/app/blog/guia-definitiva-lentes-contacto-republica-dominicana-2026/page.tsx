@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -15,7 +16,7 @@ const meta: BlogMeta = {
     { q: '¿Cuál es la mejor marca de lentes de contacto en RD?',
       a: 'No existe una "mejor" marca universal — depende de tu graduación, sensibilidad ocular y presupuesto. ACUVUE y AIR OPTIX son las más reconocidas mundialmente; CooperVision (Biofinity, clariti) ofrece muy buena relación calidad-precio; Bausch+Lomb es sólida para ojo seco. Lo ideal es probar y ver cuál se adapta mejor a ti.' },
     { q: '¿Cuánto cuestan los lentes de contacto en RD en 2026?',
-      a: 'Varía mucho según el tipo: esféricos simples desde RD$3,000, tóricos (astigmatismo) desde RD$3,900, multifocales (presbicia) desde RD$4,450, y de color desde RD$2,000. El precio depende de la marca, si es diario/quincenal/mensual, y si necesitas corrección especial.' },
+      a: 'Los precios dependen de la marca, el diseño y la presentación. Como ejemplos del catálogo: 1-DAY ACUVUE Moist — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />; Air Optix COLORS — <BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" />; Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />. Consulta la ficha para confirmar el precio vigente.' },
     { q: '¿Es mejor comprar lentes de contacto en óptica física o en línea en RD?',
       a: 'Ambas opciones son válidas. Una óptica física ofrece examen visual presencial; una tienda online especializada suele tener mejores precios (menos costos fijos de local) y comodidad de entrega a domicilio. Lo importante es que ambas trabajen con distribuidores autorizados de marcas originales.' },
   ],
@@ -63,7 +64,7 @@ export default function Page() {
       </ul>
 
       <h2>3. ¿Cuánto cuestan los lentes de contacto en RD?</h2>
-      <p>Los precios varían según tipo y marca — desde lentes de color sin graduación por RD$2,000, hasta multifocales especializados que superan los RD$12,000. Revisa nuestra guía detallada de <Link href="/blog/cuanto-cuestan-lentes-contacto-rd">precios de lentes de contacto en RD</Link> para un desglose completo por categoría.</p>
+      <p>Los precios varían según el tipo, la marca y la presentación. Consulta el catálogo para ver los importes vigentes y revisa nuestra guía detallada de <Link href="/blog/cuanto-cuestan-lentes-contacto-rd">precios de lentes de contacto en RD</Link> para un desglose completo por categoría.</p>
 
       <h2>4. Cómo comprar: óptica física vs. tienda online</h2>
       <p>Ambas opciones tienen sentido según tu situación. Una óptica física te permite un examen visual presencial completo. Una tienda especializada online, como ContactGo, suele ofrecer mejores precios (sin el costo fijo de un local comercial) y la comodidad de recibir en tu puerta en 24-48h. Puedes comprar directo en la web o <Link href="/blog/lentes-contacto-por-whatsapp-como-comprar-rd">por WhatsApp</Link>, según lo que prefieras.</p>
