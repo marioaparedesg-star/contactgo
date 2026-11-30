@@ -55,7 +55,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Qué son los lentes de contacto para astigmatismo?", "acceptedAnswer": { "@type": "Answer", "text": "Son lentes tóricos, un tipo especial de lentes de contacto diseñados para corregir el astigmatismo. Tienen una forma diferente a los lentes esféricos y un sistema de estabilización que los mantiene en la orientación correcta sobre el ojo." } },
-              { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde precio vigente en la ficha del producto (BL Ultra Astigmatismo) hasta RD$9,400 (Biofinity XR Toric para alta graduación). Los más populares como ACUVUE Oasys for Astigmatism y Biofinity Toric están en precio vigente en la ficha del producto-5,800." } },
+              { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde precio vigente en la ficha del producto (BL Ultra Astigmatismo) hasta precio vigente en la ficha del producto (Biofinity XR Toric para alta graduación). Los más populares como ACUVUE Oasys for Astigmatism y Biofinity Toric están en consulta las fichas de producto para comparar precios actuales." } },
               { "@type": "Question", "name": "¿Cómo sé si tengo astigmatismo en mi receta?", "acceptedAnswer": { "@type": "Answer", "text": "Mira tu receta: si tiene un valor CYL (cilindro) diferente de 0 y un valor AXIS (eje), tienes astigmatismo y necesitas lentes tóricos. Si solo tienes SPH, tus lentes son esféricos normales." } },
               { "@type": "Question", "name": "¿Los lentes para astigmatismo son más caros?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes, porque su diseño y fabricación es más compleja. Pero en ContactGo los precios son competitivos con plazo estimado de 25 a 45 días laborables; el envío se calcula por separado." } }
             ]
@@ -115,7 +115,7 @@ export default function Page() {
         {/* Quick answer */}
         <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-5 mb-8">
           <p className="text-xs font-bold text-purple-700 uppercase tracking-wide mb-2">Respuesta directa</p>
-          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">consulta los precios vigentes en las fichas del catálogo</strong> según la marca y el tipo. Los más populares son ACUVUE Oasys for Astigmatism (precio vigente en la ficha del producto), Biofinity Toric (RD$4,800) y BL Ultra Astigmatismo (RD$4,500). Todos disponibles con entrega estimada de 25 a 45 días laborables.</p>
+          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">consulta los precios vigentes en las fichas del catálogo</strong> según la marca y el tipo. Consulta las fichas del catálogo para comparar los precios actuales de ACUVUE Oasys for Astigmatism, Biofinity Toric y ULTRA for Astigmatism. Consulta la ficha de cada producto; los lentes tóricos tienen entrega de 25 a 45 días.</p>
           <Link href="/toricos" className="mt-3 inline-flex items-center gap-2 bg-purple-600 text-white font-bold px-5 py-2.5 rounded-xl hover:bg-purple-700 transition-colors text-sm">
             Ver todos los tóricos disponibles →
           </Link>
@@ -193,7 +193,7 @@ export default function Page() {
                 {
                   perfil: 'Quiero el más cómodo (uso intensivo/pantallas)',
                   recomendacion: 'ACUVUE Oasys for Astigmatism',
-                  precio: 'RD$5,800',
+                  precio: 'precio vigente en la ficha del producto',
                   razon: 'HYDRACLEAR Plus + estabilización BLINK STABILIZED. El más prescrito por especialistas.',
                   link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
                   color: 'border-red-200 bg-red-50',
@@ -201,15 +201,15 @@ export default function Page() {
                 {
                   perfil: 'Quiero el mejor precio mensual',
                   recomendacion: 'BL ULTRA for Astigmatism',
-                  precio: 'RD$4,500',
-                  razon: 'El más económico de la gama premium. Precio de caja RD$4,500.',
+                  precio: 'precio vigente en la ficha del producto',
+                  razon: 'Consulta el precio actual en la ficha del producto.',
                   link: '/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana',
                   color: 'border-amber-200 bg-amber-50',
                 },
                 {
                   perfil: 'Prefiero lentes diarios (sin estuche ni solución)',
                   recomendacion: 'clariti 1 day toric o 1-DAY ACUVUE Moist Astig',
-                  precio: 'RD$4,800 – 5,800',
+                  precio: 'precio vigente en la ficha del producto – 5,800',
                   razon: 'Máxima higiene. Cada día estrenas lentes. Ideal para personas con alergias.',
                   link: '/toricos',
                   color: 'border-green-200 bg-green-50',
@@ -293,7 +293,7 @@ export default function Page() {
               {[
                 { q: '¿Los lentes tóricos se ponen diferente?', a: 'El proceso es el mismo que para cualquier lente blando. Sin embargo, los tóricos tienen marcadores de orientación que te ayudan a verificar que están en la posición correcta. Al principio pueden tardar un poco más en acomodarse, pero rápidamente lo dominarás.' },
                 { q: '¿Puedo usar lentes esféricos si tengo astigmatismo leve?', a: 'Si el astigmatismo es muy leve (CYL de -0.25 o -0.50), algunos especialistas permiten usar lentes esféricos. Sin embargo, para corregir correctamente el astigmatismo y evitar fatiga visual, siempre es mejor usar el lente tórico indicado en tu receta.' },
-                { q: '¿Los lentes tóricos son más caros?', a: 'Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes. En ContactGo los tóricos van desde RD$4,500 (BL Ultra Astig) hasta RD$9,400 (Biofinity XR Toric para alta graduación).' },
+                { q: '¿Los lentes tóricos son más caros?', a: 'Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes. En ContactGo los tóricos van desde precio vigente en la ficha del producto (BL Ultra Astig) hasta precio vigente en la ficha del producto (Biofinity XR Toric para alta graduación).' },
                 { q: '¿Se puede ver bien con lentes tóricos desde el primer día?', a: 'La mayoría de personas ve bien desde el primer momento. Algunos usuarios necesitan unos pocos días de adaptación para que la estabilización del lente funcione de manera óptima con sus movimientos oculares específicos.' },
                 { q: '¿Qué pasa si el lente tórico rota en mi ojo?', a: 'Los lentes tóricos modernos tienen sistemas de estabilización avanzados (prism ballast, doble fina zona, BLINK STABILIZED) que corrigen automáticamente la rotación al parpadear. Si notas visión inestable o fluctuante, consulta a tu especialista — puede que necesites ajustar los parámetros.' },
               ].map(({ q, a }, i) => (
