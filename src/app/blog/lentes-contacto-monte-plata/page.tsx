@@ -74,7 +74,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Monte Plata nunca fue tan fácil. ContactGo entrega directamente en Monte Plata y sus municipios en 24-72 horas — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, disponible en el catálogo.</p>
+          <p>Comprar lentes de contacto en Monte Plata nunca fue tan fácil. ContactGo entrega directamente en Monte Plata y sus municipios en 24-72 horas — sin necesidad de visitar ninguna tienda. Productos de varias marcas disponibles en el catálogo de las marcas más reconocidas del mundo, disponible en el catálogo.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Monte Plata</h2>
@@ -86,7 +86,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en Monte Plata?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Monte Plata', desc: 'Al hacer checkout, ingresa tu dirección exacta en Monte Plata y sus municipios.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
