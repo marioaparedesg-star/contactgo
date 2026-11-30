@@ -5,6 +5,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  // Página local muy similar a otras páginas de cobertura; no indexar hasta contar con contenido local único.
+  robots: { index: false, follow: true },
   title: 'Lentes de contacto en Baní — Entrega a domicilio 2026 — ContactGo',
   description: 'Compra lentes de contacto con entrega en Baní, Peravia. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h. Sin salir de casa. Pago con AZUL.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-bani-peravia' },
