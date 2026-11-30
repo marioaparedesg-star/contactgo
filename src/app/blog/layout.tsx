@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import BlogRelatedProducts from '@/components/blog/BlogRelatedProducts'
 
-export const revalidate = 600
+export const dynamic = 'force-dynamic'
 
 type BlogProduct = {
   id: string
