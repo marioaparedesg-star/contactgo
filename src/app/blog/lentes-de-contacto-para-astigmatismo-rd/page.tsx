@@ -1,8 +1,9 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 // canonical
 export const metadata = {
@@ -19,7 +20,7 @@ export const metadata = {
   description: 'Todo lo que necesitas saber sobre lentes tóricos para astigmatismo en República Dominicana. Marcas, precios y cómo elegir el correcto.',
 }
 
-export default function Page() {
+export default async function Page() {
   return (
     <>
       <Navbar />
@@ -73,10 +74,10 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las mejores marcas de lentes tóricos disponibles en RD</h2>
             {[
-              { marca: 'ACUVUE® OASYS® for Astigmatism', tipo: 'Quincenal', material: 'Senofilcon A (Silicona Hidrogel)', ventaja: 'Tecnología BLINK STABILIZED® — se estabiliza en 2-3 parpadeos. La opción más vendida para astigmatismo en RD.', href: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', precio: 'RD$5,940' },
-              { marca: '1-DAY ACUVUE® MOIST® for Astigmatism', tipo: 'Diario', material: 'Etafilcon A', ventaja: 'Ideal si prefieres lentes desechables diarios. Sin mantenimiento, máxima higiene.', href: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', precio: 'RD$5,940' },
-              { marca: 'Biofinity® Toric', tipo: 'Mensual', material: 'Comfilcon A (Silicona Hidrogel)', ventaja: 'Tecnología Aquaform — alta hidratación natural. La más económica por uso diario.', href: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana', precio: 'RD$3,650' },
-              { marca: 'Avaira Vitality® Toric', tipo: 'Mensual', material: 'Fanfilcon A', ventaja: 'Buena alternativa económica con alto contenido de agua (48%).', href: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana', precio: 'RD$3,000' },
+              { marca: 'ACUVUE® OASYS® for Astigmatism', tipo: 'Quincenal', material: 'Senofilcon A (Silicona Hidrogel)', ventaja: 'Tecnología BLINK STABILIZED® — se estabiliza en 2-3 parpadeos. Una opción tórica disponible en el catálogo.', href: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /> },
+              { marca: '1-DAY ACUVUE® MOIST® for Astigmatism', tipo: 'Diario', material: 'Etafilcon A', ventaja: 'Ideal si prefieres lentes desechables diarios. Sin mantenimiento, máxima higiene.', href: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', precio: <BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" /> },
+              { marca: 'Biofinity® Toric', tipo: 'Mensual', material: 'Comfilcon A (Silicona Hidrogel)', ventaja: 'Tecnología Aquaform — alta hidratación natural. Compara el precio y la presentación vigentes en la ficha.', href: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana', precio: <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /> },
+              { marca: 'Avaira Vitality® Toric', tipo: 'Mensual', material: 'Fanfilcon A', ventaja: 'Buena alternativa económica con alto contenido de agua (48%).', href: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana', precio: <BlogCatalogPrice slug="avaira-vitality-toric-lentes-astigmatismo-dominicana" /> },
             ].map(m => (
               <div key={m.marca} className="bg-white border border-gray-100 rounded-2xl p-5 mb-3">
                 <div className="flex items-start justify-between gap-3 mb-2">
@@ -173,7 +174,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes tóricos son más caros que los normales?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, generalmente entre un 20-30% más que los equivalentes esféricos. En ContactGo: Biofinity Toric RD$5,750 vs Biofinity esférico RD$4,750. El precio extra se justifica por el diseño especializado de estabilización.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, generalmente entre un 20-30% más que los equivalentes esféricos. En ContactGo: Consulta los precios actuales de Biofinity Toric y Biofinity esférico en sus respectivas fichas del catálogo. El precio extra se justifica por el diseño especializado de estabilización.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Se ven borrosos los lentes tóricos?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
