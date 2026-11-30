@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Guías',
   faq: [
     { q: '¿Cuánto cuesta un examen visual para lentes de contacto en RD?',
-      a: 'Una consulta oftalmológica o con óptico especializado en RD ronda entre RD$800 y RD$2,500, dependiendo del profesional y si incluye la adaptación específica de lentes de contacto (que es un examen adicional al examen visual básico de gafas).' },
+      a: 'Una consulta oftalmológica o con óptico especializado en RD ronda entre tarifa promocional variable y RD$2,500, dependiendo del profesional y si incluye la adaptación específica de lentes de contacto (que es un examen adicional al examen visual básico de gafas).' },
     { q: '¿Es diferente el examen para lentes de contacto que para gafas?',
       a: 'Sí. El examen de gafas mide tu graduación general. El examen para lentes de contacto agrega mediciones específicas: curvatura de la córnea (topografía o queratometría), tamaño de la pupila, calidad de la película lagrimal, y salud general de la superficie ocular — todos factores que no importan para gafas pero sí para que un lente de contacto calce bien.' },
     { q: '¿Puedo usar mi receta de gafas para comprar lentes de contacto directamente?',
