@@ -43,7 +43,7 @@ export default function Page() {
       <h2>¿Necesito graduación para usarlos en Carnaval?</h2>
       <p>No necesariamente. <strong>AIR OPTIX Colors</strong>, nuestra línea de color, está disponible tanto con graduación (si también corriges tu visión) como en versión “plano” — es decir, solo el efecto de color, sin corrección visual, pensada exactamente para ocasiones como esta.</p>
 
-      <h2>Lo que sí importa: origen certificado</h2>
+      <h2>Lo que sí importa: verificar producto y adaptación</h2>
       <p>Durante temporada de Carnaval es común encontrar lentes de color “de disfraz” vendidos sin marca clara, en puestos temporales o redes sociales, muchas veces sin registro sanitario. Un lente de contacto — sin importar si es solo estético — sigue siendo un <strong>dispositivo médico</strong> que toca directamente tu córnea. Comprar de fuentes no certificadas es de los mayores riesgos de infección ocular que existen, especialmente en temporada alta cuando el uso compartido o prolongado sin cuidado es más común.</p>
 
       <h2>Reglas básicas para un solo día de uso</h2>
