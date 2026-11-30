@@ -69,12 +69,12 @@ export default function Page() {
           <span className="text-2xl">🚀</span>
           <div>
             <p className="text-sm font-bold text-green-800">Entrega según el tipo de lente y destino en San José de Ocoa</p>
-            <p className="text-xs text-green-600">disponible en el catálogo · Pago seguro con AZUL/Banco Popular</p>
+            <p className="text-xs text-green-600">disponible en el catálogo · Pago con tarjeta de crédito o débito/Banco Popular</p>
           </div>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en San José de Ocoa nunca fue tan fácil. ContactGo entrega directamente en San José de Ocoa en 24-72 horas — sin necesidad de visitar ninguna óptica física. Aunque es una de las provincias más montañosas del país, nuestra logística llega igual en según el tipo de lente y destino. Más de 30 productos de las marcas más reconocidas del mundo, disponible en el catálogo, con pago 100% seguro.</p>
+          <p>Comprar lentes de contacto en San José de Ocoa nunca fue tan fácil. ContactGo entrega directamente en San José de Ocoa en 24-72 horas — sin necesidad de visitar ninguna óptica física. Aunque es una de las provincias más montañosas del país, nuestra logística llega igual según el tipo de lente y destino. Más de 30 productos de las marcas más reconocidas del mundo, disponible en el catálogo, con pago 100% seguro.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en San José de Ocoa</h2>
@@ -89,7 +89,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en San José de Ocoa', desc: 'Al hacer checkout, ingresa tu dirección exacta en San José de Ocoa.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
+                { paso: '4', titulo: 'Recibe según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
@@ -103,7 +103,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Preguntas frecuentes — Entrega en San José de Ocoa</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Hacen entrega en San José de Ocoa?', a: 'Sí. ContactGo entrega lentes de contacto en San José de Ocoa en según el tipo de lente y destino.' },
+                { q: '¿Hacen entrega en San José de Ocoa?', a: 'Sí. ContactGo entrega lentes de contacto en San José de Ocoa según el tipo de lente y destino.' },
                 { q: '¿Necesito receta para pedir?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
                 { q: '¿Cuánto tarda la entrega?', a: 'El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Confirma el plazo para tu destino.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
@@ -125,8 +125,8 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en San José de Ocoa en según el tipo de lente y destino</h3>
-          <p className="text-sm text-gray-500 mb-4">disponible en el catálogo · Pago seguro con AZUL · Sin salir de casa</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en San José de Ocoa según el tipo de lente y destino</h3>
+          <p className="text-sm text-gray-500 mb-4">disponible en el catálogo · Pago con tarjeta de crédito o débito · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
