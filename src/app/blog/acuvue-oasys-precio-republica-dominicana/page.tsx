@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys precio en República Dominicana 2026',
-  description: 'Precio actualizado de ACUVUE Oasys en RD: desde RD$3,500 la caja de 6 lentes. Compara modelos, conoce las diferencias y recibe en 24h en toda la RD.',
+  description: 'Guía de la línea ACUVUE Oasys en República Dominicana. Consulta precios vigentes en el catálogo y plazos según el tipo de lente.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-oasys-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -22,12 +23,11 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const productos = [
-    { nombre: 'ACUVUE® Oasys® (6u)', tipo: 'Quincenal esférico', precio: 3875, link: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', disponible: true },
-    { nombre: 'ACUVUE® 2 (6u)', tipo: 'Quincenal esférico', precio: 3600, link: '/producto/acuvue-2-lentes-contacto-quincenales-dominicana', disponible: true },
-    { nombre: '1-DAY ACUVUE® Moist® (30u)', tipo: 'Diario esférico', precio: 3875, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana', disponible: true },
-    { nombre: 'ACUVUE® Oasys® Astigmatismo (6u)', tipo: 'Quincenal tórico', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', disponible: true },
-    { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: 6250, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
-    { nombre: 'ACUVUE® Oasys® Multifocal (6u)', tipo: 'Quincenal multifocal', precio: 8200, link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana', disponible: true },
+    { nombre: 'ACUVUE® Oasys® (6u)', tipo: 'Quincenal esférico', precio: <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />, link: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', disponible: true },
+    { nombre: '1-DAY ACUVUE® Moist® (30u)', tipo: 'Diario esférico', precio: <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana', disponible: true },
+    { nombre: 'ACUVUE® Oasys® Astigmatismo (6u)', tipo: 'Quincenal tórico', precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', disponible: true },
+    { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: <BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" />, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
+    { nombre: 'ACUVUE® Oasys® Multifocal (6u)', tipo: 'Quincenal multifocal', precio: <BlogCatalogPrice slug="acuvue-oasys-multifocal-lentes-contacto-dominicana" />, link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana', disponible: true },
   ]
 
   return (
@@ -115,7 +115,7 @@ export default function Page() {
         <div className="bg-gradient-to-br from-red-50 to-orange-50 border-2 border-red-200 rounded-2xl p-5 mb-8">
           <p className="text-xs font-bold text-red-600 uppercase tracking-wide mb-1">Precio de referencia consultado el 24 de noviembre de 2026</p>
           <div className="flex items-baseline gap-2">
-            <p className="text-4xl font-black text-gray-900">RD$3,500</p>
+            <p className="text-4xl font-black text-gray-900"><BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></p>
             <p className="text-gray-500 text-sm">caja de 6 lentes</p>
           </div>
           <p className="text-sm text-gray-600 mt-1">ACUVUE® Oasys® quincenal · Entrega según destino</p>
@@ -127,7 +127,7 @@ export default function Page() {
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
 
-          <p>Si buscas el precio de <strong>ACUVUE Oasys en República Dominicana</strong>, llegaste al lugar correcto. En ContactGo somos la tienda especializada en lentes de contacto con el catálogo completo de la línea ACUVUE — a través de canales de distribución autorizados. El plazo total depende del tipo de lente y el destino.</p>
+          <p>Si buscas el precio de <strong>ACUVUE Oasys en República Dominicana</strong>, llegaste al lugar correcto. En ContactGo somos la tienda especializada en lentes de contacto con el catálogo completo de la línea ACUVUE — a través de catálogo de productos disponibles. El plazo total depende del tipo de lente y el destino.</p>
 
           {/* Tabla de precios */}
           <section>
@@ -147,7 +147,7 @@ export default function Page() {
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{nombre}</td>
                       <td className="p-3 border border-gray-100 text-gray-500 text-xs">{tipo}</td>
-                      <td className="p-3 border border-gray-100 text-right font-black text-primary-600">RD${precio.toLocaleString()}</td>
+                      <td className="p-3 border border-gray-100 text-right font-black text-primary-600">{precio}</td>
                       <td className="p-3 border border-gray-100 text-center">
                         {disponible
                           ? <Link href={link} className="text-xs bg-teal-500 text-white px-3 py-1.5 rounded-lg font-bold hover:bg-teal-600 transition-colors">Comprar</Link>
@@ -159,7 +159,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Consultados el 24 de noviembre de 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Precios consultados directamente en las fichas del catálogo.</p>
           </section>
 
           {/* Por qué ACUVUE Oasys */}
@@ -190,7 +190,7 @@ export default function Page() {
                 {
                   pregunta: 'Tengo miopía o hipermetropía simple',
                   respuesta: 'ACUVUE Oasys (6u) — quincenal',
-                  precio: 'RD$3,500',
+                  precio: <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />,
                   link: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana',
                   color: 'border-blue-200 bg-blue-50',
                 },
@@ -204,8 +204,8 @@ export default function Page() {
                 {
                   pregunta: 'Tengo astigmatismo (valor CYL en mi receta)',
                   respuesta: 'ACUVUE Oasys for Astigmatism (6u)',
-                  precio: 'RD$5,800',
-                  link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
+                  precio: <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />,
+                  link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana',
                   color: 'border-purple-200 bg-purple-50',
                 },
                 {
@@ -218,8 +218,8 @@ export default function Page() {
                 {
                   pregunta: 'Tengo presbicia (dificultad para ver de cerca)',
                   respuesta: 'ACUVUE Oasys for Presbyopia Multifocal (6u)',
-                  precio: 'RD$5,900',
-                  link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana',
+                  precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />,
+                  link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
                   color: 'border-amber-200 bg-amber-50',
                 },
               ].map(({ pregunta, respuesta, precio, link, color }, i) => (
@@ -261,7 +261,7 @@ export default function Page() {
                     ['Material', 'Silicona hidrogel', 'Silicona hidrogel', 'Silicona hidrogel'],
                     ['Dk/t (oxígeno)', '147', '160', '138'],
                     ['Tecnología hidratación', 'HYDRACLEAR Plus', 'Aquaform', 'HydraGlyde'],
-                    ['Precio en ContactGo', 'RD$3,500', 'RD$3,650', 'RD$3,700'],
+                    ['Precio en ContactGo', 'RD$3,500', 'precio vigente en la ficha del producto', 'precio vigente en la ficha del producto'],
                     ['Precio de caja', 'RD$3,500', 'RD$3,650', 'RD$3,700'],
                     ['Protección UV', '✅ Clase 1', '❌', '❌'],
                     ['Mejor para', 'Pantallas + comodidad', 'Precio/mes bajo', 'Ojos secos'],
@@ -286,7 +286,7 @@ export default function Page() {
             <div className="mt-4 space-y-3">
               {[
                 { paso: '1', desc: 'Selecciona tu modelo ACUVUE y la graduación de tu receta (SPH, y CYL/AXIS si tienes astigmatismo)' },
-                { paso: '2', desc: 'Paga de forma segura con tu tarjeta VISA o Mastercard a través de AZUL/Banco Popular' },
+                { paso: '2', desc: 'Paga con tarjeta de crédito o débito mediante la pasarela disponible en el checkout' },
                 { paso: '3', desc: 'Transporte: 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente' },
               ].map(({ paso, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl text-sm">
