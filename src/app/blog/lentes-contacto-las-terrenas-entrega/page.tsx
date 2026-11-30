@@ -72,7 +72,7 @@ export default function Page() {
     </div>
     <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
       <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en Las Terrenas en 24-72h</h3>
-      <p className="text-sm text-gray-500 mb-4">según la información de la ficha del producto · Sellados de fabrica · Pago seguro con AZUL</p>
+      <p className="text-sm text-gray-500 mb-4">según la información de la ficha del producto · Sellados de fabrica · Pago con tarjeta de crédito o débito</p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catalogo →</Link>
         <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</Link>

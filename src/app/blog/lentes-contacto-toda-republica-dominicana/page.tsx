@@ -35,7 +35,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto con entrega en toda República Dominicana — 2026",
-            "description": "Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix disponibles. Entrega de lentes esféricos en según el tipo de lente y destino en todo el país; otros tipos según su categoría.",
+            "description": "Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix disponibles. Entrega de lentes esféricos según el tipo de lente y destino en todo el país; otros tipos según su categoría.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -69,7 +69,7 @@ export default function Page() {
           <span className="text-2xl">🚀</span>
           <div>
             <p className="text-sm font-bold text-green-800">Entrega de esféricos: según el tipo de lente y destino en todo el país</p>
-            <p className="text-xs text-green-600">Canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>
+            <p className="text-xs text-green-600">Canales de distribución autorizados · Pago con tarjeta de crédito o débito/Banco Popular</p>
           </div>
         </div>
 
@@ -126,7 +126,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana</h3>
-          <p className="text-sm text-gray-500 mb-4">Canales de distribución autorizados · Pago seguro con AZUL · Sin salir de casa</p>
+          <p className="text-sm text-gray-500 mb-4">Canales de distribución autorizados · Pago con tarjeta de crédito o débito · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
