@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -41,22 +42,22 @@ export default function Page() {
       <p>Si es ocasional (fines de semana, eventos) o todavía no estás seguro de que te vas a acostumbrar, empieza con <strong>diarios</strong> — no hay compromiso de rutina de limpieza ni inversión grande. Si sabes que los usarás todos los días desde ya, los <strong>mensuales</strong> te dan mejor costo por uso.</p>
 
       <h3>2. ¿Tienes tendencia a ojo seco?</h3>
-      <p>Si pasas muchas horas frente a pantallas, en oficina con aire acondicionado, o simplemente sabes que tus ojos se resecan fácil, prioriza materiales con mayor retención de humedad: <strong>Bausch+Lomb Ultra, DAILIES Total1, ACUVUE Oasys</strong>. Si no tienes ese problema, cualquier marca estándar funciona bien.</p>
+      <p>Si pasas muchas horas frente a pantallas, en oficina con aire acondicionado, o simplemente sabes que tus ojos se resecan fácil, prioriza materiales con mayor retención de humedad: <strong>Bausch+Lomb Ultra y ACUVUE Oasys</strong>. Si no tienes ese problema, cualquier marca estándar funciona bien.</p>
 
       <h3>3. ¿Cuál es tu presupuesto mensual?</h3>
       <p>No necesitas empezar con la opción más premium. Marcas como <strong>Avaira Vitality o clariti</strong> ofrecen muy buena calidad a precio más accesible — perfectas para probar si te gusta usar lentes de contacto antes de invertir en algo más costoso.</p>
 
       <h2>Guía rápida de decisión</h2>
       <ul>
-        <li><strong>Quiero la opción más simple y segura para empezar:</strong> 1-DAY ACUVUE Moist (diario, RD$3,350)</li>
-        <li><strong>Quiero ahorrar sin sacrificar calidad:</strong> Avaira Vitality (mensual, RD$3,000)</li>
-        <li><strong>Tengo tendencia a ojo seco:</strong> Bausch+Lomb Ultra (mensual, RD$3,750)</li>
-        <li><strong>Quiero la opción más popular/probada en el mercado:</strong> Biofinity o ACUVUE Oasys</li>
+        <li><strong>Quiero una opción diaria para consultar con tu profesional:</strong> 1-DAY ACUVUE Moist (diario, <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />)</li>
+        <li><strong>Quiero ahorrar sin sacrificar calidad:</strong> Avaira Vitality (mensual, <BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" />)</li>
+        <li><strong>Tengo tendencia a ojo seco:</strong> Bausch+Lomb Ultra (mensual, <BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" />)</li>
+        <li><strong>Quiero una opción quincenal o mensual según receta:</strong> Biofinity o ACUVUE Oasys</li>
         <li><strong>Tengo astigmatismo:</strong> ve directo a la versión tórica de cualquiera de las anteriores</li>
       </ul>
 
       <h2>No te compliques de más</h2>
-      <p>La realidad es que la mayoría de marcas líderes (ACUVUE, Biofinity, Air Optix, Bausch+Lomb) ofrecen buena calidad y son seguras. La diferencia entre ellas para un usuario nuevo es sutil — lo importante es <strong>empezar con alguna</strong>, darle 2-3 semanas de adaptación real, y solo cambiar si después de ese tiempo sigues incómodo.</p>
+      <p>Las marcas ofrecen diseños y frecuencias de reemplazo diferentes. La adaptación y la elección deben ser supervisadas por un profesional; no cambies de lente ni prolongues el período de prueba por tu cuenta.</p>
 
       <p>Si tienes dudas específicas sobre tu caso, cuéntanos tu graduación y estilo de vida por WhatsApp al <strong>(809) 694-2268</strong> y te recomendamos la marca ideal. También puedes usar nuestra <Link href="/receta">calculadora</Link> para ver qué opciones corresponden a tu graduación exacta.</p>
     </BlogArticle>
