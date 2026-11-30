@@ -4,7 +4,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import { getBlogProduct, formatBlogPrice } from '@/lib/precios-blog'
 
-export const revalidate = 300
+export const dynamic = 'force-dynamic'
 const PRODUCT_SLUG = 'air-optix-colors-lentes-contacto-color-dominicana'
 const ARTICLE_URL = 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana'
 const PRODUCT_URL = `https://www.contactgo.net/producto/${PRODUCT_SLUG}`
