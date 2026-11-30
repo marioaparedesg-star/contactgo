@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>1-DAY ACUVUE® Moist®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio por caja</td><td>RD$3,350 (30 lentes = 15 pares)</td><td>RD$3,650 (6 lentes = 3 meses)</td></tr>
+          <tr><td>Precio por caja</td><td>precio vigente en la ficha del producto (30 lentes = 15 pares)</td><td>precio vigente en la ficha del producto (6 lentes = 3 meses)</td></tr>
           <tr><td>Reemplazo</td><td>Diario — un lente nuevo cada día</td><td>Mensual — un par dura 30 días</td></tr>
           <tr><td>Solución de limpieza</td><td>No necesita</td><td>Necesaria (Opti-Free u otra)</td></tr>
           <tr><td>Cajas al año (uso diario todos los días)</td><td>~24 cajas de 30</td><td>4 cajas de 6</td></tr>
