@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -13,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, clariti 1 day o ACUVUE Moist?',
-      a: 'clariti 1 day es ligeramente más económico: RD$3,050 la caja de 30, comparado con RD$3,350 de 1-DAY ACUVUE Moist — una diferencia de RD$300 por caja (un mes de uso).' },
+      a: 'Consulta los precios vigentes en las fichas: clariti 1 day — <BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" />; 1-DAY ACUVUE Moist — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />.' },
     { q: '¿Cuál tiene mejor hidratación?',
       a: 'Ambos están diseñados específicamente para mantener hidratación durante el día. ACUVUE Moist usa tecnología LACREON, clariti usa silicona hidrogel con alto contenido de agua. La diferencia se siente distinto según cada persona — algunos prefieren uno, algunos el otro.' },
     { q: '¿Puedo alternar entre las dos marcas?',
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Son los dos lentes diarios más pedidos en ContactGo, punto. Uno de CooperVision, otro de Johnson & Johnson (ACUVUE) — ambos con excelente reputación mundial. Si estás decidiendo entre los dos, aquí la comparación real.</p>
+      <p>Son dos lentes diarios que aparecen en el catálogo de ContactGo. Uno de CooperVision, otro de Johnson & Johnson (ACUVUE) — ambos con excelente reputación mundial. Si estás decidiendo entre los dos, aquí la comparación real.</p>
 
       <h2>La tabla comparativa</h2>
 
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>clariti® 1 day</th><th>1-DAY ACUVUE® MOIST®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (30 lentes)</td><td>RD$3,050</td><td>RD$3,350</td></tr>
+          <tr><td>Precio (30 lentes)</td><td><BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></td><td><BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Johnson &amp; Johnson Vision</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (somofilcon A)</td><td>Etafilcon A + LACREON®</td></tr>
           <tr><td>Tecnología de hidratación</td><td>Alto contenido de agua natural</td><td>LACREON® (retención de humedad)</td></tr>
@@ -72,9 +73,9 @@ export default function Page() {
 
       <h2>¿Cuándo elegir clariti 1 day?</h2>
       <ul>
-        <li>✅ Buscas el mejor precio entre los diarios premium</li>
+        <li>✅ Buscas un precio de catálogo que se ajuste a tu presupuesto</li>
         <li>✅ Es tu primera vez probando lentes diarios</li>
-        <li>✅ El ahorro de RD$300 por caja (RD$3,600 al año, considerando 12 cajas) suma en tu presupuesto</li>
+        <li>✅ El ahorro de diferencia de precio por caja (diferencia anual según consumo al año, considerando 12 cajas) suma en tu presupuesto</li>
       </ul>
 
       <h2>¿Cuándo elegir 1-DAY ACUVUE Moist?</h2>
