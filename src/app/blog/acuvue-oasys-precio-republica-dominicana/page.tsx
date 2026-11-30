@@ -204,8 +204,8 @@ export default function Page() {
                 {
                   pregunta: 'Tengo astigmatismo (valor CYL en mi receta)',
                   respuesta: 'ACUVUE Oasys for Astigmatism (6u)',
-                  precio: <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />,
-                  link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana',
+                  precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />,
+                  link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
                   color: 'border-purple-200 bg-purple-50',
                 },
                 {
@@ -218,8 +218,8 @@ export default function Page() {
                 {
                   pregunta: 'Tengo presbicia (dificultad para ver de cerca)',
                   respuesta: 'ACUVUE Oasys for Presbyopia Multifocal (6u)',
-                  precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />,
-                  link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
+                  precio: <BlogCatalogPrice slug="acuvue-oasys-multifocal-lentes-contacto-dominicana" />,
+                  link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana',
                   color: 'border-amber-200 bg-amber-50',
                 },
               ].map(({ pregunta, respuesta, precio, link, color }, i) => (
