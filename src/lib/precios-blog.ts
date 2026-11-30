@@ -14,7 +14,7 @@ export const getBlogProduct = cache(async (slug: string): Promise<BlogProduct | 
   const sb = createSupabaseClient(url, anonKey, { auth: { autoRefreshToken: false, persistSession: false } })
   const { data, error } = await sb.from('products')
     .select('nombre,slug,precio,marca,tipo,descripcion,colores_disponibles,reemplazo,contenido')
-    .eq('slug', slug).eq('activo', true).eq('archivado', false).maybeSingle()
+    .eq('slug', slug).eq('activo', true).or('archivado.is.null,archivado.eq.false').maybeSingle()
   if (error || !data || !Number.isFinite(Number(data.precio))) return null
   return { ...data, precio: Number(data.precio) } as BlogProduct
 })
