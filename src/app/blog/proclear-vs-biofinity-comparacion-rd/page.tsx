@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -17,7 +18,7 @@ const meta: BlogMeta = {
     { q: '¿Cuál es mejor para ojo seco?',
       a: 'Proclear es la línea que CooperVision diseñó específicamente pensando en comodidad para ojo seco — es, de hecho, la única línea de lentes de contacto con indicación específica de la FDA para "comodidad ocular relacionada con sequedad" en Estados Unidos.' },
     { q: '¿Cuál es más económica?',
-      a: 'Proclear Sphere es más económica: RD$3,400 la caja de 6, frente a RD$3,650 de Biofinity.' },
+      a: 'Proclear Sphere (no listado actualmente en el catálogo de ContactGo) no aparece en el catálogo activo consultado. Biofinity sí está disponible; consulta su ficha para ver el precio vigente.' },
   ],
   relatedSlugs: [
     'proclear-sphere-precio-republica-dominicana',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Proclear® Sphere</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,400</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>No aparece en el catálogo activo</td><td><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>Aquaform Technology</td></tr>
           <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Comodidad general + oxígeno</td></tr>
