@@ -165,11 +165,11 @@ export default function Page() {
           {/* Por qué ACUVUE Oasys */}
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Por qué ACUVUE Oasys es el lente más vendido en RD?</h2>
-            <p>Los <strong>ACUVUE Oasys</strong> son los lentes de contacto quincenales más recomendados por optometristas a nivel mundial, y en República Dominicana no es diferente. Hay razones concretas para esa popularidad:</p>
+            <p>Los <strong>ACUVUE Oasys</strong> son lentes de contacto quincenales de Johnson & Johnson. Al elegirlos, revisa el diseño, los parámetros de tu receta y las instrucciones de uso del fabricante.</p>
             <ul className="mt-4 space-y-3 text-sm">
               {[
-                { icono: '💧', titulo: 'Tecnología HYDRACLEAR® Plus', desc: 'El agente humectante está integrado directamente en el material del lente, no solo en la superficie. Esto significa hidratación constante durante las 14 horas típicas de uso, sin que el lente se reseque.' },
-                { icono: '🌬️', titulo: 'Silicona hidrogel de alta permeabilidad', desc: 'Con un Dk/t de 147, ACUVUE Oasys permite casi 5 veces más oxígeno a la córnea que los lentes de hidrogel convencionales. Resultado: ojos más saludables y menos rojez.' },
+                { icono: '💧', titulo: 'Tecnología HYDRACLEAR® Plus', desc: 'La tecnología HYDRACLEAR® Plus forma parte de las características del producto descritas por el fabricante. Sigue el horario de uso indicado para tu lente y tu adaptación.' },
+                { icono: '🌬️', titulo: 'Silicona hidrogel de alta permeabilidad', desc: 'ACUVUE Oasys está fabricado con silicona hidrogel. Consulta las especificaciones del fabricante y recuerda que la selección del lente depende de tu evaluación y adaptación.' },
                 { icono: '🛡️', titulo: 'Protección UV Clase 1', desc: 'La más alta protección UV disponible en lentes de contacto. Bloquea más del 90% de los rayos UVA y más del 99% de los UVB.' },
                 { icono: '💻', titulo: 'Ideal para pantallas', desc: 'Especialmente recomendados para personas que trabajan frente a computadoras o teléfonos. La tecnología HYDRACLEAR Plus reduce la fatiga ocular digital.' },
                 { icono: '📊', titulo: '29 estudios clínicos', desc: 'Según Johnson & Johnson, ACUVUE Oasys no ha sido superado en comodidad en 29 estudios clínicos comparativos con otros lentes del mercado.' },
@@ -259,7 +259,7 @@ export default function Page() {
                   {[
                     ['Reemplazo', 'Quincenal', 'Mensual', 'Mensual'],
                     ['Material', 'Silicona hidrogel', 'Silicona hidrogel', 'Silicona hidrogel'],
-                    ['Dk/t (oxígeno)', '147', '160', '138'],
+                    ['Especificaciones técnicas', 'Consultar fabricante', 'Consultar fabricante', 'Consultar fabricante'],
                     ['Tecnología hidratación', 'HYDRACLEAR Plus', 'Aquaform', 'HydraGlyde'],
                     ['Precio en ContactGo', <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />, <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />],
                     ['Precio de caja', <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />, <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />],
@@ -311,7 +311,7 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Cuánto cuesta ACUVUE Oasys en República Dominicana?', a: 'El precio de ACUVUE Oasys y de sus versiones tórica y multifocal se consulta en las fichas del catálogo. El envío se calcula según el destino.' },
-                { q: '¿Dónde comprar ACUVUE Oasys certificados en RD?', a: 'En ContactGo encontrarás ACUVUE Oasys a través de canales de distribución autorizados. transporte: 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Son los mismos lentes de Johnson & Johnson que encuentras en clínicas físicas.' },
+                { q: '¿Dónde consultar ACUVUE Oasys en RD?', a: 'Puedes consultar la ficha de ACUVUE Oasys y realizar tu pedido en ContactGo. El plazo de entrega depende del tipo de lente y del destino.' },
                 { q: '¿Cuánto duran los ACUVUE Oasys?', a: 'Son lentes quincenales — se usan durante 14 días consecutivos y luego se descartan. Una caja de 6 lentes equivale a aproximadamente 3 meses de uso para ambos ojos.' },
                 { q: '¿Cuál es la diferencia entre ACUVUE Oasys y ACUVUE 2?', a: 'ACUVUE Oasys usa silicona hidrogel con HYDRACLEAR Plus (mayor oxígeno, mayor comodidad). ACUVUE 2 es un modelo distinto y no figura actualmente en el catálogo activo de ContactGo.' },
                 { q: '¿ACUVUE Oasys sirve para astigmatismo?', a: 'Sí, pero necesitas el modelo específico: ACUVUE Oasys for Astigmatism. Este tiene un diseño tórico que estabiliza el lente para corregir el astigmatismo con precisión. Consulta el precio vigente de ese modelo en su ficha de producto.' },
