@@ -88,7 +88,7 @@ export default function Page() {
               {[
                 { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Punta Cana', desc: 'Al hacer checkout, ingresa tu dirección exacta en Bávaro, Cap Cana y toda La Altagracia.' },
-                { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
+                { paso: '3', titulo: 'Paga con tarjeta de crédito o débito', desc: 'Pago mediante la pasarela disponible en el checkout.' },
                 { paso: '4', titulo: 'Recibe según el tipo de lente y destino', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
