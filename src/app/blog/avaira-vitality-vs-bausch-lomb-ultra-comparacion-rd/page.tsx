@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -13,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuánto más económico es Avaira Vitality?',
-      a: 'RD$750 menos por caja: RD$3,000 frente a RD$3,750 de Bausch+Lomb ULTRA — RD$9,000 de diferencia al año en cajas.' },
+      a: 'Los precios vigentes se consultan en las fichas del catálogo. La elección debe considerar tu receta, adaptación y preferencia de reemplazo.' },
     { q: '¿Avaira Vitality es de menor calidad?',
       a: 'No — es la línea de entrada de CooperVision, pero usa un material de silicona hidrogel de buena calidad. La diferencia de precio refleja un posicionamiento de marca más económico, no un salto de calidad dramático.' },
     { q: '¿Cuál retiene mejor la humedad?',
@@ -44,8 +45,8 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Avaira Vitality®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,000</td><td>RD$3,750</td></tr>
-          <tr><td>Diferencia anual (4 cajas)</td><td colSpan={2}>RD$3,000 más económico con Avaira</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></td><td><BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td></tr>
+          <tr><td>Comparación anual</td><td colSpan={2}>Depende del número de cajas, receta y frecuencia de uso.</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology (versión de entrada)</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Bausch+Lomb</td></tr>
