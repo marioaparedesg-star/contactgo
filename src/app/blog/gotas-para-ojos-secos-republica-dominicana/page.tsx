@@ -72,7 +72,6 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Producto relacionado disponible en ContactGo</h2>
           <div className="space-y-4">
             {[
-              { nombre: 'Prolub Hyfresh', precio: 'RD$900', para: 'Solución para limpieza y cuidado de lentes de contacto', slug: 'prolub-hyfresh-solucion-multiproposito-dominicana', rec: 'Disponible' },
             ].map((g, i) => (
               <a key={i} href={`/producto/${g.slug}`} className="flex items-start gap-3 p-4 border border-gray-100 rounded-2xl hover:border-teal-200 hover:bg-teal-50/20 transition-all group">
                 <div className="flex-1">
@@ -132,7 +131,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuál es la mejor gota para ojos secos en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Para ojo seco moderado a severo, el Refresh Optive Advanced (RD$1,000) es la mejor opción: actúa en las tres capas de la película lagrimal. Para usuarios de lentes de contacto con sequedad moderada, el Refresh Optive Lubricant (RD$900) es muy efectivo. Todas disponibles en ContactGo con entrega en 24 horas.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive Advanced y Refresh Optive Lubricant no aparecen en el catálogo activo consultado. Prolub Hyfresh es una solución para lentes de contacto y no debe utilizarse como sustituto de gotas oftálmicas. Consulta a un profesional para elegir un lubricante ocular adecuado.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar gotas para ojos secos con lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
