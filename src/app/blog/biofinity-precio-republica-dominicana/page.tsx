@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Biofinity precio en República Dominicana 2026 — ContactGo',
-  description: 'Precio de Biofinity en RD: desde RD$3,650 la caja de 6 lentes. Biofinity Toric, Multifocal y XR disponibles. Originales CooperVision. Entrega según el tipo de lente y el destino.',
+  description: 'Precio de Biofinity en RD: desde RD$4,025 la caja de 6 lentes. Biofinity Toric, Multifocal y XR disponibles. Originales CooperVision. Entrega según el tipo de lente y el destino.',
   alternates: { canonical: 'https://www.contactgo.net/blog/biofinity-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -28,7 +28,7 @@ export default function Page() {
   ]
 
   const FAQS = [
-    { q: '¿Cuánto cuestan los Biofinity en República Dominicana?', a: 'En ContactGo los Biofinity esféricos cuestan RD$3,650 la caja de 6 lentes. La línea Biofinity incluye también Toric desde RD$4,800, XR desde RD$4,200, XR Toric desde RD$9,400 y Multifocal desde RD$5,900.' },
+    { q: '¿Cuánto cuestan los Biofinity en República Dominicana?', a: 'En ContactGo los Biofinity esféricos cuestan RD$4,025 la caja de 6 lentes. La línea Biofinity incluye también Toric desde RD$4,800, XR desde RD$4,200, XR Toric desde RD$9,400 y Multifocal desde RD$5,900.' },
     { q: '¿Son los Biofinity buenos lentes de contacto?', a: 'Sí, Biofinity es una de las marcas más reconocidas de CooperVision. Son lentes mensuales de silicona hidrogel con tecnología Aquaform® que proporciona un Dk/t de 160, uno de los más altos del mercado, lo que significa excelente transmisión de oxígeno.' },
     { q: '¿Cuánto duran los lentes Biofinity?', a: 'Los Biofinity son lentes de reemplazo mensual — se usan hasta 30 días consecutivos y luego se descartan. Una caja de 6 lentes es suficiente para 3 meses de uso por un ojo (6 meses si es para un solo ojo).' },
     { q: '¿Biofinity sirve para astigmatismo?', a: 'No el Biofinity estándar, pero sí el Biofinity Toric, diseñado específicamente para corregir el astigmatismo. Disponible en ContactGo desde RD$4,800 la caja de 6 lentes, con plazo de 25 a 45 días para la versión tórica.' },
@@ -201,7 +201,7 @@ export default function Page() {
                     ['Material', 'Comfilcon A', 'Senofilcon A'],
                     ['Dk/t (oxígeno)', '160 ⭐', '147'],
                     ['Agua', '48%', '38%'],
-                    ['Precio en RD (6u)', 'RD$3,650', 'RD$3,500'],
+                    ['Precio en RD (6u)', 'RD$4,025', 'RD$3,500'],
                     ['Precio por día', '~RD$41 ⭐', '~RD$83'],
                     ['Disponible tórico', '✅ Biofinity Toric', '✅ Oasys Astig'],
                     ['Disponible multifocal', '✅ Biofinity Multi', '✅ Oasys Multi'],
@@ -217,7 +217,7 @@ export default function Page() {
             </div>
             <div className="bg-gray-50 rounded-xl p-4 mt-4 text-sm">
               <p className="font-bold text-gray-900 mb-1">💡 Cuándo elegir Biofinity</p>
-              <p>Biofinity gana en <strong>mayor oxígeno (Dk/t 160)</strong> y <strong>menor precio por caja (RD$3,650)</strong>. Es la elección lógica si usas los lentes todo el día y quieres el máximo cuidado corneal al menor costo de uso.</p>
+              <p>Biofinity gana en <strong>mayor oxígeno (Dk/t 160)</strong> y <strong>menor precio por caja (RD$4,025)</strong>. Es la elección lógica si usas los lentes todo el día y quieres el máximo cuidado corneal al menor costo de uso.</p>
               <p className="mt-2">Elige ACUVUE Oasys si tu optometrista lo ha recomendado específicamente o prefieres el cambio quincenal por mayor higiene.</p>
             </div>
             <Link href="/blog/biofinity-vs-acuvue-comparacion" className="mt-3 inline-block text-xs text-primary-600 font-semibold hover:underline">→ Ver comparativa completa Biofinity vs ACUVUE</Link>
