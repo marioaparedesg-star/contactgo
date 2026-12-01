@@ -17,6 +17,31 @@ function getSb() {
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
 
+function generarPasswordTemporal(): string {
+  const minusculas = 'abcdefghijklmnopqrstuvwxyz'
+  const mayusculas = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+  const numeros = '0123456789'
+  const simbolos = "!@#$%^&*()_+-=[]{};':\"|<>?,./`~"
+  const todos = minusculas + mayusculas + numeros + simbolos
+  const bytes = crypto.getRandomValues(new Uint8Array(32))
+  const password = [
+    minusculas[bytes[0] % minusculas.length],
+    mayusculas[bytes[1] % mayusculas.length],
+    numeros[bytes[2] % numeros.length],
+    simbolos[bytes[3] % simbolos.length],
+    ...Array.from(bytes.slice(4), byte => todos[byte % todos.length]),
+  ]
+
+  // Mezclar para que los cuatro caracteres obligatorios no tengan posiciones fijas.
+  for (let i = password.length - 1; i > 0; i--) {
+    const random = crypto.getRandomValues(new Uint32Array(1))[0]
+    const j = random % (i + 1)
+    ;[password[i], password[j]] = [password[j], password[i]]
+  }
+
+  return password.join('')
+}
+
 async function getLinkValido(token: string) {
   const sb = getSb()
   const { data: link } = await sb
@@ -136,12 +161,15 @@ export async function POST(
         })
         if (upsertError) throw new Error('No se pudo vincular el perfil existente')
       } else {
-        const passwordTemporal = crypto.randomUUID()
+        const passwordTemporal = generarPasswordTemporal()
         const { data: authUser, error: authErr } = await sb.auth.admin.createUser({
           email, password: passwordTemporal, email_confirm: true,
           user_metadata: { nombre, origen: 'venta_whatsapp', requiere_configurar_password: true },
         })
-        if (authErr || !authUser.user) throw new Error('No se pudo crear la cuenta del cliente')
+        if (authErr || !authUser.user) {
+          console.error('[venta-wa] Supabase rechazó la creación de la cuenta:', authErr?.message ?? 'No se recibió el usuario creado')
+          throw new Error('No se pudo crear la cuenta del cliente')
+        }
         userId = authUser.user.id
         const { error: profileInsertError } = await sb.from('profiles').upsert({
           id: userId, nombre, email, telefono: tel, direccion: dir, ciudad,
