@@ -212,13 +212,16 @@ export async function POST(req: NextRequest) {
           })
           if (newAuthError || !newAuth.user) throw new Error(newAuthError?.message ?? 'No se pudo crear la cuenta del cliente.')
           customer.id = newAuth.user.id
-          const {error:profileInsertError} = await sb.from('profiles').insert({
+          // El trigger on_auth_user_created crea profiles automáticamente al insertar auth.users.
+          // Usar upsert evita el conflicto de PK cuando el trigger ya creó el perfil.
+          const {error:profileInsertError} = await sb.from('profiles').upsert({
             id:newAuth.user.id,nombre:customer.nombre,email,telefono:customer.telefono,
             direccion:customer.direccion,ciudad:customer.ciudad,role:'customer',activo:true
-          })
+          }, { onConflict:'id' })
           if (profileInsertError) {
+            console.error('[admin/crear-pedido] error al guardar perfil:',profileInsertError.code,profileInsertError.message,profileInsertError.details)
             await sb.auth.admin.deleteUser(newAuth.user.id)
-            throw new Error('No se pudo completar el perfil; no se dejó una cuenta incompleta.')
+            throw new Error(`No se pudo completar el perfil del cliente: ${profileInsertError.message}`)
           }
           const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
           const {data:linkData,error:linkError} = await sb.auth.admin.generateLink({
