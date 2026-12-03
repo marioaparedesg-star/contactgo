@@ -126,35 +126,47 @@ export async function POST(req: NextRequest) {
 
     if (action === 'whatsapp_quote') {
       const quoteLines = [
-        'CONTACTGO | COTIZACIÓN',
+        '*CONTACTGO*',
+        '*COTIZACIÓN*',
         '',
-        `Cliente: ${customer.nombre || 'Cliente'}`,
-        customer.telefono ? `WhatsApp: ${customer.telefono}` : '',
+        `Hola *${customer.nombre || 'te compartimos'}*, te compartimos el detalle de tu cotización:`,
         '',
-        'DETALLE:',
-        ...finalItems.map((i:any) => {
+        '*DETALLE DE PRODUCTOS*',
+        ...finalItems.flatMap((i:any, index:number) => {
           const details = [
             i.color ? `Color: ${i.color}` : '',
             i.modalidad ? `Modalidad: ${i.modalidad}` : '',
-            i.sph_od || i.sph_oi ? `Esférico OD/OI: ${i.sph_od || '—'} / ${i.sph_oi || '—'}` : '',
-            i.cyl_od || i.cyl_oi ? `Cilindro OD/OI: ${i.cyl_od || '—'} / ${i.cyl_oi || '—'}` : '',
-            i.axis_od || i.axis_oi ? `Eje OD/OI: ${i.axis_od || '—'} / ${i.axis_oi || '—'}` : '',
-            i.add_od || i.add_oi ? `Adición OD/OI: ${i.add_od || '—'} / ${i.add_oi || '—'}` : '',
+            i.sph_od || i.sph_oi ? `Graduación:
+  • OD: ${i.sph_od || '—'}
+  • OI: ${i.sph_oi || '—'}` : '',
+            i.cyl_od || i.cyl_oi ? `Cilindro: OD ${i.cyl_od || '—'} · OI ${i.cyl_oi || '—'}` : '',
+            i.axis_od || i.axis_oi ? `Eje: OD ${i.axis_od || '—'} · OI ${i.axis_oi || '—'}` : '',
+            i.add_od || i.add_oi ? `Adición: OD ${i.add_od || '—'} · OI ${i.add_oi || '—'}` : '',
           ].filter(Boolean)
-          return `• ${i.nombre} × ${i.cantidad} — ${money(i.subtotal)}${details.length ? `\n  ${details.join(' | ')}` : ''}`
+          return [
+            `*${index + 1}. ${i.nombre}*`,
+            `Cantidad: ${i.cantidad} ${i.cantidad === 1 ? 'caja' : 'cajas'}`,
+            ...details,
+            `Importe: *${money(i.subtotal)}*`,
+            ...(index < finalItems.length - 1 ? [''] : []),
+          ]
         }),
         '',
+        '*RESUMEN DE COSTOS*',
         `Subtotal: ${money(subtotal)}`,
         `Envío: ${money(envio)}`,
         `Descuento: -${money(descuento)}`,
-        `TOTAL: ${money(total)}`,
         '',
-        notes ? `Notas: ${notes}` : '',
-        'Precios y disponibilidad sujetos a confirmación al momento de realizar el pedido.',
+        `*TOTAL A PAGAR: ${money(total)}*`,
         '',
-        'ContactGo · contactgo.net',
-      ].filter(Boolean)
-      return NextResponse.json({ok:true,quote_text:quoteLines.join('\n'),message:'Cotización lista para compartir por WhatsApp.'})
+        'Los precios y la disponibilidad están sujetos a confirmación al momento de realizar el pedido.',
+        '',
+        'Para continuar, puedes confirmarnos si deseas proceder con esta cotización.',
+        '',
+        '*ContactGo*',
+        'contactgo.net',
+      ]
+      return NextResponse.json({ok:true,quote_text:quoteLines.join('\\n'),message:'Cotización lista para compartir por WhatsApp.'})
     }
 
     if (action === 'quote') {
