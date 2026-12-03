@@ -36,7 +36,7 @@ export default function CrearPedidoPage(){
  const submit=async(action:'quote'|'whatsapp_quote'|'create')=>{
   if(!customer)return toast.error('Selecciona un cliente')
   if(!lines.length)return toast.error('Agrega al menos un producto')
-  if(!customer.email)return toast.error('El cliente no tiene correo registrado')
+  if(action==='quote'&&!customer.email)return toast.error('El cliente no tiene correo registrado')
   setBusy(true)
   try{
    const r=await fetch('/api/admin/crear-pedido',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,customer_id:customer.is_registered===false?'':customer.id,source_order_id:customer.source_order_id||'',items:lines,envio:Number(envio)||0,descuento:Number(descuento)||0,direccion,ciudad,notas})})
