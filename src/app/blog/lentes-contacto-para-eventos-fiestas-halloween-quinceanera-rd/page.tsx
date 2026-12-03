@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'lentes-contacto-para-eventos-fiestas-halloween-quinceanera-rd',
   title: 'Lentes de Contacto de Color para Eventos y Fiestas en RD',
   h1: 'Lentes de contacto de color para eventos, fiestas y ocasiones especiales',
-  description: 'Guía para elegir lentes de contacto de color para bodas, quinceañeras, Halloween o fotos de eventos. Con o sin graduación, cuidados especiales y cuándo comprarlos.',
+  description: 'Guía para elegir lentes de contacto de color para bodas, quinceañeras, Halloween o fotos de eventos. Opciones con o sin graduación según disponibilidad, requisitos de receta y cuidados antes de un evento.',
   publishedAt: '2026-07-31',
   readMinutes: 6,
   category: 'Consejos',
@@ -17,7 +18,7 @@ const meta: BlogMeta = {
     { q: '¿Necesito receta para comprar lentes de contacto de color sin graduación?',
       a: 'Sí, aunque no tengas problema de visión. Los lentes de contacto "planos" (sin graduación, solo estéticos) siguen siendo dispositivos médicos regulados que requieren ajuste de curvatura correcto para tu ojo. Un óptico puede darte esta medida en una consulta rápida.' },
     { q: '¿Con cuántos días de anticipación debo comprar lentes de color para un evento?',
-      a: 'Recomendamos mínimo 5-7 días antes. Necesitas tiempo para: recibir el pedido (24-48h en RD), probarte los lentes con anticipación para verificar comodidad, y tener un plan B si algo no calza bien. Nunca los uses por primera vez el mismo día del evento.' },
+      a: 'Recomendamos planificar con anticipación. El plazo de entrega de lentes esféricos y colores sin graduación es de 24 a 72 horas, sujeto a confirmación; prueba los lentes con tiempo y consulta si notas molestias. Nunca los uses por primera vez el mismo día del evento.' },
   ],
   relatedSlugs: ['lentes-contacto-colores-precio-republica-dominicana', 'lentes-contacto-colores-rd', 'como-poner-lentes-de-contacto'],
 }
@@ -49,7 +50,7 @@ export default function Page() {
         <li><strong>Tonos llamativos:</strong> Amethyst, Turquoise, Brilliant Blue, Gemstone Green — para un efecto más dramático, ideal para fiestas temáticas o fotografía artística.</li>
         <li><strong>Para ojos oscuros:</strong> las fórmulas &quot;para ojos oscuros&quot; tienen mayor pigmentación y cubren mejor sobre iris café oscuro (muy común en RD).</li>
       </ul>
-      <p>Disponibles con graduación (<strong>RD$2,500</strong>) o sin graduación/plano (<strong>RD$2,100</strong>). Duración mensual — puedes usarlos varias veces mientras cuides la higiene correctamente.</p>
+      <p>Air Optix COLORS puede tener opciones con graduación y plano según disponibilidad. ContactGo solicita receta vigente y adaptación profesional para ambas opciones. Precio vigente: <strong><BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>. Sigue el calendario de reemplazo mensual y las indicaciones del fabricante.</p>
 
       <h2>Planificación según tipo de evento</h2>
 

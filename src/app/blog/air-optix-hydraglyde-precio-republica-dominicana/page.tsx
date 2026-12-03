@@ -1,12 +1,13 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Air Optix HydraGlyde precio en RD 2026 — ContactGo',
-  description: 'Precio de Air Optix Plus HydraGlyde en República Dominicana. Disponibles desde RD$3,700. Entrega según tipo de lente y destino. Originales de Alcon con garantía de autenticidad.',
+  description: 'Precio de Air Optix Plus HydraGlyde en República Dominicana. Disponibles consulta el precio vigente en el catálogo. Entrega según tipo de lente y destino. Consulta características y disponibilidad en el catálogo de ContactGo.',
   alternates: { canonical: 'https://www.contactgo.net/blog/air-optix-hydraglyde-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -18,15 +19,15 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
+export default async function Page() {
   const PRECIOS = [
-    { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: 4375, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
-    { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: 7250, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
-    { nombre: 'AIR OPTIX® COLORS 2u', precio: 2625, tipo: 'Mensual', link: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
+    { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+    { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: <BlogCatalogPrice slug="air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" />, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
+    { nombre: 'AIR OPTIX® COLORS 2u', precio: <BlogCatalogPrice slug="air-optix-colors-lentes-contacto-color-dominicana" />, tipo: 'Mensual', link: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
   ]
 
   const FAQS = [
-    { q: '¿Cuánto cuestan los Air Optix HydraGlyde en República Dominicana?', a: 'En ContactGo los Air Optix Plus HydraGlyde esféricos cuestan RD$3,700 la caja de 6 lentes. La versión Multifocal está disponible desde RD$6,500.' },
+    { q: '¿Cuánto cuestan los Air Optix HydraGlyde en República Dominicana?', a: 'En ContactGo los Air Optix Plus HydraGlyde esféricos cuestan consulta la ficha del producto para ver el precio vigente de la caja de 6 lentes. Consulta el precio vigente de la versión Multifocal en su ficha de producto.' },
     { q: '¿Dónde comprar Air Optix HydraGlyde certificados en RD?', a: 'ContactGo los ofrece a través de canales de distribución autorizados. El transporte es de 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Pago seguro con AZUL/Banco Popular.' },
     { q: '¿Air Optix HydraGlyde es bueno para ojos secos?', a: 'Sí. La tecnología HydraGlyde® de Alcon incorpora una capa molecular de lubricante en la superficie del lente que mantiene la hidratación hasta 16 horas de uso continuo, ideal para personas con ojos secos moderados.' },
     { q: '¿Cuánto tiempo dura un lente Air Optix HydraGlyde?', a: 'Son lentes de reemplazo mensual — se usan máximo 30 días y luego se descartan. Con uso diario de 8 horas, una caja de 6 lentes dura aproximadamente 3 meses por ojo.' },
@@ -88,10 +89,10 @@ export default function Page() {
         <div className="bg-gradient-to-br from-teal-50 to-blue-50 border-2 border-teal-200 rounded-2xl p-5 mb-6">
           <p className="text-xs font-bold text-teal-600 uppercase tracking-wide mb-1">Precio actual en ContactGo</p>
           <div className="flex items-baseline gap-2">
-            <span className="text-4xl font-black text-gray-900">RD$3,700</span>
+            <span className="text-4xl font-black text-gray-900"><BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></span>
             <span className="text-gray-500 text-sm">caja de 6 lentes</span>
           </div>
-          <p className="text-xs text-gray-500 mt-1">≈ RD$729 por lente · Lente mensual por ojo</p>
+          <p className="text-xs text-gray-500 mt-1">Precio consultado en el catálogo · Lente mensual por ojo</p>
           <div className="flex flex-col sm:flex-row gap-2 mt-4">
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana"
               className="flex-1 bg-teal-600 text-white font-bold px-5 py-3 rounded-xl text-sm text-center hover:bg-teal-700 transition-colors">
@@ -136,7 +137,7 @@ export default function Page() {
                         <Link href={link} className="font-medium text-primary-600 hover:underline">{nombre}</Link>
                       </td>
                       <td className="p-3 border border-gray-100 text-center text-gray-500">{tipo}</td>
-                      <td className="p-3 border border-gray-100 text-right font-black text-gray-900">RD${precio.toLocaleString()}</td>
+                      <td className="p-3 border border-gray-100 text-right font-black text-gray-900">{precio}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -229,8 +230,8 @@ export default function Page() {
                     ['Material', 'Lotrafilcon B', 'Senofilcon A'],
                     ['Dk/t (oxígeno)', '138', '147'],
                     ['Tecnología', 'HydraGlyde + SmartShield', 'HYDRACLEAR Plus'],
-                    ['Precio en RD', 'RD$3,700 (6u)', 'RD$3,350 (6u)'],
-                    ['Precio por día de uso', '~RD$73', '~RD$92'],
+                    ['Precio en RD', <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" />, <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />],
+                    ['Costo por día', 'Depende de la frecuencia de uso', 'Depende de la frecuencia de uso'],
                     ['Mejor para', 'Uso diario extendido, pantallas', 'Sensibilidad, cambio frecuente'],
                   ].map(([c, ao, ac], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -307,7 +308,7 @@ export default function Page() {
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
-            <p>Los Air Optix® plus HydraGlyde® son una excelente elección para usuarios de lentes de contacto mensuales en República Dominicana. A RD$3,700 la caja de 6 lentes, son una opción competitiva que ofrece tecnología de hidratación avanzada, alta transmisión de oxígeno y resistencia a depósitos — todo lo que necesitas para un uso diario cómodo.</p>
+            <p>Los Air Optix® plus HydraGlyde® son una excelente elección para usuarios de lentes de contacto mensuales en República Dominicana. A precio vigente consultable en la ficha del producto, son una opción competitiva que ofrece tecnología de hidratación avanzada, alta transmisión de oxígeno y resistencia a depósitos — todo lo que necesitas para un uso diario cómodo.</p>
             <p className="mt-3">En ContactGo los encuentras a través de canales de distribución autorizados; el plazo total depende del tipo de lente y destino. ¿Tienes dudas sobre si son el lente correcto para ti? Escríbenos por WhatsApp.</p>
           </section>
         </div>

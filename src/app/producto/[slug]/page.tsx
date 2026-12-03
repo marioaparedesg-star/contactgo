@@ -1,8 +1,15 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
+
+const SITE_URL = 'https://www.contactgo.net'
+
+function absoluteImageUrl(value: string | null | undefined): string | null {
+  if (!value) return null
+  try { return new URL(value, SITE_URL).toString() } catch { return null }
+}
 export const revalidate = 300
 // Regeneración de la ficha: se vuelve a construir al desplegar para tomar la imagen actual del producto.
 
@@ -105,7 +112,9 @@ export async function generateMetadata(
   const data = await getProduct(slug)
   if (!data) return { title: 'Producto no encontrado' }
 
-  const url = `https://www.contactgo.net/producto/${slug}`
+  // Las URL históricas con UUID deben consolidarse en el slug canónico del producto.
+  const canonicalSlug = data.slug || slug
+  const url = `${SITE_URL}/producto/${canonicalSlug}`
   const desc = data.descripcion
     ? data.descripcion.slice(0, 155)
     : `${data.nombre} — Compra ${data.nombre} en ContactGo República Dominicana. Consulta el plazo de entrega según el tipo de lente. ${data.marca ? 'Marca: ' + data.marca + '.' : ''}`
@@ -121,10 +130,10 @@ export async function generateMetadata(
       url,
       images: (() => {
       const colImgs = (data as any).imagenes_por_color as Record<string,string> | undefined
-      const firstColorImg = colImgs && Object.values(colImgs)[0]
-        ? `https://www.contactgo.net${Object.values(colImgs)[0]}`
+      const firstColorImg = colImgs
+        ? Object.values(colImgs).map(absoluteImageUrl).find(Boolean) ?? null
         : null
-      const ogImgUrl = firstColorImg ?? data.imagen_url ?? 'https://www.contactgo.net/og-1200x630.jpg'
+      const ogImgUrl = firstColorImg ?? absoluteImageUrl(data.imagen_url) ?? `${SITE_URL}/og-1200x630.jpg`
       return [{ url: ogImgUrl, width: 800, height: 800, alt: data.nombre }]
     })(),
       locale: 'es_DO',
@@ -134,7 +143,7 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: `${data.nombre} — RD$${Number(data.precio).toLocaleString()} | ContactGo`,
       description: desc,
-      images: data.imagen_url ? [data.imagen_url] : ['https://www.contactgo.net/og-1200x630.jpg'],
+      images: absoluteImageUrl(data.imagen_url) ? [absoluteImageUrl(data.imagen_url)!] : [`${SITE_URL}/og-1200x630.jpg`],
     },
     other: {
       'product:price:amount': String(data.precio),
@@ -151,6 +160,10 @@ export default async function ProductoPage(
   const { slug } = await params
   const product = await getProduct(slug)
   if (!product) notFound()
+  // Evita duplicados: enlaces históricos por UUID redirigen a la ficha con slug.
+  if (product.slug && product.slug !== slug) {
+    permanentRedirect(`/producto/${product.slug}`)
+  }
 
   // Reseñas con aprobación editorial y texto, asociadas al producto.
   // La consulta trae solo las columnas reales de product_reviews; no contiene orden_id.
@@ -170,6 +183,14 @@ export default async function ProductoPage(
   const entregaInfo = getEntrega(product.tipo, product.nombre)
   const esTorico = product.tipo === 'torico' || product.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(product.nombre)
 
+  // Desglosar preparación y transporte para que su suma coincida con la promesa comercial.
+  const esMultifocal = product.tipo === 'multifocal' && !esTorico
+  const esEntrega24h = product.tipo === 'solucion' || product.tipo === 'gota'
+  const handlingMin = esTorico ? Math.max(0, entregaInfo.dias_min - 1) : esMultifocal ? 1 : esEntrega24h ? 1 : 0
+  const handlingMax = esTorico ? Math.max(0, entregaInfo.dias_max - 2) : esMultifocal ? 3 : esEntrega24h ? 1 : 1
+  const transitMin = esTorico ? 1 : esMultifocal || esEntrega24h ? 0 : 1
+  const transitMax = esTorico ? 2 : esMultifocal ? 2 : esEntrega24h ? 0 : 2
+
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {
     "@context": "https://schema.org",
@@ -177,14 +198,21 @@ export default async function ProductoPage(
     "@id": `https://www.contactgo.net/producto/${product.slug}#product`,
     "name": product.nombre,
     "description": product.descripcion ?? `${product.nombre} disponible en ContactGo República Dominicana.`,
-    "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
+    "image": absoluteImageUrl(product.imagen_url) ?? `${SITE_URL}/icon-512.png`,
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
-    "sku": product.id,
-    "mpn": product.sku ? String(product.sku) : `CG-${String(product.id).slice(0,8).toUpperCase()}`,
+    "sku": product.sku ? String(product.sku) : String(product.id),
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
-      const raw = String((product as any).gtin ?? (product as any).ean ?? '').replace(/[^0-9]/g, '')
-      if (![8, 12, 13, 14].includes(raw.length)) return {}
+      const candidates = [(product as any).gtin, (product as any).ean, (product as any).upc]
+      const raw = candidates.map(value => String(value ?? '').replace(/[^0-9]/g, '')).find(value => {
+        if (![8, 12, 13, 14].includes(value.length)) return false
+        const digits = value.split('').map(Number)
+        const check = digits.pop()!
+        const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
+        const expected = (10 - (sum % 10)) % 10
+        return check === expected && !value.startsWith('02') && !value.startsWith('04') && !value.startsWith('2') && !value.startsWith('98') && !value.startsWith('99')
+      })
+      if (!raw) return {}
       const digits = raw.split('').map(Number)
       const check = digits.pop()!
       const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
@@ -200,8 +228,10 @@ export default async function ProductoPage(
     // ── Imagen con color: primera imagen disponible para el schema ─────────────
     ...(() => {
       const colImgs = (product as any).imagenes_por_color as Record<string,string> | undefined
-      if (!colImgs || !Object.values(colImgs)[0]) return {}
-      return { "image": [`https://www.contactgo.net${Object.values(colImgs)[0]}`, product.imagen_url].filter(Boolean) }
+      const colorImages = Object.values(colImgs ?? {}).map(absoluteImageUrl).filter((url): url is string => Boolean(url))
+      const mainImage = absoluteImageUrl(product.imagen_url)
+      const images = [...new Set([...colorImages, ...(mainImage ? [mainImage] : [])])]
+      return images.length ? { "image": images } : {}
     })(),
     "url": `https://www.contactgo.net/producto/${product.slug}`,
     "offers": {
@@ -214,41 +244,35 @@ export default async function ProductoPage(
         ? "https://schema.org/InStock"
         : "https://schema.org/OutOfStock",
       "seller": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net" },
-      "hasMerchantReturnPolicy": {
-          "@type": "MerchantReturnPolicy",
-          "applicableCountry": "DO",
-          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-          "merchantReturnDays": 7,
-          "returnMethod": "https://schema.org/ReturnByMail",
-          "returnFees": "https://schema.org/FreeReturn",
-          "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
-          "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en empaque original. Pedidos tóricos: corrección o cancelación dentro de 48 horas desde la confirmación del pedido. No aplica a productos excluidos en la política publicada."
-        },
-      "shippingDetails": [
-        {
-          "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
-          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
-          "deliveryTime": {
-            "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+      "hasMerchantReturnPolicy": esTorico
+        ? {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "DO",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
+            "description": "Producto tórico solicitado bajo graduación. Puede cancelarse con reembolso completo dentro de las 48 horas posteriores a la confirmación; después de ese plazo no admite cancelación ni devolución."
           }
-        },
-        {
-          "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
-          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
-          "deliveryTime": {
-            "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
-          }
+        : {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "DO",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnDays": 7,
+            "returnFees": "https://schema.org/FreeReturn",
+            "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
+            "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en su empaque original. La devolución se coordina sin costo adicional. No aplica a productos excluidos en la política publicada."
+          },
+      "shippingDetails": [{
+        "@type": "OfferShippingDetails",
+        "shippingRate": { "@type": "MonetaryAmount", "maxValue": 350, "currency": "DOP" },
+        "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
+        "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
+          "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
         }
-      ],
-      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color al día siguiente; esféricos 24–48 h en Santo Domingo y Santiago, 24–72 h en el interior; multifocales 1–5 días; tóricos 25–45 días; soluciones y gotas 24 h. Consulta https://www.contactgo.net/ayuda/envios."
+      }],
+      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: lentes esféricos y de colores 24–72 horas en todo el país; multifocales 1–5 días; tóricos bajo pedido 25–45 días; soluciones y gotas 24 horas. Consulta https://www.contactgo.net/ayuda/envios."
     }
   }
 
@@ -318,7 +342,7 @@ export default async function ProductoPage(
       {/* Preload imagen principal — mejora LCP en PDP */}
       {product.imagen_url && (
         // @ts-ignore — fetchpriority es atributo válido pero TS no lo reconoce aún
-        <link rel="preload" as="image" href={product.imagen_url} fetchPriority="high" />
+        <link rel="preload" as="image" href={absoluteImageUrl(product.imagen_url) ?? product.imagen_url} fetchPriority="high" />
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(productSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(faqSchema) }} />

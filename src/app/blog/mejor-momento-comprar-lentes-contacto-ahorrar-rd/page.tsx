@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -47,8 +48,8 @@ export default function Page() {
       <h2>Estrategia 2: Presentaciones grandes salen más baratas por unidad</h2>
       <p>Comparación real con lentes diarios:</p>
       <ul>
-        <li>Caja de 30 lentes ACUVUE Moist ≈ RD$1,850 → RD$61.7 por lente</li>
-        <li>Caja de 90 lentes (mismo producto) ≈ RD$5,200 → RD$57.8 por lente</li>
+        <li>Caja de 30 lentes 1-DAY ACUVUE Moist: <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />. Calcula el costo por lente con el precio vigente de la ficha.</li>
+        <li>La presentación de 90 lentes no aparece en el catálogo activo consultado.</li>
       </ul>
       <p>La diferencia parece pequeña por unidad, pero en un año de uso constante representa un ahorro considerable — sin mencionar que compras 3 veces menos seguido.</p>
 

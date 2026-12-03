@@ -1,8 +1,9 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 // canonical
 export const metadata = {
@@ -38,7 +39,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optómetra certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
@@ -79,8 +80,8 @@ export default function Page() {
                   ['Contenido de agua', '48%', '38%'],
                   ['Dk/t (oxígeno)', '160', '147'],
                   ['Reemplazo', 'Mensual', 'Quincenal'],
-                  ['Precio en RD', 'RD$3,650', 'RD$3,350'],
-                  ['Precio por día de uso', '~RD$20', '~RD$80'],
+                  ['Precio en RD', <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />, <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />],
+                  ['Frecuencia de reemplazo', 'Mensual', 'Quincenal'],
                   ['Disponible en tórico', '✅ Sí', '✅ Sí'],
                   ['Disponible en multifocal', '✅ Sí', '✅ Sí'],
                   ['Tecnología hidratación', 'Aquaform®', 'HYDRACLEAR® Plus'],
@@ -99,10 +100,10 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">💙 Biofinity — para quién es mejor</h2>
             <ul className="space-y-2 text-sm">
               {[
-                'Si quieres el menor costo por día de uso (~RD$20 vs ~RD$80)',
+                'Si tu profesional recomienda un lente mensual',
                 'Si prefieres no tener que comprar lentes tan frecuentemente (mensual)',
-                'Si tienes ojos muy secos — el 48% de agua es mayor',
-                'Si necesitas lentes de alta graduación (XR llega hasta ±20.00)',
+                'Si el diseño mensual coincide con tu receta y adaptación',
+                'Si necesitas una versión XR, verifica los parámetros disponibles en el catálogo',
                 'Primera opción en CooperVision disponible en RD',
               ].map((p, i) => <li key={i} className="flex items-start gap-2"><span className="text-blue-500">✓</span>{p}</li>)}
             </ul>
@@ -116,7 +117,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">❤️ ACUVUE Oasys — para quién es mejor</h2>
             <ul className="space-y-2 text-sm">
               {[
-                'Si pasas 8+ horas frente a pantallas — HYDRACLEAR Plus es superior en comodidad digital',
+                'Si prefieres un reemplazo quincenal y tu receta corresponde a ese diseño',
                 'Si prefieres renovar lentes cada 2 semanas (más higiénico)',
                 'Si eres sensible a cambios de temperatura (Senofilcon A es más estable)',
                 'La marca más recomendada por optometristas a nivel mundial',
@@ -131,32 +132,25 @@ export default function Page() {
 
           <div className="bg-gray-50 rounded-2xl p-5">
             <h2 className="font-bold text-gray-900 mb-2">🏆 Veredicto final</h2>
-            <p className="text-sm"><strong>Si el precio es tu prioridad:</strong> Biofinity gana — ~RD$20 por día vs ~RD$80 (calculado sobre 180 días/caja de 6u vs 42 días/caja de 6u).</p>
-            <p className="text-sm mt-2"><strong>Si la comodidad es tu prioridad:</strong> ACUVUE Oasys gana — especialmente para trabajo digital intenso.</p>
+            <p className="text-sm"><strong>Si el precio es tu prioridad:</strong> No existe una opción universalmente mejor. Compara la frecuencia de reemplazo, la adaptación y el precio vigente de cada ficha.</p>
+            <p className="text-sm mt-2"><strong>Si la comodidad es tu prioridad:</strong> ACUVUE Oasys puede ser una alternativa si el diseño quincenal corresponde a tu receta y adaptación.</p>
             <p className="text-sm mt-2"><strong>Si no estás seguro:</strong> Pide una muestra de ambas con tu optometrista y comprueba cuál te sienta mejor. Ambas son excelentes opciones — la diferencia real está en cómo responde <em>tu ojo</em> específicamente.</p>
           </div>
         </div>
       
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
-        "@type": ["Article", "MedicalWebPage"],
+        "@type": "Article",
         "headline": "Biofinity vs ACUVUE: ¿Cuál es mejor en RD?",
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "Comité de Optometría de ContactGo",
-        "url": "https://www.contactgo.net/autor/equipo-contactgo"
-      },
-      "specialty": "Optometry",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"},
+        "dateModified": "2026-05-17",
         "inLanguage": "es-DO",
         "url": "https://www.contactgo.net/blog/biofinity-vs-acuvue-comparacion"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Equipo editorial */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
@@ -165,9 +159,9 @@ export default function Page() {
               </svg>
             </div>
             <div className="text-sm">
-              <p className="font-bold text-gray-900 mb-0.5">Información médica revisada</p>
+              <p className="font-bold text-gray-900 mb-0.5">Información editorial</p>
               <p className="text-gray-600 leading-relaxed">
-                Escrito por <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · · <span className="text-gray-400"> Última revisión: mayo 2026</span>
+                Elaborado por el equipo editorial de ContactGo.
               </p>
             </div>
           </div>
@@ -189,11 +183,11 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Biofinity o ACUVUE Oasys — cuál es mejor?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Depende del uso. Biofinity (mensual, Dk/t 160) ofrece mayor oxígeno y menor costo por día (~RD$20). ACUVUE Oasys (quincenal, Dk/t 147) es ideal para uso con pantallas y renovación frecuente. Para uso diario intensivo, Biofinity. Para quien prefiere cambio cada 2 semanas, ACUVUE Oasys.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Depende de tu receta, adaptación y preferencia de reemplazo. Biofinity es mensual y ACUVUE Oasys es quincenal. Consulta a tu profesional para elegir el diseño adecuado.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan Biofinity y ACUVUE Oasys en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: Biofinity RD$3,650 la caja de 6 (mensual, ~RD$20/día). ACUVUE Oasys RD$3,350 la caja de 6 (quincenal, ~RD$80/día). Por precio de caja, ACUVUE Oasys es más barato, y también por día de uso resulta más económico.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Biofinity y ACUVUE Oasys tienen precios diferentes según presentación. Consulta los importes vigentes en sus fichas: Biofinity — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />; ACUVUE Oasys — <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Biofinity y ACUVUE Oasys son lentes mensuales o quincenales?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -201,14 +195,14 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Biofinity y ACUVUE Oasys en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Ambos están disponibles en ContactGo con entrega de 24 a 72 horas para lentes esféricos y de colores en toda República Dominicana. Biofinity desde RD$3,650 y ACUVUE Oasys desde RD$3,350, directo del fabricante.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Ambos aparecen en el catálogo de ContactGo. El plazo de entrega depende del tipo de lente y del destino; consulta la ficha antes de confirmar tu pedido.</p>
           </details>
           </div>
         </section>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24-72h en toda RD</h3>
-          <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Consulta los plazos de entrega según el tipo de lente</h3>
+          <p className="text-sm text-gray-500 mb-4">Consulta disponibilidad en catálogo · Pago con tarjeta de crédito o débito</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
             <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta gratis</Link>

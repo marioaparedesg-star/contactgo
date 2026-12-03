@@ -74,13 +74,13 @@ export default function Page() {
       <ol>
         <li><strong>Agenda un examen visual</strong> con tu óptico u oftalmólogo — confirma si realmente hubo cambio de graduación</li>
         <li><strong>No esperes a que tu receta actual &quot;venza&quot;</strong> si ya notas síntomas — no hay necesidad de aguantar molestia innecesaria</li>
-        <li><strong>Actualiza tu receta con nosotros</strong> una vez que tengas la nueva graduación confirmada</li>
+        <li><strong>Consulta a tu optometrista u oftalmólogo para actualizar tu receta de lentes de contacto una vez que evalúe tu visión</li>
       </ol>
 
       <h2>Revisión anual: la mejor prevención</h2>
       <p>La forma más simple de evitar usar una graduación desactualizada por mucho tiempo es hacer tu revisión visual <strong>una vez al año</strong>, incluso si no notas síntomas evidentes — muchos cambios de graduación son graduales y el cerebro se acostumbra a compensar sin que lo notes conscientemente.</p>
 
-      <p>Una vez que tengas tu receta actualizada, usa nuestra <Link href="/receta">calculadora</Link> para ver qué productos corresponden a tu nueva graduación, o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> si tienes dudas sobre cómo interpretar los cambios en tu receta.</p>
+      <p>Una vez que tengas una receta vigente específica para lentes de contacto, puedes <Link href="/blog/como-leer-receta-optica-rd">consultar cómo interpretar sus valores</Link> o escribirnos por WhatsApp al <strong>(809) 694-2268</strong> si tienes dudas sobre la información del pedido. Una receta de gafas no sustituye una receta de lentes de contacto.</p>
     </BlogArticle>
   )
 }

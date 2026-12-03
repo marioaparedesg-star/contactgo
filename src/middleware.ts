@@ -180,7 +180,15 @@ export async function middleware(req: NextRequest) {
   }
 
   const res = NextResponse.next()
-  if (pathname.startsWith('/admin') || pathname.startsWith('/api/')) {
+  if (
+    pathname.startsWith('/admin') ||
+    pathname.startsWith('/api/') ||
+    pathname === '/checkout' ||
+    pathname === '/cart' ||
+    pathname === '/cuenta' || pathname.startsWith('/cuenta/') ||
+    pathname === '/confirmacion' || pathname.startsWith('/confirmacion/') ||
+    pathname === '/azul-retorno'
+  ) {
     res.headers.set('X-Robots-Tag', 'noindex, nofollow')
   }
   return res
@@ -195,6 +203,9 @@ export const config = {
     '/api/:path*',
     '/checkout',
     '/cart',
+    '/cuenta',
     '/cuenta/:path*',
+    '/confirmacion',
+    '/azul-retorno',
   ],
 }

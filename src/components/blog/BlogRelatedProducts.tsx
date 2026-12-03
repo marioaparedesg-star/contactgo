@@ -50,7 +50,7 @@ function chooseProducts(pathname: string, products: BlogProduct[]) {
     if (/diario|diarios|oneday/.test(normalizedSlug) && /diari|oneday/.test(normalize(product.nombre + ' ' + product.slug))) score += 3
     if (/solucion|gotas|ojo seco/.test(normalizedSlug) && ['solucion','gota'].includes(product.tipo ?? '')) score += 3
     return { product, score }
-  }).filter((item) => item.score > 0)
+  }).filter((item) => item.score >= 6 && item.product.slug)
     .sort((a, b) => b.score - a.score || a.product.nombre.localeCompare(b.product.nombre))
 
   const selected: BlogProduct[] = []
@@ -59,7 +59,7 @@ function chooseProducts(pathname: string, products: BlogProduct[]) {
     if (seen.has(item.product.id)) continue
     selected.push(item.product)
     seen.add(item.product.id)
-    if (selected.length === 4) break
+    if (selected.length === 3) break
   }
 
 
@@ -78,7 +78,7 @@ export default function BlogRelatedProducts({ products }: { products: BlogProduc
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Productos mencionados en esta guía disponibles en ContactGo',
+    name: 'Productos relacionados disponibles en ContactGo',
     itemListElement: related.map((product, index) => ({
       '@type': 'ListItem',
       position: index + 1,
@@ -94,7 +94,7 @@ export default function BlogRelatedProducts({ products }: { products: BlogProduc
         <div className="mb-5">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700">Catálogo ContactGo</p>
           <h2 id="blog-related-products-title" className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-[#002455]">Productos mencionados en esta guía</h2>
-          <p className="mt-1 text-sm text-slate-500">Consulta las fichas de los productos que se relacionan con este tema.</p>
+          <p className="mt-1 text-sm text-slate-500">Consulta la ficha de cada producto para confirmar sus características, precio y disponibilidad.</p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {related.map((product) => (

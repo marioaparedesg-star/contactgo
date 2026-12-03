@@ -1,12 +1,13 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCityProductPrices from '@/components/blog/BlogCityProductPrices'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto con entrega a toda República Dominicana — ContactGo',
-  description: 'Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix certificados. Entrega de lentes esféricos: 24 a 72 horas en todo el país.',
+  description: 'Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix disponibles. Entrega de lentes esféricos: según el tipo de lente y destino en todo el país.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-toda-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto con entrega en toda República Dominicana — 2026',
@@ -19,12 +20,12 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const MARCAS = [
-    { nombre: 'ACUVUE® Oasys', precio: 'RD$3,875', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
-    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
-    { nombre: 'Biofinity®', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
-    { nombre: '1-DAY ACUVUE® MOIST®', precio: 'RD$3,350', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
-    { nombre: 'Air Optix® COLORS', precio: 'RD$2,000', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
-    { nombre: 'Bausch+Lomb ULTRA®', precio: 'RD$3,750', slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
+    { nombre: 'ACUVUE® Oasys', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
+    { nombre: 'Air Optix® HydraGlyde', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
+    { nombre: 'Biofinity®', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
+    { nombre: '1-DAY ACUVUE® MOIST®', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
+    { nombre: 'Air Optix® COLORS', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
+    { nombre: 'Bausch+Lomb ULTRA®', slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
   ]
 
   return (
@@ -34,7 +35,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto con entrega en toda República Dominicana — 2026",
-            "description": "Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix certificados. Entrega de lentes esféricos en 24 a 72 horas en todo el país; otros tipos según su categoría.",
+            "description": "Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix disponibles. Entrega de lentes esféricos según el tipo de lente y destino en todo el país; otros tipos según su categoría.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -42,10 +43,10 @@ export default function Page() {
             "about": { "@type": "Place", "name": "República Dominicana", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD. Los esféricos tienen entrega de 24 a 72 horas; los demás productos tienen plazos según su categoría y disponibilidad." } },
+              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD. Los esféricos tienen entrega de según el tipo de lente y destino; los demás productos tienen plazos según su categoría y disponibilidad." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a República Dominicana se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
-              { "@type": "Question", "name": "¿Cuánto tarda La entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Los lentes esféricos tienen entrega de 24 a 72 horas en todo el país. Los plazos de los demás productos dependen de su categoría y disponibilidad." } },
-              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, disponibles a través de canales de distribución autorizados." } }
+              { "@type": "Question", "name": "¿Cuánto tarda La entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Los lentes esféricos tienen entrega de según el tipo de lente y destino en todo el país. Los plazos de los demás productos dependen de su categoría y disponibilidad." } },
+              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a productos de varias marcas de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, disponibles a través de canales de distribución autorizados." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -67,24 +68,17 @@ export default function Page() {
         <div className="flex items-center gap-3 mb-5 p-4 bg-green-50 border border-green-100 rounded-2xl">
           <span className="text-2xl">🚀</span>
           <div>
-            <p className="text-sm font-bold text-green-800">Entrega de esféricos: 24 a 72 horas en todo el país</p>
-            <p className="text-xs text-green-600">Canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>
+            <p className="text-sm font-bold text-green-800">Entrega de esféricos: según el tipo de lente y destino en todo el país</p>
+            <p className="text-xs text-green-600">Canales de distribución autorizados · Pago con tarjeta de crédito o débito/Banco Popular</p>
           </div>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>ContactGo entrega lentes de contacto en toda la República Dominicana — desde la capital hasta los municipios más remotos. No importa dónde estés, recibe tus lentes ACUVUE, Biofinity, Air Optix y más marcas certificados directamente en tu puerta.</p>
+          <p>ContactGo entrega lentes de contacto en toda la República Dominicana — desde la capital hasta los municipios más remotos. No importa dónde estés, recibe tus lentes ACUVUE, Biofinity, Air Optix y más marcas disponibles directamente en tu puerta.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en República Dominicana</h2>
-            <div className="space-y-2">
-              {MARCAS.map(m => (
-                <a key={m.slug} href={`/producto/${m.slug}`} className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group">
-                  <div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">{m.nombre}</p><p className="text-xs text-gray-500">{m.tipo}</p></div>
-                  <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900 text-sm">{m.precio}</p><p className="text-[11px] text-primary-600">Ver →</p></div>
-                </a>
-              ))}
-            </div>
+            <BlogCityProductPrices slugs={MARCAS.map((product) => product.slug)} />
             <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (30+ productos) →</Link>
           </section>
 
@@ -92,7 +86,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en República Dominicana?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Consulta el catálogo para ver las marcas, modelos y presentaciones activos.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en República Dominicana', desc: 'Al hacer checkout, ingresa tu dirección exacta en Entrega a todas las provincias y municipios de RD.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe en casa: plazos según el tipo de lente', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
@@ -109,10 +103,10 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Preguntas frecuentes — Entrega en República Dominicana</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Hacen entrega en República Dominicana?', a: 'Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD, con entrega de 24 a 72 horas para lentes esféricos en todo el país.' },
-                { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda La entrega en República Dominicana?', a: 'Los lentes esféricos tienen entrega de 24 a 72 horas en todo el país. Los demás productos tienen plazos según su categoría y disponibilidad.' },
-                { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
+                { q: '¿Hacen entrega en República Dominicana?', a: 'Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD, con entrega de según el tipo de lente y destino para lentes esféricos en todo el país.' },
+                { q: '¿Necesito receta para pedir?', a: 'ContactGo solicita una receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
+                { q: '¿Cuánto tarda La entrega en República Dominicana?', a: 'Los lentes esféricos tienen entrega de según el tipo de lente y destino en todo el país. Los demás productos tienen plazos según su categoría y disponibilidad.' },
+                { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito mediante la pasarela disponible en el checkout.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">{item.q}<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -132,7 +126,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana</h3>
-          <p className="text-sm text-gray-500 mb-4">Canales de distribución autorizados · Pago seguro con AZUL · Sin salir de casa</p>
+          <p className="text-sm text-gray-500 mb-4">Canales de distribución autorizados · Pago con tarjeta de crédito o débito · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>

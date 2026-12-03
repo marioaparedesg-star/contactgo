@@ -1,8 +1,9 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 // canonical
 export const metadata = {
@@ -39,7 +40,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optómetra certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
@@ -168,19 +169,12 @@ export default function Page() {
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "Comité de Optometría de ContactGo",
-        "url": "https://www.contactgo.net/autor/equipo-contactgo"
-      },
-      "specialty": "Optometry",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"},
+        "dateModified": "2026-05-17",
         "inLanguage": "es-DO",
         "url": "https://www.contactgo.net/blog/primeros-pasos-lentes-contacto-rd"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Equipo editorial */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
@@ -189,9 +183,9 @@ export default function Page() {
               </svg>
             </div>
             <div className="text-sm">
-              <p className="font-bold text-gray-900 mb-0.5">Información médica revisada</p>
+              <p className="font-bold text-gray-900 mb-0.5">Información editorial</p>
               <p className="text-gray-600 leading-relaxed">
-                Escrito por <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · · <span className="text-gray-400"> Última revisión: mayo 2026</span>
+                Elaborado por el equipo editorial de ContactGo.
               </p>
             </div>
           </div>
@@ -214,7 +208,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta empezar con lentes de contacto en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La primera caja de lentes mensuales básicos (por ejemplo ACUVUE Oasys, 6 lentes) cuesta RD$3,875. Añade solución multipropósito (RD$750) para el primer mes: inversión inicial de aproximadamente RD$4,625.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La primera caja de lentes mensuales básicos (por ejemplo ACUVUE Oasys, 6 lentes) cuesta <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" />. Añade solución multipropósito (<BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />) para el primer mes: inversión inicial de aproximadamente RD$4,625.</p>
           </details>
           </div>
         </section>
@@ -222,9 +216,9 @@ export default function Page() {
         <div className="mt-6 p-4 bg-gray-50 rounded-2xl">
           <p className="text-sm font-bold text-gray-900 mb-3">Productos recomendados en ContactGo</p>
           <div className="grid gap-2">
-            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,350</Link>
-            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual alto oxígeno desde RD$3,650</Link>
-            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$4,375</Link>
+            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></Link>
+            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual alto oxígeno desde <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></Link>
+            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde <BlogCatalogPrice slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></Link>
           </div>
         </div>
       </main>

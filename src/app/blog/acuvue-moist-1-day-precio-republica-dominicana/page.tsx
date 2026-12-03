@@ -1,37 +1,41 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
+import { getBlogProduct, formatBlogPrice } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: '1-DAY ACUVUE Moist precio en RD 2026 — ContactGo',
-  description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,875 la caja de 30. Moist for Astigmatism RD$6,250. J&J certificados. Entrega en 24h.',
+  description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: consulta el precio actual en la ficha del producto (caja de 30). Moist for Astigmatism precio actualizado en la ficha del producto. J&J certificados. Entrega en 24h.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: '1-DAY ACUVUE® MOIST® precio en República Dominicana 2026',
-    description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,875 la caja de 30. Moist for Astigmatism RD$6,250. J&J certificados. Entrega en 24h.',
+    description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: consulta el precio actual en la ficha del producto (caja de 30). Moist for Astigmatism precio actualizado en la ficha del producto. J&J certificados. Entrega en 24h.',
     url: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana.webp', width: 1200, height: 630, alt: '1-DAY ACUVUE® MOIST® precio en República Dominicana 2026' }],
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const blogProducts = (await Promise.all(["1-day-acuvue-moist-lentes-contacto-diarios-dominicana","acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana"].map(getBlogProduct))).filter(Boolean)
   return (
     <>
       <Navbar />
       <main className="max-w-2xl mx-auto px-4 py-12 pb-24">
+    <section className="mb-6 rounded-xl border border-gray-200 bg-gray-50 p-4"><h2 className="mb-3 text-lg font-bold text-gray-900">Precios vigentes en el catálogo de ContactGo</h2>{blogProducts.length ? <ul className="space-y-2">{blogProducts.map(product => <li key={product!.slug} className="flex flex-wrap items-center justify-between gap-2 text-sm"><span className="text-gray-700">{product!.nombre}</span><strong className="text-gray-900">{formatBlogPrice(product!.precio)}</strong></li>)}</ul> : <p className="text-sm text-gray-600">Consulta los precios y la disponibilidad en las fichas de producto.</p>}<p className="mt-3 text-xs text-gray-500">Los precios se consultan desde el catálogo y se actualizan cuando cambia la ficha del producto.</p></section>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "1-DAY ACUVUE® MOIST® precio en República Dominicana 2026",
-            "description": "Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,875 la caja de 30. Moist for Astigmatism RD$6,250. J&J certificados. Entrega en 24h.",
+            "description": "Precio de 1-DAY ACUVUE Moist en República Dominicana: consulta el precio actual en la ficha del producto (caja de 30). Moist for Astigmatism precio actualizado en la ficha del producto. J&J certificados. Entrega en 24h.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
             "url": "https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuesta el 1-DAY ACUVUE Moist en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo el 1-DAY ACUVUE Moist esf\u00e9rico cuesta RD$3,875 la caja de 30 lentes (uso diario). El 1-DAY ACUVUE Moist for Astigmatism est\u00e1 disponible a RD$6,250 la caja de 30 lentes."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda tiene el 1-DAY ACUVUE Moist?", "acceptedAnswer": {"@type": "Answer", "text": "El 1-DAY ACUVUE Moist usa la tecnolog\u00eda patentada LACREON\u00ae de Johnson & Johnson, que incorpora un agente humectante (PVP) que imita la funci\u00f3n de las l\u00e1grimas naturales. Esto proporciona una sensaci\u00f3n de humedad estable durante todo el d\u00eda incluso con el material hidrogel est\u00e1ndar."}}, {"@type": "Question", "name": "\u00bfEl 1-DAY ACUVUE Moist es mejor que el ACUVUE Oasys?", "acceptedAnswer": {"@type": "Answer", "text": "Son diferentes por dise\u00f1o. ACUVUE Oasys es quincenal con silicona hidrogel (Dk/t 147, mayor ox\u00edgeno) para uso intensivo de 12-14 horas. 1-DAY ACUVUE Moist es diario con hidrogel est\u00e1ndar (Dk/t 33) para uso hasta 8-10 horas. Si usas lentes todo el d\u00eda, Oasys. Si prefieres m\u00e1xima higiene con uso moderado, 1-DAY Moist."}}, {"@type": "Question", "name": "\u00bfEl 1-DAY ACUVUE Moist bloquea los rayos UV?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. El 1-DAY ACUVUE Moist incluye protecci\u00f3n UV Clase 2 (bloquea >95% de rayos UVB y >70% de rayos UVA). Es uno de los pocos lentes diarios con esta protecci\u00f3n incluida."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuesta el 1-DAY ACUVUE Moist en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo el 1-DAY ACUVUE Moist esf\u00e9rico cuesta consulta el precio actual en la ficha del producto (caja de 30) lentes (uso diario). El 1-DAY ACUVUE Moist for Astigmatism est\u00e1 disponible a consulta el precio actual en la ficha del producto (caja de 30) lentes."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda tiene el 1-DAY ACUVUE Moist?", "acceptedAnswer": {"@type": "Answer", "text": "El 1-DAY ACUVUE Moist usa la tecnolog\u00eda patentada LACREON\u00ae de Johnson & Johnson, que incorpora un agente humectante (PVP) que imita la funci\u00f3n de las l\u00e1grimas naturales. Esto proporciona una sensaci\u00f3n de humedad estable durante todo el d\u00eda incluso con el material hidrogel est\u00e1ndar."}}, {"@type": "Question", "name": "\u00bfEl 1-DAY ACUVUE Moist es mejor que el ACUVUE Oasys?", "acceptedAnswer": {"@type": "Answer", "text": "Son diferentes por dise\u00f1o. ACUVUE Oasys es quincenal con silicona hidrogel (Dk/t 147, mayor ox\u00edgeno) para uso intensivo de 12-14 horas. 1-DAY ACUVUE Moist es diario con hidrogel est\u00e1ndar (Dk/t 33) para uso hasta 8-10 horas. Si usas lentes todo el d\u00eda, Oasys. Si prefieres m\u00e1xima higiene con uso moderado, 1-DAY Moist."}}, {"@type": "Question", "name": "\u00bfEl 1-DAY ACUVUE Moist bloquea los rayos UV?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. El 1-DAY ACUVUE Moist incluye protecci\u00f3n UV Clase 2 (bloquea >95% de rayos UVB y >70% de rayos UVA). Es uno de los pocos lentes diarios con esta protecci\u00f3n incluida."}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -70,18 +74,18 @@ export default function Page() {
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-red-100 rounded-2xl hover:border-red-300 hover:shadow-sm transition-all group bg-red-50/20">
               <div><p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST® 30u</p><p className="text-xs text-gray-500">El más vendido diario</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$3,875</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-red-100 rounded-2xl hover:border-red-300 hover:shadow-sm transition-all group bg-red-50/20">
               <div><p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST® for Astigmatism 30u</p><p className="text-xs text-gray-500">Para astigmatismo</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$6,250</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
           <p className="text-[11px] text-gray-400 text-center">*directo del fabricante · Directo del fabricante · Entrega 24-72h en toda RD · Junio 2026</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>El <strong>1-DAY ACUVUE® MOIST®</strong> de Johnson & Johnson es uno de los lentes de contacto diarios más populares del mundo — y en República Dominicana no es la excepción. Su tecnología <strong>LACREON®</strong> mantiene la humedad estable durante todo el día, y al ser desechable no requiere solución ni limpieza. En ContactGo los encuentras a RD$3,350 con entrega en 24 a 72 horas.</p>
+          <p>El <strong>1-DAY ACUVUE® MOIST®</strong> de Johnson & Johnson es uno de los lentes de contacto diarios más populares del mundo — y en República Dominicana no es la excepción. Su tecnología <strong>LACREON®</strong> mantiene la humedad estable durante todo el día, y al ser desechable no requiere solución ni limpieza. En ContactGo los encuentras a precio actualizado en la ficha del producto con entrega en 24 a 72 horas.</p>
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precios completos — Tabla actualizada junio 2026</h2>
@@ -91,11 +95,11 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">1-DAY ACUVUE® MOIST® 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">El más vendido diario</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$3,875</td>
+                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">1-DAY ACUVUE® MOIST® for Astigmatism 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Para astigmatismo</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$6,250</td>
+                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" /></td>
               </tr>
 
                 </tbody>
@@ -126,7 +130,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta el 1-DAY ACUVUE Moist en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo el 1-DAY ACUVUE Moist esférico cuesta RD$3,875 la caja de 30 lentes (uso diario). El 1-DAY ACUVUE Moist for Astigmatism está disponible a RD$6,250 la caja de 30 lentes.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo el 1-DAY ACUVUE Moist esférico cuesta consulta el precio actual en la ficha del producto (caja de 30) lentes (uso diario). El 1-DAY ACUVUE Moist for Astigmatism está disponible a consulta el precio actual en la ficha del producto (caja de 30) lentes.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué tecnología tiene el 1-DAY ACUVUE Moist?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

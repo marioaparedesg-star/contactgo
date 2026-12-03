@@ -21,8 +21,8 @@ export default function Page() {
   const FAQS = [
                 { q: "¿Puedo comprar lentes de contacto en RD con receta de mi país de origen?", a: "Sí. La notación de graduación (SPH, CYL, AXIS, BC, DIA) es estándar internacional, así que tu receta de Estados Unidos, Canadá o Europa funciona igual en República Dominicana." },
                 { q: "¿Necesito hacerme un examen de la vista de nuevo en RD?", a: "No es obligatorio si ya tienes tu receta vigente de tu país. Solo se recomienda un nuevo examen si tu receta tiene más de un año o has notado cambios en tu visión." },
-                { q: "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", a: "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, en 24-72 horas según la ubicación exacta." },
-                { q: "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", a: "Sí, el sistema de pago acepta tarjetas VISA y Mastercard internacionales a través de AZUL/Banco Popular." }
+                { q: "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", a: "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, según el tipo de lente y destino." },
+                { q: "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", a: "Puedes pagar con tarjeta de crédito o débito mediante la pasarela disponible en el checkout; la aceptación depende del banco emisor y de la validación de la transacción." }
   ]
 
   return (
@@ -41,8 +41,8 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Puedo comprar lentes de contacto en RD con receta de mi país de origen?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La notación de graduación (SPH, CYL, AXIS, BC, DIA) es estándar internacional, así que tu receta de Estados Unidos, Canadá o Europa funciona igual en República Dominicana." } },
               { "@type": "Question", "name": "¿Necesito hacerme un examen de la vista de nuevo en RD?", "acceptedAnswer": { "@type": "Answer", "text": "No es obligatorio si ya tienes tu receta vigente de tu país. Solo se recomienda un nuevo examen si tu receta tiene más de un año o has notado cambios en tu visión." } },
-              { "@type": "Question", "name": "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, en 24-72 horas según la ubicación exacta." } },
-              { "@type": "Question", "name": "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, el sistema de pago acepta tarjetas VISA y Mastercard internacionales a través de AZUL/Banco Popular." } }
+              { "@type": "Question", "name": "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Gestionamos entregas en distintas zonas del país. El plazo depende del tipo de lente: esféricos y colores sin graduación, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días." } },
+              { "@type": "Question", "name": "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", "acceptedAnswer": { "@type": "Answer", "text": "Puedes pagar con tarjeta de crédito o débito mediante la pasarela disponible en el checkout. La aceptación depende del banco emisor y de la validación de la transacción." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -86,23 +86,23 @@ export default function Page() {
 
           <section id="receta-extranjera">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Sirve mi receta de otro país en República Dominicana?</h2>
-            <p>Sí. Las graduaciones de lentes de contacto usan una notación internacional estándar (SPH, CYL, AXIS, BC, DIA) que es la misma en Estados Unidos, Canadá, Europa y República Dominicana. Si tienes tu receta de tu país de origen (aunque esté en inglés, francés o cualquier otro idioma), los valores numéricos son universales y los podemos usar directamente para armar tu pedido — no necesitas repetir el examen con un oftalmólogo dominicano.</p>
-             <p className="mt-2">Si no tienes tu receta a mano o no estás seguro de los valores, nuestra <Link href="/receta" className="text-primary-600 font-semibold hover:underline">calculadora de receta</Link> te ayuda a identificar exactamente qué necesitas.</p>
+            <p>Puedes enviarnos una receta vigente específica para lentes de contacto emitida en tu país. Revisaremos que incluya los parámetros necesarios (SPH, CYL, AXIS, BC y DIA, según corresponda) y que coincida con los productos disponibles. Si está vencida, incompleta o necesitas una nueva adaptación, consulta a un profesional local. Una receta de gafas no la sustituye.</p>
+             <p className="mt-2">Si no tienes una receta vigente específica para lentes de contacto, consulta a un optometrista u oftalmólogo para obtener una evaluación y adaptación. Puedes <Link href="/blog/como-leer-receta-optica-rd" className="text-primary-600 font-semibold hover:underline">consultar cómo interpretar una receta</Link>.</p>
           </section>
 
           <section id="evitar-quedarte-sin">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Cómo evitar quedarte sin lentes viviendo en RD</h2>
-            <p>El problema más común de los residentes extranjeros es depender de familiares o viajes ocasionales a su país para reabastecerse — lo cual genera meses sin lentes o usar los mismos más tiempo del recomendado. En ContactGo puedes comprar directamente online con entrega en 24-48h en cualquier parte del país, sin necesidad de vuelos ni de una óptica física cerca de tu zona.</p>
+            <p>El problema más común de los residentes extranjeros es depender de familiares o viajes ocasionales a su país para reabastecerse — lo cual genera meses sin lentes o usar los mismos más tiempo del recomendado. En ContactGo puedes comprar directamente online con entrega según el tipo de lente y destino, sin necesidad de vuelos ni de una óptica física cerca de tu zona.</p>
           </section>
 
           <section id="precio-vs-pais-origen">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Los precios en RD son más caros que en mi país?</h2>
-            <p>Depende de la marca y el país. En general, marcas como ACUVUE, Biofinity y Air Optix tienen precios similares o incluso más bajos en RD que en Estados Unidos o Europa cuando se compran directo del fabricante (sin intermediario de óptica física con márgenes altos). Puedes comparar el precio exacto de tu marca en nuestro <Link href="/catalogo" className="text-primary-600 font-semibold hover:underline">catálogo</Link> antes de decidir si te conviene traerlos de tu país o comprarlos localmente.</p>
+            <p>Depende de la marca y el país. En general, marcas como ACUVUE, Biofinity y Air Optix tienen precios similares o incluso más bajos en RD que en Estados Unidos o Europa cuando se compran disponible en el catálogo (sin intermediario de óptica física con márgenes altos). Puedes comparar el precio exacto de tu marca en nuestro <Link href="/catalogo" className="text-primary-600 font-semibold hover:underline">catálogo</Link> antes de decidir si te conviene traerlos de tu país o comprarlos localmente.</p>
           </section>
 
           <section id="pago-internacional">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Puedo pagar con tarjeta internacional?</h2>
-            <p>Sí. El sistema de pago de ContactGo (AZUL/Banco Popular) acepta tarjetas VISA y Mastercard internacionales, no solo tarjetas emitidas en RD. Esto es especialmente útil si aún no tienes cuenta bancaria dominicana o estás en proceso de residencia.</p>
+            <p>ContactGo acepta pagos con tarjeta de crédito o débito mediante la pasarela disponible en el checkout. La aprobación de una tarjeta internacional depende del banco emisor y de la validación de la transacción. Esto es especialmente útil si aún no tienes cuenta bancaria dominicana o estás en proceso de residencia.</p>
           </section>
 
           <section id="faq">
@@ -126,11 +126,11 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana en 24-48h</h3>
-          <p className="text-sm text-gray-500 mb-4">Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana según el tipo de lente y destino</h3>
+          <p className="text-sm text-gray-500 mb-4">Consulta las fichas del catálogo · Pago con tarjeta de crédito o débito</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo →</a>
-            <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
+            <a href="/blog/como-leer-receta-optica-rd" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
             <a href="https://wa.me/18096942268?text=Hola%2C%20tengo%20una%20consulta%20sobre%20lentes%20de%20contacto" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Comprar por WhatsApp</a>
           </div>
         </div>

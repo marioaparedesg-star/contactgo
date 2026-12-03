@@ -1,4 +1,4 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optómetra certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
@@ -62,14 +62,13 @@ export default function Page() {
 
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Los lentes de colores son tendencia en RD — desde looks naturales hasta cambios dramáticos. La clave está en elegir los correctos: seguros, certificados y del color que mejor combine con tu tono de piel.</p>
+          <p>Los lentes de contacto de colores permiten modificar o intensificar la apariencia del iris. Antes de elegirlos, verifica la receta, la adaptación y las indicaciones de cuidado.</p>
 
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las marcas más populares en RD</h2>
             {[
               { marca: 'FreshLook® Colorblends', desc: 'La marca #1 en RD para lentes de color. Tecnología tri-capa que mezcla 3 tonos para un efecto 100% natural. Disponibles en 12 colores.', colores: ['Blue', 'Green', 'Honey', 'Gray', 'Brown', 'Amethyst', 'Turquoise', 'Gemstone Green'], href: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
               { marca: 'AIR OPTIX® COLORS', desc: 'De Alcon — silicona hidrogel con color. Cómodos para uso prolongado. El único lente de color de silicona hidrogel del mercado.', colores: ['Blue', 'Brown', 'Gray', 'Green', 'Honey', 'Brilliant Blue', 'True Sapphire', 'Gemstone Green'], href: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
-              { marca: 'Lunare Tri-Kolor', desc: 'Opción local más accesible. Diseño de tres capas de color para un efecto vibrante y llamativo.', colores: ['Varios colores disponibles'], href: '/producto/lunare-tri-kolor-lentes-contacto-color-dominicana' },
             ].map(m => (
               <div key={m.marca} className="bg-white border border-gray-100 rounded-2xl p-5 mb-3">
                 <h3 className="font-bold text-gray-900 mb-1">{m.marca}</h3>
@@ -117,7 +116,7 @@ export default function Page() {
 
           <div className="bg-amber-50 border border-amber-100 rounded-2xl p-5">
             <h3 className="font-bold text-amber-900 mb-2">⚠️ Importante sobre seguridad</h3>
-            <p className="text-sm text-amber-800">Nunca compres lentes de colores en farmacias, accesorios o vendedores ambulantes. Los lentes sin certificación médica pueden causar infecciones graves o daño corneal permanente. En ContactGo todos los lentes son certificados y certificados.</p>
+            <p className="text-sm text-amber-800">Nunca compres lentes de colores en farmacias, accesorios o vendedores ambulantes. El uso inadecuado de lentes cosméticos puede causar irritación o lesiones. Compra únicamente productos identificables y sigue las indicaciones de un profesional y del fabricante.</p>
           </div>
 
           <Link href="/catalogo?tipo=color"
@@ -133,19 +132,13 @@ export default function Page() {
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "Comité de Optometría de ContactGo",
-        "url": "https://www.contactgo.net/autor/equipo-contactgo"
-      },
-      "specialty": "Optometry",
+        "dateModified": "2026-05-17""specialty": "Optometry",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"},
         "inLanguage": "es-DO",
         "url": "https://www.contactgo.net/blog/lentes-contacto-colores-rd"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Equipo editorial */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
@@ -154,9 +147,9 @@ export default function Page() {
               </svg>
             </div>
             <div className="text-sm">
-              <p className="font-bold text-gray-900 mb-0.5">Información médica revisada</p>
+              <p className="font-bold text-gray-900 mb-0.5">Información editorial</p>
               <p className="text-gray-600 leading-relaxed">
-                Escrito por <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · · <span className="text-gray-400"> Última revisión: mayo 2026</span>
+                Elaborado por el equipo editorial de ContactGo.
               </p>
             </div>
           </div>
@@ -171,22 +164,22 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar lentes de contacto de colores en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo tienes Air Optix COLORS (Alcon) y Lunare Tri-Kolor con entrega de 24 a 72 horas en toda la República Dominicana. Air Optix COLORS desde RD$2,625 y Lunare desde RD$2,250, ambos directo del fabricante.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo está disponible Air Optix COLORS de Alcon. Consulta su ficha para ver el precio vigente, los colores y el plazo de entrega. ContactGo solicita receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los cosméticos sin graduación.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de color necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los de color sin graduación (plano) no necesitan receta. Los de color con graduación sí. En ContactGo disponemos de Air Optix COLORS con y sin graduación.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">ContactGo solicita receta vigente y adaptación profesional para todos los lentes de contacto, incluidos los lentes cosméticos sin graduación. Consulta la ficha de Air Optix COLORS para conocer las opciones disponibles.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Son seguros los lentes de contacto de colores?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, los de marcas reconocidas como Alcon (Air Optix COLORS) son seguros si se usan correctamente y son certificados. Los riesgos vienen de lentes falsificados o de baja calidad, especialmente los que se venden en mercados informales sin certificación.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La seguridad depende del producto, la adaptación y el cuidado. Verifica la marca, lote y fecha de vencimiento; sigue las instrucciones del fabricante y de tu profesional.</p>
           </details>
           </div>
         </section>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24 a 72 horas en toda RD</h3>
-          <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24 a 72 horas para colores sin graduación, sujeto a confirmación del pedido</h3>
+          <p className="text-sm text-gray-500 mb-4">Consulta la ficha del producto · Pago con tarjeta de crédito o débito mediante el checkout</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
             <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta gratis</Link>

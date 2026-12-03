@@ -1,23 +1,24 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'cuanto-cuesta-un-ano-completo-lentes-contacto-rd',
   title: 'Cuánto Cuesta un Año Completo de Lentes de Contacto en RD',
   h1: 'Cuánto cuesta usar lentes de contacto todo el año en República Dominicana',
-  description: 'Presupuesto real anual de lentes de contacto en RD: diarios, mensuales, tóricos y multifocales. Incluye solución, gotas y estuche. Con precios reales 2026.',
+  description: 'Cómo estimar el presupuesto de lentes de contacto en RD según la receta, el tipo de lente y los precios vigentes del catálogo.',
   publishedAt: '2026-07-31',
   readMinutes: 7,
   category: 'Guías',
   faq: [
     { q: '¿Cuánto gasto al año usando lentes de contacto en RD?',
-      a: 'Depende del tipo: lentes diarios cuestan entre RD$40,000-50,000 anuales, mensuales entre RD$25,000-35,000 (incluyendo solución), y tóricos o multifocales entre RD$35,000-60,000 según la marca y complejidad de tu graduación.' },
+      a: 'Depende del modelo, la graduación, el número de cajas que necesites y los productos de cuidado. Consulta los precios vigentes del catálogo y calcula el total con tu calendario de reemplazo.' },
     { q: '¿Es más barato usar lentes de contacto o gafas al año?',
       a: 'A corto plazo, gafas son más baratas (una compra dura 1-3 años). A largo plazo son similares si consideras que renuevas gafas cada 2-3 años. Muchos usuarios combinan ambas: lentes de contacto para el día a día, gafas de respaldo.' },
     { q: '¿Qué gastos extra aparte del lente debo considerar?',
-      a: 'Si usas mensuales o quincenales: solución multipropósito (RD$750-1,200 cada 300ml, dura ~1 mes) y estuche (RD$150, cambiar cada 3 meses). Si usas diarios, no necesitas ninguno de los dos. Considera también gotas humectantes ocasionales (RD$600-900).' },
+      a: 'Si usas lentes reutilizables, considera solución multipropósito y estuche según las instrucciones del fabricante. Consulta los precios vigentes en el catálogo.' },
   ],
   relatedSlugs: ['cuanto-cuestan-lentes-contacto-rd', 'lentes-diarios-vs-mensuales', 'lentes-contacto-vs-gafas-cual-es-mejor'],
 }
@@ -35,52 +36,52 @@ export default function Page() {
     <BlogArticle meta={meta}>
       <p>Antes de decidirte a usar lentes de contacto (o cambiar de marca), lo más honesto es saber cuánto te va a costar realmente en un año — no solo el precio de una caja, sino el gasto total incluyendo solución, gotas y reposición.</p>
 
-      <p>Aquí el desglose real con precios de República Dominicana en 2026.</p>
+      <p>Los importes de cada producto cambian; consulta el catálogo para ver los precios vigentes.</p>
 
       <h2>Presupuesto anual: lentes diarios</h2>
       <p>Con lentes diarios usas uno nuevo cada día — no necesitas solución ni estuche.</p>
       <ul>
-        <li>Caja de 30 lentes (1-DAY ACUVUE Moist) ≈ RD$3,350 = 15 días de uso (un par por ojo cada día)</li>
-        <li>Al mes necesitas 2 cajas ≈ <strong>RD$3,700/mes</strong></li>
-        <li><strong>Total anual: ≈ RD$44,400</strong></li>
+        <li>Caja de 30 lentes (1-DAY ACUVUE Moist) — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" />. Con dos ojos y un lente nuevo por ojo cada día, la caja rinde 15 días.</li>
+        <li>El número de cajas al mes depende de la presentación y la frecuencia de uso indicada.</li>
+        <li>El gasto anual se calcula multiplicando el precio vigente por el número de cajas necesarias.</li>
       </ul>
-      <p>Con Precision1 (más premium): RD$2,200 por caja → <strong>≈ RD$52,800 anuales</strong>.</p>
+      <p>Precision1 — <BlogCatalogPrice slug="precision1-lentes-contacto-diarios-dominicana" /> por caja. El gasto anual depende del número de cajas.</p>
 
       <h2>Presupuesto anual: lentes mensuales</h2>
       <p>Con mensuales, un lente dura 30 días pero necesitas limpieza diaria con solución.</p>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity) ≈ RD$3,650</li>
-        <li>Solución multipropósito: 1 frasco de 300ml dura ~1 mes ≈ RD$1,000/mes = RD$12,000/año</li>
-        <li>Estuche nuevo cada 3 meses: RD$150 × 4 = RD$600/año</li>
-        <li><strong>Total anual: ≈ RD$28,700</strong></li>
+        <li>Biofinity (caja de 6) — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" />. El número de cajas depende de la receta y el uso.</li>
+        <li>Solución multipropósito: consulta el precio vigente en el catálogo y estima el consumo según las instrucciones de uso.</li>
+        <li>Considera también el reemplazo del estuche según las indicaciones del fabricante.</li>
+        <li>El gasto anual depende del precio vigente y el consumo real.</li>
       </ul>
 
       <h2>Presupuesto anual: lentes tóricos (astigmatismo)</h2>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity Toric) ≈ RD$23,000</li>
-        <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$35,600</strong></li>
+        <li>Biofinity Toric — <BlogCatalogPrice slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /> por caja. El número de cajas depende de la receta y el uso.</li>
+        <li>Añade solución y estuche según el consumo y las indicaciones del fabricante.</li>
+        <li>El gasto anual depende del precio vigente y el consumo real.</li>
       </ul>
 
       <h2>Presupuesto anual: lentes multifocales (presbicia)</h2>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity Multifocal) ≈ RD$35,600</li>
-        <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$48,200</strong></li>
+        <li>Biofinity Multifocal — <BlogCatalogPrice slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /> por caja. El número de cajas depende de la receta y el uso.</li>
+        <li>Solución + estuche: ≈ precio vigente en catálogo/año</li>
+        <li>El gasto anual depende del precio vigente y el consumo real.</li>
       </ul>
-      <p>Con Bausch+Lomb Ultra for Presbyopia (más económico): ≈ <strong>RD$34,200 anuales</strong>.</p>
+      <p>Bausch+Lomb ULTRA for Presbyopia — <BlogCatalogPrice slug="bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" /> por caja. Consulta la ficha para confirmar presentación y precio.</p>
 
       <h2>Tabla resumen comparativa</h2>
       <ul>
-        <li><strong>Diarios estándar:</strong> RD$44,400/año</li>
-        <li><strong>Diarios premium:</strong> RD$52,800/año</li>
-        <li><strong>Mensuales esféricos:</strong> RD$28,700/año</li>
-        <li><strong>Mensuales tóricos:</strong> RD$35,600/año</li>
-        <li><strong>Mensuales multifocales:</strong> RD$34,200 – 48,200/año</li>
+        <li><strong>Diarios estándar:</strong> precio vigente por caja × número de cajas necesarias</li>
+        <li><strong>Diarios premium:</strong> precio vigente por caja × número de cajas necesarias</li>
+        <li><strong>Mensuales esféricos:</strong> precio vigente por caja + solución y estuche</li>
+        <li><strong>Mensuales tóricos:</strong> precio vigente por caja + solución y estuche</li>
+        <li><strong>Mensuales multifocales:</strong> precio vigente por caja + solución y estuche</li>
       </ul>
 
       <h2>¿Lentes de contacto o gafas — qué sale más barato?</h2>
-      <p>Unas gafas de buena calidad (cristales antireflejantes, monofocales, armazón decente) cuestan en RD entre RD$8,000 y RD$18,000, y duran típicamente 2-3 años. Eso da un costo anual de <strong>RD$2,700 a RD$9,000</strong> — considerablemente más barato que lentes de contacto en el papel.</p>
+      <p>El precio de unas gafas depende de la montura, los cristales y la graduación. Solicita una cotización para comparar el gasto total con el de los lentes de contacto.</p>
 
       <p>Pero no es una comparación 1:1. Las gafas no ofrecen: campo visual completo, comodidad para deportes, compatibilidad con gafas de sol normales, ni el cambio estético que buscan muchos usuarios. La mayoría de personas terminan usando <strong>ambas</strong>: lentes de contacto para el día a día y una gafa de respaldo para las noches o cuando el ojo necesita descanso.</p>
 

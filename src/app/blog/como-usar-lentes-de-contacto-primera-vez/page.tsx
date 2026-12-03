@@ -88,7 +88,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optometrista certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
 
@@ -421,7 +421,7 @@ export default function Page() {
             </div>
             <div className="text-sm">
               <p className="font-bold text-gray-900 mb-0.5">Información médica verificada</p>
-              <p className="text-gray-600">Escrito por el <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · <span className="text-gray-400">Revisado: junio 2026</span></p>
+              <p className="text-gray-600">Elaborado por el equipo editorial de ContactGo.</p>
             </div>
           </div>
         </div>

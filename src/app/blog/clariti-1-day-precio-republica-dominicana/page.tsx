@@ -1,37 +1,41 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
+import { getBlogProduct, formatBlogPrice } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'clariti 1 day precio en República Dominicana 2026 — ContactGo',
-  description: 'Precio de clariti 1 day en RD: esférico RD$3,255 · tórico RD$4,250 · multifocal RD$4,450. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.',
+  description: 'Precio de clariti 1 day en RD: esférico precio actualizado en la ficha del producto · tórico precio actualizado en la ficha del producto · multifocal precio actualizado en la ficha del producto. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.',
   alternates: { canonical: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'clariti® 1 day precio en República Dominicana 2026',
-    description: 'Precio de clariti 1 day en RD: esférico RD$3,255 · tórico RD$4,250 · multifocal RD$4,450. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.',
+    description: 'Precio de clariti 1 day en RD: esférico precio actualizado en la ficha del producto · tórico precio actualizado en la ficha del producto · multifocal precio actualizado en la ficha del producto. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.',
     url: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'clariti® 1 day precio en República Dominicana 2026' }],
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const blogProducts = (await Promise.all(["clariti-1-day-lentes-contacto-diarios-dominicana","clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana","clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana"].map(getBlogProduct))).filter(Boolean)
   return (
     <>
       <Navbar />
       <main className="max-w-2xl mx-auto px-4 py-12 pb-24">
+    <section className="mb-6 rounded-xl border border-gray-200 bg-gray-50 p-4"><h2 className="mb-3 text-lg font-bold text-gray-900">Precios vigentes en el catálogo de ContactGo</h2>{blogProducts.length ? <ul className="space-y-2">{blogProducts.map(product => <li key={product!.slug} className="flex flex-wrap items-center justify-between gap-2 text-sm"><span className="text-gray-700">{product!.nombre}</span><strong className="text-gray-900">{formatBlogPrice(product!.precio)}</strong></li>)}</ul> : <p className="text-sm text-gray-600">Consulta los precios y la disponibilidad en las fichas de producto.</p>}<p className="mt-3 text-xs text-gray-500">Los precios se consultan desde el catálogo y se actualizan cuando cambia la ficha del producto.</p></section>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "clariti® 1 day precio en República Dominicana 2026",
-            "description": "Precio de clariti 1 day en RD: esférico RD$3,255 · tórico RD$4,250 · multifocal RD$4,450. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.",
+            "description": "Precio de clariti 1 day en RD: esférico precio actualizado en la ficha del producto · tórico precio actualizado en la ficha del producto · multifocal precio actualizado en la ficha del producto. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-11-24",
             "url": "https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los clariti 1 day en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo: clariti 1 day esf\u00e9rico RD$3,255 (caja 30), clariti 1 day toric RD$4,250 (caja 30) y clariti 1 day multifocal RD$4,450 (caja 30). Todos con entrega en 24-72h en toda Rep\u00fablica Dominicana."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 son los clariti 1 day?", "acceptedAnswer": {"@type": "Answer", "text": "Los clariti 1 day de CooperVision son lentes de contacto desechables diarios fabricados con silicona hidrogel (somofilcon A). Ofrecen alta transmisi\u00f3n de ox\u00edgeno (Dk/t 86) y alto contenido de agua (56%), ideales para uso diario sin mantenimiento."}}, {"@type": "Question", "name": "\u00bfSon mejores los clariti 1 day que los 1-DAY ACUVUE Moist?", "acceptedAnswer": {"@type": "Answer", "text": "Ambos son excelentes lentes diarios. clariti 1 day usa silicona hidrogel (mayor ox\u00edgeno, Dk/t 86) mientras que 1-DAY ACUVUE Moist usa hidrogel est\u00e1ndar (Dk/t 33) pero con la tecnolog\u00eda LACREON de hidrataci\u00f3n. Para uso prolongado, clariti 1 day gana en ox\u00edgeno. Para comodidad inicial, muchos prefieren ACUVUE Moist. Ambos est\u00e1n disponibles en ContactGo."}}, {"@type": "Question", "name": "\u00bfclariti 1 day necesita soluci\u00f3n de limpieza?", "acceptedAnswer": {"@type": "Answer", "text": "No. Al ser lentes desechables diarios, se abren al comenzar el d\u00eda y se descartan al terminar. No necesitan estuche ni soluci\u00f3n. Esto los hace la opci\u00f3n m\u00e1s higi\u00e9nica y conveniente."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los clariti 1 day en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo: clariti 1 day esf\u00e9rico consulta la ficha del producto (caja de 30), clariti 1 day toric consulta la ficha del producto (caja de 30) y clariti 1 day multifocal consulta la ficha del producto (caja de 30). Todos con entrega en 24-72h en toda Rep\u00fablica Dominicana."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 son los clariti 1 day?", "acceptedAnswer": {"@type": "Answer", "text": "Los clariti 1 day de CooperVision son lentes de contacto desechables diarios fabricados con silicona hidrogel (somofilcon A). Ofrecen alta transmisi\u00f3n de ox\u00edgeno (Dk/t 86) y alto contenido de agua (56%), ideales para uso diario sin mantenimiento."}}, {"@type": "Question", "name": "\u00bfSon mejores los clariti 1 day que los 1-DAY ACUVUE Moist?", "acceptedAnswer": {"@type": "Answer", "text": "Ambos son excelentes lentes diarios. clariti 1 day usa silicona hidrogel (mayor ox\u00edgeno, Dk/t 86) mientras que 1-DAY ACUVUE Moist usa hidrogel est\u00e1ndar (Dk/t 33) pero con la tecnolog\u00eda LACREON de hidrataci\u00f3n. Para uso prolongado, clariti 1 day gana en ox\u00edgeno. Para comodidad inicial, muchos prefieren ACUVUE Moist. Ambos est\u00e1n disponibles en ContactGo."}}, {"@type": "Question", "name": "\u00bfclariti 1 day necesita soluci\u00f3n de limpieza?", "acceptedAnswer": {"@type": "Answer", "text": "No. Al ser lentes desechables diarios, se abren al comenzar el d\u00eda y se descartan al terminar. No necesitan estuche ni soluci\u00f3n. Esto los hace la opci\u00f3n m\u00e1s higi\u00e9nica y conveniente."}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -69,15 +73,15 @@ export default function Page() {
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-green-100 rounded-2xl hover:border-green-300 hover:shadow-sm transition-all group bg-green-50/20">
               <div><p className="font-bold text-gray-900 text-sm">clariti® 1 day 30u</p><p className="text-xs text-gray-500">Esférico — más popular</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$3,255</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" className="flex items-center justify-between p-4 border-2 border-green-100 rounded-2xl hover:border-green-300 hover:shadow-sm transition-all group bg-green-50/20">
               <div><p className="font-bold text-gray-900 text-sm">clariti® 1 day toric 30u</p><p className="text-xs text-gray-500">Para astigmatismo</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,250</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-green-100 rounded-2xl hover:border-green-300 hover:shadow-sm transition-all group bg-green-50/20">
               <div><p className="font-bold text-gray-900 text-sm">clariti® 1 day multifocal 30u</p><p className="text-xs text-gray-500">Para presbicia</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,450</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
           <p className="text-[11px] text-gray-400 text-center">*Canales de distribución autorizados · Entrega según tipo de lente y destino</p>
@@ -94,21 +98,21 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day 30u</Link><span className="ml-2 text-[10px] bg-green-50 text-green-600 px-1.5 py-0.5 rounded-full font-bold">Esférico — más popular</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$3,255</td>
+                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day toric 30u</Link><span className="ml-2 text-[10px] bg-green-50 text-green-600 px-1.5 py-0.5 rounded-full font-bold">Para astigmatismo</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,250</td>
+                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day multifocal 30u</Link><span className="ml-2 text-[10px] bg-green-50 text-green-600 px-1.5 py-0.5 rounded-full font-bold">Para presbicia</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,450</td>
+                <td className="py-3 text-right font-black text-gray-900"><BlogCatalogPrice slug="clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" /></td>
               </tr>
 
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Los precios corresponden al producto; el envío se calcula aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000.</p>
+            <p className="text-xs text-gray-400 mt-2">*Los precios corresponden al producto; el envío se calcula aparte: precio actualizado en la ficha del producto en Santo Domingo y precio actualizado en la ficha del producto en el interior. Gratis desde precio actualizado en la ficha del producto.</p>
           </section>
 
           <section>
@@ -133,7 +137,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los clariti 1 day en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: clariti 1 day esférico RD$3,255 (caja 30), clariti 1 day toric RD$4,250 (caja 30) y clariti 1 day multifocal RD$4,450 (caja 30). El esférico tiene entrega de 24 a 72 horas en todo el país; el tórico, bajo pedido, de 25 a 45 días; y el multifocal, de 1 a 5 días.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: clariti 1 day esférico consulta la ficha del producto (caja de 30), clariti 1 day toric consulta la ficha del producto (caja de 30) y clariti 1 day multifocal consulta la ficha del producto (caja de 30). El esférico tiene entrega de 24 a 72 horas en todo el país; el tórico, bajo pedido, de 25 a 45 días; y el multifocal, de 1 a 5 días.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué son los clariti 1 day?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

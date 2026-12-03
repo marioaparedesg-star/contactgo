@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -44,7 +45,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>clariti® 1 day</th><th>Biofinity®</th></tr></thead>
         <tbody>
-          <tr><td>Precio por caja</td><td>RD$3,050 (30 lentes = 15 pares)</td><td>RD$3,650 (6 lentes = 3 meses)</td></tr>
+          <tr><td>Precio por caja</td><td><BlogCatalogPrice slug="clariti-1-day-lentes-contacto-diarios-dominicana" /> (30 lentes)</td><td><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /> (6 lentes)</td></tr>
           <tr><td>Reemplazo</td><td>Diario</td><td>Mensual</td></tr>
           <tr><td>Solución de limpieza</td><td>No necesita</td><td>Necesaria</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>CooperVision</td></tr>

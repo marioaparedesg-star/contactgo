@@ -1,7 +1,8 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto para Niños y Adolescentes en RD — ¿A qué edad? — ContactGo',
@@ -37,7 +38,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optómetra certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
@@ -106,7 +107,7 @@ export default function Page() {
               <span className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center text-lg">👁️</span>
               <div>
                 <p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST®</p>
-                <p className="text-xs text-gray-500">Diario · El más recomendado para principiantes · RD$3,875</p>
+                <p className="text-xs text-gray-500">Diario · Uso diario, según receta y adaptación · <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></p>
               </div>
               <span className="ml-auto text-primary-600 font-bold text-sm">Ver →</span>
             </Link>
@@ -114,7 +115,7 @@ export default function Page() {
               <span className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-lg">🎯</span>
               <div>
                 <p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST® for Astigmatism</p>
-                <p className="text-xs text-gray-500">Diario · Para astigmatismo · RD$5,940</p>
+                <p className="text-xs text-gray-500">Diario · Para astigmatismo · <BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" /></p>
               </div>
               <span className="ml-auto text-primary-600 font-bold text-sm">Ver →</span>
             </Link>
@@ -150,19 +151,12 @@ export default function Page() {
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "Comité de Optometría de ContactGo",
-        "url": "https://www.contactgo.net/autor/equipo-contactgo"
-      },
-      "specialty": "Optometry",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"},
+        "dateModified": "2026-05-17",
         "inLanguage": "es-DO",
         "url": "https://www.contactgo.net/blog/lentes-contacto-ninos-adolescentes-rd"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Equipo editorial */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
@@ -171,9 +165,9 @@ export default function Page() {
               </svg>
             </div>
             <div className="text-sm">
-              <p className="font-bold text-gray-900 mb-0.5">Información médica revisada</p>
+              <p className="font-bold text-gray-900 mb-0.5">Información editorial</p>
               <p className="text-gray-600 leading-relaxed">
-                Escrito por <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · · <span className="text-gray-400"> Última revisión: mayo 2026</span>
+                Elaborado por el equipo editorial de ContactGo.
               </p>
             </div>
           </div>

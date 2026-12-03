@@ -20,7 +20,7 @@ export default function Page() {
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Manzanilla Sophia precio en República Dominicana — ¿Para qué sirve?</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 6 min · Junio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Equipo editorial · ⏱ 6 min · Junio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>La <strong>Manzanilla Sophia</strong> es una de las gotas oftálmicas más populares en República Dominicana — usada por generaciones para el alivio de la irritación ocular con ingredientes naturales. En ContactGo la tienes disponible a RD$600 con entrega en 24 horas.</p>

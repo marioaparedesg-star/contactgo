@@ -1,8 +1,9 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 
 // canonical
 export const metadata = {
@@ -16,7 +17,7 @@ export const metadata = {
   },
   alternates: { canonical: 'https://www.contactgo.net/blog/solucion-limpieza-lentes-contacto' },
   title: 'Cómo elegir la mejor solución para lentes de contacto — ContactGo',
-  description: 'Guía completa sobre soluciones de limpieza para lentes de contacto en RD. Opti-Free, ReNu, Prolub — cuál usar y cómo limpiar correctamente.',
+  description: 'Guía de soluciones multipropósito para lentes de contacto en RD. Compara las presentaciones de Opti-Free PureMoist, Prolub Hyfresh y Dream Eye disponibles en el catálogo.',
 }
 
 export default function Page() {
@@ -39,7 +40,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optómetra certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
@@ -68,10 +69,9 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las soluciones disponibles en ContactGo</h2>
             {[
-              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: 'RD$900', desc: 'La más recomendada para lentes de silicona hidrogel (Biofinity, Air Optix, ACUVUE Oasys). Tecnología POLYQUAD + ALDOX sin mercurio.', ideal: 'Silicona hidrogel', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
-              { nombre: 'ReNu Advanced', marca: 'Bausch+Lomb', precio: 'RD$850', desc: 'Fórmula HydraGlyde para alta hidratación. Compatible con todos los lentes blandos. Precio muy accesible.', ideal: 'Todos los lentes blandos', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
-              { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: 'RD$900', desc: 'La solución más popular en el mercado dominicano. Multipropósito — limpia, enjuaga, desinfecta y conserva. Precio competitivo.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
-              { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: 'RD$800', desc: 'Opción económica para uso diario. Funciona bien con lentes de hidrogel convencional.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
+              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />, desc: 'Consulta las indicaciones del fabricante y verifica la compatibilidad con tu tipo de lente.', ideal: 'Silicona hidrogel', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
+              { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: <BlogCatalogPrice slug="prolub-hyfresh-solucion-multiproposito-dominicana" />, desc: 'Solución multipropósito para limpieza, enjuague, desinfección y conservación de lentes blandos.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
+              { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: <BlogCatalogPrice slug="dream-eye-solucion-lentes-contacto-dominicana" />, desc: 'Presentación de 80 ml. Revisa las indicaciones de uso y compatibilidad en la ficha.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
             ].map(s => (
               <div key={s.nombre} className="bg-white border border-gray-100 rounded-2xl p-4 mb-3">
                 <div className="flex justify-between items-start gap-2 mb-1">
@@ -130,19 +130,13 @@ export default function Page() {
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "Comité de Optometría de ContactGo",
-        "url": "https://www.contactgo.net/autor/equipo-contactgo"
-      },
-      "specialty": "Optometry",
+        "dateModified": "2026-05-17""specialty": "Optometry",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"},
         "inLanguage": "es-DO",
         "url": "https://www.contactgo.net/blog/solucion-limpieza-lentes-contacto"
       })}} />
       
-          {/* Autor médico verificado */}
+          {/* Equipo editorial */}
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <div className="flex items-start gap-3">
             <div className="shrink-0 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-0.5">
@@ -151,9 +145,9 @@ export default function Page() {
               </svg>
             </div>
             <div className="text-sm">
-              <p className="font-bold text-gray-900 mb-0.5">Información médica revisada</p>
+              <p className="font-bold text-gray-900 mb-0.5">Información editorial</p>
               <p className="text-gray-600 leading-relaxed">
-                Escrito por <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · · <span className="text-gray-400"> Última revisión: mayo 2026</span>
+                Elaborado por el equipo editorial de ContactGo.
               </p>
             </div>
           </div>
@@ -168,7 +162,7 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué solución multipropósito es mejor para lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Para uso general, Opti-Free Puremoist de Alcon es una de las mejores opciones: limpia, desinfecta, aclara y lubrica en un solo paso. Para ojos secos, Prolub Hyfresh ofrece mayor hidratación. Ambas disponibles en ContactGo.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Opti-Free PureMoist y Prolub Hyfresh son soluciones multipropósito para el cuidado de lentes de contacto. No sustituyen las gotas oftálmicas para tratar el ojo seco. Revisa las instrucciones del fabricante y la compatibilidad con tu lente.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar agua para limpiar los lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

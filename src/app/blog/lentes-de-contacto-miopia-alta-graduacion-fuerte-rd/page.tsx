@@ -1,6 +1,7 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
@@ -13,13 +14,13 @@ const meta: BlogMeta = {
   category: 'Salud',
   faq: [
     { q: '¿Hasta cuántas dioptrías cubren los lentes de contacto en RD?',
-      a: 'La mayoría de marcas estándar cubren hasta -6.00 o -8.00. Para graduaciones altas (más de -8.00, hasta -15.00 y más), se necesitan versiones XR (Extended Range) como Biofinity XR, ACUVUE Oasys XR o Air Optix XR. Estos requieren pedido especial con 2-3 semanas de espera.' },
+      a: 'El rango de graduación depende del modelo y de los parámetros disponibles. ContactGo lista Biofinity XR para graduaciones altas; consulta su ficha y confirma que el valor exacto de tu receta esté disponible.' },
     { q: '¿Por qué mi graduación de lentes de contacto es diferente a mis gafas si tengo miopía alta?',
-      a: 'Se llama "efecto vértice". Cuando la graduación de tus gafas es mayor a -4.00, la distancia entre el cristal y el ojo (12mm) hace que necesites una graduación ligeramente MENOR en lentes de contacto (que están directamente sobre la córnea). Por ejemplo, -8.00 en gafas puede equivaler a -7.25 en lentes. Nuestra calculadora hace la conversión automáticamente.' },
+      a: 'Se llama "efecto vértice". En graduaciones altas, la distancia entre el cristal de las gafas y el ojo puede modificar el poder requerido para el lente de contacto. La conversión debe realizarla un profesional; no uses una calculadora ni la receta de gafas para elegir lentes por tu cuenta.' },
     { q: '¿Puedo usar lentes de contacto con -10.00 o -12.00 en RD?',
-      a: 'Sí, con Biofinity XR (Extended Range) que cubre hasta -15.00 esférico. Requiere ordenarse (no siempre hay stock inmediato). También hay opciones ACUVUE Oasys en rangos altos. Escríbenos por WhatsApp para verificar disponibilidad de tu graduación exacta.' },
+      a: 'Biofinity XR aparece en el catálogo para graduaciones esféricas altas, con disponibilidad según el valor exacto. Consulta la ficha y confirma el parámetro con tu receta de lentes de contacto.' },
     { q: '¿Son más caros los lentes de contacto para miopía alta?',
-      a: 'Ligeramente. Los XR de Biofinity cuestan alrededor de RD$5,200-5,800 vs RD$4,025 del Biofinity estándar. Para uso diario, un año de lentes mensuales XR ronda los RD$62,000-70,000, aún mucho más económico que gafas nuevas de alta graduación con antireflejante premium.' },
+      a: 'El precio depende del modelo y de la graduación. Consulta las fichas del catálogo para conocer los importes vigentes de Biofinity XR y Biofinity estándar.' },
   ],
   relatedSlugs: [
     'biofinity-xr-precio-republica-dominicana',
@@ -68,25 +69,25 @@ export default function Page() {
         <li>Gafas -12.00 → lente de contacto -10.25</li>
         <li>Gafas -15.00 → lente de contacto -12.50</li>
       </ul>
-      <p>Si compras lentes con la misma graduación de tus gafas, vas a ver borroso o forzarás demasiado. En ContactGo nuestra <Link href="/receta">calculadora automática</Link> hace la conversión con el ajuste vértice ya incluido.</p>
+      <p>Si compras lentes con la misma graduación de tus gafas, vas a ver borroso o forzarás demasiado. La conversión debe formar parte de una receta específica para lentes de contacto emitida por un profesional. La receta de gafas no sustituye esa adaptación.</p>
 
       <h2>Marcas disponibles en RD para miopía alta</h2>
 
       <h3>Hasta -8.00 → cualquier marca estándar</h3>
       <p>Todas las marcas líderes cubren rangos hasta -8.00 con sus productos regulares:</p>
       <ul>
-        <li><strong>Biofinity</strong> — RD$3,650 (mensual)</li>
-        <li><strong>ACUVUE Oasys</strong> — RD$3,350 (mensual)</li>
-        <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (mensual)</li>
-        <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,350 (diario)</li>
+        <li><strong>Biofinity</strong> — <BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /> (mensual)</li>
+        <li><strong>ACUVUE Oasys</strong> — <BlogCatalogPrice slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /> (quincenal)</li>
+        <li><strong>Bausch+Lomb Ultra</strong> — <BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /> (mensual)</li>
+        <li><strong>1-DAY ACUVUE Moist</strong> — <BlogCatalogPrice slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /> (diario)</li>
       </ul>
 
       <h3>De -8.00 a -12.00 → versiones XR (Extended Range)</h3>
       <p>Cuando pasas de -8.00, necesitas versiones especiales:</p>
       <ul>
-        <li><strong>Biofinity XR</strong> — cubre hasta -15.00 esférico. RD$5,200-5,800. Pedido especial, disponibilidad en 2-3 semanas.</li>
-        <li><strong>ACUVUE Oasys 1-Day</strong> en rangos altos — cubre hasta -12.00.</li>
-        <li><strong>Air Optix HydraGlyde</strong> — hasta -10.00 estándar.</li>
+        <li><strong>Biofinity XR</strong> — disponible para graduaciones esféricas altas según la ficha del catálogo. Precio vigente: <BlogCatalogPrice slug="biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana" />. Confirma el valor exacto antes de comprar.</li>
+        <li>Otros modelos solo deben considerarse si la ficha del fabricante y tu receta confirman que cubren tu graduación.</li>
+        
       </ul>
 
       <h3>Más de -12.00 → opciones limitadas</h3>
@@ -119,23 +120,23 @@ export default function Page() {
       <h2>Costo real de usar lentes de contacto con miopía alta</h2>
       <p>Comparativa anual (uso diario con lentes mensuales Biofinity XR):</p>
       <ul>
-        <li>6 cajas de 6 lentes/año (2 lentes/mes) × RD$5,500 = <strong>RD$66,000 anuales</strong></li>
-        <li>+ solución multipropósito 12 frascos × RD$1,000 = RD$12,000</li>
-        <li><strong>Total: RD$78,000 al año</strong></li>
+        <li>Consulta el precio vigente de Biofinity XR: <BlogCatalogPrice slug="biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana" />.</li>
+        <li>Si utilizas lentes reutilizables, considera también la solución multipropósito: <BlogCatalogPrice slug="opti-free-puremoist-solucion-multiproposito-dominicana" />.</li>
+        
       </ul>
-      <p>Comparado con: unas gafas premium de alta graduación con cristales de índice 1.74 + antireflejante Zeiss cuestan RD$18,000-35,000 pero duran 2-3 años. El costo por año es similar (~RD$10-15k anuales en gafas), pero los lentes de contacto ofrecen una experiencia visual y estética muy superior.</p>
+      <p>El costo anual depende de la graduación, la frecuencia de reemplazo, el número de cajas y los productos de cuidado. Compara el gasto total con la alternativa de gafas que te indique tu profesional.</p>
 
       <h2>Cómo pedir tus lentes XR en ContactGo</h2>
       <p>Como los lentes XR no son stock regular, seguimos este proceso:</p>
       <ol>
-        <li>Nos contactas por <strong>WhatsApp (809) 694-2268</strong> con tu graduación exacta de gafas.</li>
-        <li>Confirmamos disponibilidad en el distribuidor autorizado (CooperVision RD).</li>
-        <li>Te confirmamos tiempo estimado (usualmente 2-3 semanas).</li>
-        <li>Envías el pago con el 50% de adelanto (política estándar para pedidos especiales).</li>
-        <li>Recibes tus lentes con envío gratuito a domicilio.</li>
+        <li>Nos contactas por <strong>WhatsApp (809) 694-2268</strong> con tu receta vigente específica para lentes de contacto.</li>
+        <li>Confirmamos la disponibilidad del modelo y la graduación en el catálogo y con el proveedor.</li>
+        <li>Te confirmamos el plazo de entrega según el modelo y la graduación.</li>
+        <li>Confirmas el pedido y las condiciones de pago indicadas por el checkout.</li>
+        <li>Recibes tu pedido con el costo de envío calculado según el destino. El envío gratis aplica a partir del mínimo publicado en el sitio.</li>
       </ol>
 
-      <p>Si aún no tienes claro qué graduación de lentes te corresponde a partir de tu receta de gafas, prueba nuestra <Link href="/receta">calculadora gratuita</Link>.</p>
+      <p>Si no tienes una receta vigente específica para lentes de contacto, consulta a un optometrista u oftalmólogo. La receta de gafas no sustituye la adaptación para lentes de contacto.</p>
     </BlogArticle>
   )
 }

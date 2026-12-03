@@ -48,10 +48,10 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Qué son los lentes de contacto?", "acceptedAnswer": { "@type": "Answer", "text": "Los lentes de contacto son dispositivos médicos ópticos que se colocan directamente sobre la córnea del ojo para corregir defectos visuales como miopía, hipermetropía, astigmatismo y presbicia, o para cambiar el color de los ojos." } },
               { "@type": "Question", "name": "¿Cuántos tipos de lentes de contacto existen?", "acceptedAnswer": { "@type": "Answer", "text": "Existen principalmente dos grandes categorías: lentes blandos (hidrogel y silicona hidrogel) y lentes rígidos permeables al gas. Los blandos se dividen según su reemplazo en diarios, quincenales y mensuales." } },
-              { "@type": "Question", "name": "¿Los lentes de contacto necesitan receta médica?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Los lentes de contacto graduados requieren una prescripción óptica actualizada, emitida por un optometrista u oftalmólogo. Solo los lentes de color sin graduación pueden adquirirse sin receta." } },
+              { "@type": "Question", "name": "¿Los lentes de contacto necesitan receta médica?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Los lentes de contacto graduados requieren una prescripción óptica actualizada, emitida por un optometrista u oftalmólogo. ContactGo solicita una receta vigente y orientación profesional para todos los lentes de contacto, incluidos los de color sin graduación." } },
               { "@type": "Question", "name": "¿Cuánto duran los lentes de contacto?", "acceptedAnswer": { "@type": "Answer", "text": "Depende del tipo: los lentes diarios se descartan al final del día, los quincenales duran 14 días y los mensuales duran 30 días de uso. Nunca se deben usar más allá de su período indicado." } },
               { "@type": "Question", "name": "¿Son seguros los lentes de contacto?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, cuando se usan correctamente. Son seguros para millones de personas en todo el mundo. La clave está en seguir las instrucciones de uso, higiene y reemplazo indicadas por el fabricante y tu especialista." } },
-              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo puedes comprar lentes de contacto directo del fabricante de ACUVUE, Air Optix, Biofinity, Bausch+Lomb y más marcas con entrega de 24 a 72 horas para lentes esféricos y de colores en toda República Dominicana." } }
+              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo puedes consultar el catálogo de lentes de contacto de ACUVUE, Air Optix, Biofinity, Bausch+Lomb y otras marcas. Los plazos dependen del tipo de lente y del destino." } }
             ]
           },
           {
@@ -87,7 +87,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optometrista certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial · Información general</p>
           </div>
         </div>
 
@@ -132,7 +132,7 @@ export default function Page() {
             <p className="mt-3">A diferencia de las gafas, que corrigen la visión desde una distancia de varios centímetros del ojo, los lentes de contacto trabajan en contacto directo con la córnea. Esto los convierte en una alternativa más natural visualmente, con un campo de visión más amplio y sin los reflejos o distorsiones que a veces producen las gafas.</p>
             <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4">
               <p className="text-sm font-semibold text-blue-800">📌 Dato importante</p>
-              <p className="text-sm text-blue-700 mt-1">Los lentes de contacto son dispositivos médicos regulados. En muchos países, incluida República Dominicana, los lentes graduados requieren prescripción médica emitida por un optometrista u oftalmólogo.</p>
+              <p className="text-sm text-blue-700 mt-1">Los lentes de contacto son dispositivos médicos regulados. ContactGo solicita una receta vigente y una adaptación profesional para todos los lentes de contacto, incluso los cosméticos sin graduación.</p>
             </div>
             <p className="mt-4">Los lentes de contacto pueden corregir:</p>
             <ul className="space-y-2 mt-2">
@@ -334,13 +334,13 @@ export default function Page() {
               <li><strong>Prueba de adaptación:</strong> Te pondrán un lente de muestra para verificar el ajuste y la comodidad.</li>
               <li><strong>Seguimiento:</strong> Después de usar los lentes durante unas semanas, suele haber una revisión de seguimiento.</li>
             </ol>
-            <p className="mt-3">¿No tienes tu receta a mano? Usa nuestra <Link href="/receta" className="text-primary-600 font-semibold hover:underline">calculadora de receta gratuita</Link> para encontrar los lentes más compatibles con tu prescripción de gafas. También puedes <Link href="/blog/como-leer-receta-optica-rd" className="text-primary-600 hover:underline">aprender a leer tu receta óptica aquí</Link>.</p>
+            <p className="mt-3">¿No tienes tu receta de lentes de contacto? Consulta con un optometrista u oftalmólogo para obtener una evaluación y adaptación. La receta de gafas no sustituye una prescripción para lentes de contacto. También puedes <Link href="/blog/como-leer-receta-optica-rd" className="text-primary-600 hover:underline">aprender a leer tu receta óptica aquí</Link>.</p>
           </section>
 
           {/* Sección 9 */}
           <section id="marcas">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Las mejores marcas disponibles en República Dominicana</h2>
-            <p>En ContactGo ofrecemos las principales marcas de lentes de contacto del mundo, todas directo del fabricante y selladas de fábrica:</p>
+            <p>En ContactGo puedes consultar marcas y presentaciones de lentes de contacto disponibles en el catálogo:</p>
             <div className="grid grid-cols-2 gap-3 mt-4">
               {[
                 { marca: 'ACUVUE®', fab: 'Johnson & Johnson', estrella: 'ACUVUE Oasys', link: '/marca/acuvue' },
@@ -384,7 +384,7 @@ export default function Page() {
                 'Los lentes de contacto son dispositivos médicos que corrigen la visión directamente sobre la córnea.',
                 'Existen diarios, quincenales y mensuales — cada uno con sus ventajas específicas.',
                 'La silicona hidrogel es el material premium actual, con 5x más transmisión de oxígeno.',
-                'Necesitas una prescripción médica para los lentes graduados.',
+                'ContactGo solicita una receta vigente para todos los lentes de contacto, incluidos los cosméticos sin graduación.',
                 'La higiene correcta es fundamental para evitar infecciones.',
                 'La mayoría de personas con defectos visuales pueden usar lentes de contacto.',
               ].map((item, i) => (
@@ -422,10 +422,10 @@ export default function Page() {
               {[
                 { q: '¿Qué son los lentes de contacto?', a: 'Los lentes de contacto son dispositivos médicos ópticos que se colocan directamente sobre la córnea para corregir defectos visuales como miopía, hipermetropía, astigmatismo y presbicia, o para cambiar el color de los ojos.' },
                 { q: '¿Cuántos tipos de lentes de contacto existen?', a: 'Existen dos grandes categorías: blandos (los más comunes, de hidrogel o silicona hidrogel) y rígidos permeables al gas. Los blandos se dividen según su frecuencia de reemplazo: diarios, quincenales y mensuales.' },
-                { q: '¿Los lentes de contacto necesitan receta médica?', a: 'Sí, los lentes graduados requieren prescripción de un optometrista u oftalmólogo. Solo los lentes de color puramente estéticos (sin graduación) pueden adquirirse sin receta.' },
+                { q: '¿Los lentes de contacto necesitan receta médica?', a: 'Sí, los lentes graduados requieren prescripción de un optometrista u oftalmólogo. ContactGo solicita una receta vigente y orientación profesional para todos los lentes de contacto, incluidos los de color sin graduación.' },
                 { q: '¿Cuánto duran los lentes de contacto?', a: 'Depende del tipo: los diarios se descartan al final del día, los quincenales duran 14 días y los mensuales 30 días. Nunca deben usarse más tiempo del indicado.' },
                 { q: '¿Son seguros los lentes de contacto?', a: 'Sí, cuando se usan correctamente y se mantiene una buena higiene. Millones de personas los usan a diario sin problemas. La clave está en seguir las instrucciones del fabricante y tu especialista.' },
-                { q: '¿Dónde comprar lentes de contacto en República Dominicana?', a: 'En ContactGo ofrecemos más de 30 productos de las principales marcas mundiales, directo del fabricante, con entrega de 24 a 72 horas para lentes esféricos y de colores en todo el país.' },
+                { q: '¿Dónde comprar lentes de contacto en República Dominicana?', a: 'En ContactGo puedes consultar los productos activos del catálogo. Los plazos dependen del tipo de lente y del destino.' },
               ].map(({ q, a }, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">
@@ -444,7 +444,7 @@ export default function Page() {
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
             <p>Los lentes de contacto son una solución óptica moderna, segura y cómoda para millones de personas en todo el mundo. Desde corregir la miopía hasta cambiar el color de los ojos, la variedad de opciones disponibles hace que prácticamente cualquier persona pueda encontrar el lente perfecto para su estilo de vida y necesidades visuales.</p>
-            <p className="mt-3">En República Dominicana, ContactGo te ofrece acceso a las mejores marcas del mundo — ACUVUE, Air Optix, Biofinity, Bausch+Lomb — con entrega directa a tu puerta en 24 a 72 horas para lentes esféricos y de colores. Si quieres dar el paso a los lentes de contacto, el primer paso siempre es consultar con tu optometrista para obtener tu prescripción. Lo segundo es encontrar la marca y el tipo que más se adapta a ti. Y lo tercero... es que te los llevamos a donde estés.</p>
+            <p className="mt-3">En República Dominicana, ContactGo te ofrece acceso a las marcas disponibles en el catálogo — ACUVUE, Air Optix, Biofinity, Bausch+Lomb — con entrega directa a tu puerta según el tipo de lente: 24 a 72 horas para esféricos y colores sin graduación, 1 a 5 días para multifocales y 25 a 45 días para tóricos. Si quieres dar el paso a los lentes de contacto, el primer paso siempre es consultar con tu optometrista para obtener tu prescripción. Lo segundo es encontrar la marca y el tipo que más se adapta a ti. Y lo tercero... es que te los llevamos a donde estés.</p>
           </section>
         </div>
 
@@ -458,7 +458,7 @@ export default function Page() {
             </div>
             <div className="text-sm">
               <p className="font-bold text-gray-900 mb-0.5">Información médica verificada</p>
-              <p className="text-gray-600">Escrito por el <strong>Equipo ContactGo</strong>, Especialistas en Salud Visual · <span className="text-gray-400">Última revisión: junio 2026</span></p>
+              <p className="text-gray-600">Elaborado por el equipo editorial de ContactGo.</p>
             </div>
           </div>
         </div>
@@ -471,7 +471,7 @@ export default function Page() {
         {/* CTA */}
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">¿Listo para encontrar tus lentes de contacto?</h3>
-          <p className="text-sm text-gray-600 mb-4">Más de 30 productos, directo del fabricante. Entrega en 24-72h en toda República Dominicana.</p>
+          <p className="text-sm text-gray-600 mb-4">Catálogo de productos activos. Plazos de entrega según tipo de lente y destino.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
               Ver catálogo completo →

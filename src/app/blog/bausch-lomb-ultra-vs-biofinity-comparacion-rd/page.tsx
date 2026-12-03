@@ -1,19 +1,20 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'bausch-lomb-ultra-vs-biofinity-comparacion-rd',
   title: 'Bausch+Lomb ULTRA vs Biofinity — Comparación Completa RD 2026',
   h1: 'Bausch+Lomb ULTRA vs Biofinity: dos mensuales, ¿cuál gana?',
-  description: 'Dos de los lentes mensuales más recetados en RD, comparados a fondo: precio, tecnología de hidratación y para quién es mejor cada uno. Precios reales RD 2026.',
+  description: 'Comparación general entre dos lentes mensuales de silicona hidrogel. Consulta sus fichas para conocer precios y presentaciones vigentes.',
   publishedAt: '2026-09-03',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Bausch+Lomb ULTRA o Biofinity?',
-      a: 'Biofinity es ligeramente más económico: RD$3,650 la caja de 6, frente a RD$3,750 de ULTRA. La diferencia es pequeña — el criterio de elección debería basarse más en comodidad que en precio.' },
+      a: 'Los precios cambian según el catálogo. Compara los importes vigentes y consulta a tu profesional para elegir el diseño adecuado.' },
     { q: '¿Cuál tiene mejor transmisión de oxígeno?',
       a: 'Biofinity usa comfilcon A, con muy buena permeabilidad al oxígeno; ULTRA usa un material similar de silicona hidrogel con enfoque en retención de humedad (MoistureSeal). Ambos son aptos para uso diario prolongado.' },
     { q: '¿Alguno es mejor para ojo seco?',
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Ambos son mensuales, ambos son silicona hidrogel, y ambos tienen legiones de usuarios fieles en RD. La diferencia entre ellos está más en los detalles de tecnología que en el precio — aquí te explicamos qué son esos detalles y a quién le conviene cada uno.</p>
+      <p>Ambos son lentes mensuales de silicona hidrogel. La comparación debe considerar la receta, la adaptación y las características que describe cada fabricante.</p>
 
       <h2>La tabla comparativa</h2>
 
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Bausch+Lomb ULTRA®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,750</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><BlogCatalogPrice slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td><td><BlogCatalogPrice slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (samfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Tecnología destacada</td><td>MoistureSeal®</td><td>Aquaform Technology</td></tr>
@@ -76,7 +77,7 @@ export default function Page() {
       <ul>
         <li>✅ Buscas el lente mensual más recetado a nivel mundial, con más historial de uso</li>
         <li>✅ Priorizas transmisión de oxígeno muy alta para uso prolongado</li>
-        <li>✅ El precio ligeramente menor (RD$100 por caja, RD$1,200 al año) es relevante para tu presupuesto</li>
+        <li>✅ Has comparado el precio vigente y la frecuencia de reemplazo</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>

@@ -1,12 +1,14 @@
-export const revalidate = 86400
+export const dynamic = 'force-dynamic'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import BlogCatalogPrice from '@/components/blog/BlogCatalogPrice'
+import { getBlogProduct, formatBlogPrice } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys Astigmatism precio en RD 2026 — ContactGo',
-  description: 'Precio de ACUVUE Oasys for Astigmatism en República Dominicana: RD$5,800 la caja de 6. También 1-DAY ACUVUE Moist Astig. Entrega de 25 a 45 días. Originales J&J.',
+  description: 'Precio de ACUVUE Oasys for Astigmatism en República Dominicana: consulta la ficha del producto para conocer el precio actual la caja de 6. También 1-DAY ACUVUE Moist Astig. Entrega de 25 a 45 días. Productos ACUVUE de Johnson & Johnson.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-oasys-for-astigmatism-precio-rd' },
   openGraph: {
     type: 'article',
@@ -18,25 +20,27 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const blogProducts = (await Promise.all(["acuvue-oasys-for-astigmatism-lentes-toricos-dominicana","acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana","biofinity-toric-lentes-astigmatismo-coopervision-dominicana","clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana","avaira-vitality-toric-lentes-astigmatismo-dominicana","biofinity-xr-toric-lentes-alta-graduacion-dominicana"].map(getBlogProduct))).filter(Boolean)
   const PRODUCTOS = [
-    { nombre: 'ACUVUE® OASYS® for Astigmatism 6u', precio: 6250, tipo: 'Quincenal tórico', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', tag: '⭐ Más recomendado' },
-    { nombre: '1-DAY ACUVUE® MOIST® for Astigmatism 30u', precio: 6250, tipo: 'Diario tórico', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', tag: 'Máxima higiene' },
+    { nombre: 'ACUVUE® OASYS® for Astigmatism 6u', precio: <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />, tipo: 'Quincenal tórico', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', tag: '⭐ Más recomendado' },
+    { nombre: '1-DAY ACUVUE® MOIST® for Astigmatism 30u', precio: <BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" />, tipo: 'Diario tórico', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', tag: 'Máxima higiene' },
   ]
 
   const FAQS = [
-    { q: '¿Cuánto cuestan los ACUVUE Oasys for Astigmatism en RD?', a: 'En ContactGo el ACUVUE Oasys for Astigmatism cuesta RD$5,800 la caja de 6 lentes (uso quincenal). El 1-DAY ACUVUE Moist for Astigmatism también está disponible a RD$5,800 la caja de 30 lentes.' },
+    { q: '¿Cuánto cuestan los ACUVUE Oasys for Astigmatism en RD?', a: 'En ContactGo el ACUVUE Oasys for Astigmatism cuesta consulta la ficha del producto para conocer el precio actual la caja de 6 lentes (uso quincenal). El 1-DAY ACUVUE Moist for Astigmatism también está disponible a consulta la ficha del producto para conocer el precio actual la caja de 30 lentes.' },
     { q: '¿Qué es el ACUVUE Oasys for Astigmatism?', a: 'Es un lente de contacto quincenal diseñado específicamente para personas con astigmatismo. Combina la tecnología HYDRACLEAR® Plus con el sistema BLINK STABILISED® que mantiene el lente orientado correctamente con cada parpadeo para una visión nítida constante.' },
     { q: '¿Sirve el ACUVUE Oasys normal para el astigmatismo?', a: 'No. El ACUVUE Oasys estándar es para miopía e hipermetropía sin astigmatismo. Para astigmatismo necesitas específicamente el ACUVUE Oasys for Astigmatism o el 1-DAY ACUVUE Moist for Astigmatism.' },
     { q: '¿Cuántos cilindros corrige el ACUVUE Oasys for Astigmatism?', a: 'El ACUVUE Oasys for Astigmatism está disponible en CYL de -0.75, -1.25, -1.75 y -2.25. Para cilindros mayores (-2.75 o más), otras opciones como Biofinity XR Toric pueden ser más adecuadas.' },
     { q: '¿Cómo sé si necesito lentes tóricos?', a: 'Si tu receta tiene valores de CYL (cilindro) y AXIS (eje), entonces tienes astigmatismo y necesitas lentes tóricos. Puedes verificarlo con nuestra calculadora de receta gratuita.' },
-    { q: '¿Dónde comprar ACUVUE Oasys for Astigmatism en República Dominicana?', a: 'ContactGo ofrece el ACUVUE Oasys for Astigmatism y el 1-DAY ACUVUE Moist for Astigmatism con entrega de 25 a 45 días. Son a través de canales de distribución autorizados.' },
+    { q: '¿Dónde comprar ACUVUE Oasys for Astigmatism en República Dominicana?', a: 'ContactGo ofrece el ACUVUE Oasys for Astigmatism y el 1-DAY ACUVUE Moist for Astigmatism con entrega de 25 a 45 días. Son a través de catálogo ContactGo.' },
   ]
 
   return (
     <>
       <Navbar />
       <main className="max-w-2xl mx-auto px-4 py-12 pb-24">
+    <section className="mb-6 rounded-xl border border-gray-200 bg-gray-50 p-4"><h2 className="mb-3 text-lg font-bold text-gray-900">Precios vigentes en el catálogo de ContactGo</h2>{blogProducts.length ? <ul className="space-y-2">{blogProducts.map(product => <li key={product!.slug} className="flex flex-wrap items-center justify-between gap-2 text-sm"><span className="text-gray-700">{product!.nombre}</span><strong className="text-gray-900">{formatBlogPrice(product!.precio)}</strong></li>)}</ul> : <p className="text-sm text-gray-600">Consulta los precios y la disponibilidad en las fichas de producto.</p>}<p className="mt-3 text-xs text-gray-500">Los precios se consultan desde el catálogo y se actualizan cuando cambia la ficha del producto.</p></section>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "ACUVUE Oasys for Astigmatism precio en República Dominicana 2026",
@@ -69,7 +73,7 @@ export default function Page() {
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en lentes tóricos · Actualizado el 24 de noviembre de 2026</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Equipo editorial · Información general · Actualizado el 24 de noviembre de 2026</p></div>
         </div>
 
         {/* Precios destacados */}
@@ -85,7 +89,7 @@ export default function Page() {
                 <p className="text-xs text-gray-500">{tipo} · Johnson & Johnson</p>
               </div>
               <div className="text-right shrink-0 ml-3">
-                <p className="font-black text-gray-900">RD${precio.toLocaleString()}</p>
+                <p className="font-black text-gray-900">{precio}</p>
                 <p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Comprar →</p>
               </div>
             </Link>
@@ -151,7 +155,7 @@ export default function Page() {
                   {[
                     ['Reemplazo', 'Quincenal (14 días)', 'Diario (1 día)'],
                     ['Presentación', '6 lentes por caja', '30 lentes por caja'],
-                    ['Precio en RD', 'RD$5,800', 'RD$5,800'],
+                    ['Precio en RD', <BlogCatalogPrice slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" />, <BlogCatalogPrice slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" />],
                     ['Reemplazo', 'Quincenal', 'Diario'],
                     ['Requiere solución', 'Sí', 'No'],
                     ['Higiene', 'Buena', 'Máxima'],
@@ -214,12 +218,12 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    { nombre: 'ACUVUE Oasys for Astig.', precio: 'RD$5,800', tipo: 'Quincenal', cyl: '-2.25', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
-                    { nombre: '1-DAY ACUVUE Moist Astig.', precio: 'RD$5,800', tipo: 'Diario', cyl: '-1.75', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
-                    { nombre: 'Biofinity® Toric', precio: 'RD$4,800', tipo: 'Mensual', cyl: '-2.25', slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
-                    { nombre: 'clariti® 1 day toric', precio: 'RD$4,250', tipo: 'Diario', cyl: '-1.75', slug: 'clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
-                    { nombre: 'Avaira Vitality® Toric', precio: 'RD$4,150', tipo: 'Mensual', cyl: '-2.25', slug: 'avaira-vitality-toric-lentes-astigmatismo-dominicana' },
-                    { nombre: 'Biofinity® XR Toric', precio: 'RD$4,800', tipo: 'Mensual', cyl: '-5.75', slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
+                    { nombre: 'ACUVUE Oasys for Astig.', precio: 'consulta la ficha del producto para conocer el precio actual', tipo: 'Quincenal', cyl: '-2.25', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
+                    { nombre: '1-DAY ACUVUE Moist Astig.', precio: 'consulta la ficha del producto para conocer el precio actual', tipo: 'Diario', cyl: '-1.75', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
+                    { nombre: 'Biofinity® Toric', precio: 'consulta la ficha del producto para conocer el precio actual', tipo: 'Mensual', cyl: '-2.25', slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
+                    { nombre: 'clariti® 1 day toric', precio: 'consulta la ficha del producto para conocer el precio actual', tipo: 'Diario', cyl: '-1.75', slug: 'clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
+                    { nombre: 'Avaira Vitality® Toric', precio: 'consulta la ficha del producto para conocer el precio actual', tipo: 'Mensual', cyl: '-2.25', slug: 'avaira-vitality-toric-lentes-astigmatismo-dominicana' },
+                    { nombre: 'Biofinity® XR Toric', precio: 'consulta la ficha del producto para conocer el precio actual', tipo: 'Mensual', cyl: '-5.75', slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
                   ].map(({ nombre, precio, tipo, cyl, slug }, i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100">

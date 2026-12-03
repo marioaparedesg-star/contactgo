@@ -4,7 +4,7 @@ import { BLOG_SLUGS } from '@/lib/blogSlugs.generated'
 export default async function sitemap() {
   const sb = await createServerSupabaseClient()
 
-  const { data: products } = await sb.from('products').select('slug, id, updated_at').eq('activo', true).or('archivado.is.null,archivado.eq.false')
+  const { data: products } = await sb.from('products').select('slug, updated_at').eq('activo', true).not('slug', 'is', null).neq('slug', '').or('archivado.is.null,archivado.eq.false')
 
   // Blog: los artículos son carpetas de rutas estáticas de Next.js (no hay
   // tabla blog_posts en la DB). BLOG_SLUGS se genera automáticamente antes
@@ -13,7 +13,10 @@ export default async function sitemap() {
   // puede usar fs.readdirSync() aquí en tiempo de ejecución porque Vercel
   // no empaqueta las carpetas fuente dentro de la función serverless —
   // causaba un 500 en producción la primera vez que se intentó así).
-  const blogSlugs = BLOG_SLUGS
+  // No anunciar en sitemap landings locales con contenido casi idéntico;
+  // se mantienen rastreables con noindex mientras se desarrollan versiones únicas.
+  const excludedUntilUnique = new Set(['lentes-contacto-azua', 'lentes-contacto-bani-peravia', 'lentes-contacto-barahona'])
+  const blogSlugs = BLOG_SLUGS.filter((slug) => !excludedUntilUnique.has(slug))
 
   const now = new Date()
 
@@ -52,7 +55,7 @@ export default async function sitemap() {
   }))
 
   const productUrls = (products ?? []).map(p => ({
-    url: `https://www.contactgo.net/producto/${p.slug || p.id}`,
+    url: `https://www.contactgo.net/producto/${p.slug}`,
     lastModified: p.updated_at ? new Date(p.updated_at) : now,
     changeFrequency: 'weekly' as const,
     priority: 0.85,
