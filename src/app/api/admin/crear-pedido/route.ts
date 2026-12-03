@@ -141,7 +141,7 @@ export async function POST(req: NextRequest) {
             i.axis_od || i.axis_oi ? `Eje OD/OI: ${i.axis_od || '—'} / ${i.axis_oi || '—'}` : '',
             i.add_od || i.add_oi ? `Adición OD/OI: ${i.add_od || '—'} / ${i.add_oi || '—'}` : '',
           ].filter(Boolean)
-          return `• ${i.nombre} × ${i.cantidad} — ${money(i.subtotal)}${details.length ? `\\n  ${details.join(' | ')}` : ''}`
+          return `• ${i.nombre} × ${i.cantidad} — ${money(i.subtotal)}${details.length ? `\n  ${details.join(' | ')}` : ''}`
         }),
         '',
         `Subtotal: ${money(subtotal)}`,
@@ -154,7 +154,7 @@ export async function POST(req: NextRequest) {
         '',
         'ContactGo · contactgo.net',
       ].filter(Boolean)
-      return NextResponse.json({ok:true,quote_text:quoteLines.join('\\n'),message:'Cotización lista para compartir por WhatsApp.'})
+      return NextResponse.json({ok:true,quote_text:quoteLines.join('\n'),message:'Cotización lista para compartir por WhatsApp.'})
     }
 
     if (action === 'quote') {
