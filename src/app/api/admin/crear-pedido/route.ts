@@ -166,7 +166,7 @@ export async function POST(req: NextRequest) {
         '*ContactGo*',
         'contactgo.net',
       ]
-      return NextResponse.json({ok:true,quote_text:quoteLines.join('\\n'),message:'Cotización lista para compartir por WhatsApp.'})
+      return NextResponse.json({ok:true,quote_text:quoteLines.join('\n'),message:'Cotización lista para compartir por WhatsApp.'})
     }
 
     if (action === 'quote') {
