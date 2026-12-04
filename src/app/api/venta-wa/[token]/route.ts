@@ -238,7 +238,78 @@ export async function POST(
       suscripcion: null,
     }))
     const { error: itemsErr } = await sb.from('order_items').insert(itemsRows)
-    if (itemsErr) console.error('[venta-wa] order_items error:', itemsErr.message)
+    if (itemsErr) {
+      console.error('[venta-wa] order_items error:', itemsErr.message)
+      // No dejar órdenes huérfanas ni completar el enlace si faltan sus productos.
+      await sb.from('order_items').delete().eq('order_id', order.id)
+      await sb.from('orders').delete().eq('id', order.id)
+      throw new Error('No se pudieron guardar los productos del pedido. No se completó la venta; puedes intentarlo nuevamente.')
+    }
+
+    // Guardar la receta del pedido cuando el formulario de WhatsApp incluya graduación.
+    // La receta original se conserva tal como fue proporcionada; los parámetros del
+    // producto se guardan por separado en order_items.
+    const rxItem = (link.items ?? []).find((i: any) =>
+      i.sph_od != null || i.sph_oi != null || i.cyl_od != null ||
+      i.cyl_oi != null || i.axis_od != null || i.axis_oi != null ||
+      i.sph != null || i.cyl != null || i.axis != null
+    )
+    if (rxItem) {
+      const rxValues = {
+        od_sph: rxItem.sph_od ?? rxItem.sph ?? null,
+        od_cyl: rxItem.cyl_od ?? rxItem.cyl ?? null,
+        od_axis: rxItem.axis_od ?? rxItem.axis ?? null,
+        oi_sph: rxItem.sph_oi ?? rxItem.sph ?? null,
+        oi_cyl: rxItem.cyl_oi ?? rxItem.cyl ?? null,
+        oi_axis: rxItem.axis_oi ?? rxItem.axis ?? null,
+      }
+      const hasRx = Object.values(rxValues).some(value => value != null)
+      if (hasRx) {
+        const rxPayload = {
+          user_id: userId,
+          nombre: 'Receta de lentes de contacto',
+          od_sph: rxValues.od_sph == null ? null : String(rxValues.od_sph),
+          od_cyl: rxValues.od_cyl == null ? null : String(rxValues.od_cyl),
+          od_axis: rxValues.od_axis == null ? null : String(rxValues.od_axis),
+          oi_sph: rxValues.oi_sph == null ? null : String(rxValues.oi_sph),
+          oi_cyl: rxValues.oi_cyl == null ? null : String(rxValues.oi_cyl),
+          oi_axis: rxValues.oi_axis == null ? null : String(rxValues.oi_axis),
+          notas: 'Registrada desde un pedido de WhatsApp.',
+        }
+        const { data: rx, error: rxError } = await sb.from('prescriptions').insert(rxPayload).select('id').single()
+        if (rxError || !rx) {
+          await sb.from('order_items').delete().eq('order_id', order.id)
+          await sb.from('orders').delete().eq('id', order.id)
+          throw new Error('No se pudo guardar la receta del pedido. La venta no fue completada.')
+        }
+        const { error: savedRxError } = await sb.from('saved_prescriptions').insert({
+          user_id: userId,
+          nombre: rxPayload.nombre,
+          od_sph: rxValues.od_sph,
+          od_cyl: rxValues.od_cyl,
+          od_axis: rxValues.od_axis,
+          oi_sph: rxValues.oi_sph,
+          oi_cyl: rxValues.oi_cyl,
+          oi_axis: rxValues.oi_axis,
+          notas: rxPayload.notas,
+          es_principal: false,
+        })
+        if (savedRxError) {
+          await sb.from('prescriptions').delete().eq('id', rx.id)
+          await sb.from('order_items').delete().eq('order_id', order.id)
+          await sb.from('orders').delete().eq('id', order.id)
+          throw new Error('No se pudo guardar la receta en la cuenta del cliente. La venta no fue completada.')
+        }
+        const { error: orderRxError } = await sb.from('orders').update({ receta_id: rx.id }).eq('id', order.id)
+        if (orderRxError) {
+          await sb.from('saved_prescriptions').delete().eq('user_id', userId).eq('nombre', rxPayload.nombre).eq('created_at', new Date().toISOString())
+          await sb.from('prescriptions').delete().eq('id', rx.id)
+          await sb.from('order_items').delete().eq('order_id', order.id)
+          await sb.from('orders').delete().eq('id', order.id)
+          throw new Error('No se pudo vincular la receta al pedido. La venta no fue completada.')
+        }
+      }
+    }
 
     // Para cuentas nuevas, generar un enlace de un solo uso para establecer contraseña.
     // Si el enlace falla, el pedido queda registrado y el correo se reintenta desde soporte;
@@ -257,12 +328,18 @@ export async function POST(
     }
 
     // Marcar link como completado
-    await sb
+    const { error: linkUpdateError } = await sb
       .from('venta_whatsapp_links')
       .update({ estado: 'completado', order_id: order.id, completado_at: new Date().toISOString() })
       .eq('id', link.id)
+    if (linkUpdateError) {
+      await sb.from('order_items').delete().eq('order_id', order.id)
+      await sb.from('orders').delete().eq('id', order.id)
+      throw new Error('No se pudo cerrar correctamente el enlace de venta. No se completó el registro.')
+    }
 
-    // Enviar confirmación por email. El enlace de contraseña solo se incluye
+    // Enviar confirmación por email. Los artículos ya existen y contienen la
+    // relación con products.imagen_url para que la plantilla incluya la foto. El enlace de contraseña solo se incluye
     // cuando se trata de una cuenta nueva creada desde esta venta.
     try {
       const { enviarNotificacionPedido } = await import('@/lib/email/order-notifications')
