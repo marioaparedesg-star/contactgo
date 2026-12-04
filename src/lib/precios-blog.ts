@@ -35,7 +35,7 @@ export const PRECIOS_BLOG = {
   "PROCLEAR_MULTI_XR":   18500,
   "PROCLEAR_MULTI_TOR":  20000,
   // ── COLOR ─────────────────────────────────────────────────────
-  "AIR_OPTIX_COLORS":    2625,
+  "AIR_OPTIX_COLORS":    1990,
   "LUNARE":              2250,
   // ── SOLUCIONES ────────────────────────────────────────────────
   "OPTI_FREE_90ML":      750,
