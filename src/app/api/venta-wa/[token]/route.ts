@@ -282,7 +282,7 @@ export async function POST(
           await sb.from('orders').delete().eq('id', order.id)
           throw new Error('No se pudo guardar la receta del pedido. La venta no fue completada.')
         }
-        const { error: savedRxError } = await sb.from('saved_prescriptions').insert({
+        const { data: savedRx, error: savedRxError } = await sb.from('saved_prescriptions').insert({
           user_id: userId,
           nombre: rxPayload.nombre,
           od_sph: rxValues.od_sph,
@@ -293,8 +293,8 @@ export async function POST(
           oi_axis: rxValues.oi_axis,
           notas: rxPayload.notas,
           es_principal: false,
-        })
-        if (savedRxError) {
+        }).select('id').single()
+        if (savedRxError || !savedRx) {
           await sb.from('prescriptions').delete().eq('id', rx.id)
           await sb.from('order_items').delete().eq('order_id', order.id)
           await sb.from('orders').delete().eq('id', order.id)
@@ -302,7 +302,7 @@ export async function POST(
         }
         const { error: orderRxError } = await sb.from('orders').update({ receta_id: rx.id }).eq('id', order.id)
         if (orderRxError) {
-          await sb.from('saved_prescriptions').delete().eq('user_id', userId).eq('nombre', rxPayload.nombre).eq('created_at', new Date().toISOString())
+          await sb.from('saved_prescriptions').delete().eq('id', savedRx.id)
           await sb.from('prescriptions').delete().eq('id', rx.id)
           await sb.from('order_items').delete().eq('order_id', order.id)
           await sb.from('orders').delete().eq('id', order.id)
