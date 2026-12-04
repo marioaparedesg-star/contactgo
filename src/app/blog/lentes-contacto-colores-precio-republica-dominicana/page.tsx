@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto de colores precio en RD 2026 — ContactGo',
-  description: 'Air Optix Colors y Lunare precio en República Dominicana. Desde RD$2,000. Con y sin graduación. Entrega 24 a 72 horas. Originales de Alcon y CooperVision.',
+  description: 'Air Optix Colors y Lunare precio en República Dominicana. Desde RD$1,990. Con y sin graduación. Entrega 24 a 72 horas. Originales de Alcon y CooperVision.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-colores-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -32,7 +32,7 @@ export default function Page() {
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
             "url": "https://www.contactgo.net/blog/lentes-contacto-colores-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo los Air Optix COLORS cuestan RD$2,625 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor RD$2,250. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.'}},{"@type":"Question","name":'¿Los lentes de contacto de colores necesitan receta?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes de color sin graduación (plano) no necesitan receta médica. Los lentes de color con graduación sí requieren prescripción. En ContactGo puedes comprar ambas versiones de Air Optix COLORS: con o sin graduación.'}},{"@type":"Question","name":'¿Los lentes de color dañan los ojos?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes de color certificados, usados correctamente, son seguros. El riesgo surge con lentes falsificados o de venta informal sin control de calidad. En ContactGo todos los lentes son directo del fabricante y certificados.'}},{"@type":"Question","name":'¿Cuánto duran los lentes de contacto de colores?',"acceptedAnswer":{"@type":"Answer","text":'Los Air Optix COLORS y Lunare Tri-Kolor son de uso mensual — duran 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.'}},{"@type":"Question","name":'¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?',"acceptedAnswer":{"@type":"Answer","text":'Sí. ContactGo entrega Air Optix COLORS y Lunare Tri-Kolor en toda la República Dominicana en 24 a 72 horas. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.'}},{"@type":"Question","name":'¿Air Optix Colors o Lunare — cuál elegir?',"acceptedAnswer":{"@type":"Answer","text":'Air Optix COLORS de Alcon ofrece 12 colores y silicona hidrogel de alta calidad (Dk/t 138), ideal para uso diario hasta 16 horas. Lunare Tri-Kolor es la opción más accesible para uso ocasional. Si usas lentes frecuentemente, Air Optix COLORS es la mejor inversión.'}}] },
+            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo los Air Optix COLORS cuestan RD$1,990 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor RD$2,250. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.'}},{"@type":"Question","name":'¿Los lentes de contacto de colores necesitan receta?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes de color sin graduación (plano) no necesitan receta médica. Los lentes de color con graduación sí requieren prescripción. En ContactGo puedes comprar ambas versiones de Air Optix COLORS: con o sin graduación.'}},{"@type":"Question","name":'¿Los lentes de color dañan los ojos?',"acceptedAnswer":{"@type":"Answer","text":'Los lentes de color certificados, usados correctamente, son seguros. El riesgo surge con lentes falsificados o de venta informal sin control de calidad. En ContactGo todos los lentes son directo del fabricante y certificados.'}},{"@type":"Question","name":'¿Cuánto duran los lentes de contacto de colores?',"acceptedAnswer":{"@type":"Answer","text":'Los Air Optix COLORS y Lunare Tri-Kolor son de uso mensual — duran 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.'}},{"@type":"Question","name":'¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?',"acceptedAnswer":{"@type":"Answer","text":'Sí. ContactGo entrega Air Optix COLORS y Lunare Tri-Kolor en toda la República Dominicana en 24 a 72 horas. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.'}},{"@type":"Question","name":'¿Air Optix Colors o Lunare — cuál elegir?',"acceptedAnswer":{"@type":"Answer","text":'Air Optix COLORS de Alcon ofrece 12 colores y silicona hidrogel de alta calidad (Dk/t 138), ideal para uso diario hasta 16 horas. Lunare Tri-Kolor es la opción más accesible para uso ocasional. Si usas lentes frecuentemente, Air Optix COLORS es la mejor inversión.'}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -67,7 +67,7 @@ export default function Page() {
                 <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="font-medium text-primary-600 hover:underline text-sm">AIR OPTIX® COLORS 2u</Link>
                 <span className="ml-2 text-[10px] bg-teal-50 text-primary-600 px-1.5 py-0.5 rounded-full font-bold">12 colores · Mensual</span>
               </td>
-              <td className="py-3 text-right font-black text-gray-900">RD$2,625</td>
+              <td className="py-3 text-right font-black text-gray-900">RD$1,990</td>
             </tr>
             <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
               <td className="py-3 pr-3">
@@ -129,7 +129,7 @@ export default function Page() {
                   <li>→ No necesitas receta médica</li>
                   <li>→ SPH = 0.00 (plano)</li>
                   <li>→ Solo para cambiar el color del ojo</li>
-                  <li>→ Mismo precio: RD$2,625</li>
+                  <li>→ Mismo precio: RD$1,990</li>
                 </ul>
               </div>
               <div className="border border-blue-100 rounded-xl p-4 bg-blue-50/30">
@@ -165,7 +165,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los Air Optix COLORS cuestan RD$2,625 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor RD$2,250. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los Air Optix COLORS cuestan RD$1,990 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor RD$2,250. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de contacto de colores necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
