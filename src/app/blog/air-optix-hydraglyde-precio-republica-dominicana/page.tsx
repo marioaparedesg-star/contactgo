@@ -22,7 +22,7 @@ export default function Page() {
   const PRECIOS = [
     { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: 4375, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
     { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: 7250, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
-    { nombre: 'AIR OPTIX® COLORS 2u', precio: 2625, tipo: 'Mensual', link: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
+    { nombre: 'AIR OPTIX® COLORS 2u', precio: 1990, tipo: 'Mensual', link: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
   ]
 
   const FAQS = [
