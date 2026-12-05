@@ -12,7 +12,7 @@ const meta: BlogMeta = {
   readMinutes: 5,
   category: 'Entrega',
   faq: [
-    { q: '¿Hasta qué hora puedo pedir para que llegue el mismo día?',
+    { q: '¿Puedo pedir para recibir el mismo día?',
       a: 'ContactGo no garantiza entrega el mismo día. El plazo estándar para productos disponibles es de 24 a 72 horas, según destino y disponibilidad. Escríbenos por WhatsApp si necesitas una opción más rápida para confirmar si existe una ruta disponible.' },
     { q: '¿Todos los productos se entregan en 24 a 72 horas?',
       a: 'No. Los multifocales suelen requerir de 1 a 5 días y los tóricos bajo pedido, de 25 a 45 días. La disponibilidad y el destino también pueden cambiar el plazo.' },
@@ -58,9 +58,9 @@ export default function Page() {
 
       <p>Los <strong>pedidos especiales</strong> — como graduaciones muy altas fuera del rango estándar, o versiones XR (rango extendido) que algunas marcas requieren pedir directamente al proveedor — no están disponibles de inmediato, sin importar qué tan rápido quiera procesarse el pedido. Esto puede tomar semanas adicionales, y ninguna tienda seria puede prometerte lo contrario.</p>
 
-      <h2>Si no llegas a tiempo para el mismo día, ¿qué sigue?</h2>
+      <h2>¿Qué hago si necesito los lentes antes del plazo estándar?</h2>
 
-      <p>La gran mayoría de tiendas especializadas en RD ofrecen <strong>entrega en 24-72 horas</strong> como estándar — que sigue siendo rápido para la mayoría de situaciones. Si tu necesidad es realmente urgente (por ejemplo, un viaje al día siguiente), tu mejor opción es escribir directo por WhatsApp explicando tu situación específica — muchas tiendas tienen más flexibilidad para casos puntuales de la que muestra el checkout estándar de la web.</p>
+      <p>En ContactGo el plazo estándar es de <strong>24 a 72 horas</strong> para productos disponibles. Si tu necesidad es urgente, escríbenos por WhatsApp para confirmar si existe una ruta anterior; no podemos garantizar una entrega el mismo día.</p>
 
       <h2>Consejo para no llegar a esta situación de nuevo</h2>
 
