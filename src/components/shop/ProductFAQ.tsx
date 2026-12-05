@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { ChevronRight } from 'lucide-react'
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 // FAQ específicas por producto — tienen prioridad sobre las de categoría.
 // Se usa el nombre EXACTO de products.nombre como llave. Solo los productos
@@ -305,7 +306,7 @@ const FAQS_BY_TYPE: Record<string, { q: string; a: string }[]> = {
     { q: '¿Los lentes son para miopía e hipermetropía?', a: 'Sí, los lentes esféricos corrigen tanto miopía (valores negativos) como hipermetropía (valores positivos). Los valores van del -12.00 al +8.00 según el producto.' },
   ],
   torico: [
-    { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos se fabrican a medida según tu graduación específica (Esfera, Cilindro y Eje). Los lentes tóricos están bajo pedido y su entrega es de 25 a 45 días.' },
+    { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos se fabrican a medida según tu graduación específica (Esfera, Cilindro y Eje). Los lentes tóricos están bajo pedido y su entrega estimada es de ${CONTACTGO_INFO.delivery.toric}.' },
     { q: '¿Qué diferencia hay entre lentes tóricos y esféricos?', a: 'Los lentes tóricos tienen una curvatura especial que corrige el astigmatismo. Tienen un diseño estabilizado para que no roten con el parpadeo, manteniendo la visión nítida.' },
     { q: '¿Qué información de mi receta necesito?', a: 'Para lentes tóricos necesitas la Esfera, el Cilindro y el Eje de tu receta. Estos tres valores son obligatorios y aparecen en cualquier receta óptica.' },
     { q: '¿Puedo usar lentes tóricos si tengo astigmatismo leve?', a: 'Sí, los lentes tóricos están disponibles desde -0.75 de cilindro. Para astigmatismo leve suelen ser muy efectivos.' },
@@ -337,7 +338,7 @@ const FAQS_BY_TYPE: Record<string, { q: string; a: string }[]> = {
 }
 
 const FAQS_GENERAL = [
-  { q: '¿Hacen envíos a toda República Dominicana?', a: 'Los plazos de entrega son iguales en todo el país: esféricos y lentes de colores, de 24 a 72 horas; multifocales, de 1 a 5 días; tóricos bajo pedido, de 25 a 45 días.' },
+  { q: '¿Hacen envíos a toda República Dominicana?', a: 'Los plazos varían según el tipo de lente y el destino: esféricos, ${CONTACTGO_INFO.delivery.spherical}; color, ${CONTACTGO_INFO.delivery.color}; multifocales, ${CONTACTGO_INFO.delivery.multifocal}; tóricos bajo pedido, ${CONTACTGO_INFO.delivery.toric}.' },
   { q: '¿Cómo garantizan la autenticidad de los productos?', a: 'Trabajamos a través de canales de distribución autorizados. Los productos se entregan sellados y en su empaque original, con la información de lote y vencimiento indicada por el fabricante.' },
   { q: '¿Puedo devolver mi pedido?', a: 'Sí, en 30 días si el producto viene defectuoso o no es lo que pediste. Los lentes sin abrir y en su empaque original también son elegibles para devolución.' },
 ]
