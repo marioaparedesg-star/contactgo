@@ -16,7 +16,7 @@ export const metadata = {
   },
   alternates: { canonical: 'https://www.contactgo.net/blog/solucion-limpieza-lentes-contacto' },
   title: 'Cómo elegir la mejor solución para lentes de contacto — ContactGo',
-  description: 'Guía completa sobre soluciones de limpieza para lentes de contacto en RD. Opti-Free, ReNu, Prolub — cuál usar y cómo limpiar correctamente.',
+  description: 'Guía de soluciones multipropósito activas en ContactGo: Opti-Free PureMoist, Dream Eye, Prolub Hyfresh y Sprainer. Precios actuales y uso correcto.',
 }
 
 export default function Page() {
@@ -68,10 +68,10 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las soluciones disponibles en ContactGo</h2>
             {[
-              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: 'RD$900', desc: 'La más recomendada para lentes de silicona hidrogel (Biofinity, Air Optix, ACUVUE Oasys). Tecnología POLYQUAD + ALDOX sin mercurio.', ideal: 'Silicona hidrogel', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
-              { nombre: 'ReNu Advanced', marca: 'Bausch+Lomb', precio: 'RD$850', desc: 'Fórmula HydraGlyde para alta hidratación. Compatible con todos los lentes blandos. Precio muy accesible.', ideal: 'Todos los lentes blandos', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
-              { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: 'RD$900', desc: 'La solución más popular en el mercado dominicano. Multipropósito — limpia, enjuaga, desinfecta y conserva. Precio competitivo.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
-              { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: 'RD$800', desc: 'Opción económica para uso diario. Funciona bien con lentes de hidrogel convencional.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
+              { nombre: 'Opti-Free® PureMoist', marca: 'Alcon', precio: 'RD$650', desc: 'La más recomendada para lentes de silicona hidrogel (Biofinity, Air Optix, ACUVUE Oasys). Tecnología POLYQUAD + ALDOX sin mercurio.', ideal: 'Silicona hidrogel', href: '/producto/opti-free-puremoist-solucion-multiproposito-dominicana' },
+              { nombre: 'Sprainer Solución Espumosa', marca: 'SPRAINER', precio: 'RD$1,200', desc: 'Solución espumosa para limpieza de lentes de contacto. Sigue las instrucciones de uso del fabricante.', ideal: 'Limpieza según indicaciones del producto', href: '/producto/sprainer-solucion-espumosa-lentes-contacto-dominicana' },
+              { nombre: 'Prolub Hyfresh', marca: 'Norsa', precio: 'RD$900', desc: 'Una opción multipropósito disponible en el catálogo activo. Multipropósito — limpia, enjuaga, desinfecta y conserva. Precio competitivo.', ideal: 'Lentes blandos convencionales', href: '/producto/prolub-hyfresh-solucion-multiproposito-dominicana' },
+              { nombre: 'Dream Eye Solución', marca: 'Dream Eye', precio: 'RD$650', desc: 'Opción económica para uso diario. Funciona bien con lentes de hidrogel convencional.', ideal: 'Lentes blandos estándar', href: '/producto/dream-eye-solucion-lentes-contacto-dominicana' },
             ].map(s => (
               <div key={s.nombre} className="bg-white border border-gray-100 rounded-2xl p-4 mb-3">
                 <div className="flex justify-between items-start gap-2 mb-1">
