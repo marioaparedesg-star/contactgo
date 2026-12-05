@@ -22,7 +22,7 @@ export default function Page() {
                 { q: "¿Puedo llevar solución para lentes de contacto en el avión hacia RD?", a: "Sí, siempre que el envase sea de 100ml o menos y vaya dentro de la bolsa transparente de líquidos junto con tus demás artículos de higiene." },
                 { q: "¿Las cajas de lentes de contacto cuentan como líquido en el aeropuerto?", a: "No. Las cajas de lentes desechables (diarios, quincenales o mensuales) no se consideran líquido y puedes llevarlas sin restricción en tu equipaje de mano." },
                 { q: "¿Qué aeropuertos de República Dominicana tienen esta regla?", a: "Todos: Las Américas (SDQ) en Santo Domingo, Punta Cana (AILA), Puerto Plata (POP), Santiago (STI), La Romana (LRM) y Samaná (AZS) siguen los mismos estándares de seguridad de la IATA." },
-                { q: "Se me olvidaron los lentes de contacto, ¿puedo comprar en RD?", a: "Sí. ContactGo entrega lentes de las principales marcas (ACUVUE, Biofinity, Air Optix) directo a tu hotel en Punta Cana, Santo Domingo y toda República Dominicana en 24 a 72 horas para lentes esféricos." }
+                { q: "Se me olvidaron los lentes de contacto, ¿puedo comprar en RD?", a: "Sí. ContactGo entrega lentes de las principales marcas (ACUVUE, Biofinity, Air Optix) directo a tu hotel en Punta Cana, Santo Domingo y toda República Dominicana según el tipo de lente y su disponibilidad para lentes esféricos." }
   ]
 
   return (
@@ -42,7 +42,7 @@ export default function Page() {
               { "@type": "Question", "name": "¿Puedo llevar solución para lentes de contacto en el avión hacia RD?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, siempre que el envase sea de 100ml o menos y vaya dentro de la bolsa transparente de líquidos junto con tus demás artículos de higiene." } },
               { "@type": "Question", "name": "¿Las cajas de lentes de contacto cuentan como líquido en el aeropuerto?", "acceptedAnswer": { "@type": "Answer", "text": "No. Las cajas de lentes desechables (diarios, quincenales o mensuales) no se consideran líquido y puedes llevarlas sin restricción en tu equipaje de mano." } },
               { "@type": "Question", "name": "¿Qué aeropuertos de República Dominicana tienen esta regla?", "acceptedAnswer": { "@type": "Answer", "text": "Todos: Las Américas (SDQ) en Santo Domingo, Punta Cana (AILA), Puerto Plata (POP), Santiago (STI), La Romana (LRM) y Samaná (AZS) siguen los mismos estándares de seguridad de la IATA." } },
-              { "@type": "Question", "name": "Se me olvidaron los lentes de contacto, ¿puedo comprar en RD?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de las principales marcas (ACUVUE, Biofinity, Air Optix) directo a tu hotel en Punta Cana, Santo Domingo y toda República Dominicana en 24 a 72 horas para lentes esféricos." } }
+              { "@type": "Question", "name": "Se me olvidaron los lentes de contacto, ¿puedo comprar en RD?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de las principales marcas (ACUVUE, Biofinity, Air Optix) directo a tu hotel en Punta Cana, Santo Domingo y toda República Dominicana según el tipo de lente y su disponibilidad para lentes esféricos." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -100,7 +100,7 @@ export default function Page() {
 
           <section id="comprar-al-llegar">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Y si se te olvidan o se te dañan al llegar a RD?</h2>
-            <p>Si llegas a República Dominicana y descubres que olvidaste tus lentes, se te dañó el estuche o se te acabó la solución, no necesitas salir a buscar una óptica física. ContactGo entrega directo a tu hotel o Airbnb en Punta Cana, Bávaro, Cap Cana, Santo Domingo y el resto del país en 24 a 72 horas para lentes esféricos, con pago seguro por tarjeta internacional a través de AZUL.</p>
+            <p>Si llegas a República Dominicana y descubres que olvidaste tus lentes, se te dañó el estuche o se te acabó la solución, no necesitas salir a buscar una óptica física. ContactGo entrega directo a tu hotel o Airbnb en Punta Cana, Bávaro, Cap Cana, Santo Domingo y el resto del país según el tipo de lente y su disponibilidad para lentes esféricos, con pago seguro por tarjeta internacional a través de AZUL.</p>
           </section>
 
           <section id="faq">
