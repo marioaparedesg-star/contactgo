@@ -37,14 +37,14 @@ export default function Page() {
             "description": "Compra lentes de contacto con entrega en Santiago Rodríguez. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h. Sin salir de casa. Pago con AZUL.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-07-24", "dateModified": "2026-07-24",
+            "datePublished": "2026-07-24", "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/lentes-contacto-santiago-rodriguez", "inLanguage": "es-DO",
             "about": { "@type": "Place", "name": "Santiago Rodríguez", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío se calcula al momento del checkout según tu dirección exacta. Consulta el costo exacto al agregar tu dirección de entrega." } },
-              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
+              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 72 horas estimadas para productos disponibles, según destino. No se garantiza entrega el mismo día; el plazo estándar es de 24 a 72 horas para productos disponibles." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Santiago Rodríguez?', a: 'Sí. ContactGo entrega lentes de contacto en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas hábiles.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
+                { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 72 horas estimadas para productos disponibles, según destino. No se garantiza entrega el mismo día; el plazo estándar es de 24 a 72 horas para productos disponibles.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
