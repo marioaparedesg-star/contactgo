@@ -45,7 +45,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-72h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
-              { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,875, Biofinity desde RD$4,750 y Air Optix desde RD$4,375, con entrega incluida en Santo Domingo." } },
+              { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,875, Biofinity desde RD$3,650 y Air Optix desde RD$3,700, con envío de RD$250 en Santo Domingo; gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega en 24 a 72 horas en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
             ]
           },
