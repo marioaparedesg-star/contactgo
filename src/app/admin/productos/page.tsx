@@ -63,13 +63,21 @@ export default function AdminProductos() {
   const sb = createClient()
 
   const load = async () => {
-    const { data, error } = await sb.from('products').select('*').order('tipo').order('nombre')
+    const [{ data, error }, { data: costs, error: costError }] = await Promise.all([
+      sb.from('products').select('*').order('tipo').order('nombre'),
+      sb.from('product_costs').select('product_id,costo_promedio'),
+    ])
     if (error) {
       console.error('[admin/productos] Error cargando productos:', error.message)
       toast.error('No se pudo cargar el catálogo')
       return
     }
-    setProducts(data ?? [])
+    if (costError) console.error('[admin/productos] Error cargando costos vigentes:', costError.message)
+    const costMap = new Map((costs ?? []).map((row: any) => [row.product_id, Number(row.costo_promedio ?? 0)]))
+    setProducts((data ?? []).map((product: any) => ({
+      ...product,
+      costo: costMap.has(product.id) ? costMap.get(product.id) : product.costo,
+    })))
   }
 
   useEffect(() => { load() }, [])
@@ -119,12 +127,22 @@ export default function AdminProductos() {
     }
     if (editing) {
       const { error } = await sb.from('products').update(payload).eq('id', editing.id)
-      if (!error) { toast.success('Producto actualizado'); setShowForm(false); setEditing(null); load() }
-      else { console.error('[admin/productos] Error actualizando:', error.message); toast.error('Error al actualizar el producto') }
+      if (error) { console.error('[admin/productos] Error actualizando:', error.message); toast.error('Error al actualizar el producto'); return }
+      const { error: costError } = await sb.from('product_costs').upsert({
+        product_id: editing.id, costo_promedio: costo, costo_ultimo: costo, updated_at: new Date().toISOString()
+      }, { onConflict: 'product_id' })
+      if (costError) { console.error('[admin/productos] Error guardando costo:', costError.message); toast.error('Producto actualizado, pero no se pudo actualizar el costo vigente'); return }
+      toast.success('Producto actualizado')
+      setShowForm(false); setEditing(null); load()
     } else {
-      const { error } = await sb.from('products').insert([{ ...payload, activo: true }])
-      if (!error) { toast.success('Producto creado'); setShowForm(false); load() }
-      else { console.error('[admin/productos] Error creando:', error.message); toast.error('Error al crear el producto') }
+      const { data: createdProduct, error } = await sb.from('products').insert([{ ...payload, activo: true }]).select('id').single()
+      if (error || !createdProduct) { console.error('[admin/productos] Error creando:', error?.message); toast.error('Error al crear el producto'); return }
+      const { error: costError } = await sb.from('product_costs').upsert({
+        product_id: createdProduct.id, costo_promedio: costo, costo_ultimo: costo, updated_at: new Date().toISOString()
+      }, { onConflict: 'product_id' })
+      if (costError) { console.error('[admin/productos] Error guardando costo inicial:', costError.message); toast.error('Producto creado, pero no se pudo guardar el costo vigente'); return }
+      toast.success('Producto creado')
+      setShowForm(false); load()
     }
   }
 
@@ -203,11 +221,19 @@ export default function AdminProductos() {
           }
           if (VARIANT_TYPES.includes(tipo as any)) payload.stock = existing.stock ?? 0
           const { error } = await sb.from('products').update(payload).eq('id', existing.id)
-          if (!error) updated++; else errors++
+          if (error) { errors++; continue }
+          const { error: costError } = await sb.from('product_costs').upsert({
+            product_id: existing.id, costo_promedio: costo, costo_ultimo: costo, updated_at: new Date().toISOString()
+          }, { onConflict: 'product_id' })
+          if (costError) errors++; else updated++
         } else {
           if (VARIANT_TYPES.includes(tipo as any)) payload.stock = 0
-          const { error } = await sb.from('products').insert([payload])
-          if (!error) created++; else errors++
+          const { data: createdProduct, error } = await sb.from('products').insert([payload]).select('id').single()
+          if (error || !createdProduct) { errors++; continue }
+          const { error: costError } = await sb.from('product_costs').upsert({
+            product_id: createdProduct.id, costo_promedio: costo, costo_ultimo: costo, updated_at: new Date().toISOString()
+          }, { onConflict: 'product_id' })
+          if (costError) errors++; else created++
         }
       }
 
