@@ -27,8 +27,9 @@ export async function GET(req: NextRequest) {
 
   const { data: products } = await getSb()
     .from('products')
-    .select('id, nombre, descripcion, precio, imagen_url, slug, tipo, marca, stock, activo')
+    .select('id, nombre, descripcion, precio, imagen_url, slug, tipo, marca, stock, activo, gtin, upc, ean, codigo_fabricante')
     .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
     .gt('stock', 0)
     .order('tipo')
 
@@ -46,6 +47,10 @@ export async function GET(req: NextRequest) {
       : `${p.nombre} — disponible en ContactGo República Dominicana con entrega a domicilio.`
     const nombre     = (p.nombre ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
     const marca      = (p.marca ?? BRAND).replace(/&/g,'&amp;')
+    const gtin = String(p.gtin ?? p.ean ?? p.upc ?? '').replace(/[^0-9]/g, '')
+    const gtinLine = [8, 12, 13, 14].includes(gtin.length) ? `<g:gtin>${gtin}</g:gtin>` : ''
+    const mpn = p.codigo_fabricante ? `<g:mpn>${String(p.codigo_fabricante).replace(/&/g,'&amp;')}</g:mpn>` : ''
+    const identifierExists = gtinLine || mpn ? 'yes' : 'no'
 
     return `    <item>
       <g:id>${p.id}</g:id>
@@ -59,11 +64,9 @@ export async function GET(req: NextRequest) {
       <g:brand>${marca}</g:brand>
       <g:google_product_category>2271</g:google_product_category>
       <g:product_type>${categoria}</g:product_type>
-      <g:identifier_exists>false</g:identifier_exists>
-      <g:shipping>
-        <g:country>DO</g:country>
-        <g:price>200 ${CURRENCY}</g:price>
-      </g:shipping>
+      ${gtinLine}
+      ${mpn}
+      <g:identifier_exists>${identifierExists}</g:identifier_exists>
     </item>`
   }).join('\n')
 
