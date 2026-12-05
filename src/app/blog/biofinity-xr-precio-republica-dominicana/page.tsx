@@ -3,8 +3,9 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { getDeliveryPolicyText } from '@/lib/contactgo-policy'
 export const metadata: Metadata = {
-  title: 'Biofinity XR precio en República Dominicana 2026 — Alta graduación', description: 'Precio de Biofinity XR en RD: esférico RD$4,200 · Toric RD$9,400. Lentes para alta graduación CooperVision. Disponibles en ContactGo. Esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país; tórico: 25 a 45 días.',
+  title: 'Biofinity XR precio en República Dominicana 2026 — Alta graduación', description: 'Precio de Biofinity XR en RD: esférico RD$4,200 · Toric RD$9,400. Lentes para alta graduación CooperVision. Disponibles en ContactGo. ${getDeliveryPolicyText()}',
   alternates: { canonical: 'https://www.contactgo.net/blog/biofinity-xr-precio-republica-dominicana' },
   openGraph: { type: 'article', title: 'Biofinity® XR precio en República Dominicana 2026 — Lentes para alta graduación', description: 'Precio de Biofinity XR en RD: esférico RD$4,200 · Toric RD$9,400. Lentes para alta graduación CooperVision. Disponibles en ContactGo con esférico: entrega de 24 a 72 horas; tórico: 25 a 45 días.', url: 'https://www.contactgo.net/blog/biofinity-xr-precio-republica-dominicana', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/biofinity-xr-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Biofinity® XR precio en República Dominicana 2026 — Lentes para alta graduación' }] },
 }
@@ -50,7 +51,7 @@ export default function Page() {
         <p className="text-blue-700">Un usuario con SPH -12 puede usar Biofinity esférico estándar (hasta -12) o Biofinity XR. Para SPH -13 o mayor, el XR es la única opción en lentes mensuales de silicona hidrogel disponibles en ContactGo.</p>
       </div>
     </section>
-      <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Esférico: 24–48 h en Santo Domingo y Santiago; 24–72 h en el resto del país · Tórico: 25 a 45 días</h2>
+      <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — {getDeliveryPolicyText()}</h2>
         <div className="space-y-2">            <Link href="/producto/biofinity-xr-lentes-alta-graduacion-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity XR 6u</p><p className="text-xs text-gray-500">Alta graduación esférica — mensual</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$4,200</span></Link>
             <Link href="/producto/biofinity-xr-toric-lentes-alta-graduacion-astigmatismo-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity XR Toric 6u</p><p className="text-xs text-gray-500">Alta grad. + astigmatismo — mensual</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$9,400</span></Link>
             <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity 6u</p><p className="text-xs text-gray-500">Estándar mensual CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,650</span></Link></div>
