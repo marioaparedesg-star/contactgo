@@ -11,13 +11,50 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/envios-y-entregas' },
   title: 'Envíos y Entregas | ContactGo — Lentes de Contacto RD',
-  description: 'Información sobre envíos y entregas de lentes de contacto en República Dominicana. Esféricos: Entrega en 24 a 72 horas en todo el país. Los tiempos estimados de entrega varían según el tipo de lente.',
+  description: 'Envíos de lentes de contacto en RD: RD$250 en Gran Santo Domingo, RD$350 en el interior y gratis desde RD$8,000. Entrega estimada de 24 a 72 horas según destino y disponibilidad; productos especiales pueden tardar más.',
+}
+
+const shippingSettingsSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Política de envíos y entregas de ContactGo",
+  "url": "https://www.contactgo.net/envios-y-entregas",
+  "mainEntity": [
+    {
+      "@type": "ShippingRateSettings",
+      "@id": "https://www.contactgo.net/envios-y-entregas#gran-santo-domingo",
+      "shippingLabel": "DO-standard",
+      "shippingDestination": [
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo Este" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo Oeste" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo Norte" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Los Alcarrizos" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Boca Chica" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Pantoja" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Pedro Brand" },
+        { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "La Guáyiga" }
+      ],
+      "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
+      "freeShippingThreshold": { "@type": "MonetaryAmount", "value": "8000", "currency": "DOP" }
+    },
+    {
+      "@type": "ShippingRateSettings",
+      "@id": "https://www.contactgo.net/envios-y-entregas#interior",
+      "shippingLabel": "DO-standard",
+      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
+      "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
+      "freeShippingThreshold": { "@type": "MonetaryAmount", "value": "8000", "currency": "DOP" }
+    }
+  ]
 }
 
 export default function EnviosPage() {
   return (
     <>
       <Navbar />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(shippingSettingsSchema) }} />
       <main className="pb-20">
         <section className="bg-gradient-to-br from-teal-600 to-teal-600 text-white py-14 px-4 text-center">
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Envíos y Entregas</h1>
