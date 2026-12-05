@@ -45,18 +45,40 @@ export default function CuponesPage() {
   }
 
   const guardar = async () => {
-    if (!form.codigo || !form.valor) { toast.error('Código y valor requeridos'); return }
+    const codigo = form.codigo.trim().toUpperCase()
+    const valor = Number(form.valor)
+    const limite = form.limite_usos ? Number(form.limite_usos) : null
+    if (!/^[A-Z0-9_-]{3,30}$/.test(codigo)) {
+      toast.error('El código debe tener 3–30 caracteres: letras, números, guion o guion bajo')
+      return
+    }
+    if (!Number.isFinite(valor) || valor <= 0 || (form.tipo === 'porcentaje' && valor > 100)) {
+      toast.error(form.tipo === 'porcentaje' ? 'El porcentaje debe estar entre 0 y 100' : 'El descuento debe ser mayor que cero')
+      return
+    }
+    if (limite !== null && (!Number.isSafeInteger(limite) || limite <= 0)) {
+      toast.error('El límite de usos debe ser un entero positivo')
+      return
+    }
+    if (form.fecha_expira && new Date(form.fecha_expira).getTime() < Date.now()) {
+      toast.error('La fecha de vencimiento debe ser futura')
+      return
+    }
     const { data, error } = await sb.from('coupons').insert({
-      codigo: form.codigo.toUpperCase().trim(),
+      codigo,
       tipo: form.tipo,
-      valor: parseFloat(form.valor),
-      uso_maximo: form.limite_usos ? parseInt(form.limite_usos) : null,
-      limite_usos: form.limite_usos ? parseInt(form.limite_usos) : null,
+      valor,
+      uso_maximo: limite,
+      limite_usos: limite,
       valido_hasta: form.fecha_expira || null,
       activo: true,
       usos_actuales: 0,
     }).select().single()
-    if (error) { toast.error(error.message); return }
+    if (error) {
+      console.error('[admin/cupones] Error creando cupón:', error.message)
+      toast.error(error.code === '23505' ? 'Ese código ya existe' : 'No se pudo crear el cupón')
+      return
+    }
     setCupones(c => [data, ...c])
     setForm({ codigo: '', tipo: 'porcentaje', valor: '', limite_usos: '', fecha_expira: '' })
     setShowForm(false)
@@ -119,7 +141,7 @@ export default function CuponesPage() {
                   <label className="text-xs font-semibold text-gray-500 uppercase mb-1 block">Código</label>
                   <div className="flex gap-2">
                     <input value={form.codigo} onChange={e => setForm(f => ({ ...f, codigo: e.target.value.toUpperCase() }))}
-                      placeholder="DESCUENTO10"
+                      placeholder="DESCUENTO10" maxLength={30}
                       className="flex-1 border border-gray-200 rounded-xl px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500 uppercase" />
                     <button onClick={generarCodigo} className="px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-xl text-xs font-semibold transition-colors">Auto</button>
                   </div>
