@@ -73,7 +73,7 @@ export default function Page() {
             </Link>
             <Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-red-100 rounded-2xl hover:border-red-300 hover:shadow-sm transition-all group bg-red-50/20">
               <div><p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST® for Astigmatism 30u</p><p className="text-xs text-gray-500">Diario J&J</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$6,250</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,800</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana" className="flex items-center justify-between p-4 border-2 border-red-100 rounded-2xl hover:border-red-300 hover:shadow-sm transition-all group bg-red-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Biofinity® Toric 6u</p><p className="text-xs text-gray-500">Mensual</p></div>
@@ -165,7 +165,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los lentes tóricos van desde RD$4,200 (Avaira Vitality Toric) hasta RD$9,400 (Biofinity XR Toric para astigmatismo severo). Los más vendidos son el ACUVUE OASYS for Astigmatism a RD$6,250 y el Biofinity Toric a RD$4,800.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los lentes tóricos van desde RD$4,200 (Avaira Vitality Toric) hasta RD$9,400 (Biofinity XR Toric para astigmatismo severo). Los más vendidos son el ACUVUE OASYS for Astigmatism a RD$5,800 y el Biofinity Toric a RD$4,800.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cómo sé si necesito lentes para astigmatismo?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
