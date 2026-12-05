@@ -26,7 +26,7 @@ export async function POST(req: NextRequest) {
         return NextResponse.json({ error: 'No autorizado para este evento' }, { status: 401 })
       }
       const authorization = req.headers.get('authorization') ?? ''
-      const accessToken = authorization.match(/^Bearer\\s+(.+)$/i)?.[1]
+      const accessToken = authorization.match(/^Bearer\s+(.+)$/i)?.[1]
       if (!accessToken) return NextResponse.json({ error: 'Sesión requerida' }, { status: 401 })
       const authClient = createClient(
         process.env.NEXT_PUBLIC_SUPABASE_URL!,
