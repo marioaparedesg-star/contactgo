@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const VALORES = [
   { icon: Eye, title: 'Especialización', desc: 'Nuestro catálogo se concentra en lentes de contacto, soluciones y gotas. Esto nos permite organizar la información por marca, diseño y tipo de receta.' },
   { icon: PackageCheck, title: 'Productos sellados', desc: 'Los productos se entregan en su empaque original y sellado. Trabajamos a través de canales de distribución autorizados.' },
-  { icon: Truck, title: 'Entrega según el producto', desc: 'Esféricos: 1 a 3 días laborables; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos bajo pedido: 25 a 45 días calendario.' },
+  { icon: Truck, title: 'Entrega según el producto', desc: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos bajo pedido: 25 a 45 días calendario.' },
   { icon: Headset, title: 'Atención directa', desc: 'Puedes comunicarte con nuestro equipo para consultar disponibilidad, compartir tu receta y aclarar dudas antes de realizar tu pedido.' },
 ]
 
