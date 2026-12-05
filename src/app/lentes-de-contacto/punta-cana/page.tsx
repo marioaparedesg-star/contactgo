@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto/punta-cana' },
   openGraph: {
     title: 'Lentes de Contacto en Punta Cana | ContactGo',
-    description: 'Los lentes esféricos tienen entrega de 24 a 72 horas; los demás productos tienen plazos según su categoría. Directo del fabricante.',
+    description: 'Los lentes esféricos tienen entrega de 24 a 72 horas; los demás productos tienen plazos según su categoría. A través de distribuidores autorizados.',
     url: 'https://www.contactgo.net/lentes-de-contacto/punta-cana',
     locale: 'es_DO', siteName: 'ContactGo', type: 'website',
   },
