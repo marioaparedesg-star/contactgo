@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const PRECIOS = [
-    { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: 4375, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
-    { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: 7250, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
+    { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: 3700, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+    { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: 6500, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
     { nombre: 'AIR OPTIX® COLORS 2u', precio: 1990, tipo: 'Mensual', link: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
   ]
 
@@ -50,7 +50,7 @@ export default function Page() {
             "name": "AIR OPTIX® plus HydraGlyde®",
             "brand": { "@type": "Brand", "name": "Alcon" },
             "description": "Lentes de contacto mensuales de silicona hidrogel con tecnología HydraGlyde para máxima hidratación",
-            "offers": { "@type": "Offer", "price": "4375", "priceCurrency": "DOP",
+            "offers": { "@type": "Offer", "price": "3700", "priceCurrency": "DOP",
               "availability": "https://schema.org/InStock",
               "seller": { "@type": "Organization", "name": "ContactGo" },
               "url": "https://www.contactgo.net/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" } },
@@ -91,7 +91,7 @@ export default function Page() {
             <span className="text-4xl font-black text-gray-900">RD$3,700</span>
             <span className="text-gray-500 text-sm">caja de 6 lentes</span>
           </div>
-          <p className="text-xs text-gray-500 mt-1">≈ RD$729 por lente · Lente mensual por ojo</p>
+          <p className="text-xs text-gray-500 mt-1">≈ RD$617 por lente · Lente mensual por ojo</p>
           <div className="flex flex-col sm:flex-row gap-2 mt-4">
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana"
               className="flex-1 bg-teal-600 text-white font-bold px-5 py-3 rounded-xl text-sm text-center hover:bg-teal-700 transition-colors">
