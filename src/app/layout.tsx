@@ -12,7 +12,7 @@ import ReferralTracker from '@/components/ui/ReferralTracker'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.contactgo.net'),
-  title: 'ContactGo — Tus lentes. En tu puerta.',
+  title: 'Lentes de Contacto en República Dominicana | ContactGo',
   manifest: '/manifest.json',
 
 
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
     title: 'ContactGo',
   },
-  description: 'ContactGo — Compra lentes de contacto en República Dominicana. ACUVUE, Air Optix, Biofinity y más. Entrega estimada según tipo de lente y destino.',
+  description: 'Compra lentes de contacto en República Dominicana: ACUVUE, Air Optix, Biofinity y más. Entrega estimada de 24 a 72 horas para productos disponibles; los modelos multifocales y tóricos pueden requerir más tiempo.',
   authors: [{ name: 'ContactGo', url: 'https://www.contactgo.net' }],
   creator: 'ContactGo',
   publisher: 'ContactGo',
@@ -30,16 +30,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_DO',
-    title: 'ContactGo — Tus lentes. En tu puerta.',
-    description: 'La forma más fácil de comprar lentes de contacto en RD. Rápidos y directo a tu puerta.',
+    title: 'Lentes de Contacto en República Dominicana | ContactGo',
+    description: 'Compra lentes de contacto en RD con entrega estimada de 24 a 72 horas para productos disponibles. Los plazos especiales dependen del tipo de lente y del destino.',
     url: 'https://www.contactgo.net',
     siteName: 'ContactGo',
     images: [{ url: '/og-1200x630.jpg', width: 1200, height: 630, alt: 'ContactGo — Lentes de Contacto RD' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ContactGo — Tus lentes. En tu puerta.',
-    description: 'La forma más fácil de comprar lentes de contacto en RD. Rápidos y directo a tu puerta.',
+    title: 'Lentes de Contacto en República Dominicana | ContactGo',
+    description: 'Compra lentes de contacto en RD con entrega estimada de 24 a 72 horas para productos disponibles. Los plazos especiales dependen del tipo de lente y del destino.',
     images: ['https://www.contactgo.net/og-1200x630.jpg'],
   },
 }
@@ -86,7 +86,7 @@ const organizationSchema = {
     "@type": "Country",
     "name": "República Dominicana"
   },
-  "priceRange": "RD$500 - RD$15,000",
+  "priceRange": "RD$650 - RD$12,000",
   "currenciesAccepted": "DOP",
   "paymentAccepted": "Tarjetas de crédito y débito Visa y Mastercard; procesamiento de pagos a través de AZUL",
   "sameAs": [
