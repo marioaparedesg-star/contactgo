@@ -33,13 +33,13 @@ async function getProduct(slug: string) {
   // Cubre links viejos que usaban el UUID como identificador
   let { data } = await sb.from('products')
     .select('*, reviews:product_reviews(id, rating, comment, user_name, ciudad, verified, approved, created_at)')
-    .eq('slug', slug).single()
+    .eq('slug', slug).eq('activo', true).or('archivado.is.null,archivado.eq.false').single()
   
   if (!data) {
     // Fallback: buscar por id (para links históricos con UUID)
     const { data: byId } = await sb.from('products')
       .select('*, reviews:product_reviews(id, rating, comment, user_name, ciudad, verified, approved, created_at)')
-      .eq('id', slug).single()
+      .eq('id', slug).eq('activo', true).or('archivado.is.null,archivado.eq.false').single()
     data = byId
   }
   if (!data) return null
@@ -90,6 +90,7 @@ export async function generateStaticParams() {
       .from('products')
       .select('slug')
       .eq('activo', true)
+      .or('archivado.is.null,archivado.eq.false')
       .gt('stock', 0)
       .limit(20) // Pre-renderizar top 20 productos en build
     return (data ?? []).map((p: { slug: string }) => ({ slug: p.slug }))
