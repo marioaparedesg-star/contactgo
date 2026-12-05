@@ -9,7 +9,7 @@ import type { Metadata } from 'next'
 
 export const metadata = {
   title: 'Lentes Alcon en República Dominicana | ContactGo',
-  description: 'Lentes Air Optix®, FreshLook® y gotas Systane® de Alcon en RD. Óptica especializada. Envío a domicilio.',
+  description: 'Lentes AIR OPTIX® y PRECISION1® de Alcon en RD. Óptica especializada. Envío a domicilio.',
   alternates: { canonical: 'https://www.contactgo.net/marca/alcon' },
   openGraph: {
     title: 'Lentes Alcon en RD | ContactGo',
@@ -32,7 +32,7 @@ export default async function AlconPage() {
         <section className="bg-gradient-to-br from-blue-700 to-cyan-600 text-white py-14 px-4 text-center">
           <p className="text-blue-200 text-sm font-semibold uppercase tracking-wide mb-2">Marca oficial</p>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Lentes Alcon en RD</h1>
-          <p className="text-blue-100 max-w-xl mx-auto">Air Optix, FreshLook Colorblends y Systane. Innovación óptica de nivel mundial disponible en República Dominicana.</p>
+          <p className="text-blue-100 max-w-xl mx-auto">AIR OPTIX Colors, AIR OPTIX HydraGlyde y PRECISION1. Innovación óptica de nivel mundial disponible en República Dominicana.</p>
         </section>
         <section className="max-w-6xl mx-auto px-4 py-12">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Productos Alcon disponibles</h2>
