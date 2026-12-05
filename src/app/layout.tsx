@@ -224,12 +224,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         
 
         <meta name="facebook-domain-verification" content="521fb5uvf0p1bbtgc59jz9j7fumekg" />
-        {/* Google AdSense — código de verificación del sitio */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9458553818654665"
-          crossOrigin="anonymous"
-        />
         <meta name="theme-color" content="#002455" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <link rel="manifest" href="/manifest.json" />
