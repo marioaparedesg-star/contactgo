@@ -31,8 +31,14 @@ export async function GET() {
         : p.tipo === 'solucion' || p.tipo === 'gota'
           ? { minHandling: 0, maxHandling: 1, minTransit: 0, maxTransit: 0 }
           : { minHandling: 0, maxHandling: 1, minTransit: 1, maxTransit: 2 }
-    const gtin = p.gtin ?? p.ean ?? p.upc ?? ''
-    const mpn = p.sku ?? `CG-${p.id?.slice(0,8)}`
+    const gtinRaw = String(p.gtin ?? p.ean ?? p.upc ?? '').replace(/[^0-9]/g, '')
+    const gtin = [8, 12, 13, 14].includes(gtinRaw.length) ? gtinRaw : ''
+    const mpn = p.codigo_fabricante ? String(p.codigo_fabricante) : ''
+    const identifiers = [
+      ...(gtin ? [`<g:gtin>${gtin}</g:gtin>`] : []),
+      ...(mpn ? [`<g:mpn>${mpn}</g:mpn>`] : []),
+      ...(!gtin && !mpn ? ['<g:identifier_exists>false</g:identifier_exists>'] : []),
+    ].join('')
     return `<item>
       <g:id>${p.id}</g:id>
       <g:title><![CDATA[${p.nombre} — Lentes de Contacto RD]]></g:title>
@@ -43,15 +49,11 @@ export async function GET() {
       <g:availability>${(p.stock ?? 0) > 0 ? 'in stock' : 'out of stock'}</g:availability>
       <g:price>${Number(p.precio ?? 0).toFixed(2)} DOP</g:price>
       <g:brand><![CDATA[${p.marca}]]></g:brand>
-      <g:mpn>${mpn}</g:mpn>
-      ${gtin ? `<g:gtin>${gtin}</g:gtin>` : '<g:identifier_exists>false</g:identifier_exists>'}
+      ${identifiers}
       <g:google_product_category>2271</g:google_product_category>
       <g:product_type><![CDATA[Salud > Óptica > ${tipo}]]></g:product_type>
-      <!-- El costo por zona y el envío gratis desde RD$8,000 se administran en Merchant Center; no enviar una tarifa plana que contradiga el checkout. -->
-      <g:min_handling_time>${shippingTime.minHandling}</g:min_handling_time>
-      <g:max_handling_time>${shippingTime.maxHandling}</g:max_handling_time>
-      <g:min_transit_time>${shippingTime.minTransit}</g:min_transit_time>
-      <g:max_transit_time>${shippingTime.maxTransit}</g:max_transit_time>
+      <!-- Tarifas y plazos de envío se configuran en Merchant Center por zona; no declarar una tarifa plana incorrecta. -->
+      <g:shipping_label>DO-standard</g:shipping_label>
       <g:return_policy_label>standard-return-policy</g:return_policy_label>
       <g:custom_label_0>${p.tipo ?? 'lente'}</g:custom_label_0>
       <g:custom_label_1>${p.marca}</g:custom_label_1>
