@@ -187,7 +187,7 @@ export default function Page() {
                 { marca: 'ACUVUE®', productos: ['ACUVUE Oasys', '1-DAY ACUVUE Moist', 'ACUVUE Oasys Astig', 'ACUVUE Multifocal'], link: '/marca/acuvue' },
                 { marca: 'AIR OPTIX®', productos: ['Air Optix HydraGlyde', 'Air Optix Colors', 'Air Optix Multifocal'], link: '/marca/alcon' },
                 { marca: 'CooperVision', productos: ['Biofinity', 'Biofinity Toric', 'clariti 1 day', 'Proclear'], link: '/marca/coopervision' },
-                { marca: 'Bausch+Lomb', productos: ['BL ULTRA', 'BL Ultra Astig', 'Biotrue ONEday'], link: '/marca/bausch-lomb' },
+                { marca: 'Bausch+Lomb', productos: ['Bausch+Lomb ULTRA', 'ULTRA for Astigmatism', 'ULTRA for Presbyopia'], link: '/marca/bausch-lomb' },
               ].map(({ marca, productos, link }) => (
                 <Link key={link} href={link} className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:shadow-sm transition-all">
                   <p className="font-bold text-gray-900 text-sm mb-2">{marca}</p>
