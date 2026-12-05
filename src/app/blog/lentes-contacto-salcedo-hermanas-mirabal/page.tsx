@@ -45,7 +45,7 @@ export default function Page() {
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) en 24 a 72 horas para lentes esféricos. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío se calcula al momento del checkout según tu dirección exacta. Consulta el costo exacto al agregar tu dirección de entrega." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
-              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
+              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -68,12 +68,12 @@ export default function Page() {
           <span className="text-2xl">🚀</span>
           <div>
             <p className="text-sm font-bold text-green-800">Entrega 24-72h para lentes esféricos en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia)</p>
-            <p className="text-xs text-green-600">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
+            <p className="text-xs text-green-600">a través de distribuidores autorizados · Pago seguro con AZUL/Banco Popular</p>
           </div>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Salcedo nunca fue tan fácil. ContactGo entrega directamente en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) en 24 a 72 horas para lentes esféricos — sin necesidad de visitar ninguna óptica física. Cubrimos toda la región del Cibao oriental sin que tengas que viajar a Santiago o Santo Domingo. Más de 30 productos de las marcas más reconocidas del mundo, directo del fabricante, con pago 100% seguro.</p>
+          <p>Comprar lentes de contacto en Salcedo nunca fue tan fácil. ContactGo entrega directamente en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) en 24 a 72 horas para lentes esféricos — sin necesidad de visitar ninguna óptica física. Cubrimos toda la región del Cibao oriental sin que tengas que viajar a Santiago o Santo Domingo. Más de 30 productos de las marcas más reconocidas del mundo, a través de distribuidores autorizados, con pago 100% seguro.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Salcedo</h2>
@@ -85,7 +85,7 @@ export default function Page() {
                 </a>
               ))}
             </div>
-            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (30+ productos) →</Link>
+            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (28 productos activos) →</Link>
           </section>
 
           <section>
@@ -132,7 +132,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Salcedo en 24-72h para lentes esféricos</h3>
-          <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
+          <p className="text-sm text-gray-500 mb-4">a través de distribuidores autorizados · Pago seguro con AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
