@@ -10,16 +10,21 @@ export default function AdminCalculadoraPage() {
   const [loading, setLoading]   = useState(true)
   const [sessions, setSessions] = useState<any[]>([])
   const [leads, setLeads]       = useState<any[]>([])
+  const [loadError, setLoadError] = useState('')
 
   useEffect(() => {
     const sb = createClient()
     sb.auth.getUser().then(({ data: { user } }) => {
-      if (!user) { router.push('/login'); return }
+      if (!user) { router.push('/M1Alexander/login'); return }
       const hace30 = new Date(); hace30.setDate(hace30.getDate() - 30)
       Promise.all([
         sb.from('calculator_sessions').select('evento,tipo_receta,created_at').gte('created_at', hace30.toISOString()),
         sb.from('calculator_leads').select('id,nombre,email,telefono,tipo_receta,complejidad,convertido,created_at').order('created_at', { ascending: false }).limit(50),
-      ]).then(([{ data: s }, { data: l }]) => {
+      ]).then(([{ data: s, error: sessionsError }, { data: l, error: leadsError }]) => {
+        if (sessionsError || leadsError) {
+          console.error('[admin/calculadora] Error cargando métricas:', sessionsError || leadsError)
+          setLoadError('No se pudieron cargar todas las métricas de la calculadora.')
+        }
         setSessions(s ?? [])
         setLeads(l ?? [])
         setLoading(false)
@@ -69,6 +74,8 @@ export default function AdminCalculadoraPage() {
           <h1 className="font-black text-gray-900 text-xl">📊 Calculadora — Métricas</h1>
           <span className="text-xs bg-gray-100 text-gray-500 px-2 py-1 rounded-full ml-auto">Últimos 30 días</span>
         </div>
+
+        {loadError && <div role="alert" className="mb-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">{loadError}</div>}
 
         {/* KPIs */}
         <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2 mb-5">
