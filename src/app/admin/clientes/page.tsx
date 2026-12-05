@@ -79,8 +79,13 @@ export default function ClientesPage() {
   const abrirCliente = async (c:any) => {
     setSelected(c)
     if (!pedidos[c.id]) {
-      const {data} = await sb.from('orders').select('id,total,estado,metodo_pago,numero_orden,created_at')
+      const {data,error} = await sb.from('orders').select('id,total,estado,metodo_pago,numero_orden,created_at')
         .eq('user_id',c.id).not('pago_estado','eq','declinado').eq('es_prueba', false).order('created_at',{ascending:false})
+      if (error) {
+        console.error('[admin/clientes] Error cargando pedidos del cliente:', error.message)
+        setLoadError('No se pudo cargar el historial de pedidos de este cliente.')
+        return
+      }
       setPedidos(p=>({...p,[c.id]:data??[]}))
     }
   }
