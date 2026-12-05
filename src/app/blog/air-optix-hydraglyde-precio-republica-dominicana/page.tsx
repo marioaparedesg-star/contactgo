@@ -27,7 +27,7 @@ export default function Page() {
 
   const FAQS = [
     { q: '¿Cuánto cuestan los Air Optix HydraGlyde en República Dominicana?', a: 'En ContactGo los Air Optix Plus HydraGlyde esféricos cuestan RD$3,700 la caja de 6 lentes. La versión Multifocal está disponible desde RD$6,500.' },
-    { q: '¿Dónde comprar Air Optix HydraGlyde certificados en RD?', a: 'ContactGo los ofrece a través de canales de distribución autorizados. El transporte es de 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Pago seguro con AZUL/Banco Popular.' },
+    { q: '¿Dónde comprar Air Optix HydraGlyde certificados en RD?', a: 'ContactGo los ofrece a través de canales de distribución autorizados. El transporte depende del tipo de lente y su disponibilidad en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Pago seguro con AZUL/Banco Popular.' },
     { q: '¿Air Optix HydraGlyde es bueno para ojos secos?', a: 'Sí. La tecnología HydraGlyde® de Alcon incorpora una capa molecular de lubricante en la superficie del lente que mantiene la hidratación hasta 16 horas de uso continuo, ideal para personas con ojos secos moderados.' },
     { q: '¿Cuánto tiempo dura un lente Air Optix HydraGlyde?', a: 'Son lentes de reemplazo mensual — se usan máximo 30 días y luego se descartan. Con uso diario de 8 horas, una caja de 6 lentes dura aproximadamente 3 meses por ojo.' },
     { q: '¿Air Optix HydraGlyde sirve para astigmatismo?', a: 'La línea regular (esférico) no corrige astigmatismo. Para astigmatismo, Alcon ofrece Air Optix Astig, aunque en ContactGo disponemos de otras marcas tóricas como Biofinity Toric y ACUVUE Oasys Astig.' },
@@ -146,7 +146,7 @@ export default function Page() {
 
             <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4 text-sm">
               <p className="font-bold text-green-800 mb-1">🚀 Entrega según tipo de lente y destino</p>
-              <p className="text-green-700">Entrega: esféricos, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.</p>
+              <p className="text-green-700">Entrega: esféricos, según el tipo de lente y su disponibilidad; multifocales, 1 a 5 días; tóricos, 25 a 45 días.</p>
             </div>
           </section>
 
@@ -259,7 +259,7 @@ export default function Page() {
                 { paso: '2', titulo: 'Selecciona tu producto', desc: 'Busca "Air Optix HydraGlyde" en nuestro catálogo o haz clic en el botón de arriba para ir directamente al producto.' },
                 { paso: '3', titulo: 'Elige tu graduación', desc: 'Ingresa el SPH de cada ojo según tu receta. Para dos ojos con diferente graduación, puedes seleccionarla individualmente.' },
                 { paso: '4', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta de crédito/débito a través de AZUL/Banco Popular. El proceso es 100% seguro.' },
-                { paso: '5', titulo: 'Entrega según tipo de lente y destino', desc: 'Te contactamos para coordinar la entrega. Esféricos: 24 a 72 horas en todo el país; multifocales y tóricos tienen plazos según su categoría.' },
+                { paso: '5', titulo: 'Entrega según tipo de lente y destino', desc: 'Te contactamos para coordinar la entrega. Esféricos: según el tipo de lente y su disponibilidad en todo el país; multifocales y tóricos tienen plazos según su categoría.' },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{paso}</div>
