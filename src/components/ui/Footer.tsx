@@ -2,6 +2,7 @@
 import GoogleSellerRatingBadge from '@/components/trust/GoogleSellerRatingBadge'
 import Link from 'next/link'
 import { trackWhatsappHelp } from '@/lib/analytics'
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 export default function Footer() {
   return (
@@ -15,9 +16,9 @@ export default function Footer() {
           <div className="flex flex-col gap-0.5">
             <img src="/logo.png" alt="ContactGo" width="160" height="29" className="h-6 w-auto object-contain object-left" />
             {/* MEJORA-7: Ubicación física visible */}
-            <span className="text-gray-400 text-[10px]">La única tienda 100% especializada en lentes · RD</span>
+            <span className="text-gray-400 text-[10px]">Tienda en línea 100% especializada en lentes de contacto · RD</span>
             {/* WhatsApp clickeable */}
-            <a href="https://wa.me/18096942268?text=Hola%20ContactGo%20%F0%9F%91%8B" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')} className="text-teal-300 text-[11px] font-semibold hover:text-white transition-colors">
+            <a href="https://wa.me/18096942268?text=Hola%20ContactGo" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')} className="text-teal-300 text-[11px] font-semibold hover:text-white transition-colors">
               💬 Escríbenos por WhatsApp
             </a>
           </div>
@@ -36,7 +37,7 @@ export default function Footer() {
                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
               </svg>
             </a>
-            <a href="https://wa.me/18096942268" aria-label="Contactar por WhatsApp"
+            <a href={CONTACTGO_INFO.contact.whatsappUrl} aria-label="Contactar por WhatsApp"
               target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')}
               className="w-7 h-7 rounded-lg bg-white/10 hover:bg-teal-700 flex items-center justify-center transition-colors">
               <svg className="w-3.5 h-3.5 text-gray-400" fill="currentColor" viewBox="0 0 24 24">
@@ -97,17 +98,17 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:info@contactgo.net"
+                <a href={`mailto:${CONTACTGO_INFO.contact.email}`}
                   className="text-gray-400 hover:text-white transition-colors">
                   info@contactgo.net
                 </a>
               </li>
               <li className="text-gray-400 leading-relaxed">
                 <span className="block text-gray-300 font-semibold mb-1">Dirección comercial</span>
-                <span>Av. Winston Churchill No. 95, Torre Empresarial Blue Mall, Piso 23, Ensanche Piantini, Santo Domingo, República Dominicana</span>
+                <span>{CONTACTGO_INFO.contact.address}</span>
               </li>
               <li className="text-gray-400 leading-relaxed">
-                Atención y operación digital en República Dominicana
+                {CONTACTGO_INFO.contact.addressNote}
               </li>
             </ul>
           </div>
@@ -140,7 +141,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex flex-col gap-0.5 order-2 sm:order-1">
             <p className="text-[11px] text-gray-300">
-              © 2026 ContactGo<sup className="text-[8px]">®</sup> — República Dominicana · WhatsApp: (809) 694-2268
+              © 2026 ContactGo<sup className="text-[8px]">®</sup> — República Dominicana · WhatsApp: {CONTACTGO_INFO.contact.whatsappDisplay}
             </p>
             <p className="text-[10px] text-gray-300">
               ContactGo<sup className="text-[7px]">®</sup> es un nombre comercial registrado — ONAPI Núm. 944205
