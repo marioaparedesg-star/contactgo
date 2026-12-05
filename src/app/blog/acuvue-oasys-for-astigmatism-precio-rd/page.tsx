@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const PRODUCTOS = [
     { nombre: 'ACUVUE® OASYS® for Astigmatism 6u', precio: 6250, tipo: 'Quincenal tórico', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', tag: '⭐ Más recomendado' },
-    { nombre: '1-DAY ACUVUE® MOIST® for Astigmatism 30u', precio: 6250, tipo: 'Diario tórico', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', tag: 'Máxima higiene' },
+    { nombre: '1-DAY ACUVUE® MOIST® for Astigmatism 30u', precio: 5800, tipo: 'Diario tórico', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', tag: 'Máxima higiene' },
   ]
 
   const FAQS = [
