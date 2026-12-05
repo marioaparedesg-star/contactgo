@@ -37,7 +37,7 @@ export default function Page() {
             "description": "Compra lentes de contacto con entrega en Constanza, La Vega. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h. Sin salir de casa. Pago con AZUL.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-06-20", "dateModified": "2026-06-20",
+            "datePublished": "2026-06-20", "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/lentes-contacto-constanza", "inLanguage": "es-DO",
             "about": { "@type": "Place", "name": "Constanza", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Constanza?', a: 'Sí. ContactGo entrega lentes de contacto en Constanza y la cordillera central en 24-72 horas hábiles.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Constanza?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
+                { q: '¿Cuánto tarda la entrega en Constanza?', a: 'Entre 24 y 72 horas estimadas para productos disponibles, según destino. No se garantiza entrega el mismo día; el plazo estándar es de 24 a 72 horas para productos disponibles.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
