@@ -42,7 +42,7 @@ export default function LeadsPage() {
     // así que el botón nunca abría el chat con la persona correcta.
     const tel = l.telefono?.replace(/\D/g, '') ?? ''
     return `https://wa.me/${tel}?text=${encodeURIComponent(
-      `Hola ${nombre}! 👋 Somos ContactGo. Usaste nuestra calculadora de lentes de contacto. Encontramos los lentes ${tipo} perfectos para tu receta (OD ${l.od_sph ?? '?'} / OI ${l.oi_sph ?? '?'}). ¿Te ayudamos a completar tu pedido? Entregamos en 24-48h 😊`
+      `Hola ${nombre}! 👋 Somos ContactGo. Usaste nuestra calculadora de lentes de contacto. Encontramos los lentes ${tipo} perfectos para tu receta (OD ${l.od_sph ?? '?'} / OI ${l.oi_sph ?? '?'}). ¿Te ayudamos a completar tu pedido? Te confirmamos el plazo de entrega según el tipo de lente y la disponibilidad 😊`
     )}`
   }
 
