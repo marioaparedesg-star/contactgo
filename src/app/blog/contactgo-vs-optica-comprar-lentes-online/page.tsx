@@ -45,7 +45,7 @@ export default function Page() {
         <div className="space-y-3">
           <div className="p-4 bg-teal-50 border border-primary-100 rounded-2xl"><p className="font-bold text-primary-800 mb-1">Especializacion total</p><p className="text-sm text-primary-700">ContactGo solo vende lentes de contacto. Catálogo dedicado a lentes de contacto; una óptica general puede ofrecer además exámenes, gafas y otros servicios.</p></div>
           <div className="p-4 bg-green-50 border border-green-100 rounded-2xl"><p className="font-bold text-green-800 mb-1">Precios visibles y actualizados</p><p className="text-sm text-green-700">Los precios de otras ópticas varían según proveedor, marca y presentación. En ContactGo, Biofinity esférico cuesta RD$3,650 la caja de 6 lentes; consulta cada ficha para ver el precio vigente.</p></div>
-          <div className="p-4 bg-blue-50 border border-blue-100 rounded-2xl"><p className="font-bold text-blue-800 mb-1">Envíos a todo el país</p><p className="text-sm text-blue-700">No necesitas desplazarte a una sucursal: ContactGo realiza envíos a todo el país, con costo y plazo según destino.</p></div>
+          <div className="p-4 bg-blue-50 border border-blue-100 rounded-2xl"><p className="font-bold text-blue-800 mb-1">Envíos a todo el país</p><p className="text-sm text-blue-700">No necesitas desplazarte a una sucursal: el envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000. El plazo estimado es de 24 a 72 horas para productos disponibles.</p></div>
         </div>
       </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega según tipo de lente</h2>
