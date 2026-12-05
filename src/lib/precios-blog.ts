@@ -1,6 +1,6 @@
 // ╔══════════════════════════════════════════════════════════════╗
 // ║  PRECIOS CENTRALIZADOS — Fuente única de verdad del blog    ║
-// ║  Se generan en build time desde Supabase (revalidate=86400) ║
+// ║  Mapa heredado; precios públicos se consultan desde Supabase. ║
 // ║  Para actualizar: cambiar en Supabase → re-deploy           ║
 // ╚══════════════════════════════════════════════════════════════╝
 
@@ -36,7 +36,6 @@ export const PRECIOS_BLOG = {
   "PROCLEAR_MULTI_TOR":  12000,
   // ── COLOR ─────────────────────────────────────────────────────
   "AIR_OPTIX_COLORS":    1990,
-  "LUNARE":              2300,
   // ── SOLUCIONES ────────────────────────────────────────────────
   "OPTI_FREE_90ML":      650,
   "OPTI_FREE_300ML":     1450,
