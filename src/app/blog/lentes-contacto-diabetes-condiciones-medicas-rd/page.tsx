@@ -51,7 +51,7 @@ export default function Page() {
       <p>Condiciones como el <strong>síndrome de Sjögren</strong>, lupus, artritis reumatoide, y otras enfermedades autoinmunes frecuentemente causan sequedad ocular significativa por afectar las glándulas productoras de lágrimas.</p>
       <p>Esto no necesariamente elimina la posibilidad de usar lentes de contacto, pero sí requiere:</p>
       <ul>
-        <li>Elegir materiales de máxima retención de humedad (Bausch+Lomb Ultra, DAILIES Total1)</li>
+        <li>Elegir materiales de máxima retención de humedad (Bausch+Lomb ULTRA, PRECISION1)</li>
         <li>Uso de gotas humectantes con mayor frecuencia</li>
         <li>Reducir horas de uso diario comparado con alguien sin esta condición</li>
         <li>Seguimiento oftalmológico más cercano</li>
