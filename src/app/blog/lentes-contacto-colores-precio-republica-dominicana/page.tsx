@@ -149,8 +149,8 @@ export default function Page() {
             <p>Los lentes de contacto de color requieren el mismo cuidado que los lentes transparentes. Como son mensuales, necesitas solución multipropósito para limpiarlos y almacenarlos:</p>
             <div className="space-y-2 mt-3">
               {[
-                { nombre: 'Opti-Free Puremoist 90ml', precio: 'RD$750', slug: 'opti-free-puremoist-solucion-multiproposito-dominicana' },
-                { nombre: 'Dream Eye Solución 80ml', precio: 'RD$750', slug: 'dream-eye-solucion-lentes-contacto-dominicana' },
+                { nombre: 'Opti-Free Puremoist 90ml', precio: 'RD$650', slug: 'opti-free-puremoist-solucion-multiproposito-dominicana' },
+                { nombre: 'Dream Eye Solución 80ml', precio: 'RD$650', slug: 'dream-eye-solucion-lentes-contacto-dominicana' },
               ].map(s => (
                 <Link key={s.slug} href={`/producto/${s.slug}`} className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all">
                   <p className="text-sm font-medium text-primary-600">{s.nombre}</p>
