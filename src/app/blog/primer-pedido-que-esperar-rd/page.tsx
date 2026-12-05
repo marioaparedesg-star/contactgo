@@ -12,7 +12,7 @@ const meta: BlogMeta = {
   readMinutes: 5,
   category: 'Guías',
   faq: [
-    { q: '¿Cuánto tarda en llegar mi primer pedido?', a: 'Lentes esféricos y de colores: 24 a 72 horas; multifocales: 1 a 5 días; tóricos bajo pedido: 25 a 45 días.' },
+    { q: '¿Cuánto tarda en llegar mi primer pedido?', a: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario; soluciones y gotas: 1 día laborable.' },
     { q: '¿Recibo alguna confirmación después de pagar?', a: 'Sí — notificación automática por WhatsApp y correo apenas se procesa el pago, y luego actualizaciones en cada cambio de estado hasta la entrega.' },
     { q: '¿Necesito estar en casa para recibirlo?', a: 'Depende de la empresa de envío asignada — normalmente coordinan contigo directamente por teléfono antes de la entrega.' },
   ],
@@ -52,10 +52,10 @@ export default function Page() {
       <table>
         <thead><tr><th>Zona</th><th>tiempo</th></tr></thead>
         <tbody>
-          <tr><td>Lentes esféricos</td><td>24 a 72 horas en todo el país</td></tr>
-          <tr><td>Lentes de color disponibles</td><td>24 a 72 horas</td></tr>
-          <tr><td>Lentes multifocales</td><td>1 a 5 días</td></tr>
-          <tr><td>Lentes tóricos bajo pedido</td><td>25 a 45 días</td></tr>
+          <tr><td>Lentes esféricos</td><td>24 a 48 horas en Santo Domingo; 24 a 72 horas en el interior</td></tr>
+          <tr><td>Lentes de color disponibles</td><td>Siguiente día laborable</td></tr>
+          <tr><td>Lentes multifocales</td><td>1 a 5 días laborables</td></tr>
+          <tr><td>Lentes tóricos bajo pedido</td><td>25 a 45 días calendario</td></tr>
         </tbody>
       </table>
       <p>La empresa de envío suele coordinar contigo directamente por teléfono antes de la entrega, así que ten tu número accesible los días siguientes a tu pedido.</p>
@@ -64,7 +64,7 @@ export default function Page() {
       <p>Al completar tu pedido, automáticamente queda registrada tu cuenta en el sitio — puedes entrar a <Link href="/cuenta">tu cuenta</Link> para ver el historial, activar una suscripción de recompra, o hacer tu próximo pedido más rápido la próxima vez.</p>
 
       <h2>Si algo no llega como esperabas</h2>
-      <p>Si tu graduación es muy alta o específica (rango extendido), puede requerir fabricación especial que toma 2-3 semanas adicionales — te lo confirmamos directamente si tu pedido cae en ese caso, para que no te tome por sorpresa.</p>
+      <p>Si tu graduación es muy alta o específica (rango extendido), puede requerir confirmación especial de disponibilidad. El plazo aplicable se indica en la ficha del producto y se confirma antes de completar el pedido.</p>
 
       <p>¿Tienes dudas antes de hacer tu primer pedido? Escríbenos por WhatsApp al <strong>(809) 694-2268</strong> — con gusto te orientamos antes de que compres.</p>
     </BlogArticle>
