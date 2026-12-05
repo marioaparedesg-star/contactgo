@@ -4,10 +4,11 @@ import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import { createServerSupabaseClient } from '@/lib/supabase-server'
 import ProductCard from '@/components/shop/ProductCard'
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
   title: 'Lentes Esféricos RD | Miopía e Hipermetropía — ContactGo',
-  description: 'Compra lentes de contacto esféricos en República Dominicana. ACUVUE Moist, Air Optix, Biofinity para miopía e hipermetropía. Entrega: 24 a 72 horas en todo el país.',
+  description: 'Compra lentes de contacto esféricos en República Dominicana. ACUVUE Moist, Air Optix, Biofinity para miopía e hipermetropía. Entrega: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país.',
   alternates: { canonical: 'https://www.contactgo.net/esfericos' },
   openGraph: { title: 'Lentes Esféricos RD | Miopía e Hipermetropía', description: 'Los mejores lentes esféricos con envío a domicilio en RD.', url: 'https://www.contactgo.net/esfericos', locale: 'es_DO', siteName: 'ContactGo', type: 'website' },
 }
@@ -18,7 +19,7 @@ const faqs = [
   { q: '¿Qué son los lentes de contacto esféricos?', a: 'Son lentes diseñados para corregir miopía (dificultad para ver de lejos) e hipermetropía (dificultad para ver de cerca). Se identifican por tener solo el valor SPH en la receta, sin CYL ni AXIS.' },
   { q: '¿Cómo sé si necesito lentes esféricos?', a: 'Si tu receta óptica tiene solo un valor de Esfera (positivo o negativo) sin Cilindro, necesitas lentes esféricos. Si tienes Cilindro también, necesitas lentes tóricos.' },
   { q: '¿Cuánto duran los lentes esféricos?', a: 'Depende del tipo: los diarios se descartan cada día, los quincenales duran 2 semanas y los mensuales duran 30 días. Nunca uses un lente más tiempo del indicado.' },
-  { q: '¿Cuál es la diferencia entre ACUVUE y Biofinity?', a: 'Ambas son marcas premium de silicona hidrogel. ACUVUE (J&J) es la marca más vendida del mundo, con tecnología UV Block. Biofinity (CooperVision) destaca por su hidratación natural sin aditivos.' },
+  { q: '¿Cuál es la diferencia entre ACUVUE y Biofinity?', a: 'Ambas son marcas premium de silicona hidrogel. ACUVUE (J&J) ofrece distintas tecnologías y presentaciones para corrección visual. Biofinity (CooperVision) destaca por su hidratación natural sin aditivos.' },
 ]
 
 export default async function Page() {
@@ -37,7 +38,7 @@ export default async function Page() {
         <section className="bg-gradient-to-br from-blue-700 via-teal-500 to-teal-600 text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Para miopía e hipermetropía</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes de Contacto Esféricos en RD</h1>
-          <p className="text-blue-100 text-lg max-w-xl mx-auto">ACUVUE, Air Optix, Biofinity y más, disponibles a través de canales de distribución autorizados. Entrega: 24 a 72 horas en todo el país.</p>
+          <p className="text-blue-100 text-lg max-w-xl mx-auto">ACUVUE, Air Optix, Biofinity y más, disponibles a través de canales de distribución autorizados. Entrega: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país.</p>
         </section>
 
         <section className="max-w-7xl mx-auto px-4 py-10">
