@@ -45,8 +45,8 @@ export default function Page() {
       <p><strong>Costo anual: ~RD$81,360</strong> — sin necesidad de solución ni estuche.</p>
 
       <h2>Quincenal — ACUVUE Oasys (RD$3,500 por caja de 6)</h2>
-      <p>Una caja de 6 lentes, repartida entre ambos ojos con la misma graduación, dura 6 semanas (1.5 meses). Necesitas aproximadamente 8 cajas al año.</p>
-      <p><strong>Costo anual: ~RD$28,000</strong> + solución multipropósito (~RD$7,800/año en 12 botellas) = <strong>~RD$34,600 total</strong></p>
+      <p>Una caja de 6 lentes, repartida entre ambos ojos con la misma graduación, dura 6 semanas (1.5 meses). Necesitas aproximadamente 9 cajas al año.</p>
+      <p><strong>Costo anual: ~RD$31,500</strong> + solución multipropósito (~RD$7,800/año en 12 botellas) = <strong>~RD$39,300 total</strong></p>
 
       <h2>Mensual — Biofinity (RD$3,650 por caja de 6)</h2>
       <p>Una caja de 6 lentes, repartida entre ambos ojos con la misma graduación, dura 3 meses. Necesitas aproximadamente 4 cajas al año.</p>
@@ -57,7 +57,7 @@ export default function Page() {
         <thead><tr><th>Modalidad</th><th>Costo anual (lente + solución)</th></tr></thead>
         <tbody>
           <tr><td>Diario</td><td>~RD$73,000</td></tr>
-          <tr><td>Quincenal</td><td>~RD$34,600</td></tr>
+          <tr><td>Quincenal</td><td>~RD$39,300</td></tr>
           <tr><td>Mensual</td><td>~RD$22,400</td></tr>
         </tbody>
       </table>
