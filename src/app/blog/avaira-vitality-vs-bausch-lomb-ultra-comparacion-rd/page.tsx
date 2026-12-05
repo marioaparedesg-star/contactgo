@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   description: meta.description,
   alternates: { canonical: `https://www.contactgo.net/blog/${meta.slug}` },
   openGraph: { title: meta.h1, description: meta.description, url: `https://www.contactgo.net/blog/${meta.slug}`, type: 'article', locale: 'es_DO', siteName: 'ContactGo' },
-  keywords: 'avaira vitality vs bausch lomb ultra, avaira vitality republica dominicana, bausch lomb ultra rd, lente economico mensual',
+  keywords: 'avaira vitality vs bausch lomb ultra, avaira vitality republica dominicana, bausch lomb ultra rd, lente económico quincenal',
 }
 
 export default function Page() {
@@ -45,7 +45,7 @@ export default function Page() {
         <thead><tr><th>Característica</th><th>Avaira Vitality®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
           <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,750</td></tr>
-          <tr><td>Diferencia anual (4 cajas)</td><td colSpan={2}>RD$3,350 más económico con Avaira</td></tr>
+          <tr><td>Diferencia anual (4 cajas)</td><td colSpan={2}>RD$400 menos por caja con Avaira</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology (versión de entrada)</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Bausch+Lomb</td></tr>
@@ -59,7 +59,7 @@ export default function Page() {
       <ul>
         <li>✅ Buscas el menor costo posible sin sacrificar marca reconocida</li>
         <li>✅ No tienes problemas particulares de sequedad ocular</li>
-        <li>✅ Es tu primera vez probando lentes mensuales</li>
+        <li>✅ Es tu primera vez probando lente quincenal y lente mensual</li>
       </ul>
 
       <h2>¿Cuándo elegir Bausch+Lomb ULTRA?</h2>
