@@ -5,19 +5,19 @@ import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'lentes-contacto-entrega-mismo-dia-santo-domingo-rd',
-  title: 'Lentes de Contacto con Entrega el Mismo Día en Santo Domingo',
-  h1: '¿Necesitas lentes de contacto hoy mismo en Santo Domingo?',
-  description: 'Qué esperar realmente de la entrega el mismo día de lentes de contacto en Santo Domingo: horarios de corte, qué productos califican, y alternativas si no llegas a tiempo.',
+  title: 'Entrega de lentes de contacto en Santo Domingo: plazos reales',
+  h1: '¿Cuánto tarda un pedido de lentes de contacto en Santo Domingo?',
+  description: 'Consulta los plazos reales de entrega en Santo Domingo: esféricos 24–48 horas, color siguiente día laborable, multifocales 1–5 días y tóricos 25–45 días calendario.',
   publishedAt: '2026-08-27',
   readMinutes: 5,
   category: 'Entrega',
   faq: [
-    { q: '¿Hasta qué hora puedo pedir para que llegue el mismo día?',
-      a: 'Generalmente, pedidos confirmados y pagados antes de las 3pm en Santo Domingo tienen mejor probabilidad de salir el mismo día, dependiendo del horario de corte del transportista y la disponibilidad del producto.' },
-    { q: '¿Todos los productos califican para entrega el mismo día?',
-      a: 'No — productos en stock regular sí, pero pedidos especiales (graduaciones muy altas, versiones XR que requieren pedido especial al proveedor) pueden tardar más, ya que no están disponibles de inmediato.' },
-    { q: '¿Qué hago si necesito lentes urgente y ya es tarde para el mismo día?',
-      a: 'La mayoría de tiendas ofrecen entrega en 24-48h como estándar — sigue siendo rápido. Si es una emergencia real (perdiste tu único lente y lo necesitas para mañana temprano), escríbele directo a la tienda por WhatsApp para ver si hay alguna opción más urgente.' },
+    { q: '¿ContactGo garantiza la entrega el mismo día?',
+      a: 'No. ContactGo no garantiza entregas el mismo día. En Santo Domingo, los lentes esféricos tienen un plazo estimado de 24 a 48 horas; los lentes de color se entregan el siguiente día laborable.' },
+    { q: '¿Cuáles son los plazos por tipo de lente?',
+      a: 'Esféricos: 24 a 48 horas en Santo Domingo; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario. Los pedidos especiales se confirman según disponibilidad.' },
+    { q: '¿Qué pasa si hago el pedido después de las 3:00 p. m.?',
+      a: 'Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
   ],
   relatedSlugs: [
     'lentes-contacto-piantini-naco-bella-vista-santo-domingo',
@@ -36,39 +36,37 @@ export const metadata: Metadata = {
     url: `https://www.contactgo.net/blog/${meta.slug}`,
     type: 'article', locale: 'es_DO', siteName: 'ContactGo',
   },
-  keywords: 'lentes de contacto entrega mismo dia santo domingo, lentes de contacto urgente rd, lentes de contacto hoy santo domingo',
+  keywords: 'entrega lentes de contacto Santo Domingo, plazos de entrega lentes de contacto RD, envíos ContactGo',
 }
 
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Se te acabó la caja, se te rompió el último lente, o simplemente lo olvidaste en casa antes de un viaje — sea cual sea la razón, si necesitas lentes de contacto urgente en Santo Domingo, aquí te explicamos qué esperar realmente, sin promesas exageradas.</p>
+      <p>Si necesitas reponer tus lentes, es importante conocer el plazo real según el producto y el destino. ContactGo publica estos tiempos estimados para que puedas planificar tu compra sin depender de una promesa de entrega inmediata.</p>
 
-      <h2>¿Es real la entrega el mismo día?</h2>
+      <h2>¿ContactGo ofrece entrega el mismo día?</h2>
+      <p>No ofrecemos una garantía general de entrega el mismo día. En Santo Domingo, el plazo estándar para lentes esféricos es de 24 a 48 horas. Los lentes de color se entregan el siguiente día laborable, sujeto a disponibilidad del tono.</p>
 
-      <p>Sí, es posible en muchas tiendas especializadas — pero con condiciones reales que vale la pena conocer antes de asumir que siempre va a pasar:</p>
+      <h2>Plazos de entrega por tipo de lente</h2>
+      <table>
+        <thead><tr><th>Tipo de producto</th><th>Plazo estimado en Santo Domingo</th></tr></thead>
+        <tbody>
+          <tr><td>Lentes esféricos</td><td>24 a 48 horas</td></tr>
+          <tr><td>Lentes de color</td><td>Siguiente día laborable</td></tr>
+          <tr><td>Lentes multifocales</td><td>1 a 5 días laborables</td></tr>
+          <tr><td>Lentes tóricos</td><td>25 a 45 días calendario</td></tr>
+          <tr><td>Soluciones y gotas</td><td>1 día laborable</td></tr>
+        </tbody>
+      </table>
+      <p>Para destinos fuera de Santo Domingo, los lentes esféricos tienen un plazo estimado de 24 a 72 horas. Los demás plazos dependen del tipo de producto y de su disponibilidad.</p>
 
-      <ul>
-        <li><strong>El horario de tu pedido importa</strong> — pedidos confirmados y pagados en la mañana o primeras horas de la tarde tienen mucha mejor probabilidad que uno hecho a las 8pm</li>
-        <li><strong>El producto debe estar en stock regular</strong> — no todos los productos están siempre disponibles de inmediato</li>
-        <li><strong>Tu zona debe estar dentro de la ruta de entrega rápida</strong> — zonas céntricas de Santo Domingo suelen tener mejor tiempo de respuesta que zonas más alejadas</li>
-      </ul>
+      <h2>Horario de corte y días no laborables</h2>
+      <p>Los pedidos confirmados después de las 3:00 p. m., durante fines de semana o feriados comienzan a procesarse el siguiente día laborable. Los tiempos son estimados y pueden variar por inventario, graduación y logística.</p>
 
-      <h2>¿Qué productos NO califican para entrega urgente?</h2>
+      <h2>¿Necesitas confirmar disponibilidad?</h2>
+      <p>Escríbenos por WhatsApp al <strong>(809) 694-2268</strong> con el nombre del producto y tu graduación. Te confirmaremos la disponibilidad y el plazo estimado aplicable a tu pedido, sin prometer una entrega que no podamos garantizar.</p>
 
-      <p>Los <strong>pedidos especiales</strong> — como graduaciones muy altas fuera del rango estándar, o versiones XR (rango extendido) que algunas marcas requieren pedir directamente al proveedor — no están disponibles de inmediato, sin importar qué tan rápido quiera procesarse el pedido. Esto puede tomar semanas adicionales, y ninguna tienda seria puede prometerte lo contrario.</p>
-
-      <h2>Si no llegas a tiempo para el mismo día, ¿qué sigue?</h2>
-
-      <p>La gran mayoría de tiendas especializadas en RD ofrecen <strong>entrega en según el tipo de lente y su disponibilidad</strong> como estándar — que sigue siendo rápido para la mayoría de situaciones. Si tu necesidad es realmente urgente (por ejemplo, un viaje al día siguiente), tu mejor opción es escribir directo por WhatsApp explicando tu situación específica — muchas tiendas tienen más flexibilidad para casos puntuales de la que muestra el checkout estándar de la web.</p>
-
-      <h2>Consejo para no llegar a esta situación de nuevo</h2>
-
-      <p>Si te ha pasado más de una vez quedarte sin lentes a último momento, considera un sistema de <strong>recompra automática o recordatorio</strong> — muchas tiendas, incluyendo ContactGo, ofrecen avisos antes de que se te terminen tus lentes actuales, para que pidas con tiempo y nunca dependas de una entrega urgente.</p>
-
-      <h2>¿Necesitas lentes ahora mismo?</h2>
-
-      <p>Escríbenos directo por WhatsApp al <strong>(809) 694-2268</strong> explicando tu situación — te decimos con honestidad si podemos llegar hoy o cuál es el tiempo real más rápido disponible para tu zona. O revisa nuestro <Link href="/catalogo">catálogo</Link> para ver disponibilidad en tiempo real.</p>
+      <p>También puedes consultar el <Link href="/catalogo">catálogo</Link>, donde se muestran los productos y sus condiciones vigentes.</p>
     </BlogArticle>
   )
 }
