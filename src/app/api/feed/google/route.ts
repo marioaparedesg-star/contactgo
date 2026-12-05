@@ -16,6 +16,7 @@ export async function GET() {
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '') // quitar diacríticos
       .replace(/[^a-z0-9\-]/gi, '-')                    // no-ASCII → guión
       .replace(/-+/g, '-')                               // guiones dobles → uno
+    const categoriaGoogle = p.tipo === 'solucion' ? 6509 : p.tipo === 'gota' ? 2922 : 2923
     const tipo = p.tipo === 'esferico' ? 'Lentes Esféricos' : p.tipo === 'torico' ? 'Lentes Tóricos' :
                  p.tipo === 'multifocal' ? 'Lentes Multifocales' : p.tipo === 'color' ? 'Lentes de Color' :
                  p.tipo === 'solucion' ? 'Solución para Lentes' : 'Lentes de Contacto'
@@ -50,7 +51,7 @@ export async function GET() {
       <g:price>${Number(p.precio ?? 0).toFixed(2)} DOP</g:price>
       <g:brand><![CDATA[${p.marca}]]></g:brand>
       ${identifiers}
-      <g:google_product_category>2271</g:google_product_category>
+      <g:google_product_category>${categoriaGoogle}</g:google_product_category>
       <g:product_type><![CDATA[Salud > Óptica > ${tipo}]]></g:product_type>
       <!-- Tarifas y plazos de envío se configuran en Merchant Center por zona; no declarar una tarifa plana incorrecta. -->
       <g:shipping_label>DO-standard</g:shipping_label>
