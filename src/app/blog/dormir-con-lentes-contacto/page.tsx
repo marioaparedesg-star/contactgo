@@ -135,7 +135,7 @@ export default function DormirConLentesPage() {
 
           <section className="mt-10 bg-gradient-to-br from-teal-500 to-teal-600 rounded-2xl p-6 text-white text-center">
             <h3 className="font-black text-xl mb-2">¿Buscas lentes más seguros para tu rutina?</h3>
-            <p className="text-white/80 text-sm mb-5">Lentes diarios de silicona hidrogel con entrega en 24–48h en toda la República Dominicana.</p>
+            <p className="text-white/80 text-sm mb-5">Consulta los productos y tiempos de entrega vigentes según categoría y destino.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/catalogo?tipo=esferico" className="inline-block bg-white text-primary-700 font-black px-6 py-3 rounded-xl text-sm hover:bg-gray-50 transition-colors">Ver lentes diarios →</Link>
               <Link href="/receta" className="inline-block border border-white/40 text-white font-semibold px-6 py-3 rounded-xl text-sm hover:bg-white/10 transition-colors">Subir mi receta</Link>
