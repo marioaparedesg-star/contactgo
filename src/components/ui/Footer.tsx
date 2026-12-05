@@ -103,7 +103,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="text-gray-400 leading-relaxed">
-                <span className="block text-gray-300 font-semibold mb-1">Dirección comercial</span>
+                <span className="block text-gray-300 font-semibold mb-1">Dirección comercial (sin atención al público)</span>
                 <span>Av. Winston Churchill No. 95, Torre Empresarial Blue Mall, Piso 23, Ensanche Piantini, Santo Domingo, República Dominicana</span>
               </li>
               <li className="text-gray-400 leading-relaxed">
