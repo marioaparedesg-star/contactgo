@@ -178,7 +178,6 @@ export default function Page() {
                 { nombre: 'Biofinity 6u (CooperVision)', precio: 3650, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
                 { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: 3700, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
                 { nombre: 'Bausch+Lomb ULTRA 6u', precio: 3750, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Avaira Vitality 6u (CooperVision)', precio: 3350, meses: 6, link: '/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana' },
               ].map(({ nombre, precio, meses, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-purple-100 bg-purple-50 rounded-xl hover:border-purple-300 transition-all">
                   <div>
@@ -197,8 +196,8 @@ export default function Page() {
               <p className="font-bold text-amber-800 mb-2">💰 Coste anual estimado para 2 ojos:</p>
               <div className="space-y-1.5 text-amber-700">
                 <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,350 = <strong>~RD$80,400/año</strong></p>
-                <p><strong>Mensuales</strong> (Biofinity): 4 cajas × RD$3,650 + solución 12 meses ≈ <strong>~RD$17,200/año</strong></p>
-                <p className="text-amber-800 font-bold mt-2">Los mensuales pueden ser hasta 3x más económicos anualmente que los diarios.</p>
+                <p><strong>Mensuales</strong> (Biofinity): unas 4 cajas × RD$3,650 = <strong>~RD$14,600/año en lentes</strong>, más la solución de mantenimiento.</p>
+                <p className="text-amber-800 font-bold mt-2">El gasto total cambia según la receta de cada ojo, la cantidad de cajas y el costo de la solución.</p>
               </div>
             </div>
           </section>
@@ -287,7 +286,7 @@ export default function Page() {
           {/* Quincenales */}
           <section id="quincenales">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Y los quincenales? La opción intermedia</h2>
-            <p>Los lentes quincenales como el ACUVUE Oasys se cambian cada 14 días. Ofrecen un equilibrio entre los diarios y los mensuales:</p>
+            <p>Los lentes quincenales como ACUVUE OASYS (RD$3,500) y Avaira Vitality (RD$3,350) se cambian cada 14 días. Ofrecen un equilibrio entre los diarios y los mensuales:</p>
             <ul className="mt-3 space-y-1.5 text-sm">
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más higiénicos que los mensuales (menor acumulación de depósitos)</li>
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más económicos que los diarios</li>
