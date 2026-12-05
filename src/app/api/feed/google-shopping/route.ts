@@ -20,6 +20,7 @@ export async function GET() {
     .from('products')
     .select('id, nombre, slug, tipo, marca, fabricante_nombre, precio, descripcion, imagen_url, gtin, upc, sku, stock')
     .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
     .order('tipo')
 
   if (error || !products) return new NextResponse('Error', { status: 500 })
