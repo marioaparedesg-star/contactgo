@@ -6,7 +6,7 @@
  *  - Esférico → 24-72 horas
  *  - Multifocal → 1-5 días
  *  - Tórico → bajo pedido, 25-45 días
- *  - Solución / Gota → 24 horas
+ *  - Solución / Gota → 24-72 horas
  */
 
 export interface EntregaInfo {
@@ -70,8 +70,8 @@ export function getEntrega(tipo: string, nombre = '', sph?: string | number | nu
 
   if (tipo === 'color') return T_COLOR
 
-  if (tipo === 'solucion')   return T_24H
-  if (tipo === 'gota')       return T_24H
+  if (tipo === 'solucion')   return T_24_72H
+  if (tipo === 'gota')       return T_24_72H
 
   return {
     etiqueta: 'Consultar disponibilidad',
