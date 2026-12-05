@@ -4,14 +4,15 @@ import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import { createServerSupabaseClient } from '@/lib/supabase-server'
 import ProductCard from '@/components/shop/ProductCard'
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
-  title: 'Lentes de Color RD | FreshLook, Air Optix Colors — ContactGo',
-  description: 'Lentes de contacto de color en República Dominicana. FreshLook Colorblends, Air Optix Colors. Con y sin graduación. Lentes de color planos con entrega de 24 a 72 horas.',
+  title: 'Lentes de Color RD | Air Optix COLORS — ContactGo',
+  description: 'Air Optix COLORS de Alcon en 12 tonos. Con y sin graduación según disponibilidad. Entrega al siguiente día laborable, sujeta a disponibilidad.',
   alternates: { canonical: 'https://www.contactgo.net/color' },
   openGraph: {
-    title: 'Lentes de Color RD | FreshLook, Air Optix Colors',
-    description: 'Lentes de contacto de color en República Dominicana. AIR OPTIX Colors, FreshLook Colorblends, Lunare Tri-Kolor. Colores naturales y dramáticos.',
+    title: 'Lentes de Color RD | Air Optix COLORS',
+    description: 'Air Optix COLORS de Alcon en 12 tonos. Consulta disponibilidad de color y graduación.',
     url: 'https://www.contactgo.net/color',
     locale: 'es_DO',
     siteName: 'ContactGo',
@@ -35,7 +36,7 @@ export default async function Page() {
         <section className="bg-gradient-to-br from-pink-600 via-purple-600 to-teal-600 text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Con y sin graduación</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes de Contacto de Color en RD</h1>
-          <p className="text-pink-100 text-lg max-w-xl mx-auto">FreshLook Colorblends, Air Optix Colors y más. Cambia tu mirada con colores naturales y vibrantes. Los lentes de color planos se entregan en 24 a 72 horas.</p>
+          <p className="text-pink-100 text-lg max-w-xl mx-auto">Air Optix COLORS de Alcon en 12 tonos. Cambia o intensifica tu mirada. Entrega estimada: {CONTACTGO_INFO.delivery.color}</p>
         </section>
         <section className="max-w-7xl mx-auto px-4 py-10">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 items-start gap-3">
@@ -53,7 +54,7 @@ export default async function Page() {
           <div className="space-y-4">
             {[
               { q: '¿Los lentes de color son seguros?', a: 'Sí, siempre que sean lentes certificados de marcas reconocidas como FreshLook (Alcon) o Air Optix Colors. Nunca compres lentes de color sin certificación médica o de vendedores no autorizados.' },
-              { q: '¿Los lentes de color se ven naturales en ojos oscuros?', a: 'FreshLook Colorblends y Air Optix Colors están diseñados específicamente para ojos oscuros y producen un efecto natural. Los colores más populares en RD para ojos oscuros son: gris, miel, verde y avellana.' },
+              { q: '¿Los lentes de color se ven naturales en ojos oscuros?', a: 'Air Optix COLORS y Air Optix Colors están diseñados específicamente para ojos oscuros y producen un efecto natural. Los colores más populares en RD para ojos oscuros son: gris, miel, verde y avellana.' },
               { q: '¿Puedo usar lentes de color si tengo graduación?', a: 'Sí. Manejamos lentes de color con prescripción para miopía e hipermetropía. Usa nuestra calculadora de receta para encontrar la graduación correcta.' },
             ].map(f => (
               <div key={f.q} className="bg-gray-50 rounded-2xl p-5">
