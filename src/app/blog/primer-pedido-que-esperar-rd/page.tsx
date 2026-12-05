@@ -12,7 +12,7 @@ const meta: BlogMeta = {
   readMinutes: 5,
   category: 'Guías',
   faq: [
-    { q: '¿Cuánto tarda en llegar mi primer pedido?', a: 'Lentes esféricos y de colores: 24 a 72 horas; multifocales: 1 a 5 días; tóricos bajo pedido: 25 a 45 días.' },
+    { q: '¿Cuánto tarda en llegar mi primer pedido?', a: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; colores: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos bajo pedido: 25 a 45 días calendario.' },
     { q: '¿Recibo alguna confirmación después de pagar?', a: 'Sí — notificación automática por WhatsApp y correo apenas se procesa el pago, y luego actualizaciones en cada cambio de estado hasta la entrega.' },
     { q: '¿Necesito estar en casa para recibirlo?', a: 'Depende de la empresa de envío asignada — normalmente coordinan contigo directamente por teléfono antes de la entrega.' },
   ],
@@ -52,8 +52,8 @@ export default function Page() {
       <table>
         <thead><tr><th>Zona</th><th>tiempo</th></tr></thead>
         <tbody>
-          <tr><td>Lentes esféricos</td><td>24 a 72 horas en todo el país</td></tr>
-          <tr><td>Lentes de color disponibles</td><td>24 a 72 horas</td></tr>
+          <tr><td>Lentes esféricos</td><td>24–48 h en Santo Domingo · 24–72 h en el interior</td></tr>
+          <tr><td>Lentes de color disponibles</td><td>Siguiente día laborable</td></tr>
           <tr><td>Lentes multifocales</td><td>1 a 5 días</td></tr>
           <tr><td>Lentes tóricos bajo pedido</td><td>25 a 45 días</td></tr>
         </tbody>
