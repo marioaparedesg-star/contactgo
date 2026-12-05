@@ -17,7 +17,7 @@ const meta: BlogMeta = {
     { q: '¿Necesito receta para comprar lentes de contacto de color sin graduación?',
       a: 'Sí, aunque no tengas problema de visión. Los lentes de contacto "planos" (sin graduación, solo estéticos) siguen siendo dispositivos médicos regulados que requieren ajuste de curvatura correcto para tu ojo. Un óptico puede darte esta medida en una consulta rápida.' },
     { q: '¿Con cuántos días de anticipación debo comprar lentes de color para un evento?',
-      a: 'Recomendamos mínimo 5-7 días antes. Necesitas tiempo para: recibir el pedido (24-48h en RD), probarte los lentes con anticipación para verificar comodidad, y tener un plan B si algo no calza bien. Nunca los uses por primera vez el mismo día del evento.' },
+      a: 'Recomendamos mínimo 5-7 días antes. Necesitas tiempo para: recibir el pedido (AIR OPTIX COLORS: siguiente día laborable, sujeto a disponibilidad del tono), probarte los lentes con anticipación para verificar comodidad, y tener un plan B si algo no calza bien. Nunca los uses por primera vez el mismo día del evento.' },
   ],
   relatedSlugs: ['lentes-contacto-colores-precio-republica-dominicana', 'lentes-contacto-colores-rd', 'como-poner-lentes-de-contacto'],
 }
