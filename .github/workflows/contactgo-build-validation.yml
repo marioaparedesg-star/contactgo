@@ -23,5 +23,6 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - run: npm install --package-lock-only --no-audit --no-fund
       - run: npm ci --no-audit --no-fund
       - run: npm run build
