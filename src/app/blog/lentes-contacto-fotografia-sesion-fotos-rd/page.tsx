@@ -56,7 +56,7 @@ export default function Page() {
       <h2>Después de la sesión</h2>
       <p>Si la sesión fue larga (varias horas), retira los lentes apenas termines si ya cumpliste el tiempo de uso recomendado para tu tipo de lente, y aplica gotas lubricantes si sientes resequedad.</p>
 
-      <p>¿Necesitas lentes de color a tiempo para tu sesión? Con entrega de 24-48h en la mayoría del país, pide con unos días de anticipación. Escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
+      <p>¿Necesitas lentes de color a tiempo para tu sesión? Con entrega de 24 a 72 horas en la mayoría del país, pide con unos días de anticipación. Escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
     </BlogArticle>
   )
 }
