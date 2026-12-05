@@ -41,14 +41,13 @@ export async function GET() {
     const stock = (p.stock ?? 0) > 0 ? 'in stock' : 'out of stock'
     const price = `${parseFloat(p.precio || '0').toFixed(2)} DOP`
     const desc  = esc((p.descripcion || p.nombre).substring(0, 5000))
-    const img   = p.imagen_url || `${BASE}/og-image.png`
+    const img   = p.imagen_url ? (p.imagen_url.startsWith('http') ? p.imagen_url : `${BASE}${p.imagen_url.startsWith('/') ? '' : '/'}${p.imagen_url}`) : `${BASE}/og-image.png`
     const brand = esc(p.marca || p.fabricante_nombre || 'ContactGo')
 
-    const gtinLine = p.gtin
-      ? `\n      <g:gtin>${esc(p.gtin)}</g:gtin>`
-      : `\n      <g:identifier_exists>no</g:identifier_exists>`
-
-    const mpnLine = p.sku ? `\n      <g:mpn>${esc(p.sku)}</g:mpn>` : ''
+    const gtin = getValidGtin(p.gtin ?? p.upc)
+    const gtinLine = gtin ? `\\n      <g:gtin>${gtin}</g:gtin>` : ''
+    const mpnLine = p.codigo_fabricante ? `\\n      <g:mpn>${esc(p.codigo_fabricante)}</g:mpn>` : ''
+    const identifierLine = !gtin && !p.codigo_fabricante ? `\\n      <g:identifier_exists>no</g:identifier_exists>` : ''
 
     return `
     <item>
@@ -62,7 +61,7 @@ export async function GET() {
       <g:brand>${brand}</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>${cat}</g:google_product_category>
-      <g:product_type>${esc(p.tipo)}</g:product_type>${gtinLine}${mpnLine}${identifierLine}
+      <g:product_type>${esc(p.tipo)}</g:product_type>${gtinLine}${mpnLine}${identifierLine}${identifierLine}
       <g:shipping_label>DO-standard</g:shipping_label>
     </item>`
   }).join('')
