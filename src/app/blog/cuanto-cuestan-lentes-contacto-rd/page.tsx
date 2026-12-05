@@ -1,6 +1,6 @@
 export const revalidate = 300
 
-import { createClient } from '@supabase/supabase-js'
+import { createServerSupabaseClient } from '@/lib/supabase-server'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Navbar from '@/components/ui/Navbar'
@@ -34,14 +34,8 @@ export const metadata: Metadata = {
 }
 
 async function getActiveProducts(): Promise<CatalogProduct[]> {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL
-  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-  if (!url || !key) return []
-
   try {
-    const supabase = createClient(url, key, {
-      auth: { autoRefreshToken: false, persistSession: false },
-    })
+    const supabase = await createServerSupabaseClient()
     const { data, error } = await supabase
       .from('products')
       .select('id,nombre,slug,precio,tipo,marca,contenido,stock')
@@ -122,7 +116,6 @@ export default async function Page() {
           <p className="text-gray-600 leading-relaxed">
             Los precios dependen de la marca, el tipo de lente, la presentación y la graduación. Para evitar mostrar importes antiguos, esta tabla se alimenta del catálogo activo de ContactGo y se actualiza automáticamente cuando cambia el precio de un producto.
           </p>
-          {#if false}{/if}
           <p className="text-xs text-gray-400 mt-3">Catálogo consultado en cada actualización de esta página · Precios en pesos dominicanos (DOP)</p>
         </header>
 
