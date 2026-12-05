@@ -8,6 +8,7 @@ import { guardRequest } from '@/lib/api-guard'
 import { requireAdmin } from '@/lib/admin-guard'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
+import { WHATSAPP_AUTOMATIONS_ENABLED } from '@/lib/whatsapp'
 
 function getSb() {
   return createClient(
@@ -39,7 +40,9 @@ async function notificarEstadoPedido(order_id: string, nuevo_estado: string) {
       cancelado: 'estado_cancelado',
     }
     const tipoWA = waTypes[nuevo_estado]
-    if (tipoWA && process.env.CRON_SECRET) {
+    // No llamar al dispatcher mientras las automatizaciones estén pausadas.
+    // Esto evita solicitudes innecesarias y errores 403 en producción.
+    if (tipoWA && WHATSAPP_AUTOMATIONS_ENABLED && process.env.CRON_SECRET) {
       const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
       try {
         const response = await fetch(`${base}/api/wa/dispatch`, {
