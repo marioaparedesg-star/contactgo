@@ -201,7 +201,7 @@ export default function Page() {
                     ['Material', 'Comfilcon A', 'Senofilcon A'],
                     ['Dk/t (oxígeno)', '160 ⭐', '147'],
                     ['Agua', '48%', '38%'],
-                    ['Precio en RD (6u)', 'RD$3,650', 'RD$3,500'],
+                    ['Precio en RD (6u)', 'RD$3,650', 'RD$3,875'],
                     ['Precio por día', '~RD$41 ⭐', '~RD$83'],
                     ['Disponible tórico', '✅ Biofinity Toric', '✅ Oasys Astig'],
                     ['Disponible multifocal', '✅ Biofinity Multi', '✅ Oasys Multi'],
