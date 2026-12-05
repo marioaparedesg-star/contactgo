@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuánto más económico es Avaira Vitality?',
-      a: 'RD$750 menos por caja: RD$3,000 frente a RD$3,750 de Bausch+Lomb ULTRA — RD$9,000 de diferencia al año en cajas.' },
+      a: 'RD$400 menos por caja: RD$3,350 frente a RD$3,750 de Bausch+Lomb ULTRA — RD$1,600 de diferencia al año si compras cuatro cajas de cada modelo.' },
     { q: '¿Avaira Vitality es de menor calidad?',
       a: 'No — es la línea de entrada de CooperVision, pero usa un material de silicona hidrogel de buena calidad. La diferencia de precio refleja un posicionamiento de marca más económico, no un salto de calidad dramático.' },
     { q: '¿Cuál retiene mejor la humedad?',
@@ -44,8 +44,8 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Avaira Vitality®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,000</td><td>RD$3,750</td></tr>
-          <tr><td>Diferencia anual (4 cajas)</td><td colSpan={2}>RD$3,000 más económico con Avaira</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,750</td></tr>
+          <tr><td>Diferencia anual (4 cajas)</td><td colSpan={2}>RD$1,600 más económico al año con Avaira</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology (versión de entrada)</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Bausch+Lomb</td></tr>
