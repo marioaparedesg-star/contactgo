@@ -81,7 +81,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>El <strong>1-DAY ACUVUE® MOIST®</strong> de Johnson & Johnson es uno de los lentes de contacto diarios más populares del mundo — y en República Dominicana no es la excepción. Su tecnología <strong>LACREON®</strong> mantiene la humedad estable durante todo el día, y al ser desechable no requiere solución ni limpieza. En ContactGo los encuentras a RD$3,350 con entrega en 24 a 72 horas.</p>
+          <p>El <strong>1-DAY ACUVUE® MOIST®</strong> de Johnson & Johnson es uno de los lentes de contacto diarios más populares del mundo — y en República Dominicana no es la excepción. Su tecnología <strong>LACREON®</strong> mantiene la humedad estable durante todo el día, y al ser desechable no requiere solución ni limpieza. En ContactGo los encuentras a RD$3,350 con entrega según el tipo de lente y su disponibilidad.</p>
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precios completos — Tabla actualizada junio 2026</h2>
@@ -111,7 +111,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Selecciona tu producto', desc: 'Haz clic en cualquier producto de arriba o visita el catálogo completo.' },
                 { paso: '2', titulo: 'Elige tu graduación', desc: 'Ingresa los valores SPH (y CYL/AXIS si aplica) de tu receta óptica.' },
                 { paso: '3', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta VISA o Mastercard a través de AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24-72h', desc: 'Entrega de 24 a 72 horas en todo el país.' },
+                { paso: '4', titulo: 'Recibe en 24-72h', desc: 'Entrega según el tipo de lente y su disponibilidad en todo el país.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
