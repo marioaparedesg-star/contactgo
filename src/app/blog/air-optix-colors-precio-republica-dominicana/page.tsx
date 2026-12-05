@@ -4,11 +4,11 @@ import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
-  title: 'Air Optix COLORS precio en República Dominicana — ContactGo', description: 'Consulta el precio vigente de Air Optix COLORS en el catálogo ContactGo. 12 tonos disponibles, con y sin graduación y entrega según disponibilidad.',
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 export const metadata: Metadata = {
   title: 'Air Optix COLORS precio en República Dominicana 2026 — ContactGo', description: 'Consulta el precio vigente de Air Optix COLORS en el catálogo de ContactGo. 12 tonos disponibles, con y sin graduación.',
   alternates: { canonical: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana' },
-  openGraph: { type: 'article', title: 'Air Optix® COLORS precio en República Dominicana 2026', description: 'Precio de Air Optix COLORS en República Dominicana: RD$1,990 la caja de 2. Con y sin graduación. 12 colores disponibles. Alcon certificados. Entrega al siguiente día laborable en toda RD.', url: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Air Optix® COLORS precio en República Dominicana 2026' }] },
+  openGraph: { type: 'article', title: 'Air Optix® COLORS precio en República Dominicana 2026', description: 'Consulta el precio vigente de Air Optix COLORS en el catálogo ContactGo. 12 tonos disponibles, con y sin graduación y entrega según disponibilidad.', url: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Air Optix® COLORS precio en República Dominicana 2026' }] },
 }
 export default async function Page() {
   const precios = await getPreciosActuales(['air-optix-colors-lentes-contacto-color-dominicana'])
