@@ -124,7 +124,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-sm bg-gray-50 rounded-xl p-3 mt-4"><strong>Resumen:</strong> Avaira Vitality cuesta RD$3,350 por caja y Biofinity RD$3,650; compara también la frecuencia de reemplazo y la indicación de tu especialista. Compara siempre la frecuencia de reemplazo y la indicación de tu especialista. Biofinity es mensual y Avaira Vitality es quincenal.</p>
+          <p className="text-sm bg-gray-50 rounded-xl p-3 mt-4"><strong>Resumen:</strong> Avaira Vitality cuesta RD$3,350 por caja y Biofinity RD$3,650; compara también la frecuencia de reemplazo y la indicación de tu especialista. Biofinity es mensual y Avaira Vitality es quincenal.</p>
         </section>
 
           <section id="productos">
