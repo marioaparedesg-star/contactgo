@@ -68,14 +68,14 @@ export async function GET(
   const { token } = await params
   try {
     const { error, status, link } = await getLinkValido(token)
+    if (error === 'procesando') {
+      return NextResponse.json({ estado: 'procesando' }, { status: 200 })
+    }
     if (error && error !== 'completado') {
       return NextResponse.json({ error }, { status })
     }
     if (error === 'completado') {
       return NextResponse.json({ estado: 'completado', numero_orden: null }, { status: 200 })
-    }
-    if (error === 'procesando') {
-      return NextResponse.json({ estado: 'procesando' }, { status: 200 })
     }
     // Solo datos necesarios para la vista pública
     return NextResponse.json({
