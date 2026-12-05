@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Avaira Vitality o ACUVUE Oasys?',
-      a: 'Avaira Vitality es notablemente más económico: RD$3,500 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
+      a: 'Avaira Vitality cuesta RD$3,350 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
     { q: '¿Por qué Avaira Vitality es tan económico si es de un fabricante grande?',
       a: 'CooperVision posiciona a Avaira Vitality como su línea de entrada — usa una versión más simple del mismo tipo de material que Biofinity, pensada para ofrecer buena comodidad a un precio más accesible, no porque sea de menor calidad, sino porque el material de fabricación es distinto (más económico de producir).' },
     { q: '¿Puedo cambiar de ACUVUE Oasys a Avaira Vitality sin visitar a mi optometrista?',
@@ -63,7 +63,7 @@ export default function Page() {
 
       <p>La diferencia de precio por caja es RD$150. Ambos modelos son quincenales; el gasto anual depende de la cantidad de cajas necesarias para cada ojo y de la receta.</p>
 
-      <p>Eso no significa que Oasys sea una mala opción — el reemplazo más frecuente tiene una ventaja real: menos acumulación de depósitos, sensación más “fresca” durante toda la vida útil del lente. La pregunta es si esa ventaja justifica más del doble de costo anual para tu caso particular.</p>
+      <p>Eso no significa que Oasys sea una mala opción — el reemplazo más frecuente tiene una ventaja real: menos acumulación de depósitos, sensación más “fresca” durante toda la vida útil del lente. La pregunta es si esa ventaja justifica un costo por caja distinto para tu caso particular.</p>
 
       <h2>¿Cuándo elegir Avaira Vitality?</h2>
       <ul>
