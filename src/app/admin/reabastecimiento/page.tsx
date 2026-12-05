@@ -27,6 +27,7 @@ export default function ReabastecimientoPage() {
   const [filtro,  setFiltro]  = useState<string>('todos')
   const [loading, setLoading] = useState(true)
   const [kpis, setKpis] = useState({ agotados:0, criticos:0, bajo_minimo:0, reorden:0 })
+  const [loadError, setLoadError] = useState('')
   const sb = createClient()
 
   useEffect(() => {
@@ -35,7 +36,13 @@ export default function ReabastecimientoPage() {
       .neq('alerta_stock', 'ok')
       .order('alerta_stock')
       .order('stock')
-      .then(({ data }) => {
+      .then(({ data, error }) => {
+        if (error) {
+          console.error('[admin/reabastecimiento] Error cargando alertas:', error.message)
+          setLoadError('No se pudieron consultar las alertas de inventario. Actualiza para reintentar.')
+          setLoading(false)
+          return
+        }
         const d = (data ?? []) as Alerta[]
         setAlertas(d)
         setKpis({
@@ -80,7 +87,9 @@ export default function ReabastecimientoPage() {
           ))}
         </div>
 
-        {loading ? (
+        {loadError ? (
+          <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-6 text-center text-sm text-red-700">{loadError}</div>
+        ) : loading ? (
           <div className="flex items-center justify-center h-40">
             <div className="w-8 h-8 border-4 border-primary-600 border-t-transparent rounded-full animate-spin" />
           </div>

@@ -6,7 +6,7 @@ import { enviarNotificacionPedido } from '@/lib/email/order-notifications'
 export async function POST(req: NextRequest) {
   // Endpoint de compatibilidad HTTP. El panel administrativo invoca el
   // servicio interno directamente y no pasa por una petición HTTP pública.
-  const guardErr = guardRequest(req, { limitPerMin: 10 })
+  const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: false })
   if (guardErr) return guardErr
 
   try {
@@ -16,12 +16,46 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Evento no permitido' }, { status: 400 })
     }
 
-    const result = await enviarNotificacionPedido(order_id, evento, nuevo_estado)
+    const expectedSecret = process.env.CRON_SECRET
+    const providedSecret = req.headers.get('x-internal-secret')
+    const isInternal = Boolean(expectedSecret && providedSecret && providedSecret === expectedSecret)
+    let authenticatedUserId: string | null = null
 
-    // Read the persisted order and preserve legacy non-email side effects.
+    if (!isInternal) {
+      if (evento !== 'nuevo_pedido') {
+        return NextResponse.json({ error: 'No autorizado para este evento' }, { status: 401 })
+      }
+      const authorization = req.headers.get('authorization') ?? ''
+      const accessToken = authorization.match(/^Bearer\s+(.+)$/i)?.[1]
+      if (!accessToken) return NextResponse.json({ error: 'Sesión requerida' }, { status: 401 })
+      const authClient = createClient(
+        process.env.NEXT_PUBLIC_SUPABASE_URL!,
+        process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+        { auth: { persistSession: false, autoRefreshToken: false } }
+      )
+      const { data: authData, error: authError } = await authClient.auth.getUser(accessToken)
+      if (authError || !authData.user) return NextResponse.json({ error: 'Sesión inválida' }, { status: 401 })
+      authenticatedUserId = authData.user.id
+    }
+
+    // Leer y autorizar el pedido antes de enviar correo o disparar automatizaciones.
     const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
-    const { data: order } = await sb.from('orders').select('id, estado, cliente_email, cliente_telefono').eq('id', order_id).single()
+    const { data: order, error: orderError } = await sb.from('orders')
+      .select('id, user_id, pago_estado, es_prueba, estado, cliente_email, cliente_telefono')
+      .eq('id', order_id).single()
+    if (orderError) return NextResponse.json({ error: 'No se pudo validar el pedido' }, { status: 500 })
     if (!order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
+    if (order.es_prueba === true || order.estado === 'cancelado') {
+      return NextResponse.json({ error: 'No se notifican pedidos de prueba o cancelados' }, { status: 409 })
+    }
+    if (!isInternal && order.user_id !== authenticatedUserId) {
+      return NextResponse.json({ error: 'No autorizado para este pedido' }, { status: 403 })
+    }
+    if (evento === 'nuevo_pedido' && order.pago_estado !== 'pagado') {
+      return NextResponse.json({ error: 'El pedido aún no tiene el pago confirmado' }, { status: 409 })
+    }
+
+    const result = await enviarNotificacionPedido(order_id, evento, nuevo_estado)
     const nuevoEstadoSeguro = String(order.estado ?? 'recibido')
     const sbAdmin = sb
 
@@ -111,7 +145,7 @@ export async function POST(req: NextRequest) {
       try {
         await fetch(`${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'}/api/recompra/registrar`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
           body: JSON.stringify({ order_id }),
         })
       } catch (error) {
@@ -121,7 +155,7 @@ export async function POST(req: NextRequest) {
       try {
         await fetch(`${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'}/api/suscripciones/auto-crear`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
           body: JSON.stringify({ order_id }),
         })
       } catch (error) {

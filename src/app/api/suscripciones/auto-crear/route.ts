@@ -22,6 +22,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { mejorFrecuencia } from '@/lib/subscription-utils'
+import { guardRequest } from '@/lib/api-guard'
 
 function getSb() {
   return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
@@ -39,6 +40,13 @@ function etiquetaMasCercana(dias: number): string {
 }
 
 export async function POST(req: NextRequest) {
+  const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: false })
+  if (guardErr) return guardErr
+  const expectedSecret = process.env.CRON_SECRET
+  const providedSecret = req.headers.get('x-internal-secret')
+  if (!expectedSecret || !providedSecret || providedSecret !== expectedSecret) {
+    return NextResponse.json({ error: 'No autorizado' }, { status: 401 })
+  }
   try {
     const { order_id } = await req.json()
     if (!order_id) return NextResponse.json({ error: 'order_id requerido' }, { status: 400 })
@@ -46,9 +54,12 @@ export async function POST(req: NextRequest) {
     const sb = getSb()
 
     const { data: order } = await sb.from('orders')
-      .select('id, user_id, cliente_email, cliente_nombre, cliente_telefono, direccion_texto, ciudad')
+      .select('id, user_id, cliente_email, cliente_nombre, cliente_telefono, direccion_texto, ciudad, fecha, pagado_en, pago_estado, estado, es_prueba')
       .eq('id', order_id).single()
     if (!order) return NextResponse.json({ error: 'Pedido no encontrado' }, { status: 404 })
+    if (order.pago_estado !== 'pagado' || order.es_prueba === true || order.estado === 'cancelado') {
+      return NextResponse.json({ ok: true, creadas: 0, motivo: 'pedido_no_pagado_o_prueba' })
+    }
     if (!order.cliente_telefono) return NextResponse.json({ ok: true, creadas: 0, motivo: 'sin_telefono' })
 
     // Idempotencia: si este pedido YA tiene una suscripción — automática o
@@ -87,7 +98,8 @@ export async function POST(req: NextRequest) {
       // siempre. Para soluciones/gotas, pares_por_caja=1 (no aplica el
       // concepto de "par"), así que la fórmula no cambia para esos productos.
       const diasCiclo = product.dias_uso * (product.pares_por_caja || 1) * (item.cantidad || 1)
-      const proximoEnvio = new Date(Date.now() + diasCiclo * 24 * 60 * 60 * 1000)
+      const fechaBase = new Date(order.pagado_en || order.fecha || Date.now())
+      const proximoEnvio = new Date(fechaBase.getTime() + diasCiclo * 24 * 60 * 60 * 1000)
 
       const { error } = await sb.from('subscriptions').insert({
         user_id: order.user_id,

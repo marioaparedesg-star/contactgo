@@ -76,6 +76,7 @@ export default function PedidosPage() {
   const [filtroEstado, setFiltroEstado] = useState('activos')
   const [filtroPago, setFiltroPago] = useState('todos')
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState('')
 
   // Modal de registrar pago (soporta pago completo, abono parcial, con o sin notificación)
   const [payModalOpen, setPayModalOpen] = useState(false)
@@ -94,10 +95,10 @@ export default function PedidosPage() {
       .then(async response => {
         const result = await response.json().catch(() => ({}))
         if (!response.ok) throw new Error(result.error ?? 'No se pudieron cargar los pedidos')
-        if (activo) setPedidos(result.pedidos ?? [])
+        if (activo) { setPedidos(result.pedidos ?? []); setLoadError('') }
       })
       .catch(error => {
-        if (activo) toast.error(error.message ?? 'Error cargando pedidos')
+        if (activo) { setLoadError(error.message ?? 'Error cargando pedidos'); toast.error(error.message ?? 'Error cargando pedidos') }
       })
       .finally(() => { if (activo) setLoading(false) })
     return () => { activo = false }
@@ -111,14 +112,16 @@ export default function PedidosPage() {
     setSelected(p)
     setEditandoItems(false)
     if (!items[p.id]) {
-      const {data} = await sb.from('order_items').select('*').eq('order_id',p.id)
+      const {data,error} = await sb.from('order_items').select('*').eq('order_id',p.id)
+      if (error) { console.error('[admin/pedidos] Error cargando artículos:', error.message); toast.error('No se pudieron cargar los artículos del pedido'); return }
       setItems(i=>({...i,[p.id]:data??[]}))
     }
   }
 
   const cargarCatalogoSiHaceFalta = async () => {
     if (catalogo.length > 0) return
-    const { data } = await sb.from('products').select('id,nombre,precio,tipo').eq('activo', true).order('nombre')
+    const { data, error } = await sb.from('products').select('id,nombre,precio,tipo').eq('activo', true).order('nombre')
+    if (error) { console.error('[admin/pedidos] Error cargando catálogo:', error.message); toast.error('No se pudo cargar el catálogo'); return }
     setCatalogo(data ?? [])
   }
 
@@ -154,7 +157,8 @@ export default function PedidosPage() {
     const j = await r.json().catch(() => ({}))
     setGuardandoItem(false)
     if (!r.ok) { toast.error(j.error ?? 'No se pudo agregar el producto'); return }
-    const { data: itemsFrescos } = await sb.from('order_items').select('*').eq('order_id', selected.id)
+    const { data: itemsFrescos, error: itemsError } = await sb.from('order_items').select('*').eq('order_id', selected.id)
+    if (itemsError) { console.error('[admin/pedidos] Error recargando artículos:', itemsError.message); toast.error('El artículo se agregó, pero no se pudo actualizar el detalle'); return }
     setItems(prev => ({ ...prev, [selected.id]: itemsFrescos ?? [] }))
     setSelected((s: any) => ({ ...s, total: j.nuevoTotal }))
     setPedidos(ps => ps.map(p => p.id === selected.id ? { ...p, total: j.nuevoTotal } : p))
@@ -163,71 +167,70 @@ export default function PedidosPage() {
   }
 
   const cambiarEstado = async (orderId:string, estado:string, nota?:string) => {
-    // 1. Actualizar estado en orders (vía API server-side con service role — evita bloqueo RLS)
-    const upd = await fetch('/api/admin/pedidos', {
-      method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({ accion:'cambiar_estado', order_id:orderId, nuevo_estado:estado })
-    })
-    const updateResult = await upd.json().catch(() => ({}))
-    if (!upd.ok) { toast.error(updateResult.error ?? 'No se pudo actualizar el estado'); return }
+    try {
+      const upd = await fetch('/api/admin/pedidos', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({ accion:'cambiar_estado', order_id:orderId, nuevo_estado:estado })
+      })
+      const updateResult = await upd.json().catch(() => ({}))
+      if (!upd.ok) { toast.error(updateResult.error ?? 'No se pudo actualizar el estado'); return }
 
-    const emailResult = updateResult.notification ?? {}
-    if (updateResult.state_unchanged) {
-      toast('El pedido ya estaba en ese estado. No se envió una nueva notificación.', { duration: 4000, icon: 'ℹ️' })
-    } else if (emailResult.email_cliente === 'sent') {
-      toast.success('Correo aceptado para envío al cliente', { duration: 3000, icon: '✉️' })
-    } else if (emailResult.email_cliente === 'skipped') {
-      toast('No se envió correo: verifica el email del cliente.', { duration: 4000, icon: '⚠️' })
-    } else {
-      toast.error('Estado actualizado, pero el correo no pudo enviarse. Revisa notificaciones.', { duration: 5000 })
+      setPedidos(ps=>ps.map(p=>p.id===orderId?{...p,estado}:p))
+      if (selected?.id===orderId) setSelected((current:any)=>({...current,estado}))
+
+      if (updateResult.state_unchanged) {
+        toast('El pedido ya estaba en ese estado. No se envió una nueva notificación.', { duration: 4000 })
+        return
+      }
+
+      const emailResult = updateResult.notification ?? {}
+      if (emailResult.email_cliente === 'sent') {
+        toast.success(`Estado actualizado a ${estado}. Correo aceptado para envío.`)
+      } else if (emailResult.email_cliente === 'skipped') {
+        toast(`Estado actualizado a ${estado}, pero no se envió correo: verifica el email del cliente.`, { duration: 5000 })
+      } else {
+        toast.error('Estado actualizado, pero el correo no pudo enviarse. Revisa notificaciones.')
+      }
+    } catch (error:any) {
+      console.error('[admin/pedidos] Error cambiando estado:', error)
+      toast.error('No se pudo completar el cambio de estado')
     }
-
-    // El trigger de base de datos trg_sync_order_event registra automáticamente
-    // order_status_history y order_events al cambiar orders.estado. No insertar
-    // aquí una segunda fila: duplicaría eventos e historial del mismo cambio.
-
-    // 2. Actualizar UI local
-    setPedidos(ps=>ps.map(p=>p.id===orderId?{...p,estado}:p))
-    if (selected?.id===orderId) setSelected((s:any)=>({...s,estado}))
-    toast.success(`✅ Estado actualizado → ${estado}`)
-    toast.success('Cliente puede ver el tracking en /pedido/' + (selected?.numero_orden ?? ''), {duration:3000, icon:'📦'})
-
-    // Email y WhatsApp se disparan desde el servidor al cambiar el estado.
-    // Evita depender del navegador y evita enviar dos veces el mismo evento.
   }
-
 
 
   const printOrder = () => {
     if (!selected) return
-    const pedidoId = (selected.numero_orden??selected.id.slice(0,8)).toUpperCase()
+    const escapeMap: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }
+    const safe = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, char => escapeMap[char])
+    const pedidoId = safe((selected.numero_orden??selected.id.slice(0,8)).toUpperCase())
     const fecha = new Date(selected.created_at??Date.now()).toLocaleDateString('es-DO',{day:'numeric',month:'long',year:'numeric'})
     const its = items[selected.id]??[]
     const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Pedido ${pedidoId}</title>
     <style>body{font-family:Arial,sans-serif;padding:20px;font-size:13px}h2{color:#16a34a}table{width:100%;border-collapse:collapse}td,th{padding:6px 8px;border:1px solid #e5e7eb}th{background:#f9fafb}.total{font-weight:bold;font-size:15px}</style></head>
     <body><h2>ContactGo — Pedido #${pedidoId}</h2>
-    <p><b>Fecha:</b> ${fecha} | <b>Cliente:</b> ${selected.cliente_nombre} | <b>Tel:</b> ${selected.cliente_telefono??'—'}</p>
-    <p><b>Cédula:</b> ${selected.cliente_cedula??'—'} | <b>Email:</b> ${selected.cliente_email??'—'}</p>
-    <p><b>Dirección:</b> ${selected.direccion_texto??'—'}</p>
-    <p><b>Pago:</b> ${selected.metodo_pago?.replace('_',' ')} | <b>Estado:</b> ${selected.pago_estado} ${selected.azul_auth_code ? `| <b>Auth:</b> ${selected.azul_auth_code}` : ''} ${selected.azul_rrn ? `| <b>RRN:</b> ${selected.azul_rrn.slice(-8)}` : ''} ${selected.ncf?`| <b>NCF:</b> ${selected.ncf}`:''}</p>
+    <p><b>Fecha:</b> ${safe(fecha)} | <b>Cliente:</b> ${safe(selected.cliente_nombre)} | <b>Tel:</b> ${safe(selected.cliente_telefono??'—')}</p>
+    <p><b>Cédula:</b> ${safe(selected.cliente_cedula??'—')} | <b>Email:</b> ${safe(selected.cliente_email??'—')}</p>
+    <p><b>Dirección:</b> ${safe(selected.direccion_texto??'—')}</p>
+    <p><b>Pago:</b> ${safe(selected.metodo_pago?.replace('_',' ')??'—')} | <b>Estado:</b> ${safe(selected.pago_estado)} ${selected.azul_auth_code ? `| <b>Auth:</b> ${safe(selected.azul_auth_code)}` : ''} ${selected.azul_rrn ? `| <b>RRN:</b> ${safe(String(selected.azul_rrn).slice(-8))}` : ''} ${selected.ncf? `| <b>NCF:</b> ${safe(selected.ncf)}`:''}</p>
     <table><tr><th>Producto</th><th>Receta</th><th>Cant.</th><th>Precio</th></tr>
     ${its.map((i:any)=>{
-      const subMap={mensual:'📦Mensual',trimestral:'⭐Trim.',semestral:'💎Sem.',['15_dias']:'📦15d'}
+      const subMap={mensual:'Mensual',trimestral:'Trim.',semestral:'Sem.',['15_dias']:'15 días'}
       const subLabel=i.suscripcion?(subMap[i.suscripcion]??i.suscripcion):null
       const rx = formatReceta(i)
       return `<tr>
         <td style="padding:5px 8px;font-size:11px">
-          <strong>${i.nombre}${i.size?` (${i.size})`:''}</strong>
-          ${subLabel?`<span style="font-size:9px;background:#f0fdf4;color:#166534;padding:1px 5px;border-radius:4px;margin-left:4px">${subLabel}</span>`:''}
+          <strong>${safe(i.nombre)}${i.size?` (${safe(i.size)})`:''}</strong>
+          ${subLabel?`<span style="font-size:9px;background:#f0fdf4;color:#166534;padding:1px 5px;border-radius:4px;margin-left:4px">${safe(subLabel)}</span>`:''}
         </td>
-        <td style="padding:5px 8px;font-size:10px;font-family:monospace;color:#374151">${rx||'—'}</td>
-        <td style="padding:5px 8px;text-align:center">${i.cantidad}</td>
-        <td style="padding:5px 8px;text-align:right;font-weight:700">RD$${i.precio?.toLocaleString()}${i.precio_original&&i.precio_original>i.precio?` <s style="color:#aaa">RD$${i.precio_original?.toLocaleString()}</s>`:''}</td>
+        <td style="padding:5px 8px;font-size:10px;font-family:monospace;color:#374151">${safe(rx)||'—'}</td>
+        <td style="padding:5px 8px;text-align:center">${safe(i.cantidad)}</td>
+        <td style="padding:5px 8px;text-align:right;font-weight:700">RD$${Number(i.precio??0).toLocaleString('es-DO')}${i.precio_original&&i.precio_original>i.precio?` <s style="color:#aaa">RD$${Number(i.precio_original).toLocaleString('es-DO')}</s>`:''}</td>
       </tr>`
     }).join('')}
-    <tr><td colspan="3" style="text-align:right" class="total">Total</td><td class="total">RD$${selected.total?.toLocaleString()}</td></tr></table>
+    <tr><td colspan="3" style="text-align:right" class="total">Total</td><td class="total">RD$${Number(selected.total??0).toLocaleString('es-DO')}</td></tr></table>
     <script>window.print();window.close();</script></body></html>`
-    const w = window.open('','_blank'); w?.document.write(html); w?.document.close()
+    const w = window.open('','_blank')
+    if (w) { w.opener = null; w.document.write(html); w.document.close() }
   }
 
   const filtrados = pedidos.filter(p=>{
@@ -508,17 +511,7 @@ export default function PedidosPage() {
                 </p>
               )
             })()}
-            <button
-              onClick={async()=>{
-                if(!confirm('¿Cancelar todos los pedidos pendientes con más de 3 horas sin pago?')) return
-                const r = await fetch('/api/cancelar-pendientes',{headers:{authorization:`Bearer ${process.env.NEXT_PUBLIC_CRON_SECRET??'cg-cron-2024'}`}})
-                const d = await r.json()
-                alert(d.cancelados>0?`✅ ${d.cancelados} pedido(s) cancelados: ${d.pedidos?.join(', ')}`:'No hay pedidos pendientes por más de 3h')
-                window.location.reload()
-              }}
-              className="mt-2 text-[10px] text-red-500 hover:text-red-700 font-bold underline">
-              ⏱️ Cancelar pendientes {'>'} 3h
-            </button>
+            <p className="text-xs text-gray-400">La cancelación automática de pedidos pendientes está desactivada.</p>
           </div>
 
           {/* Filtros */}

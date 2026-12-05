@@ -5,6 +5,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import MailLink from '@/components/ui/MailLink'
 import Link from 'next/link'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
   title: 'Términos y Condiciones — ContactGo',
@@ -32,11 +33,11 @@ const secciones = [
   },
   {
     title: '5. Envíos y entregas',
-    body: 'Realizamos entregas en toda la República Dominicana. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo y RD$350 en el interior. En compras desde RD$8,000, el envío es gratis. Los plazos de entrega, aplicables en todo el país, son: esféricos, de 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, de 1 a 5 días; tóricos, de 25 a 45 días; soluciones y gotas, 24 horas. Los plazos pueden variar por disponibilidad y factores externos. Los lentes tóricos se solicitan bajo pedido y pueden cancelarse dentro de las primeras 48 horas desde la confirmación.'
+    body: `Realizamos entregas en toda la República Dominicana. ${getShippingPolicyText()} Los tiempos estimados son: ${getDeliveryPolicyText()} Los plazos pueden variar por disponibilidad, destino y factores logísticos; cualquier condición específica se confirma antes del despacho. Los lentes tóricos se solicitan bajo pedido y pueden cancelarse dentro de las primeras ${CONTACTGO_INFO.returns.toricCancellationHours} horas desde la confirmación.`
   },
   {
     title: '6. Devoluciones y reembolsos',
-    body: 'Aceptamos devoluciones dentro de los 7 días posteriores a la entrega, siempre que el producto esté sellado, sin abrir y en su empaque original. No aceptamos devoluciones de productos abiertos por razones de higiene y seguridad. Los lentes tóricos pueden cancelarse dentro de las primeras 48 horas desde la confirmación; después de ese plazo no admiten cancelación ni devolución. Los reembolsos aprobados se procesan en 3-5 días hábiles por el mismo método de pago original. Para iniciar una solicitud: info@contactgo.net o WhatsApp (809) 694-2268.'
+    body: `Aceptamos devoluciones dentro de los ${CONTACTGO_INFO.returns.sealedDays} días posteriores a la entrega, siempre que el producto esté sellado, sin abrir y en su empaque original. No aceptamos devoluciones de productos abiertos por razones de higiene y seguridad. Los lentes tóricos pueden cancelarse dentro de las primeras ${CONTACTGO_INFO.returns.toricCancellationHours} horas desde la confirmación; después de ese plazo no admiten cancelación ni devolución. Los reembolsos aprobados se procesan en 3–5 días hábiles por el mismo método de pago original. Para iniciar una solicitud: ${CONTACTGO_INFO.contact.email} o WhatsApp ${CONTACTGO_INFO.contact.whatsappDisplay}.`
   },
   {
     title: '7. Responsabilidad médica',
@@ -76,9 +77,9 @@ export default function TerminosPage() {
 
         <div className="mt-10 bg-gray-50 rounded-2xl p-5 text-sm text-gray-500">
           <p>¿Preguntas sobre estos términos? Escríbenos a{' '}
-            <MailLink className="text-primary-600 font-semibold">info@contactgo.net</MailLink>
+            <MailLink className="text-primary-600 font-semibold">{CONTACTGO_INFO.contact.email}</MailLink>
             {' '}o al WhatsApp{' '}
-            <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold">(809) 694-2268</a>
+            <a href={CONTACTGO_INFO.contact.whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold">{CONTACTGO_INFO.contact.whatsappDisplay}</a>
           </p>
         </div>
       </main>

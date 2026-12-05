@@ -74,6 +74,8 @@ export async function POST(req: NextRequest) {
   if (guardErr) return guardErr
   const auth = await requireAdmin()
   if (auth.ok === false) return auth.response
+  let createdAuthUserId: string | null = null
+  let orderCreated = false
   try {
     const body = await req.json()
     const action = body.action
@@ -121,6 +123,9 @@ export async function POST(req: NextRequest) {
     const subtotal = finalItems.reduce((s:number,i:any)=>s+i.subtotal,0)
     const envio = Math.max(0,Number(body.envio)||0)
     const descuento = Math.max(0,Number(body.descuento)||0)
+    if (descuento > subtotal + envio + 0.01) {
+      return NextResponse.json({error:'El descuento no puede superar el subtotal más el envío.'},{status:400})
+    }
     const total = Math.max(0,subtotal+envio-descuento)
     const notes = String(body.notas ?? '').slice(0,1500)
 
@@ -212,6 +217,7 @@ export async function POST(req: NextRequest) {
           })
           if (newAuthError || !newAuth.user) throw new Error(newAuthError?.message ?? 'No se pudo crear la cuenta del cliente.')
           customer.id = newAuth.user.id
+          createdAuthUserId = newAuth.user.id
           // El trigger on_auth_user_created crea profiles automáticamente al insertar auth.users.
           // Usar upsert evita el conflicto de PK cuando el trigger ya creó el perfil.
           const {error:profileInsertError} = await sb.from('profiles').upsert({
@@ -221,6 +227,7 @@ export async function POST(req: NextRequest) {
           if (profileInsertError) {
             console.error('[admin/crear-pedido] error al guardar perfil:',profileInsertError.code,profileInsertError.message,profileInsertError.details)
             await sb.auth.admin.deleteUser(newAuth.user.id)
+            createdAuthUserId = null
             throw new Error(`No se pudo completar el perfil del cliente: ${profileInsertError.message}`)
           }
           const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
@@ -232,6 +239,9 @@ export async function POST(req: NextRequest) {
             accountSetupUrl = `${base}/auth/callback?token_hash=${encodeURIComponent(linkData.properties.hashed_token)}&type=recovery&next=/cuenta/reset-password`
           } else {
             console.error('[admin/crear-pedido] no se pudo generar enlace para contraseña:',linkError?.message)
+            await sb.auth.admin.deleteUser(newAuth.user.id)
+            createdAuthUserId = null
+            throw new Error('No se pudo generar el enlace para establecer la contraseña. No se creó el pedido; inténtalo nuevamente.')
           }
         }
       }
@@ -248,6 +258,7 @@ export async function POST(req: NextRequest) {
       canal:'admin',notas_admin:notes ? `[Pedido manual] ${notes}` : '[Pedido manual]'
     }).select('id,numero_orden').single()
     if (orderErr || !order) throw orderErr ?? new Error('No se pudo crear el pedido.')
+    orderCreated = true
     // order_items.subtotal es GENERATED ALWAYS en Supabase; Postgres lo calcula desde precio * cantidad.
     // No enviar ese campo en el INSERT para evitar el error 428C9.
     const rows = finalItems.map((i:any)=>{
@@ -257,12 +268,29 @@ export async function POST(req: NextRequest) {
     const {error:itemErr} = await sb.from('order_items').insert(rows)
     if (itemErr) {
       await sb.from('orders').delete().eq('id',order.id)
+      orderCreated = false
       throw itemErr
     }
-    const notification = await enviarNotificacionPedido(order.id,'nuevo_pedido',undefined,accountSetupUrl)
-    return NextResponse.json({ok:true,order,notification,account_created:!!accountSetupUrl})
+    let notification:any
+    try {
+      notification = await enviarNotificacionPedido(order.id,'nuevo_pedido',undefined,accountSetupUrl)
+    } catch (notificationError:any) {
+      console.error('[admin/crear-pedido] pedido creado, pero falló la notificación:',notificationError?.message)
+      notification = { email_cliente: 'error' }
+    }
+    return NextResponse.json({
+      ok:true,order,notification,
+      account_created:!!createdAuthUserId,
+      account_setup_url: notification?.email_cliente === 'sent' ? null : accountSetupUrl,
+    })
   } catch (error:any) {
     console.error('[admin/crear-pedido]',error?.message)
+    if (createdAuthUserId && !orderCreated) {
+      const cleanup = sbAdmin()
+      await cleanup.auth.admin.deleteUser(createdAuthUserId).catch((cleanupError:any) =>
+        console.error('[admin/crear-pedido] no se pudo limpiar la cuenta huérfana:',cleanupError?.message)
+      )
+    }
     return NextResponse.json({error:error?.message ?? 'No se pudo procesar la solicitud.'},{status:500})
   }
 }

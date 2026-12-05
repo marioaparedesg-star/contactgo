@@ -12,6 +12,7 @@ export default function ClientesPage() {
   const [selected, setSelected]   = useState<any>(null)
   const [search,   setSearch]     = useState('')
   const [loading,  setLoading]    = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [statsMap, setStatsMap]   = useState<Record<string,{total:number,ltv:number}>>({})
   const [regularizando, setRegularizando] = useState(false)
   const [regularizacion, setRegularizacion] = useState<any>(null)
@@ -36,26 +37,65 @@ export default function ClientesPage() {
 
   useEffect(()=>{
     sb.from('profiles').select('id,nombre,email,telefono,created_at,activo').eq('role','customer').order('created_at',{ascending:false})
-      .then(async ({data})=>{
+      .then(async ({data,error})=>{
+        if (error) {
+          console.error('[admin/clientes] Error cargando clientes:', error.message)
+          setLoadError('No se pudo cargar la lista de clientes.')
+          setLoading(false)
+          return
+        }
         const cs = data??[]
         setClientes(cs)
-        // Cargar LTV y conteo de pedidos para todos
-        if (cs.length>0) {
-          const ids = cs.map((c:any)=>c.id)
-          const {data:ords} = await sb.from('orders')
-            .select('user_id,total,estado')
-            .in('user_id',ids)
-            .not('pago_estado','eq','declinado')
-            .not('estado','eq','cancelado')
+        // Cargar pedidos y pagos reales para calcular LTV cobrado, incluidos abonos.
+        if (cs.length > 0) {
+          const ids = cs.map((c:any) => c.id)
+          const { data: ords, error: ordersError } = await sb.from('orders')
+            .select('id,user_id,total,pago_estado,estado')
+            .in('user_id', ids)
+            .not('estado', 'eq', 'cancelado')
             .eq('es_prueba', false)
+            .range(0, 9999)
+
+          if (ordersError) {
+            console.error('[admin/clientes] Error cargando pedidos:', ordersError.message)
+            setLoadError('La lista cargó, pero no se pudieron calcular los indicadores de pedidos y cobros.')
+          }
+
+          const orderRows = ords ?? []
+          const orderIds = orderRows.map((o:any) => o.id)
+          let payments: any[] = []
+          if (orderIds.length > 0) {
+            const { data: paymentRows, error: paymentsError } = await sb.from('order_payments')
+              .select('order_id,monto')
+              .in('order_id', orderIds)
+              .range(0, 9999)
+            if (paymentsError) {
+              console.error('[admin/clientes] Error cargando abonos:', paymentsError.message)
+              setLoadError('Los pedidos cargaron, pero el LTV puede estar incompleto porque no se pudieron consultar los abonos.')
+            } else {
+              payments = paymentRows ?? []
+            }
+          }
+
+          const collectedByOrder: Record<string, number> = {}
+          payments.forEach((payment:any) => {
+            collectedByOrder[payment.order_id] = (collectedByOrder[payment.order_id] ?? 0) + Number(payment.monto ?? 0)
+          })
           const map: Record<string,{total:number,ltv:number}> = {}
-          ;(ords??[]).forEach((o:any)=>{
-            if(!map[o.user_id]) map[o.user_id]={total:0,ltv:0}
+          orderRows.forEach((o:any) => {
+            if (!map[o.user_id]) map[o.user_id] = { total: 0, ltv: 0 }
             map[o.user_id].total++
-            map[o.user_id].ltv+=Number(o.total??0)
+            const collected = o.pago_estado === 'pagado'
+              ? Number(o.total ?? 0)
+              : (collectedByOrder[o.id] ?? 0)
+            map[o.user_id].ltv += collected
           })
           setStatsMap(map)
         }
+        setLoading(false)
+      }, (error:any) => {
+        console.error('[admin/clientes] Error inesperado:', error)
+        setLoadError('Ocurrió un error al cargar los clientes.')
         setLoading(false)
       })
   },[])
@@ -63,8 +103,13 @@ export default function ClientesPage() {
   const abrirCliente = async (c:any) => {
     setSelected(c)
     if (!pedidos[c.id]) {
-      const {data} = await sb.from('orders').select('id,total,estado,metodo_pago,numero_orden,created_at')
+      const {data,error} = await sb.from('orders').select('id,total,estado,metodo_pago,numero_orden,created_at')
         .eq('user_id',c.id).not('pago_estado','eq','declinado').eq('es_prueba', false).order('created_at',{ascending:false})
+      if (error) {
+        console.error('[admin/clientes] Error cargando pedidos del cliente:', error.message)
+        setLoadError('No se pudo cargar el historial de pedidos de este cliente.')
+        return
+      }
       setPedidos(p=>({...p,[c.id]:data??[]}))
     }
   }

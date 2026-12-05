@@ -1,23 +1,33 @@
-export const revalidate = 86400
+export const revalidate = 300
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
+import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes multifocales precio en RD 2026 — Guía completa',
-  description: 'Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Entrega de 1 a 5 días.',
+  description: 'Consulta los precios vigentes de lentes de contacto multifocales en el catálogo ContactGo. Disponibilidad y entrega según producto.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto multifocales — Precios en República Dominicana 2026',
-    description: 'Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Entrega de 1 a 5 días.',
+    description: 'Consulta los precios vigentes de lentes de contacto multifocales en el catálogo ContactGo. Disponibilidad y entrega según producto.',
     url: 'https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Lentes de contacto multifocales — Precios en República Dominicana 2026' }],
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const precios = await getPreciosActuales([
+    'biofinity-multifocal-lentes-presbicia-coopervision-dominicana',
+    'acuvue-oasys-multifocal-lentes-contacto-dominicana',
+    'air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana',
+    'clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana',
+    'bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana',
+    'proclear-multifocal-toric-lentes-contacto-dominicana',
+  ])
   return (
     <>
       <Navbar />
@@ -28,10 +38,10 @@ export default function Page() {
             "description": "Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Entrega de 1 a 5 días.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-06-20", "dateModified": "2026-11-24",
+            "datePublished": "2026-06-20", "dateModified": "2026-12-05",
             "url": "https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los lentes multifocales en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo los lentes multifocales van desde RD$4,750 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$12,000 (Proclear Multifocal Toric). Los m\u00e1s populares son Biofinity Multifocal a RD$5,900 y ACUVUE Oasys Multifocal a RD$5,900."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 son los lentes de contacto multifocales?", "acceptedAnswer": {"@type": "Answer", "text": "Son lentes dise\u00f1ados para personas con presbicia (vista cansada), generalmente mayores de 40 a\u00f1os. Permiten ver bien tanto de cerca como de lejos en un solo lente, sin necesidad de alternar entre gafas de lectura y distancia."}}, {"@type": "Question", "name": "\u00bfCu\u00e1l es el mejor lente multifocal en RD?", "acceptedAnswer": {"@type": "Answer", "text": "El Biofinity Multifocal es el m\u00e1s recomendado por especialistas en RD: Dk/t 160, tecnolog\u00eda Aquaform y disponible en ADD de +1.00 a +4.00. El ACUVUE Oasys Multifocal es la opci\u00f3n quincenal premium para quienes prefieren cambio m\u00e1s frecuente."}}, {"@type": "Question", "name": "\u00bfLos lentes multifocales son dif\u00edciles de adaptar?", "acceptedAnswer": {"@type": "Answer", "text": "El per\u00edodo de adaptaci\u00f3n es de 2-4 semanas. El cerebro aprende gradualmente a seleccionar el foco correcto seg\u00fan la distancia. La mayor\u00eda de usuarios se adapta completamente. Es importante seguir las instrucciones de tu optometrista durante la adaptaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfHay lentes multifocales diarios en RD?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. El clariti 1 day multifocal est\u00e1 disponible en ContactGo a RD$4,450 la caja de 30 lentes, con Entrega de 1 a 5 días en toda Rep\u00fablica Dominicana."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los lentes multifocales en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": `En ContactGo, Biofinity Multifocal: ${formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana'])}; ACUVUE Oasys Multifocal: ${formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana'])}; Air Optix HydraGlyde Multifocal: ${formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana'])}; clariti 1 day multifocal: ${formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])}; Bausch+Lomb ULTRA for Presbyopia: ${formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])}; Proclear Multifocal Toric: ${formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])}.`}}, {"@type": "Question", "name": "\u00bfQu\u00e9 son los lentes de contacto multifocales?", "acceptedAnswer": {"@type": "Answer", "text": "Son lentes dise\u00f1ados para personas con presbicia (vista cansada), generalmente mayores de 40 a\u00f1os. Permiten ver bien tanto de cerca como de lejos en un solo lente, sin necesidad de alternar entre gafas de lectura y distancia."}}, {"@type": "Question", "name": "\u00bfCu\u00e1l es el mejor lente multifocal en RD?", "acceptedAnswer": {"@type": "Answer", "text": "El Biofinity Multifocal es el m\u00e1s recomendado por especialistas en RD: Dk/t 160, tecnolog\u00eda Aquaform y disponible en ADD de +1.00 a +4.00. El ACUVUE Oasys Multifocal es la opci\u00f3n quincenal premium para quienes prefieren cambio m\u00e1s frecuente."}}, {"@type": "Question", "name": "\u00bfLos lentes multifocales son dif\u00edciles de adaptar?", "acceptedAnswer": {"@type": "Answer", "text": "El per\u00edodo de adaptaci\u00f3n es de 2-4 semanas. El cerebro aprende gradualmente a seleccionar el foco correcto seg\u00fan la distancia. La mayor\u00eda de usuarios se adapta completamente. Es importante seguir las instrucciones de tu optometrista durante la adaptaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfHay lentes multifocales diarios en RD?", "acceptedAnswer": {"@type": "Answer", "text": `Sí. clariti 1 day multifocal está disponible en ContactGo a ${formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])} la caja de 30 lentes. ${getDeliveryPolicyText()}`}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -69,29 +79,29 @@ export default function Page() {
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Biofinity® Multifocal 6u</p><p className="text-xs text-gray-500">Más vendido</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,900</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">{formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana'])}</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">ACUVUE® OASYS® Multifocal 6u</p><p className="text-xs text-gray-500">Quincenal J&J</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,900</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">{formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana'])}</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">AIR OPTIX® HydraGlyde® Multifocal 6u</p><p className="text-xs text-gray-500">Mensual Alcon</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$6,500</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">{formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana'])}</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             
             <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">clariti® 1 day multifocal 30u</p><p className="text-xs text-gray-500">Diario accesible</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,450</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">{formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])}</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</p><p className="text-xs text-gray-500">Multifocal mensual</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,750</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">{formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])}</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             
             <Link href="/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Proclear® Multifocal Toric 6u</p><p className="text-xs text-gray-500">Multi + astigmatismo</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$12,000</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">{formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])}</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
           <p className="text-[11px] text-gray-400 text-center">*Canales de distribución autorizados · Entrega de 1 a 5 días</p>
@@ -108,35 +118,35 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Más vendido</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$5,900</td>
+                <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana'])}</td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="font-medium text-primary-600 hover:underline text-sm">ACUVUE® OASYS® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Quincenal J&J</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$5,900</td>
+                <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana'])}</td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="font-medium text-primary-600 hover:underline text-sm">AIR OPTIX® HydraGlyde® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Mensual Alcon</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$6,500</td>
+                <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana'])}</td>
               </tr>
               
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day multifocal 30u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Diario accesible</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,450</td>
+                <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])}</td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Mensual</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,750</td>
+                <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])}</td>
               </tr>
               
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Proclear® Multifocal Toric 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Multi + astigmatismo</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$12,000</td>
+                <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])}</td>
               </tr>
 
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Los precios corresponden al producto; el envío se calcula aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000.</p>
+            <p className="text-xs text-gray-400 mt-2">{getShippingPolicyText()} Los precios de producto se consultan en la ficha correspondiente.</p>
           </section>
 
           <section>
@@ -161,7 +171,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes multifocales en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los lentes multifocales van desde RD$4,750 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$12,000 (Proclear Multifocal Toric). Los más populares son Biofinity Multifocal a RD$5,900 y ACUVUE Oasys Multifocal a RD$5,900.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Consulta los precios vigentes en el catálogo: Biofinity Multifocal {formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana'])}, ACUVUE Oasys Multifocal {formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana'])}, Air Optix HydraGlyde Multifocal {formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana'])}, clariti 1 day multifocal {formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])}, Bausch+Lomb ULTRA for Presbyopia {formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])} y Proclear Multifocal Toric {formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])}.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué son los lentes de contacto multifocales?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -177,7 +187,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Hay lentes multifocales diarios en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. El clariti 1 day multifocal está disponible en ContactGo a RD$4,450 la caja de 30 lentes, con Entrega de 1 a 5 días para multifocales estándar.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. El clariti 1 day multifocal está disponible en ContactGo a {formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])} la caja de 30 lentes. {getDeliveryPolicyText()}</p>
           </details>
 
             </div>

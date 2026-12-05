@@ -376,7 +376,7 @@ export default function CartPage() {
                 }, null as any)
                 const textoEntrega = entregaPeorCaso?.etiqueta ?? 'Consultar disponibilidad'
                 return [
-                  { icon: Shield, text: 'Directo del fabricante' },
+                  { icon: Shield, text: 'a través de canales de distribución autorizados' },
                   { icon: Truck,  text: textoEntrega },
                   { icon: RotateCcw, text: 'Devolución 48h' },
                 ]

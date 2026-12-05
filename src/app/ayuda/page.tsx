@@ -3,6 +3,7 @@ export const revalidate = 3600
 import type { Metadata } from 'next'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -15,7 +16,7 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "¿Cuánto tarda en llegar mi pedido?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega de los lentes esféricos es de 24 a 72 horas en todo el país. Los demás productos tienen plazos según su tipo y disponibilidad." } },
+    { "@type": "Question", "name": "¿Cuánto tarda en llegar mi pedido?", "acceptedAnswer": { "@type": "Answer", "text": getDeliveryPolicyText() } },
     { "@type": "Question", "name": "¿Cuánto tiempo toma adaptarse a los lentes de contacto?", "acceptedAnswer": { "@type": "Answer", "text": "La mayoría de personas se adaptan en 1-2 semanas. Durante los primeros días es normal sentir algo de molestia leve. Si el malestar persiste más de 2 semanas, consulta a tu optometrista." } },
     { "@type": "Question", "name": "¿Qué hago si siento los lentes secos?", "acceptedAnswer": { "@type": "Answer", "text": "Usa gotas lubricantes compatibles con lentes de contacto (como Refresh, Systane o Blink). Asegúrate de no usar lentes más horas de lo recomendado y de hidratarte bien." } },
     { "@type": "Question", "name": "¿Cuándo debo dejar de usar lentes de contacto?", "acceptedAnswer": { "@type": "Answer", "text": "Deja de usarlos si tienes ojo rojo, dolor, visión borrosa repentina, secreción o infección. Consulta a tu médico antes de volver a usarlos." } },
@@ -28,9 +29,9 @@ const SECCIONES = [
     id: 'envios', emoji: '🚚', titulo: 'Envíos y Entregas',
     color: 'bg-blue-50 border-blue-100', badge: 'bg-blue-100 text-blue-700',
     items: [
-      { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Lentes esféricos: 24 a 72 horas en todo el país; lentes de color disponibles: 24 a 72 horas; multifocales: 1 a 5 días; tóricos: 25 a 45 días; soluciones y gotas: 24 horas.' },
-      { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos (para astigmatismo) se elaboran según la graduación exacta de cada paciente. Su entrega es de 25 a 45 días. Te notificaremos por WhatsApp sobre el estado de tu pedido.' },
-      { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Pedidos desde RD$8,000: envío GRATIS.' },
+      { q: '¿Cuánto tarda en llegar mi pedido?', a: getDeliveryPolicyText() },
+      { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: `Los lentes tóricos (para astigmatismo) se solicitan bajo pedido. Su entrega estimada es de ${CONTACTGO_INFO.delivery.toric} Te notificaremos por WhatsApp sobre el estado de tu pedido.` },
+      { q: '¿Cuánto cuesta el envío?', a: getShippingPolicyText() },
       { q: '¿Cómo sé dónde está mi pedido?', a: 'Recibirás un mensaje de WhatsApp con tu número de seguimiento. También puedes ver el estado en Mi cuenta → Pedidos.' },
       { q: '¿Entregan en toda la República Dominicana?', a: 'Sí, hacemos envíos a todo el país. En zonas de difícil acceso, el plazo puede variar; te confirmaremos cualquier ajuste antes del despacho.' },
       { q: '¿Puedo cambiar la dirección después de hacer el pedido?', a: 'Sí, siempre que el pedido no haya sido enviado. Escríbenos por WhatsApp lo antes posible.' },
@@ -193,8 +194,8 @@ export default function AyudaPage() {
         <div className="mt-10 bg-green-50 border border-green-100 rounded-2xl p-6 text-center">
           <p className="text-2xl mb-2">💬</p>
           <h3 className="font-black text-gray-900 text-lg mb-1">¿No encontraste tu respuesta?</h3>
-          <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 9:00 p. m. · Sábados · 9:00 a. m. – 6:00 p. m. · Domingos cerrado</p>
-          <a href="https://wa.me/18096942268?text=Hola%20ContactGo%2C%20tengo%20una%20pregunta"
+          <p className="text-gray-500 text-sm mb-4">{CONTACTGO_INFO.supportHours.summary}</p>
+          <a href={`${CONTACTGO_INFO.contact.whatsappUrl}?text=Hola%20ContactGo%2C%20tengo%20una%20pregunta` }
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-3 rounded-xl transition-colors">
             Escribir por WhatsApp

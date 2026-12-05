@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
 export const revalidate = 300
@@ -227,7 +228,7 @@ export default async function ProductoPage(
       "shippingDetails": [
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
+          "shippingRate": { "@type": "MonetaryAmount", "value": String(CONTACTGO_INFO.shipping.santoDomingo), "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
@@ -238,7 +239,7 @@ export default async function ProductoPage(
         },
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
+          "shippingRate": { "@type": "MonetaryAmount", "value": String(CONTACTGO_INFO.shipping.interior), "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
@@ -248,7 +249,7 @@ export default async function ProductoPage(
           }
         }
       ],
-      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color al día siguiente; esféricos 24–48 h en Santo Domingo y Santiago, 24–72 h en el interior; multifocales 1–5 días; tóricos 25–45 días; soluciones y gotas 24 h. Consulta https://www.contactgo.net/ayuda/envios."
+      "description": `${getShippingPolicyText()} ${getDeliveryPolicyText()} Consulta https://www.contactgo.net/ayuda/envios.`
     }
   }
 

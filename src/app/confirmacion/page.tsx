@@ -85,10 +85,15 @@ function ConfirmacionContent() {
           body: JSON.stringify({ order_id: orderId }),
         }).catch(() => {})
 
-        fetch('/api/notify', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ order_id: orderId, evento: 'nuevo_pedido' }),
+        const authClient = createClient()
+        authClient.auth.getSession().then(({ data }) => {
+          const accessToken = data.session?.access_token
+          if (!accessToken) return
+          return fetch('/api/notify', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${accessToken}` },
+            body: JSON.stringify({ order_id: orderId, evento: 'nuevo_pedido' }),
+          })
         }).catch(() => {})
       }
     }

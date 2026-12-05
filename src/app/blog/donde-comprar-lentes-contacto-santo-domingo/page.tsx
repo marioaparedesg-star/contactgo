@@ -1,18 +1,20 @@
-export const revalidate = 86400
+export const revalidate = 300
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import { CONTACTGO_INFO, getShippingPolicyText } from '@/lib/contactgo-policy'
+import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Dónde comprar lentes de contacto en Santo Domingo 2026',
-  description: 'Guía actualizada 2026: dónde comprar lentes de contacto certificados en Santo Domingo con entrega a domicilio en 24-72h. ACUVUE, Air Optix, Biofinity y más.',
+  description: 'Guía actualizada 2026: dónde comprar lentes de contacto certificados en Santo Domingo con entrega a domicilio según el tipo de lente y destino. ACUVUE, Air Optix, Biofinity y más.',
   alternates: { canonical: 'https://www.contactgo.net/blog/donde-comprar-lentes-contacto-santo-domingo' },
   openGraph: {
     type: 'article',
     title: 'Dónde comprar lentes de contacto en Santo Domingo',
-    description: 'Guía 2026 para comprar lentes de contacto certificados en Santo Domingo. Entrega 24-72h.',
+    description: 'Guía 2026 para comprar lentes de contacto certificados en Santo Domingo. Entrega según tipo de lente y destino.',
     url: 'https://www.contactgo.net/blog/donde-comprar-lentes-contacto-santo-domingo',
     siteName: 'ContactGo',
     locale: 'es_DO',
@@ -20,7 +22,17 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const precios = await getPreciosActuales([
+    'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana',
+    '1-day-acuvue-moist-lentes-contacto-diarios-dominicana',
+    'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana',
+    'biofinity-lentes-contacto-mensuales-coopervision-dominicana',
+    'clariti-1-day-lentes-contacto-diarios-dominicana',
+    'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana',
+    'air-optix-colors-lentes-contacto-color-dominicana',
+    'proclear-multifocal-toric-lentes-contacto-dominicana',
+  ])
   return (
     <>
       <Navbar />
@@ -44,8 +56,8 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-72h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
-              { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,875, Biofinity desde RD$4,750 y Air Optix desde RD$4,375, con entrega incluida en Santo Domingo." } },
+              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es una tienda en línea 100% especializada en lentes de contacto en República Dominicana. En Santo Domingo, los lentes esféricos tienen una entrega estimada de 24–48 horas; otros tipos de lente tienen plazos propios. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
+              { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Consulta los precios vigentes en el catálogo ContactGo. El envío se calcula según el destino y la política oficial de envíos." } },
               { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega en 24 a 72 horas en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
             ]
           },
@@ -98,7 +110,7 @@ export default function Page() {
           {/* Quick answer box */}
           <div className="bg-teal-50 border-2 border-primary-200 rounded-2xl p-5">
             <p className="text-sm font-bold text-primary-800 mb-2">⚡ Respuesta rápida</p>
-            <p className="text-sm text-primary-700">La forma más rápida de comprar lentes de contacto certificados en Santo Domingo en 2026 es a través de <strong>ContactGo</strong>: entrega en 24 a 72 horas, más de 30 productos disponibles, directo del fabricante. Sin necesidad de desplazarte a ningún lugar.</p>
+            <p className="text-sm text-primary-700">Puedes comprar en línea a través de <strong>ContactGo</strong>, una tienda especializada en lentes de contacto con catálogo actualizado y entrega a domicilio según la categoría del lente y la zona. No necesitas desplazarte para realizar el pedido.</p>
             <Link href="/catalogo" className="mt-3 inline-block bg-teal-500 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-teal-600 transition-colors">
               Ver catálogo completo →
             </Link>
@@ -128,10 +140,10 @@ export default function Page() {
                     <tbody>
                       {[
                         ['Especialización', '100% lentes de contacto'],
-                        ['Marcas disponibles', 'ACUVUE, Air Optix, Biofinity, BL Ultra y más'],
+                        ['Marcas disponibles', 'ACUVUE, Air Optix, Biofinity, clariti 1 day y Bausch+Lomb ULTRA'],
                         ['Entrega Santo Domingo', '24 a 72 horas'],
-                        ['Autenticidad', 'directo del fabricante, directo del fabricante'],
-                        ['Precios', 'Desde RD$2,250'],
+                        ['Autenticidad', 'Canales de distribución autorizados; productos sellados en su empaque original'],
+                        ['Precios', 'Consulta catálogo vigente'],
                         ['Pago', 'Tarjeta VISA/Mastercard (AZUL/Banco Popular)'],
                         ['Asesoría', 'WhatsApp + email'],
                         ['Calculadora de receta', '✅ Gratuita'],
@@ -187,7 +199,7 @@ export default function Page() {
                 { marca: 'ACUVUE®', productos: ['ACUVUE Oasys', '1-DAY ACUVUE Moist', 'ACUVUE Oasys Astig', 'ACUVUE Multifocal'], link: '/marca/acuvue' },
                 { marca: 'AIR OPTIX®', productos: ['Air Optix HydraGlyde', 'Air Optix Colors', 'Air Optix Multifocal'], link: '/marca/alcon' },
                 { marca: 'CooperVision', productos: ['Biofinity', 'Biofinity Toric', 'clariti 1 day', 'Proclear'], link: '/marca/coopervision' },
-                { marca: 'Bausch+Lomb', productos: ['BL ULTRA', 'BL Ultra Astig', 'Biotrue ONEday'], link: '/marca/bausch-lomb' },
+                { marca: 'Bausch+Lomb', productos: ['BL ULTRA', 'BL Ultra Astig'], link: '/marca/bausch-lomb' },
               ].map(({ marca, productos, link }) => (
                 <Link key={link} href={link} className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:shadow-sm transition-all">
                   <p className="font-bold text-gray-900 text-sm mb-2">{marca}</p>
@@ -217,14 +229,13 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    ['ACUVUE Oasys 6u', 'Quincenal', 'RD$3,350'],
-                    ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,350'],
-                    ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,700'],
-                    ['Biofinity 6u', 'Mensual', 'RD$3,650'],
-                    ['clariti 1 day 30u', 'Diario', 'RD$3,050'],
-                    ['BL ULTRA 6u', 'Mensual', 'RD$4,500'],
-                    ['Air Optix Colors 2u', 'Mensual/color', 'RD$2,000'],
-                    ['Lunare Tri-Kolor 2u', 'Color', 'RD$2,250'],
+                    ['ACUVUE Oasys 6u', 'Quincenal', formatPrecio(precios['acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana'])],
+                    ['1-DAY ACUVUE Moist 30u', 'Diario', formatPrecio(precios['1-day-acuvue-moist-lentes-contacto-diarios-dominicana'])],
+                    ['Air Optix HydraGlyde 6u', 'Mensual', formatPrecio(precios['air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana'])],
+                    ['Biofinity 6u', 'Mensual', formatPrecio(precios['biofinity-lentes-contacto-mensuales-coopervision-dominicana'])],
+                    ['clariti 1 day 30u', 'Diario', formatPrecio(precios['clariti-1-day-lentes-contacto-diarios-dominicana'])],
+                    ['BL ULTRA 6u', 'Mensual', formatPrecio(precios['bausch-lomb-ultra-lentes-contacto-mensuales-dominicana'])],
+                    ['Air Optix Colors 2u', 'Mensual/color', formatPrecio(precios['air-optix-colors-lentes-contacto-color-dominicana'])],
                   ].map(([prod, tipo, precio], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{prod}</td>
@@ -235,7 +246,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios incluyen entrega a Santo Domingo y Gran Santo Domingo. Actualizados junio 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">{getShippingPolicyText()} Los precios de producto se consultan en el catálogo y pueden cambiar.</p>
             <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver todos los precios en el catálogo →</Link>
           </section>
 
@@ -245,7 +256,7 @@ export default function Page() {
               {[
                 { paso: '1', titulo: 'Haz tu pedido online', desc: 'Selecciona tu lente, ingresa tu prescripción y paga de forma segura con tu tarjeta. El proceso toma menos de 3 minutos.' },
                 { paso: '2', titulo: 'Confirmación inmediata', desc: 'Recibes confirmación por email y WhatsApp con el número de tu pedido.' },
-                { paso: '3', titulo: 'Entrega en 24 a 72 horas', desc: 'Para Santo Domingo y el Gran Santo Domingo (Boca Chica, San Cristóbal, La Romana, etc.), la Entrega es de 24 a 72 horas.' },
+                { paso: '3', titulo: 'Entrega estimada según tipo de lente', desc: 'Para lentes esféricos en Santo Domingo y Gran Santo Domingo, el plazo estimado es de 24–48 horas. Otros tipos de lente tienen plazos específicos según la categoría.' },
                 { paso: '4', titulo: 'Recibe en casa u oficina', desc: 'El mensajero te contacta para coordinar la entrega. Sin necesidad de estar en un punto específico.' },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-4 bg-gray-50 rounded-xl">
@@ -286,10 +297,10 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con entrega en 24-72h en Santo Domingo y toda la República Dominicana. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
-                { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En ContactGo los precios van desde RD$2,250 (lentes de color) hasta RD$20,000 (lentes multifocales especializados). Los lentes esféricos más populares como ACUVUE Oasys están desde RD$3,875.' },
-                { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. ContactGo entrega en 24 a 72 horas en todo el país y áreas metropolitanas (Boca Chica, San Cristóbal, La Romana, etc.).' },
-                { q: '¿Los lentes de ContactGo son certificados?', a: 'Sí, directo del fabricante. ContactGo garantiza la autenticidad de todos sus productos.' },
+                { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es una tienda en línea 100% especializada en lentes de contacto. Para lentes esféricos, el plazo estimado en Santo Domingo es de 24–48 horas; otros tipos de lente tienen plazos específicos. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
+                { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'Consulta los precios vigentes por marca, categoría y presentación directamente en el catálogo ContactGo. Los costos de envío se calculan según el destino.' },
+                { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. Realizamos entregas a domicilio. En Santo Domingo, los lentes esféricos tienen un plazo estimado de 24–48 horas; los demás productos dependen de su categoría y disponibilidad.' },
+                { q: '¿Los lentes de ContactGo son certificados?', a: 'Trabajamos a través de canales de distribución autorizados y entregamos los productos sellados en su empaque original.' },
                 { q: '¿Necesito receta para comprar lentes en Santo Domingo?', a: 'Para lentes graduados, sí. Para lentes de color sin graduación, no. Si tienes tu prescripción de tu optometrista, puedes comprar directamente. Si no estás seguro, usa nuestra calculadora de receta gratuita.' },
               ].map(({ q, a }, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
@@ -307,7 +318,7 @@ export default function Page() {
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
-            <p>Comprar lentes de contacto en Santo Domingo en 2026 es más fácil que nunca. Mientras antes la única opción era desplazarse a una clínica u óptica y esperar, hoy ContactGo te los entrega en 24 a 72 horas directamente donde estés, con los mismos productos certificados de las mejores marcas del mundo.</p>
+            <p>Comprar lentes de contacto en Santo Domingo puede hacerse en línea, sin desplazarte para completar el pedido. ContactGo trabaja a través de canales de distribución autorizados y coordina la entrega según el tipo de lente y la zona.</p>
             <p className="mt-3">Si es la primera vez que compras lentes, visita a tu optometrista para obtener tu prescripción. Luego, el siguiente paso es simplemente elegir tu marca favorita en nuestro catálogo y coordinar la entrega a tu dirección en Santo Domingo.</p>
           </section>
 
@@ -329,8 +340,8 @@ export default function Page() {
 
         {/* CTA */}
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Tu pedido llega a Santo Domingo en 24-72h</h3>
-          <p className="text-sm text-gray-600 mb-1">Más de 30 productos, directo del fabricante. Pago seguro con AZUL.</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Entrega estimada de esféricos en Santo Domingo: 24–48 horas</h3>
+          <p className="text-sm text-gray-600 mb-1">Catálogo especializado, canales de distribución autorizados y pago seguro con AZUL.</p>
           <p className="text-xs text-gray-400 mb-4">Sin salir de casa · Sin esperas · Sin complicaciones</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">

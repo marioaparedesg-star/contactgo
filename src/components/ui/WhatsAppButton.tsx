@@ -62,7 +62,7 @@ function WhatsAppButtonInner() {
 
       {/* Botón WhatsApp */}
       <a
-        href={`https://wa.me/18096942268?text=${getMessage()}`}
+        href={`/whatsapp?text=${getMessage()}`}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Contactar por WhatsApp"

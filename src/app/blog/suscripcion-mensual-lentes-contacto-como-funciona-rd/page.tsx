@@ -55,7 +55,7 @@ export default function Page() {
         <li>Unos días antes de la fecha programada, te llega un aviso por WhatsApp.</li>
         <li>Confirmas que quieres el envío (o lo pausas/modificas si necesitas cambiar algo).</li>
         <li>Se procesa el pedido con tu receta y dirección ya guardadas — sin tener que repetir el proceso completo.</li>
-        <li>Recibes en 24-48h como cualquier pedido regular.</li>
+        <li>Recibes según el tipo de lente, la disponibilidad y tu destino; consulta los plazos oficiales de entrega.</li>
       </ol>
 
       <h2>¿Puedo cancelar cuando quiera?</h2>

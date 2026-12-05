@@ -14,6 +14,7 @@ import Link from 'next/link'
 import { createClient } from '@supabase/supabase-js'
 import { ChevronRight, ShieldCheck, Truck, Award, Users, Clock, MapPin, CheckCircle, Star } from 'lucide-react'
 import type { Metadata } from 'next'
+import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto en República Dominicana — Marcas Originales · ContactGo',
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana' },
   openGraph: {
     title: 'Lentes de Contacto en República Dominicana — ContactGo®',
-    description: 'La primera tienda especializada exclusivamente en lentes de contacto en RD. Marcas originales, entrega a domicilio, pago seguro.',
+    description: 'Tienda en línea 100% especializada en lentes de contacto en República Dominicana. Canales de distribución autorizados, entrega a domicilio y pago seguro.',
     url: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana',
     type: 'website',
     locale: 'es_DO',
@@ -51,10 +52,10 @@ return [
     legalName: 'CONTACTGO',
     url: 'https://www.contactgo.net',
     logo: 'https://www.contactgo.net/logo.png',
-    description: 'Tienda especializada exclusivamente en lentes de contacto en República Dominicana. Marcas originales con entrega a todo el país.',
+    description: `${CONTACTGO_INFO.brand.positioning} ${CONTACTGO_INFO.brand.distribution}`,
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+1-809-694-2268',
+      telephone: CONTACTGO_INFO.contact.telephone,
       contactType: 'customer service',
       availableLanguage: 'es',
       areaServed: 'DO',
@@ -93,7 +94,7 @@ return [
         { '@type': 'OfferCatalog', name: 'Gotas Lubricantes', url: 'https://www.contactgo.net/gotas' },
       ],
     },
-    priceRange: 'RD$600 - RD$18,500',
+    
     paymentAccepted: 'Credit Card, Debit Card',
     currenciesAccepted: 'DOP',
   },
@@ -132,7 +133,7 @@ return [
         name: '¿Cuánto tarda la entrega de lentes de contacto en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Los lentes de color planos disponibles se entregan en 24 a 72 horas; los esféricos tienen entrega de 24 a 72 horas en todo el país; los multifocales, de 1 a 5 días; y los tóricos, de 25 a 45 días. ',
+          text: `Los plazos dependen del tipo de lente y el destino: ${getDeliveryPolicyText()}`,
         },
       },
       {
@@ -148,7 +149,7 @@ return [
         name: '¿Qué marcas de lentes de contacto se venden en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Las marcas líderes disponibles en RD son: Acuvue (Johnson & Johnson) con líneas Oasys, Moist y Oasys for Astigmatism; Biofinity (CooperVision) esférico, tórico y multifocal; Air Optix (Alcon) HydraGlyde, Colors, Multifocal; Bausch+Lomb Ultra; Precision1 y Dailies Total1. En ContactGo trabajamos directamente con los distribuidores autorizados de estas marcas.',
+          text: `En ContactGo encuentras líneas de ACUVUE, Biofinity, Air Optix, Bausch+Lomb, Precision1, clariti 1 day y otras presentaciones del catálogo. ${CONTACTGO_INFO.brand.distribution}`,
         },
       },
       {
@@ -172,7 +173,7 @@ return [
         name: '¿ContactGo entrega lentes de contacto en Santo Domingo?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Sí. Entregamos en toda el área metropolitana de Santo Domingo (Distrito Nacional, Santo Domingo Este, Norte y Oeste), igual que en Santiago, Punta Cana, La Romana, Higüey, San Pedro, Puerto Plata, Barahona y el resto del país. Los plazos se aplican de forma uniforme en todo el país: color plano disponible, 24 a 72 horas; esféricos, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.',
+          text: `Sí. Entregamos en Santo Domingo, Santiago y el resto del país. Los plazos varían según el tipo de lente y el destino: ${getDeliveryPolicyText()}`,
         },
       },
     ],
@@ -191,8 +192,8 @@ const marcasData = [
 
 // La tabla de ciudades informa cobertura geográfica, no plazos distintos por destino.
 const ciudadesData = [
-  { ciudad: 'Santo Domingo', tiempo: '24-72 horas*', slug: 'santo-domingo' },
-  { ciudad: 'Santiago', tiempo: '24-72 horas*', slug: 'santiago' },
+  { ciudad: 'Santo Domingo', tiempo: '24–48 horas*', slug: 'santo-domingo' },
+  { ciudad: 'Santiago', tiempo: '24–48 horas*', slug: 'santiago' },
   { ciudad: 'Punta Cana', tiempo: '24-72 horas*', slug: 'punta-cana' },
   { ciudad: 'La Romana', tiempo: '24-72 horas*', slug: 'la-romana' },
   { ciudad: 'Higüey', tiempo: '24-72 horas*', slug: 'higuey' },
@@ -288,12 +289,12 @@ export default async function LentesRDPage() {
               <div className="p-5 rounded-2xl border border-gray-100">
                 <Award className="w-6 h-6 text-primary-600 mb-3" />
                 <h3 className="font-bold text-gray-900 text-base mb-1">Marcas originales certificadas</h3>
-                <p className="text-sm text-gray-500">Acuvue, Biofinity, Air Optix, Ultra, Precision1, Dailies. Todos directos del distribuidor autorizado en RD.</p>
+                <p className="text-sm text-gray-500">ACUVUE, Biofinity, Air Optix, Bausch+Lomb, Precision1 y clariti 1 day. {CONTACTGO_INFO.brand.distribution}</p>
               </div>
               <div className="p-5 rounded-2xl border border-gray-100">
                 <Truck className="w-6 h-6 text-primary-600 mb-3" />
                 <h3 className="font-bold text-gray-900 text-base mb-1">Entrega en toda República Dominicana</h3>
-                <p className="text-sm text-gray-500">Plazos de entrega: esféricos, 24 a 72 horas; color plano disponible, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.</p>
+                <p className="text-sm text-gray-500">{getDeliveryPolicyText()}</p>
               </div>
               <div className="p-5 rounded-2xl border border-gray-100">
                 <div className="mb-3"><AzulLogo size="lg" /></div>
@@ -341,7 +342,7 @@ export default async function LentesRDPage() {
             <h2 className="font-display text-2xl md:text-3xl font-bold text-gray-900 mb-2">
               Marcas de lentes de contacto que trabajamos
             </h2>
-            <p className="text-gray-500 text-sm mb-8">Distribuidores autorizados en RD de las marcas líderes mundiales.</p>
+            <p className="text-gray-500 text-sm mb-8">canales de distribución autorizados en RD de las marcas líderes mundiales.</p>
 
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
@@ -374,7 +375,7 @@ export default async function LentesRDPage() {
             <h2 className="font-display text-2xl md:text-3xl font-bold text-gray-900 mb-2">
               Cobertura de entrega en República Dominicana
             </h2>
-            <p className="text-gray-500 text-sm mb-8">Enviamos a todo el país. Los plazos se aplican en todo el país: esféricos, 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.</p>
+            <p className="text-gray-500 text-sm mb-8">Enviamos a todo el país. {getDeliveryPolicyText()}</p>
 
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
               {ciudadesData.map((c) => (
@@ -402,7 +403,7 @@ export default async function LentesRDPage() {
                 { n: '1', t: 'Elige tu producto', d: 'Busca por marca o usa nuestra calculadora gratuita si tienes receta de gafas y no sabes qué lente comprar.' },
                 { n: '2', t: 'Configura tu receta', d: 'Ingresa la graduación exacta de tu receta óptica vigente para cada ojo (OD y OI).' },
                 { n: '3', t: 'Paga seguro', d: 'Con tarjetas Visa y Mastercard, de crédito o débito. El procesamiento del pago se realiza a través de AZUL.' },
-                { n: '4', t: 'Recibe en casa', d: 'Los plazos se aplican en todo el país: esféricos, 24 a 72 horas; color plano disponible, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Incluye seguimiento del pedido.' },
+                { n: '4', t: 'Recibe en casa', d: `Los plazos dependen del tipo de lente y destino: ${getDeliveryPolicyText()} Incluye seguimiento del pedido.` },
               ].map((p) => (
                 <div key={p.n} className="p-5 rounded-2xl border border-gray-100">
                   <div className="w-8 h-8 bg-teal-500 text-white rounded-full flex items-center justify-center font-black text-sm mb-3">{p.n}</div>
@@ -425,7 +426,7 @@ export default async function LentesRDPage() {
               {[
                 {
                   q: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
-                  a: 'En ContactGo. Somos la primera tienda especializada exclusivamente en lentes de contacto en RD, con marcas originales de Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y Dailies. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+                  a: `En ContactGo. ${CONTACTGO_INFO.brand.positioning} Trabajamos con ACUVUE, Biofinity, Air Optix, Bausch+Lomb, Precision1 y clariti 1 day a través de canales de distribución autorizados. Aceptamos tarjetas Visa y Mastercard mediante AZUL.`,
                 },
                 {
                   q: '¿Cuánto cuestan los lentes de contacto en República Dominicana?',
@@ -433,7 +434,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Cuánto tarda la entrega en toda República Dominicana?',
-                  a: 'El tiempo depende del tipo de lente, no de la ciudad: esféricos, 24 a 72 horas; color plano disponible, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Los pedidos de fin de semana o fuera del horario operativo comienzan a procesarse el 24 a 72 horas. Todos los pedidos incluyen seguimiento.',
+                  a: `El tiempo depende del tipo de lente y el destino: ${getDeliveryPolicyText()} Los pedidos realizados fuera del horario operativo comienzan a procesarse el siguiente día hábil. Todos los pedidos incluyen seguimiento.`,
                 },
                 {
                   q: '¿Necesito receta médica para comprar lentes de contacto en RD?',
@@ -453,7 +454,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Los lentes son originales del fabricante?',
-                  a: 'Sí. Trabajamos exclusivamente con distribuidores autorizados en República Dominicana. Cada producto viene con su empaque original sellado y garantía del fabricante.',
+                  a: 'Sí. Trabajamos exclusivamente con canales de distribución autorizados en República Dominicana. Cada producto viene con su empaque original sellado y garantía del fabricante.',
                 },
               ].map((f, i) => (
                 <details key={i} className="group bg-white rounded-2xl border border-gray-100 overflow-hidden">

@@ -15,29 +15,47 @@ export default function AdminDGII() {
   const [ncfSeq,setNcfSeq]= useState<any[]>([])
   const [compras,setCompras]=useState<any[]>([])
   const [loading,setLoading]=useState(false)
+  const [loadError,setLoadError]=useState('')
   const [tab,setTab]      = useState<'607'|'606'|'ncf'>('607')
   const [formCompra,setFormCompra]=useState({fecha:'',rnc_suplidor:'',nombre_suplidor:'',ncf:'',monto:'',itbis:'0'})
   const [showFormCompra,setShowFormCompra]=useState(false)
 
   useEffect(()=>{
-    sb.from('ncf_sequences').select('*').order('serie').then(({data})=>setNcfSeq(data??[]))
+    sb.from('ncf_sequences').select('*').order('serie').then(({data,error})=>{
+      if(error){console.error('[admin/dgii] Error cargando NCF:',error.message);setLoadError('No se pudieron cargar las secuencias NCF.')}
+      else setNcfSeq(data??[])
+    })
   },[])
 
   const cargar607 = async () => {
     setLoading(true)
-    const r = await fetch(`/api/dgii/607?mes=${mes}&formato=json`)
-    const d = await r.json()
-    setDatos(d)
-    setLoading(false)
+    setLoadError('')
+    try {
+      const r = await fetch(`/api/dgii/607?mes=${mes}&formato=json`, { cache: 'no-store' })
+      const d = await r.json().catch(() => ({}))
+      if (!r.ok || d.error) throw new Error(d.error ?? 'No se pudo generar el reporte 607')
+      setDatos(d)
+    } catch (error:any) {
+      console.error('[admin/dgii] Error generando 607:', error)
+      setLoadError(error.message ?? 'No se pudo generar el reporte 607')
+      toast.error('No se pudo generar el reporte 607')
+    } finally {
+      setLoading(false)
+    }
   }
 
   const cargar606 = async () => {
     setLoading(true)
+    setLoadError('')
     const year=parseInt(mes.slice(0,4)), month=parseInt(mes.slice(4,6))
-    const desde=new Date(year,month-1,1).toISOString().slice(0,10)
-    const hasta=new Date(year,month,0).toISOString().slice(0,10)
-    const {data}=await sb.from('compras_606').select('*').gte('fecha',desde).lte('fecha',hasta).order('fecha')
-    setCompras(data??[])
+    const desde=new Date(Date.UTC(year,month-1,1)).toISOString().slice(0,10)
+    const hastaExclusivo=new Date(Date.UTC(year,month,1)).toISOString().slice(0,10)
+    const {data,error}=await sb.from('compras_606').select('*').gte('fecha',desde).lt('fecha',hastaExclusivo).order('fecha')
+    if(error){
+      console.error('[admin/dgii] Error cargando compras 606:',error.message)
+      setLoadError('No se pudieron cargar las compras del período.')
+      toast.error('No se pudieron cargar las compras 606')
+    } else setCompras(data??[])
     setLoading(false)
   }
 
@@ -45,8 +63,14 @@ export default function AdminDGII() {
     if (!formCompra.fecha||!formCompra.rnc_suplidor||!formCompra.ncf||!formCompra.monto) {
       toast.error('Completa todos los campos obligatorios'); return
     }
+    const monto = Number(formCompra.monto)
+    const itbis = Number(formCompra.itbis || 0)
+    if (!Number.isFinite(monto) || monto <= 0 || !Number.isFinite(itbis) || itbis < 0) {
+      toast.error('Indica montos válidos y no negativos')
+      return
+    }
     const {error}=await sb.from('compras_606').insert({
-      ...formCompra, monto:parseFloat(formCompra.monto), itbis:parseFloat(formCompra.itbis||'0')
+      ...formCompra, monto, itbis
     })
     if (error) { toast.error(error.message); return }
     toast.success('Compra registrada ✅')
@@ -57,9 +81,10 @@ export default function AdminDGII() {
 
   const eliminarCompra = async (id:string) => {
     if (!confirm('¿Eliminar esta compra?')) return
-    await sb.from('compras_606').delete().eq('id',id)
+    const {error}=await sb.from('compras_606').delete().eq('id',id)
+    if(error){console.error('[admin/dgii] Error eliminando compra:',error.message);toast.error('No se pudo eliminar la compra');return}
     setCompras(c=>c.filter(x=>x.id!==id))
-    toast.success('Eliminada')
+    toast.success('Compra eliminada')
   }
 
   const mesLabel = () => { const y=mes.slice(0,4),m=parseInt(mes.slice(4,6))-1; return `${MESES[m]} ${y}` }
@@ -68,6 +93,8 @@ export default function AdminDGII() {
   return (
     <div className="pb-10">
       <div className="max-w-4xl mx-auto">
+
+        {loadError && <div role="alert" className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800">{loadError}</div>}
 
         {/* Header */}
         <div className="mb-6">

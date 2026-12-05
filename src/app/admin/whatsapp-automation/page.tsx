@@ -40,7 +40,7 @@ const TIPO_INFO: Record<string, { label: string; icon: any; color: string }> = {
 const SISTEMAS = [
   { tipo: 'estado_entregado', label: 'Seguimiento de pedido', desc: 'Recibido → pagado → preparando → tránsito → entregado', esperadoCadaDias: 7 },
   { tipo: 'carrito',          label: 'Carrito abandonado', desc: 'WhatsApp 2-24h después de abandonar', esperadoCadaDias: 10 },
-  { tipo: 'pago_fallido',     label: 'Cancelación de pendientes', desc: 'Aviso cuando expira un pedido sin pagar', esperadoCadaDias: 14 },
+  { tipo: 'pago_fallido',     label: 'Aviso de pago fallido', desc: 'Notificación cuando un intento de pago es rechazado; no cancela pedidos', esperadoCadaDias: 14 },
   { tipo: 'resena',           label: 'Solicitud de reseña', desc: 'Email 3-45 días post-entrega', esperadoCadaDias: 14 },
   { tipo: 'cross_sell',       label: 'Cross-sell (solución/gotas)', desc: 'Email 15 días post-compra', esperadoCadaDias: 20 },
 ]
@@ -57,6 +57,7 @@ export default function WhatsAppAutomationDashboard() {
   const sb = createClient()
   const [logs, setLogs] = useState<LogEntry[]>([])
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [salud, setSalud] = useState<any[]>([])
   const [recompra, setRecompra] = useState({ registrados: 0, n7: 0, n3: 0, n0: 0 })
   const [resenas, setResenas] = useState({ entregados: 0, solicitadas: 0, elegiblesAhora: 0, huerfanas: 0 })
@@ -65,19 +66,23 @@ export default function WhatsAppAutomationDashboard() {
 
   const cargarDatos = async () => {
     setLoading(true)
+    setLoadError('')
+    let hasErrors = false
 
-    const { data } = await sb.from('wa_automation_log').select('*')
+    const { data, error: logsError } = await sb.from('wa_automation_log').select('*')
       .order('created_at', { ascending: false }).limit(100)
-    if (data) setLogs(data)
+    if (logsError) hasErrors = true
+    else setLogs(data ?? [])
 
     const hace30d = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString()
     const saludCalculada = await Promise.all(SISTEMAS.map(async (sis) => {
-      const { data: ultimos } = await sb.from('wa_automation_log')
+      const { data: ultimos, error: systemError } = await sb.from('wa_automation_log')
         .select('estado, created_at')
         .eq('tipo', sis.tipo)
         .gt('created_at', hace30d)
         .order('created_at', { ascending: false })
 
+      if (systemError) hasErrors = true
       const registros = ultimos ?? []
       const exitosos = registros.filter(r => r.estado === 'sent')
       const fallidos = registros.filter(r => r.estado === 'failed')
@@ -93,8 +98,9 @@ export default function WhatsAppAutomationDashboard() {
     }))
     setSalud(saludCalculada)
 
-    const { data: rc } = await sb.from('recompra_notifications')
+    const { data: rc, error: recompraError } = await sb.from('recompra_notifications')
       .select('notificado_7, notificado_3, notificado_0')
+    if (recompraError) hasErrors = true
     setRecompra({
       registrados: rc?.length ?? 0,
       n7: (rc ?? []).filter(r => r.notificado_7).length,
@@ -102,9 +108,10 @@ export default function WhatsAppAutomationDashboard() {
       n0: (rc ?? []).filter(r => r.notificado_0).length,
     })
 
-    const { data: entregados } = await sb.from('orders')
+    const { data: entregados, error: entregadosError } = await sb.from('orders')
       .select('resena_solicitada, updated_at')
       .eq('estado', 'entregado')
+    if (entregadosError) hasErrors = true
     const total = entregados?.length ?? 0
     const solicitadas = (entregados ?? []).filter(o => o.resena_solicitada).length
     const hace3d = Date.now() - 3 * 86400000
@@ -117,16 +124,18 @@ export default function WhatsAppAutomationDashboard() {
     ).length
     setResenas({ entregados: total, solicitadas, elegiblesAhora, huerfanas })
 
-    const { data: ca } = await sb.from('carritos_abandonados').select('wa_enviado, convertido')
+    const { data: ca, error: carritosError } = await sb.from('carritos_abandonados').select('wa_enviado, convertido')
+    if (carritosError) hasErrors = true
     setCarritos({
       total: ca?.length ?? 0,
       notificados: (ca ?? []).filter(c => c.wa_enviado).length,
       convertidos: (ca ?? []).filter(c => c.convertido).length,
     })
 
-    const { data: subs } = await sb.from('subscriptions')
+    const { data: subs, error: subsError } = await sb.from('subscriptions')
       .select('activa, creada_automaticamente, proximo_envio')
       .eq('cancelada', false)
+    if (subsError) hasErrors = true
     const hoy = new Date().toISOString().split('T')[0]
     setSuscripciones({
       activas: (subs ?? []).filter(s => s.activa).length,
@@ -135,6 +144,7 @@ export default function WhatsAppAutomationDashboard() {
       proximasHoy: (subs ?? []).filter(s => s.activa && s.proximo_envio === hoy).length,
     })
 
+    if (hasErrors) setLoadError('Algunas métricas no pudieron consultarse. Los indicadores pueden estar incompletos.')
     setLoading(false)
   }
 
@@ -148,6 +158,7 @@ export default function WhatsAppAutomationDashboard() {
 
   return (
     <div className="p-4 max-w-6xl mx-auto pb-20">
+      {loadError && <div role="alert" className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800">{loadError}</div>}
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-green-100 flex items-center justify-center">

@@ -357,7 +357,7 @@ export default function ComparadorClient({ productos }: { productos: Producto[] 
               }}>
                 <ShoppingCart size={16} /> Ver {productosSeleccionados.length === 2 ? 'ambos' : 'todos'} en carrito
               </button>
-              <a href={`https://wa.me/18096942268?text=${encodeURIComponent(`Hola, quiero cotizar: ${productosSeleccionados.map(p=>p.nombre).join(', ')}`)}`}
+              <a href={`/whatsapp?text=${encodeURIComponent(`Hola, quiero cotizar: ${productosSeleccionados.map(p=>p.nombre).join(', ')}`)}`}
                 target="_blank" rel="noopener noreferrer"
                 style={{ fontSize: 13, color: '#A1A1A6', textAlign: 'center', textDecoration: 'none', marginTop: 2, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
                 <MessageCircle size={13} /> O pregúntanos por WhatsApp

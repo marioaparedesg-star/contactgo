@@ -17,13 +17,14 @@ export const metadata: Metadata = {
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 const FAQS = [
   {
     categoria: '🚚 Envíos',
     preguntas: [
-      { q: '¿Cuánto tarda el envío?', a: 'Los plazos se aplican de forma uniforme en todo el país: lentes esféricos, 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días; soluciones y gotas disponibles, 24 horas. ' },
-      { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Envío gratis en compras desde RD$8,000.' },
+      { q: '¿Cuánto tarda el envío?', a: getDeliveryPolicyText() },
+      { q: '¿Cuánto cuesta el envío?', a: getShippingPolicyText() },
       { q: '¿Envían a todo el país?', a: 'Sí, hacemos envíos a todas las provincias de República Dominicana.' },
       { q: '¿Puedo rastrear mi pedido?', a: 'Sí. Una vez confirmado tu pedido, te notificamos por WhatsApp cuando esté en camino con los datos del mensajero.' },
     ]
@@ -58,7 +59,7 @@ const FAQS = [
       { q: '¿Cómo hago un pedido?', a: 'Selecciona tus productos, elige tu graduación, agrégalos al carrito y completa el checkout con tu dirección y método de pago. Es rápido y seguro.' },
       { q: '¿Necesito crear una cuenta?', a: 'Sí. Para comprar debes iniciar sesión o crear una cuenta antes de agregar productos al carrito. Desde tu cuenta puedes consultar el estado y el historial de tus pedidos.' },
       { q: '¿Puedo modificar o cancelar mi pedido?', a: 'Sí, mientras el pedido esté en estado "pendiente". Escríbenos por WhatsApp lo antes posible.' },
-      { q: '¿Tienen atención al cliente?', a: 'Atendemos por WhatsApp de lunes a viernes de 9:00 a. m. a 9:00 p. m. y los sábados de 9:00 a. m. a 6:00 p. m. Los domingos no laboramos. También puedes escribirnos a info@contactgo.net.' },
+      { q: '¿Tienen atención al cliente?', a: `Atendemos por WhatsApp. ${CONTACTGO_INFO.supportHours.summary} También puedes escribirnos a ${CONTACTGO_INFO.contact.email}.` },
     ]
   },
 ]
@@ -102,7 +103,7 @@ export default function FAQPage() {
         <div className="mt-12 bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <p className="font-semibold text-gray-900 mb-1">¿No encontraste tu respuesta?</p>
           <p className="text-gray-500 text-sm mb-4">Escríbenos por WhatsApp y te respondemos en minutos.</p>
-          <a href="https://wa.me/18096942268" target="_blank"
+          <a href={CONTACTGO_INFO.contact.whatsappUrl} target="_blank"
             className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm">
             💬 Abrir WhatsApp
           </a>

@@ -26,37 +26,12 @@ async function getActiveAdmin(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  try {
-    const auth = await getActiveAdmin(req)
-    if ('error' in auth) return auth.error
-    const body = await req.json()
-    const nombre = String(body.nombre ?? '').trim()
-    const email = String(body.email ?? '').trim().toLowerCase()
-    const password = String(body.password ?? '')
-    const telefono = String(body.telefono ?? '').trim()
-    const departamento = String(body.departamento ?? '').trim()
-    if (!nombre || !email || !password) return NextResponse.json({ error: 'Nombre, email y contraseña son requeridos' }, { status: 400 })
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return NextResponse.json({ error: 'Email inválido' }, { status: 400 })
-    if (password.length < 8) return NextResponse.json({ error: 'La contraseña debe tener al menos 8 caracteres' }, { status: 400 })
-
-    const sbAdmin = getAdminClient()
-    const { data: created, error: createError } = await sbAdmin.auth.admin.createUser({
-      email, password, email_confirm: true, user_metadata: { nombre },
-    })
-    if (createError || !created.user) return NextResponse.json({ error: createError?.message ?? 'No se pudo crear el usuario' }, { status: 400 })
-
-    const { error: profileError } = await sbAdmin.from('profiles').upsert({
-      id: created.user.id, nombre, email, telefono: telefono || null,
-      role: 'admin', departamento: departamento || null, activo: true,
-    })
-    if (profileError) {
-      await sbAdmin.auth.admin.deleteUser(created.user.id)
-      return NextResponse.json({ error: 'No se pudo crear el perfil; se revirtió el usuario de autenticación. ' + profileError.message }, { status: 500 })
-    }
-    return NextResponse.json({ ok: true, user_id: created.user.id })
-  } catch (err: unknown) {
-    return NextResponse.json({ error: err instanceof Error ? err.message : 'Error interno' }, { status: 500 })
-  }
+  const auth = await getActiveAdmin(req)
+  if ('error' in auth) return auth.error
+  return NextResponse.json(
+    { error: 'La creación de administradores adicionales está deshabilitada. Solo se mantiene la cuenta principal.' },
+    { status: 403 }
+  )
 }
 
 export async function PATCH(req: NextRequest) {

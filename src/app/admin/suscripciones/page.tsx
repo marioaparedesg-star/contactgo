@@ -31,6 +31,7 @@ export default function SuscripcionesPage() {
   
   const [subs, setSubs] = useState<any[]>([])
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [filtro, setFiltro] = useState('todas')
   const [expandida, setExpandida] = useState<string | null>(null)
 
@@ -40,8 +41,12 @@ export default function SuscripcionesPage() {
       .eq('cancelada', false)          // nunca mostrar canceladas
       .order('created_at', { ascending: false })
       .then(({ data, error }) => {
-        if (error) console.error('Error cargando suscripciones:', error)
-        setSubs(data ?? [])
+        if (error) {
+          console.error('[admin/suscripciones] Error cargando suscripciones:', error.message)
+          setLoadError('No se pudieron cargar las suscripciones.')
+        } else {
+          setSubs(data ?? [])
+        }
         setLoading(false)
       })
   }, [])

@@ -5,6 +5,7 @@
 // ============================================================
 import { guardRequest } from '@/lib/api-guard'
 import { requireAdmin } from '@/lib/admin-guard'
+import { WHATSAPP_AUTOMATIONS_ENABLED } from '@/lib/whatsapp'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 
@@ -67,7 +68,7 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
-    const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: false })
+    const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: true })
     if (guardErr) return guardErr
 
     const auth = await requireAdmin()
@@ -78,83 +79,70 @@ export async function POST(req: NextRequest) {
     const sb = getSb()
 
     if (accion === 'cancelar_link' && link_id) {
-      const { error } = await sb
+      const { data: cancelled, error } = await sb
         .from('venta_whatsapp_links')
         .update({ estado: 'cancelado' })
         .eq('id', link_id)
         .eq('estado', 'pendiente')
+        .select('id')
+        .maybeSingle()
       if (error) return NextResponse.json({ error: error.message }, { status: 500 })
+      if (!cancelled) return NextResponse.json({ error: 'El enlace ya no está pendiente y no se puede cancelar.' }, { status: 409 })
       return NextResponse.json({ ok: true })
     }
 
     if (accion === 'marcar_pagado' && order_id) {
-      const { data: order, error: getErr } = await sb
-        .from('orders')
-        .select('id, pago_estado, numero_orden, total, estado')
-        .eq('id', order_id)
-        .single()
-      if (getErr || !order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
-      if (order.pago_estado === 'pagado') return NextResponse.json({ error: 'Ya estaba marcada como pagada' }, { status: 409 })
-
-      // FIX (2026-09-16): esta acción nunca creaba el movimiento de caja
-      // correspondiente, y ponía estado='confirmado' (valor huérfano, no es
-      // una de las 6 etapas reales del admin) sin importar la etapa actual.
-      // Resultado real encontrado: pedidos de esta misma ruta (venta por
-      // WhatsApp) estaban entre los 11 que sumaban RD$62,288 nunca
-      // reflejados en Caja. Mismo fix que ya se aplicó en /api/admin/pedidos.
-      const ETAPAS_ORDEN = ['recibido', 'pago_aprobado', 'preparando', 'fabricante', 'transito', 'entregado']
-      const debeAvanzarAPagoAprobado = order.estado === 'recibido' || !ETAPAS_ORDEN.includes(order.estado)
-      const updateData: Record<string, any> = {
-        pago_estado: 'pagado',
-        pagado_en: new Date().toISOString(),
-        pago_referencia: 'AZUL manual — venta WhatsApp',
-      }
-      if (debeAvanzarAPagoAprobado) updateData.estado = 'pago_aprobado'
-
-      const { error: updErr } = await sb
-        .from('orders')
-        .update(updateData)
-        .eq('id', order_id)
-      if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
-
-      await sb.from('cash_movements').insert({
-        tipo: 'ingreso', categoria: 'venta',
-        descripcion: `Venta ${order.numero_orden} (marcado pagado — venta WhatsApp)`,
-        monto: order.total, metodo: 'tarjeta', referencia: order.numero_orden,
-        order_id, fecha: new Date().toISOString().split('T')[0],
-      }).then(({ error }) => {
-        if (error) console.error('[venta-wa marcar_pagado] cash_movements insert falló (no bloquea):', error.message)
+      const { data: paymentResult, error: paymentError } = await sb.rpc('admin_record_order_payment', {
+        p_order_id: order_id,
+        p_monto: null,
+        p_metodo: 'tarjeta',
+        p_nota: 'Marcado pagado desde venta WhatsApp',
+        p_notified: true,
+        p_fill_remaining: true,
       })
+      if (paymentError) {
+        const status = paymentError.code === 'P0002' ? 404 : paymentError.code === '22023' ? 400 : paymentError.code === '55000' ? 409 : 500
+        return NextResponse.json({ error: paymentError.message }, { status })
+      }
+      if (paymentResult?.already_paid) {
+        return NextResponse.json({ error: 'La orden ya estaba marcada como pagada' }, { status: 409 })
+      }
 
-      // Al confirmar el pago SÍ se notifica al cliente (WhatsApp + email) como cualquier
-      // pedido pagado — ya es una venta confirmada real.
-      try {
-        await fetch(`${BASE}/api/notify`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ order_id, evento: 'estado_cambio', nuevo_estado: 'confirmado' }),
-        })
-      } catch { /* silencioso */ }
+      let notification: any = { email_cliente: 'skipped' }
+      if (paymentResult?.estado_avanzado) {
+        try {
+          const { enviarNotificacionPedido } = await import('@/lib/email/order-notifications')
+          notification = await enviarNotificacionPedido(order_id, 'pago_aprobado', 'pago_aprobado')
+        } catch (error) {
+          console.error('[venta-wa marcar_pagado] Error notificando pago:', error)
+          notification = { email_cliente: 'error' }
+        }
+      }
 
-      // Confirmación completa de pedido por WhatsApp (dedup incorporado, seguro de llamar siempre)
-      fetch(`${BASE}/api/wa/dispatch`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
-        body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
-      }).catch(() => {})
+      if (paymentResult?.cubrio_total) {
+        if (WHATSAPP_AUTOMATIONS_ENABLED && process.env.CRON_SECRET) {
+          fetch(`${BASE}/api/wa/dispatch`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET },
+            body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
+          }).catch(error => console.error('[venta-wa marcar_pagado] wa/dispatch falló:', error))
+        }
+        fetch(`${BASE}/api/recompra/registrar`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ order_id }),
+        }).catch(error => console.error('[venta-wa marcar_pagado] recompra/registrar falló:', error))
+        fetch(`${BASE}/api/suscripciones/auto-crear`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ order_id }),
+        }).catch(error => console.error('[venta-wa marcar_pagado] auto-crear suscripción falló:', error))
+      }
 
-      // Registrar recordatorios de recompra (7/3/0 días) — dedup incorporado por order_id
-      fetch(`${BASE}/api/recompra/registrar`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ order_id }),
-      }).catch(() => {})
-
-      // Reposición automática: suscripción con duración exacta calculada
-      fetch(`${BASE}/api/suscripciones/auto-crear`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ order_id }),
-      }).catch(() => {})
-
-      return NextResponse.json({ ok: true, numero_orden: order.numero_orden })
+      return NextResponse.json({
+        ok: true,
+        numero_orden: paymentResult.numero_orden,
+        ...paymentResult,
+        notification,
+      })
     }
 
     // Agregar un producto adicional — funciona en un link AÚN pendiente (el cliente
@@ -164,6 +152,28 @@ export async function POST(req: NextRequest) {
     if (accion === 'agregar_item') {
       const { product_id, cantidad = 1, precio: precioOverride } = body
       if (!product_id) return NextResponse.json({ error: 'product_id requerido' }, { status: 400 })
+      const cantidadFinal = Number(cantidad)
+      if (!Number.isSafeInteger(cantidadFinal) || cantidadFinal < 1 || cantidadFinal > 100) {
+        return NextResponse.json({ error: 'La cantidad debe ser un entero entre 1 y 100' }, { status: 400 })
+      }
+      if (precioOverride != null && (!Number.isFinite(Number(precioOverride)) || Number(precioOverride) < 0)) {
+        return NextResponse.json({ error: 'El precio indicado no es válido' }, { status: 400 })
+      }
+
+      // Caso 1: la orden ya existe. El RPC actualiza artículo, subtotal y total en una transacción.
+      if (order_id) {
+        const { data: result, error: rpcError } = await sb.rpc('admin_add_order_item', {
+          p_order_id: order_id,
+          p_product_id: product_id,
+          p_cantidad: cantidadFinal,
+          p_precio: precioOverride == null ? null : Number(precioOverride),
+        })
+        if (rpcError) {
+          const status = rpcError.code === 'P0002' ? 404 : rpcError.code === '22023' ? 400 : rpcError.code === '55000' ? 409 : 500
+          return NextResponse.json({ error: rpcError.message }, { status })
+        }
+        return NextResponse.json({ ok: true, tipo: 'orden', ...result })
+      }
 
       const { data: producto, error: prodErr } = await sb
         .from('products')
@@ -171,46 +181,7 @@ export async function POST(req: NextRequest) {
         .eq('id', product_id)
         .single()
       if (prodErr || !producto) return NextResponse.json({ error: 'Producto no encontrado' }, { status: 404 })
-
-      const precioFinal = precioOverride != null && Number(precioOverride) > 0 ? Number(precioOverride) : Number(producto.precio)
-      const cantidadFinal = Math.max(1, Number(cantidad))
-
-      // Caso 1: la orden ya existe (el cliente ya llenó sus datos)
-      if (order_id) {
-        const { data: order, error: orderErr } = await sb
-          .from('orders')
-          .select('id, numero_orden, subtotal, envio, total, pago_estado, cliente_telefono, cliente_nombre')
-          .eq('id', order_id)
-          .single()
-        if (orderErr || !order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
-        if (order.pago_estado === 'pagado') {
-          return NextResponse.json({ error: 'Esta orden ya está pagada — no se puede modificar. Crea un pedido nuevo para productos adicionales.' }, { status: 409 })
-        }
-
-        const { error: itemErr } = await sb.from('order_items').insert({
-          order_id: order.id,
-          product_id: producto.id,
-          nombre: producto.nombre,
-          precio: precioFinal,
-          precio_original: Number(producto.precio),
-          descuento_pct: 0,
-          cantidad: cantidadFinal,
-        })
-        if (itemErr) return NextResponse.json({ error: itemErr.message }, { status: 500 })
-
-        // Recalcular subtotal/total desde order_items (fuente de verdad)
-        const { data: allItems } = await sb.from('order_items').select('precio, cantidad').eq('order_id', order.id)
-        const nuevoSubtotal = (allItems ?? []).reduce((s, i) => s + Number(i.precio) * Number(i.cantidad), 0)
-        const nuevoTotal = nuevoSubtotal + Number(order.envio ?? 0)
-
-        const { error: updErr } = await sb.from('orders').update({ subtotal: nuevoSubtotal, total: nuevoTotal }).eq('id', order.id)
-        if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
-
-        return NextResponse.json({
-          ok: true, tipo: 'orden', numero_orden: order.numero_orden,
-          total: nuevoTotal, cliente_telefono: order.cliente_telefono, cliente_nombre: order.cliente_nombre,
-        })
-      }
+      const precioFinal = precioOverride != null ? Number(precioOverride) : Number(producto.precio)
 
       // Caso 2: el link todavía está pendiente (el cliente aún no llenó el formulario)
       if (link_id) {
@@ -233,11 +204,15 @@ export async function POST(req: NextRequest) {
         const nuevoSubtotal = itemsActualizados.reduce((s: number, i: any) => s + Number(i.precio) * Number(i.cantidad), 0)
         const nuevoTotal = nuevoSubtotal + Number(link.envio ?? 0)
 
-        const { error: updErr } = await sb
+        const { data: updatedLink, error: updErr } = await sb
           .from('venta_whatsapp_links')
           .update({ items: itemsActualizados, subtotal: nuevoSubtotal, total: nuevoTotal })
           .eq('id', link.id)
+          .eq('estado', 'pendiente')
+          .select('id')
+          .maybeSingle()
         if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
+        if (!updatedLink) return NextResponse.json({ error: 'El cliente ya está registrando el pedido; no se puede modificar el enlace.' }, { status: 409 })
 
         return NextResponse.json({ ok: true, tipo: 'link', total: nuevoTotal, url: `${BASE}/venta/${link.token}` })
       }
@@ -253,30 +228,15 @@ export async function POST(req: NextRequest) {
 
       if (order_id) {
         if (!item_id) return NextResponse.json({ error: 'item_id requerido' }, { status: 400 })
-
-        const { data: order, error: orderErr } = await sb
-          .from('orders').select('id, envio, pago_estado').eq('id', order_id).single()
-        if (orderErr || !order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
-        if (order.pago_estado === 'pagado') {
-          return NextResponse.json({ error: 'Esta orden ya está pagada — no se puede modificar.' }, { status: 409 })
+        const { data: result, error: rpcError } = await sb.rpc('admin_remove_order_item', {
+          p_order_id: order_id,
+          p_item_id: item_id,
+        })
+        if (rpcError) {
+          const status = rpcError.code === 'P0002' ? 404 : rpcError.code === '22023' ? 400 : rpcError.code === '55000' ? 409 : 500
+          return NextResponse.json({ error: rpcError.message }, { status })
         }
-
-        const { data: allItems } = await sb.from('order_items').select('id, precio, cantidad').eq('order_id', order_id)
-        if ((allItems ?? []).length <= 1) {
-          return NextResponse.json({ error: 'No puedes quitar el único producto del pedido. Cancela el pedido en su lugar.' }, { status: 400 })
-        }
-
-        const { error: delErr } = await sb.from('order_items').delete().eq('id', item_id).eq('order_id', order_id)
-        if (delErr) return NextResponse.json({ error: delErr.message }, { status: 500 })
-
-        const restantes = (allItems ?? []).filter(i => i.id !== item_id)
-        const nuevoSubtotal = restantes.reduce((s, i) => s + Number(i.precio) * Number(i.cantidad), 0)
-        const nuevoTotal = nuevoSubtotal + Number(order.envio ?? 0)
-
-        const { error: updErr } = await sb.from('orders').update({ subtotal: nuevoSubtotal, total: nuevoTotal }).eq('id', order_id)
-        if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
-
-        return NextResponse.json({ ok: true, total: nuevoTotal })
+        return NextResponse.json({ ok: true, ...result })
       }
 
       if (link_id) {
@@ -288,19 +248,27 @@ export async function POST(req: NextRequest) {
         if (link.estado !== 'pendiente') return NextResponse.json({ error: 'Este link ya no está pendiente' }, { status: 409 })
 
         const itemsActuales = link.items ?? []
+        const index = Number(item_index)
+        if (!Number.isSafeInteger(index) || index < 0 || index >= itemsActuales.length) {
+          return NextResponse.json({ error: 'Índice de producto inválido' }, { status: 400 })
+        }
         if (itemsActuales.length <= 1) {
           return NextResponse.json({ error: 'No puedes quitar el único producto del link. Cancela el link en su lugar.' }, { status: 400 })
         }
 
-        const itemsNuevos = itemsActuales.filter((_: any, idx: number) => idx !== Number(item_index))
+        const itemsNuevos = itemsActuales.filter((_: any, idx: number) => idx !== index)
         const nuevoSubtotal = itemsNuevos.reduce((s: number, i: any) => s + Number(i.precio) * Number(i.cantidad), 0)
         const nuevoTotal = nuevoSubtotal + Number(link.envio ?? 0)
 
-        const { error: updErr } = await sb
+        const { data: updatedLink, error: updErr } = await sb
           .from('venta_whatsapp_links')
           .update({ items: itemsNuevos, subtotal: nuevoSubtotal, total: nuevoTotal })
           .eq('id', link_id)
+          .eq('estado', 'pendiente')
+          .select('id')
+          .maybeSingle()
         if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
+        if (!updatedLink) return NextResponse.json({ error: 'El cliente ya está registrando el pedido; no se puede modificar el enlace.' }, { status: 409 })
 
         return NextResponse.json({ ok: true, total: nuevoTotal })
       }

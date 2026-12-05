@@ -740,7 +740,7 @@ function WhatsAppCard({ result, buildMsg }: { result: ConvertedRx; buildMsg: (r:
           </p>
           <p className={`text-xs mt-0.5 ${comp.nivel==='rojo'?'text-red-700':'text-gray-400'}`}>Respuesta en minutos</p>
         </div>
-        <a href={`https://wa.me/18096942268?text=${buildMsg(result)}`} target="_blank" rel="noopener noreferrer"
+        <a href={`/whatsapp?text=${buildMsg(result)}`} target="_blank" rel="noopener noreferrer"
           className="shrink-0 flex items-center gap-1.5 bg-[#002455] text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-md whitespace-nowrap">
           WhatsApp →
         </a>

@@ -23,7 +23,7 @@ export default function Page() {
       <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 5 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
-      <p>ContactGo entrega lentes de contacto certificados directamente en tu hotel, residencia o negocio en Cap Cana en 24-72 horas. ACUVUE, Biofinity, Air Optix — directo del fabricante y sellados de fabrica.</p>
+      <p>ContactGo entrega lentes de contacto certificados directamente en tu hotel, residencia o negocio en Cap Cana en 24-72 horas. ACUVUE, Biofinity, Air Optix — a través de canales de distribución autorizados y sellados de fabrica.</p>
       <section id="entrega">
         <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Zonas de entrega</h2>
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-4">
@@ -31,7 +31,7 @@ export default function Page() {
           <p className="text-sm text-gray-600">Punta Cana, Bavaro, La Altagracia</p>
           <div className="flex items-center gap-2 mt-3">
             <span className="bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">24-72h de entrega</span>
-            <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">directo del fabricante</span>
+            <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">a través de canales de distribución autorizados</span>
           </div>
         </div>
       </section>
@@ -45,7 +45,7 @@ export default function Page() {
         </div>
         <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4">
           <p className="font-bold text-green-800 text-sm mb-2">Lo mas rapido: WhatsApp</p>
-          <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-[#20ba58] transition-colors">Pedir por WhatsApp →</a>
+          <a href="/whatsapp" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-[#20ba58] transition-colors">Pedir por WhatsApp →</a>
         </div>
       </section>
       <section id="faq">
@@ -72,11 +72,11 @@ export default function Page() {
     </div>
     <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
       <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en Cap Cana en 24-72h</h3>
-      <p className="text-sm text-gray-500 mb-4">directo del fabricante · Sellados de fabrica · Pago seguro con AZUL</p>
+      <p className="text-sm text-gray-500 mb-4">a través de canales de distribución autorizados · Sellados de fabrica · Pago seguro con AZUL</p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catalogo →</Link>
         <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</Link>
-        <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Pedir por WhatsApp</a>
+        <a href="/whatsapp" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Pedir por WhatsApp</a>
       </div>
     </div>
   </main><Footer /></>)

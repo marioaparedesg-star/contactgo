@@ -8,6 +8,7 @@ import { guardRequest } from '@/lib/api-guard'
 import { requireAdmin } from '@/lib/admin-guard'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
+import { WHATSAPP_AUTOMATIONS_ENABLED } from '@/lib/whatsapp'
 
 function getSb() {
   return createClient(
@@ -39,7 +40,9 @@ async function notificarEstadoPedido(order_id: string, nuevo_estado: string) {
       cancelado: 'estado_cancelado',
     }
     const tipoWA = waTypes[nuevo_estado]
-    if (tipoWA && process.env.CRON_SECRET) {
+    // No llamar al dispatcher mientras las automatizaciones estén pausadas.
+    // Esto evita solicitudes innecesarias y errores 403 en producción.
+    if (tipoWA && WHATSAPP_AUTOMATIONS_ENABLED && process.env.CRON_SECRET) {
       const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
       try {
         const response = await fetch(`${base}/api/wa/dispatch`, {
@@ -127,38 +130,46 @@ export async function POST(req: NextRequest) {
     }
 
     if (accion === 'marcar_pagado') {
-      // FIX (2026-09-16): esta acción nunca creaba el movimiento de caja
-      // correspondiente — a diferencia de registrar_pago, que sí lo hace.
-      // Resultado real encontrado: 11 pedidos marcados "pagado" por aquí
-      // sumando RD$62,288 que nunca aparecieron en Caja ni en "Por cobrar"
-      // (porque el sistema asumía que ya estaban 100% cobrados). Ahora
-      // también inserta en cash_movements, y usa la misma lógica de no
-      // retroceder la etapa del pedido que ya se corrigió en registrar_pago.
-      const { data: orderActual } = await sb.from('orders').select('numero_orden, total, estado').eq('id', order_id).single()
-      if (!orderActual) return NextResponse.json({ error: 'Pedido no encontrado' }, { status: 404 })
-
-      const ETAPAS_ORDEN = ['recibido', 'pago_aprobado', 'preparando', 'fabricante', 'transito', 'entregado']
-      const debeAvanzarAPagoAprobado = orderActual.estado === 'recibido' || !ETAPAS_ORDEN.includes(orderActual.estado)
-      const updateData: Record<string, any> = { pago_estado: 'pagado', pagado_en: new Date().toISOString() }
-      if (debeAvanzarAPagoAprobado) updateData.estado = 'pago_aprobado'
-
-      const { error } = await sb.from('orders').update(updateData).eq('id', order_id)
-      if (error) return NextResponse.json({ error: error.message }, { status: 500 })
-
-      await sb.from('cash_movements').insert({
-        tipo: 'ingreso', categoria: 'venta',
-        descripcion: `Venta ${orderActual.numero_orden} (marcado pagado)`,
-        monto: orderActual.total, metodo: 'tarjeta', referencia: orderActual.numero_orden,
-        order_id, fecha: new Date().toISOString().split('T')[0],
-      }).then(({ error }) => {
-        if (error) console.error('[marcar_pagado] cash_movements insert falló (no bloquea):', error.message)
+      const { data: paymentResult, error: paymentError } = await sb.rpc('admin_record_order_payment', {
+        p_order_id: order_id,
+        p_monto: null,
+        p_metodo: 'tarjeta',
+        p_nota: 'Marcado pagado desde panel admin',
+        p_notified: true,
+        p_fill_remaining: true,
       })
+      if (paymentError) {
+        const status = paymentError.code === 'P0002' ? 404 : paymentError.code === '22023' ? 400 : paymentError.code === '55000' ? 409 : 500
+        return NextResponse.json({ error: paymentError.message }, { status })
+      }
+      if (paymentResult?.already_paid) {
+        return NextResponse.json({ error: 'El pedido ya estaba pagado', ...paymentResult }, { status: 409 })
+      }
 
-      const notification = debeAvanzarAPagoAprobado
+      const notification = paymentResult?.estado_avanzado
         ? await notificarEstadoPedido(order_id, 'pago_aprobado')
         : { email_cliente: 'skipped' }
 
-      return NextResponse.json({ ok: true, notification })
+      if (paymentResult?.cubrio_total) {
+        const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
+        if (WHATSAPP_AUTOMATIONS_ENABLED && process.env.CRON_SECRET) {
+          await fetch(`${base}/api/wa/dispatch`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET },
+            body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
+          }).catch(err => console.error('[admin/pedidos marcar_pagado] wa/dispatch falló:', err))
+        }
+        fetch(`${base}/api/recompra/registrar`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ order_id }),
+        }).catch(err => console.error('[admin/pedidos marcar_pagado] recompra/registrar falló:', err))
+        fetch(`${base}/api/suscripciones/auto-crear`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ order_id }),
+        }).catch(err => console.error('[admin/pedidos marcar_pagado] auto-crear suscripción falló:', err))
+      }
+
+      return NextResponse.json({ ok: true, ...paymentResult, notification })
     }
 
     // ── Registrar pago o abono parcial ──────────────────────────────────
@@ -170,135 +181,58 @@ export async function POST(req: NextRequest) {
       const monto = Number(body.monto)
       const metodo = String(body.metodo ?? 'efectivo')
       const nota = body.nota ? String(body.nota).slice(0, 500) : null
-      const notificar = body.notificar !== false // default true
+      const notificar = body.notificar !== false
 
-      if (!monto || monto <= 0) return NextResponse.json({ error: 'Monto inválido' }, { status: 400 })
+      if (!Number.isFinite(monto) || monto <= 0) return NextResponse.json({ error: 'Monto inválido' }, { status: 400 })
       if (!['efectivo', 'transferencia', 'tarjeta', 'otro', 'azul'].includes(metodo)) {
         return NextResponse.json({ error: 'Método inválido' }, { status: 400 })
       }
 
-      // Traer orden actual + suma de pagos previos
-      const { data: order, error: orderErr } = await sb.from('orders')
-        .select('id, numero_orden, total, pago_estado, estado')
-        .eq('id', order_id).single()
-      if (orderErr || !order) return NextResponse.json({ error: 'Pedido no encontrado' }, { status: 404 })
-
-      const { data: pagosPrevios } = await sb.from('order_payments')
-        .select('monto').eq('order_id', order_id)
-      const totalPagadoPrevio = (pagosPrevios ?? []).reduce((s, p: any) => s + Number(p.monto), 0)
-      const totalPagadoNuevo = totalPagadoPrevio + monto
-
-      // No permitir exceder el total del pedido (evita errores de captura)
-      if (totalPagadoNuevo > Number(order.total) + 0.01) {
-        return NextResponse.json({
-          error: `El pago excede el total. Ya pagado: RD$${totalPagadoPrevio.toLocaleString()} · Total pedido: RD$${Number(order.total).toLocaleString()} · Puedes registrar hasta RD$${(Number(order.total) - totalPagadoPrevio).toLocaleString()}`
-        }, { status: 400 })
+      const { data: paymentResult, error: paymentError } = await sb.rpc('admin_record_order_payment', {
+        p_order_id: order_id,
+        p_monto: monto,
+        p_metodo: metodo,
+        p_nota: nota,
+        p_notified: notificar,
+        p_fill_remaining: false,
+      })
+      if (paymentError) {
+        const status = paymentError.code === 'P0002' ? 404 : paymentError.code === '22023' ? 400 : paymentError.code === '55000' ? 409 : 500
+        return NextResponse.json({ error: paymentError.message }, { status })
+      }
+      if (paymentResult?.already_paid) {
+        return NextResponse.json({ error: 'El pedido ya estaba pagado', ...paymentResult }, { status: 409 })
       }
 
-      // Insertar el pago
-      const { error: payErr } = await sb.from('order_payments').insert({
-        order_id, monto, metodo, nota, notified: notificar,
-      })
-      if (payErr) return NextResponse.json({ error: payErr.message }, { status: 500 })
-
-      // Registrar el movimiento de caja INMEDIATAMENTE.
-      // Esto asegura que abonos parciales aparezcan en las ventas del día
-      // aunque la orden siga en 'pendiente'. Sin esto, el dinero real cobrado
-      // no aparecería en /admin/caja hasta completar el 100%.
-      const notaCaja = `Venta ${order.numero_orden}${nota ? ` — ${nota}` : ''}${totalPagadoNuevo < Number(order.total) - 0.5 ? ' (abono parcial)' : ''}`
-      await sb.from('cash_movements').insert({
-        tipo: 'ingreso',
-        categoria: 'venta',
-        descripcion: notaCaja,
-        monto,
-        metodo,
-        referencia: order.numero_orden,
-        order_id,
-        fecha: new Date().toISOString().split('T')[0],
-      }).then(({ error }) => {
-        if (error) console.error('[registrar_pago] cash_movements insert falló (no bloquea):', error.message)
-      })
-
-      // Determinar si el pedido queda totalmente pagado (tolerancia RD$1)
-      const totalPedido = Number(order.total)
-      const cubrio100 = totalPagadoNuevo >= totalPedido - 0.5
-      const nuevoPagoEstado = cubrio100 ? 'pagado' : 'pendiente'
-
-      // Solo cambiamos el estado del pedido si:
-      //   - Se completó el 100% → pagado + confirmado
-      //   - Sigue en pendiente → no hacemos nada
-      // FIX (2026-09-09): antes esto ponía SIEMPRE estado:'confirmado' al
-      // completar el 100% del pago — sin importar si el pedido ya había
-      // avanzado más en el flujo (ej. ya marcado 'entregado' manualmente).
-      // Registrar el pago después de la entrega revertía el pedido a una
-      // etapa anterior. Además 'confirmado' ni siquiera es uno de los 6
-      // estados reales que usa el resto del admin (recibido/pago_aprobado/
-      // preparando/fabricante/transito/entregado) — era un valor huérfano.
-      // Ahora solo avanza la etapa si el pedido sigue en 'recibido' (el
-      // punto de partida); si ya está más adelante en el flujo (o ya
-      // entregado), el pago se registra pero la etapa NUNCA retrocede.
-      const ETAPAS_ORDEN = ['recibido', 'pago_aprobado', 'preparando', 'fabricante', 'transito', 'entregado']
-      const etapaActualIdx = ETAPAS_ORDEN.indexOf(order.estado)
-      const debeAvanzarAPagoAprobado = order.estado === 'recibido' || etapaActualIdx === -1
-
-      if (cubrio100) {
-        const updateData: Record<string, any> = { pago_estado: 'pagado', pagado_en: new Date().toISOString() }
-        if (debeAvanzarAPagoAprobado) updateData.estado = 'pago_aprobado'
-        await sb.from('orders').update(updateData).eq('id', order_id)
-      }
-
-      // Notificar al cliente solo si el usuario lo pidió Y el pedido llegó a 100%.
-      // El resultado se devuelve al panel para distinguir envío aceptado de fallo.
       let notification: any = { email_cliente: 'skipped' }
-      if (notificar && cubrio100) {
-        notification = debeAvanzarAPagoAprobado
+      if (notificar && paymentResult?.cubrio_total) {
+        notification = paymentResult.estado_avanzado
           ? await notificarEstadoPedido(order_id, 'pago_aprobado')
           : { email_cliente: 'skipped' }
-        const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
 
-        // Confirmación completa de pedido por WhatsApp (nombre + # orden + productos + total).
-        // Antes solo se enviaba automáticamente para pagos AZUL vía /confirmacion — los pedidos
-        // pagados manualmente aquí (venta WhatsApp, transferencia, efectivo) nunca la recibían.
-        // Tiene dedup incorporado por evento_id, así que es seguro llamarla siempre sin
-        // riesgo de duplicar el mensaje si ya se envió por otra vía.
-        await fetch(`${base}/api/wa/dispatch`, {
-          method: 'POST', headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
-          body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
-        }).catch(err => console.error('[admin/pedidos registrar_pago] wa/dispatch falló:', err))
+        const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
+        if (WHATSAPP_AUTOMATIONS_ENABLED && process.env.CRON_SECRET) {
+          await fetch(`${base}/api/wa/dispatch`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET },
+            body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
+          }).catch(err => console.error('[admin/pedidos registrar_pago] wa/dispatch falló:', err))
+        }
       }
 
-      // Registrar recordatorios de recompra (7/3/0 días antes de que se acaben los lentes)
-      // SIEMPRE que el pedido se complete al 100%, sin importar el canal ni el toggle de
-      // notificar — son recordatorios de un evento futuro (reponer producto), no una
-      // notificación de esta compra. Antes solo se registraba para pagos AZUL vía
-      // /confirmacion, dejando fuera pedidos de venta WhatsApp y pagos manuales — que
-      // es la mayoría del volumen real. Tiene dedup incorporado por order_id.
-      if (cubrio100) {
+      if (paymentResult?.cubrio_total) {
         const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.contactgo.net'
         fetch(`${base}/api/recompra/registrar`, {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ order_id }),
         }).catch(err => console.error('[admin/pedidos registrar_pago] recompra/registrar falló:', err))
-
-        // Reposición automática: crea la suscripción calculando la duración
-        // exacta según producto × cantidad — sin que el cliente tenga que
-        // elegir nada manualmente. Ver /api/suscripciones/auto-crear.
         fetch(`${base}/api/suscripciones/auto-crear`, {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ order_id }),
-        }).catch(err => console.error('[admin/pedidos registrar_pago] auto-crear suscripcion falló:', err))
+        }).catch(err => console.error('[admin/pedidos registrar_pago] auto-crear suscripción falló:', err))
       }
 
-      return NextResponse.json({
-        ok: true,
-        pago_estado: nuevoPagoEstado,
-        estado: debeAvanzarAPagoAprobado && cubrio100 ? 'pago_aprobado' : order.estado,
-        total_pagado: totalPagadoNuevo,
-        total_pedido: totalPedido,
-        cubrio_total: cubrio100,
-        pendiente: Math.max(0, totalPedido - totalPagadoNuevo),
-        notification,
-      })
+      return NextResponse.json({ ok: true, ...paymentResult, notification })
     }
 
     // Consulta: obtener historial de pagos de un pedido

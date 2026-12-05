@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Devoluciones y Garantías | ContactGo RD',
-  description: 'Política de devoluciones y garantías de ContactGo. Directo del fabricante con respaldo de marca.',
+  description: 'Política de devoluciones y garantías de ContactGo. a través de canales de distribución autorizados con respaldo de marca.',
   alternates: { canonical: 'https://www.contactgo.net/ayuda/devoluciones' },
   openGraph: {
     title: 'Devoluciones y Garantías | ContactGo RD',
-    description: 'Política de devoluciones y garantías de ContactGo. Directo del fabricante con respaldo de marca.',
+    description: 'Política de devoluciones y garantías de ContactGo. a través de canales de distribución autorizados con respaldo de marca.',
     url: 'https://www.contactgo.net/ayuda/devoluciones',
     locale: 'es_DO',
     siteName: 'ContactGo',
@@ -45,7 +45,7 @@ export default function DevolucionesPage() {
         <div className="mt-10 bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <p className="font-semibold text-gray-900 mb-1">¿Necesitas iniciar una devolución?</p>
           <p className="text-gray-500 text-sm mb-4">Escríbenos por WhatsApp y te ayudamos de inmediato.</p>
-          <a href="https://wa.me/18096942268" target="_blank"
+          <a href="/whatsapp" target="_blank"
             className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm">
             💬 Contactar por WhatsApp
           </a>

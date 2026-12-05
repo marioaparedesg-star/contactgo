@@ -71,7 +71,7 @@ export default function Navbar() {
         {/* Actions */}
         <div className="flex items-center gap-2" role="navigation" aria-label="Acciones de usuario">
           {/* WhatsApp button visible en desktop */}
-          <a href="https://wa.me/18096942268?text=Hola%20ContactGo%20%F0%9F%91%8B"
+          <a href="/whatsapp?text=Hola%20ContactGo%20%F0%9F%91%8B"
             target="_blank" rel="noopener noreferrer"
             onClick={() => trackWhatsappHelp('navbar')}
             className="hidden lg:flex items-center gap-1.5 text-[12px] text-white bg-[#002455] hover:bg-[#001F4A] transition-colors font-semibold px-3 py-1.5 rounded-full">

@@ -152,7 +152,7 @@ export default function Page() {
               <Link href="/receta" className="bg-white text-primary-700 font-bold px-4 py-2.5 rounded-2xl text-sm text-center hover:bg-gray-50 transition-all">
                 Buscar con mi receta
               </Link>
-              <a href="https://wa.me/18096942268?text=Hola%2C%20soy%20nuevo%20usando%20lentes%20y%20necesito%20ayuda%20para%20elegir"
+              <a href="/whatsapp?text=Hola%2C%20soy%20nuevo%20usando%20lentes%20y%20necesito%20ayuda%20para%20elegir"
                 target="_blank" rel="noopener noreferrer"
                 className="border-2 border-white/50 text-white font-bold px-4 py-2.5 rounded-2xl text-sm text-center hover:bg-white/10 transition-all">
                 💬 Hablar con asesor
@@ -210,7 +210,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo comprar lentes de contacto sin ir a una óptica en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. Si ya tienes tu receta actualizada, puedes comprar directamente en ContactGo online. Si no tienes receta, primero visita a un optometrista para obtenerla, luego compra en ContactGo con entrega en 24-48h.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. Si ya tienes tu receta actualizada, puedes comprar directamente en ContactGo online. Si no tienes receta, primero visita a un optometrista para obtenerla, luego consulta los plazos de entrega según el tipo de lente y tu destino.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta empezar con lentes de contacto en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

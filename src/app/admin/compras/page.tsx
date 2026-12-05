@@ -13,27 +13,39 @@ export default function ComprasPage() {
   const [products, setProducts] = useState<any[]>([])
   const [suppliers, setSuppliers] = useState<any[]>([])
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [selected, setSelected] = useState<any>(null)
 
   // Nueva orden
   const [newOrder, setNewOrder] = useState({
     supplier_id: '', fecha_llegada: '', notas: '',
-    items: [] as {product_id:string, cantidad:number, costo_unitario:number}[]
+    items: [] as {product_id:string, inventory_id:string, sph:string, cyl:string, axis:string, add_power:string, color:string, cantidad:number, costo_unitario:number}[]
   })
 
-  useEffect(() => {
-    Promise.all([
+  const cargar = async () => {
+    setLoading(true)
+    setLoadError('')
+    const [ordersRes, costsRes, productsRes, suppliersRes] = await Promise.all([
       sb.from('purchase_orders').select('*,suppliers(nombre)').order('created_at',{ascending:false}).limit(50),
       sb.from('product_costs').select('*,products(nombre,precio,sku,imagen_url)').order('updated_at',{ascending:false}),
-      sb.from('products').select('id,nombre,sku,precio,imagen_url').eq('activo',true).order('nombre'),
+      sb.from('products').select('id,nombre,sku,precio,imagen_url,tipo,sph_min,sph_max,sph_step').eq('activo',true).order('nombre'),
       sb.from('suppliers').select('*').eq('activo',true),
-    ]).then(([{data:o},{data:c},{data:p},{data:s}]) => {
-      setOrdenes(o??[]); setCostos(c??[]); setProducts(p??[]); setSuppliers(s??[])
-      setLoading(false)
-    })
-  }, [])
+    ])
+    const error = ordersRes.error || costsRes.error || productsRes.error || suppliersRes.error
+    if (error) {
+      console.error('[admin/compras] Error cargando módulo:', error.message)
+      setLoadError('No se pudieron cargar todos los datos de compras y costos.')
+    }
+    setOrdenes(ordersRes.data ?? [])
+    setCostos(costsRes.data ?? [])
+    setProducts(productsRes.data ?? [])
+    setSuppliers(suppliersRes.data ?? [])
+    setLoading(false)
+  }
 
-  const addItem = () => setNewOrder(n => ({...n, items:[...n.items,{product_id:'',cantidad:1,costo_unitario:0}]}))
+  useEffect(() => { cargar() }, [])
+
+  const addItem = () => setNewOrder(n => ({...n, items:[...n.items,{product_id:'',inventory_id:'',sph:'',cyl:'',axis:'',add_power:'',color:'',cantidad:1,costo_unitario:0}]}))
   const removeItem = (i:number) => setNewOrder(n=>({...n,items:n.items.filter((_,j)=>j!==i)}))
   const updateItem = (i:number, field:string, val:any) =>
     setNewOrder(n=>({...n,items:n.items.map((it,j)=>j===i?{...it,[field]:val}:it)}))
@@ -41,86 +53,80 @@ export default function ComprasPage() {
   const total = newOrder.items.reduce((s,i)=>s+(i.cantidad*(i.costo_unitario||0)),0)
 
   const crearOrden = async () => {
-    if (!newOrder.supplier_id || newOrder.items.length===0) {
-      toast.error('Selecciona proveedor y agrega productos'); return
+    if (!newOrder.supplier_id || newOrder.items.length === 0) {
+      toast.error('Selecciona proveedor y agrega productos')
+      return
     }
-    const numero = `OC-${Date.now().toString().slice(-8)}`
-    const {data:po} = await sb.from('purchase_orders').insert({
-      numero, supplier_id: newOrder.supplier_id,
-      fecha_llegada: newOrder.fecha_llegada||null,
-      notas: newOrder.notas, total, subtotal:total, estado:'borrador'
-    }).select().single()
-    if (!po) { toast.error('Error creando orden'); return }
 
-    await sb.from('purchase_order_items').insert(
-      newOrder.items.filter(i=>i.product_id).map(i=>({
-        purchase_order_id: po.id, ...i
-      }))
-    )
-    toast.success(`✅ Orden ${numero} creada`)
+    for (const item of newOrder.items) {
+      const product = products.find(p => p.id === item.product_id)
+      if (!product) { toast.error('Selecciona un producto válido en cada línea'); return }
+      if (!Number.isSafeInteger(Number(item.cantidad)) || Number(item.cantidad) <= 0) {
+        toast.error(`Cantidad inválida para ${product.nombre}`); return
+      }
+      if (!Number.isFinite(Number(item.costo_unitario)) || Number(item.costo_unitario) < 0) {
+        toast.error(`Costo inválido para ${product.nombre}`); return
+      }
+      const isLens = ['esferico','torico','multifocal','color'].includes(product.tipo)
+      const isToric = product.tipo === 'torico' || /toric/i.test(product.nombre)
+      const isMultifocal = product.tipo === 'multifocal' || /multifocal/i.test(product.nombre)
+      if (isLens && (item.sph === '' || !Number.isFinite(Number(item.sph)))) {
+        toast.error(`Indica SPH para ${product.nombre}`); return
+      }
+      if (isToric && (item.cyl === '' || item.axis === '' || Number(item.axis) < 10 || Number(item.axis) > 180 || Number(item.axis) % 10 !== 0)) {
+        toast.error(`Indica CYL y AXIS válido (10°–180°) para ${product.nombre}`); return
+      }
+      if (isMultifocal && !item.add_power.trim()) {
+        toast.error(`Indica ADD para ${product.nombre}`); return
+      }
+      if (product.tipo === 'color' && !item.color.trim()) {
+        toast.error(`Indica el color para ${product.nombre}`); return
+      }
+    }
+
+    const numero = `OC-${Date.now().toString().slice(-8)}`
+    const { error } = await sb.rpc('create_purchase_order', {
+      p_numero: numero,
+      p_supplier_id: newOrder.supplier_id,
+      p_fecha_llegada: newOrder.fecha_llegada || null,
+      p_notas: newOrder.notas || null,
+      p_items: newOrder.items.map(item => ({
+        product_id: item.product_id,
+        inventory_id: item.inventory_id || null,
+        sph: item.sph === '' ? null : Number(item.sph),
+        cyl: item.cyl === '' ? null : Number(item.cyl),
+        axis: item.axis === '' ? null : Number(item.axis),
+        add_power: item.add_power.trim() || null,
+        color: item.color.trim() || null,
+        cantidad: Number(item.cantidad),
+        costo_unitario: Number(item.costo_unitario),
+      })),
+    })
+    if (error) {
+      console.error('[admin/compras] Error creando orden:', error.message)
+      toast.error(error.message || 'No se pudo crear la orden de compra')
+      return
+    }
+
+    toast.success(`Orden ${numero} creada`)
     setTab('ordenes')
     setNewOrder({supplier_id:'',fecha_llegada:'',notas:'',items:[]})
-    // Recargar
-    const {data:o} = await sb.from('purchase_orders').select('*,suppliers(nombre)').order('created_at',{ascending:false}).limit(50)
-    setOrdenes(o??[])
+    await cargar()
   }
 
   const recibirOrden = async (orden:any) => {
-    if (!confirm(`¿Marcar orden ${orden.numero} como RECIBIDA? Esto actualizará el inventario y costos.`)) return
-    
-    // Cargar items
-    const {data:items} = await sb.from('purchase_order_items')
-      .select('*').eq('purchase_order_id', orden.id)
-    
-    if (!items?.length) { toast.error('Sin items'); return }
+    if (!confirm(`¿Marcar orden ${orden.numero} como RECIBIDA? Esto actualizará inventario, costos y caja en una sola operación.`)) return
 
-    // Por cada item: actualizar stock + costo promedio + movimiento inventario
-    for (const item of items) {
-      // Costo promedio ponderado
-      const {data:prod} = await sb.from('products').select('stock').eq('id',item.product_id).single()
-      const {data:costo} = await sb.from('product_costs').select('costo_promedio').eq('product_id',item.product_id).single()
-      
-      const stockActual = prod?.stock ?? 0
-      const costoActual = costo?.costo_promedio ?? item.costo_unitario
-      const nuevoCosto  = ((stockActual * costoActual) + (item.cantidad * item.costo_unitario)) / (stockActual + item.cantidad)
-
-      await Promise.all([
-        // Actualizar stock
-        sb.from('products').update({ stock: stockActual + item.cantidad }).eq('id', item.product_id),
-        // Actualizar costo promedio
-        sb.from('product_costs').upsert({
-          product_id: item.product_id,
-          costo_promedio: Math.round(nuevoCosto * 100)/100,
-          costo_ultimo: item.costo_unitario,
-          updated_at: new Date().toISOString()
-        }, { onConflict: 'product_id' }),
-        // Registrar movimiento
-        sb.from('inventory_movements').insert({
-          product_id: item.product_id, tipo:'entrada',
-          cantidad: item.cantidad, costo_unitario: item.costo_unitario,
-          referencia_tipo:'purchase_order', referencia_id: orden.id,
-          notas: `Recepción orden ${orden.numero}`
-        }),
-      ])
+    const { data, error } = await sb.rpc('receive_purchase_order', { p_order_id: orden.id })
+    if (error) {
+      console.error('[admin/compras] Error recibiendo orden:', error.message)
+      toast.error(error.message || 'No se pudo recibir la orden')
+      return
     }
 
-    // Actualizar orden
-    await sb.from('purchase_orders').update({ estado:'recibida', fecha_llegada: new Date().toISOString().split('T')[0] }).eq('id', orden.id)
-    
-    // Registrar en caja
-    await sb.from('cash_movements').insert({
-      tipo:'egreso', categoria:'compra',
-      descripcion:`Compra a proveedor — ${orden.suppliers?.nombre ?? ''} — ${orden.numero}`,
-      monto: orden.total, metodo:'transferencia', referencia: orden.numero,
-      fecha: new Date().toISOString().split('T')[0]
-    })
-
-    toast.success('✅ Orden recibida — inventario y costos actualizados')
-    const {data:o} = await sb.from('purchase_orders').select('*,suppliers(nombre)').order('created_at',{ascending:false}).limit(50)
-    setOrdenes(o??[])
-    const {data:c} = await sb.from('product_costs').select('*,products(nombre,precio,sku)').order('updated_at',{ascending:false})
-    setCostos(c??[])
+    toast.success(`Orden recibida: ${data?.items_received ?? 0} líneas procesadas`)
     setSelected(null)
+    await cargar()
   }
 
   const estadoColor: Record<string,string> = {
@@ -138,13 +144,15 @@ export default function ComprasPage() {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-2xl font-black text-gray-900">🛒 Compras y Costos</h1>
-            <p className="text-gray-500 text-sm">Órdenes de compra · Costo promedio ponderado · Margen real</p>
+            <p className="text-gray-500 text-sm">Órdenes de compra · costo ponderado en productos simples, último costo en variantes · margen estimado</p>
           </div>
           <button onClick={()=>setTab('nueva')}
             className="flex items-center gap-2 bg-teal-500 text-white px-4 py-2.5 rounded-xl font-bold text-sm hover:bg-teal-600">
             <Plus className="w-4 h-4"/> Nueva orden
           </button>
         </div>
+
+        {loadError && <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{loadError}</div>}
 
         {/* Tabs */}
         <div className="flex gap-2">
@@ -206,7 +214,7 @@ export default function ComprasPage() {
                 <thead><tr className="bg-gray-50 border-b border-gray-100">
                   <th className="text-left px-4 py-3 text-xs font-bold text-gray-500 uppercase">Producto</th>
                   <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Precio venta</th>
-                  <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Costo promedio</th>
+                  <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Costo vigente</th>
                   <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Margen</th>
                   <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Margen %</th>
                 </tr></thead>
@@ -228,8 +236,11 @@ export default function ComprasPage() {
                             <input type="number" defaultValue={costo}
                               onBlur={async e=>{
                                 const v = Number(e.target.value)
-                                await sb.from('product_costs').upsert({product_id:c.product_id,costo_promedio:v,costo_ultimo:v,updated_at:new Date().toISOString()},{onConflict:'product_id'})
+                                if (!Number.isFinite(v) || v < 0) { toast.error('Indica un costo válido'); e.target.value = String(costo); return }
+                                const { error } = await sb.from('product_costs').upsert({product_id:c.product_id,costo_promedio:v,costo_ultimo:v,updated_at:new Date().toISOString()},{onConflict:'product_id'})
+                                if (error) { console.error('[admin/compras] Error actualizando costo:', error.message); toast.error('No se pudo actualizar el costo'); return }
                                 toast.success('Costo actualizado')
+                                await cargar()
                               }}
                               className="w-24 text-right border border-gray-200 rounded-lg px-2 py-1 text-xs focus:outline-none focus:border-primary-400"/>
                           </div>
@@ -283,7 +294,10 @@ export default function ComprasPage() {
                 {newOrder.items.map((item,i)=>(
                   <div key={i} className="grid grid-cols-12 gap-2 items-center">
                     <div className="col-span-5">
-                      <select value={item.product_id} onChange={e=>updateItem(i,'product_id',e.target.value)}
+                      <select value={item.product_id} onChange={e=>{
+                        const productId = e.target.value
+                        setNewOrder(n=>({...n,items:n.items.map((it,j)=>j===i?{...it,product_id:productId,inventory_id:'',sph:'',cyl:'',axis:'',add_power:'',color:''}:it)}))
+                      }}
                         className="w-full border border-gray-200 rounded-lg px-2 py-2 text-xs focus:outline-none focus:border-primary-400" style={{fontSize:'16px'}}>
                         <option value="">Producto...</option>
                         {products.map(p=><option key={p.id} value={p.id}>{p.nombre}</option>)}
@@ -305,6 +319,41 @@ export default function ComprasPage() {
                     <div className="col-span-1 flex justify-end">
                       <button onClick={()=>removeItem(i)} className="text-red-400 hover:text-red-600"><X className="w-4 h-4"/></button>
                     </div>
+                    {(() => {
+                      const product = products.find(p => p.id === item.product_id)
+                      if (!product || !['esferico','torico','multifocal','color'].includes(product.tipo)) return null
+                      const isToric = product.tipo === 'torico' || /toric/i.test(product.nombre)
+                      const isMultifocal = product.tipo === 'multifocal' || /multifocal/i.test(product.nombre)
+                      return (
+                        <div className="col-span-12 grid grid-cols-2 sm:grid-cols-5 gap-2 rounded-lg bg-blue-50 p-3">
+                          <label className="text-[10px] font-bold text-gray-600">SPH *
+                            <input type="number" step={product.sph_step ?? 0.25} min={product.sph_min ?? -20} max={product.sph_max ?? 20}
+                              value={item.sph} onChange={e=>updateItem(i,'sph',e.target.value)}
+                              className="mt-1 w-full rounded-lg border border-gray-200 px-2 py-2 text-xs"/>
+                          </label>
+                          {isToric && <>
+                            <label className="text-[10px] font-bold text-gray-600">CYL *
+                              <input type="number" step="0.25" value={item.cyl} onChange={e=>updateItem(i,'cyl',e.target.value)}
+                                className="mt-1 w-full rounded-lg border border-gray-200 px-2 py-2 text-xs"/>
+                            </label>
+                            <label className="text-[10px] font-bold text-gray-600">AXIS * (10°)
+                              <input type="number" min="10" max="180" step="10" value={item.axis} onChange={e=>updateItem(i,'axis',e.target.value)}
+                                className="mt-1 w-full rounded-lg border border-gray-200 px-2 py-2 text-xs"/>
+                            </label>
+                          </>}
+                          {isMultifocal && <label className="text-[10px] font-bold text-gray-600">ADD *
+                            <input type="text" value={item.add_power} placeholder="LOW / MED / HIGH / +1.50"
+                              onChange={e=>updateItem(i,'add_power',e.target.value)}
+                              className="mt-1 w-full rounded-lg border border-gray-200 px-2 py-2 text-xs"/>
+                          </label>}
+                          {product.tipo === 'color' && <label className="text-[10px] font-bold text-gray-600">Color *
+                            <input type="text" value={item.color} placeholder="Pure Hazel"
+                              onChange={e=>updateItem(i,'color',e.target.value)}
+                              className="mt-1 w-full rounded-lg border border-gray-200 px-2 py-2 text-xs"/>
+                          </label>}
+                        </div>
+                      )
+                    })()}
                   </div>
                 ))}
                 {newOrder.items.length===0 && (

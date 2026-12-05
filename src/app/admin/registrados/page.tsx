@@ -11,6 +11,7 @@ export default function RegistradosPage() {
   const sb = createClient()
   const [users,   setUsers]   = useState<any[]>([])
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [search,  setSearch]  = useState('')
 
   useEffect(() => {
@@ -21,31 +22,56 @@ export default function RegistradosPage() {
       .then(async ({ data: profiles, error }) => {
         if (error) {
           console.error('[admin/registrados] Error cargando perfiles:', error.message)
+          setLoadError('No se pudieron cargar los perfiles de clientes.')
           setUsers([])
           setLoading(false)
           return
         }
+
         const ps = profiles ?? []
         const ids = ps.map((p: any) => p.id)
-        const [{ data: ords }, { data: abonos }] = ids.length > 0
-          ? await Promise.all([
-              sb.from('orders').select('id,user_id,total,pago_estado,numero_orden,created_at')
-                .in('user_id', ids).not('estado','eq','cancelado').eq('es_prueba', false),
-              // FIX (2026-09-04): el LTV solo contaba pedidos 100% pagados —
-              // un cliente con un pedido a medio pagar (abono) se veía con
-              // menos historial de compra del que realmente tiene.
-              sb.from('order_payments').select('order_id,monto'),
-            ])
-          : [{ data: [] }, { data: [] }]
+        let ords: any[] = []
+        let abonos: any[] = []
+
+        if (ids.length > 0) {
+          const ordersResult = await sb.from('orders')
+            .select('id,user_id,total,pago_estado,estado,numero_orden,created_at')
+            .in('user_id', ids)
+            .not('estado','eq','cancelado')
+            .eq('es_prueba', false)
+            .order('created_at', { ascending: false })
+            .range(0, 9999)
+
+          if (ordersResult.error) {
+            console.error('[admin/registrados] Error cargando pedidos:', ordersResult.error.message)
+            setLoadError('Los perfiles cargaron, pero no se pudieron calcular todos los pedidos y cobros.')
+          } else {
+            ords = ordersResult.data ?? []
+          }
+
+          if (ords.length > 0) {
+            const paymentsResult = await sb.from('order_payments')
+              .select('order_id,monto')
+              .in('order_id', ords.map((o:any) => o.id))
+              .range(0, 9999)
+            if (paymentsResult.error) {
+              console.error('[admin/registrados] Error cargando abonos:', paymentsResult.error.message)
+              setLoadError('Los pedidos cargaron, pero no se pudieron consultar todos los abonos.')
+            } else {
+              abonos = paymentsResult.data ?? []
+            }
+          }
+        }
 
         const abonadoPorOrden: Record<string, number> = {}
-        ;(abonos ?? []).forEach((a: any) => {
+        abonos.forEach((a: any) => {
           abonadoPorOrden[a.order_id] = (abonadoPorOrden[a.order_id] ?? 0) + Number(a.monto ?? 0)
         })
         const cobradoDe = (o: any) => o.pago_estado === 'pagado' ? Number(o.total ?? 0) : (abonadoPorOrden[o.id] ?? 0)
+        const estaPagado = (o: any) => o.pago_estado === 'pagado' || cobradoDe(o) >= Number(o.total ?? 0) - 0.5
 
         const ordMap: Record<string, any[]> = {}
-        ;(ords ?? []).forEach((o: any) => {
+        ords.forEach((o: any) => {
           if (!ordMap[o.user_id]) ordMap[o.user_id] = []
           ordMap[o.user_id].push(o)
         })
@@ -53,8 +79,20 @@ export default function RegistradosPage() {
         setUsers(ps.map((p: any) => {
           const userOrds = ordMap[p.id] ?? []
           const conCobro = userOrds.filter((o: any) => cobradoDe(o) > 0)
-          return { ...p, ordenes: userOrds.length, pagadas: conCobro.length, ltv: conCobro.reduce((s: number, o: any) => s + cobradoDe(o), 0) }
+          const pagadas = userOrds.filter((o: any) => estaPagado(o))
+          const entregadas = userOrds.filter((o: any) => o.estado === 'entregado' && estaPagado(o))
+          return {
+            ...p,
+            ordenes: userOrds.length,
+            pagadas: pagadas.length,
+            entregadas: entregadas.length,
+            ltv: conCobro.reduce((sum: number, o: any) => sum + cobradoDe(o), 0),
+          }
         }))
+        setLoading(false)
+      }, (error:any) => {
+        console.error('[admin/registrados] Error inesperado:', error)
+        setLoadError('Ocurrió un error al cargar los clientes registrados.')
         setLoading(false)
       })
   }, [])
@@ -77,6 +115,7 @@ export default function RegistradosPage() {
     <div className="min-h-screen bg-gray-50 p-4 md:p-6">
       <div className="max-w-5xl mx-auto space-y-5">
 
+        {loadError && <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800">{loadError}</div>}
         <div>
           <h1 className="text-2xl font-black text-gray-900">👥 Clientes registrados</h1>
           <p className="text-gray-500 text-sm">{users.length} usuarios · RD${totalLTV.toLocaleString()} LTV total</p>
@@ -147,7 +186,7 @@ export default function RegistradosPage() {
                         <WhatsAppIcon className="w-3.5 h-3.5" /> WhatsApp
                       </a>
                     )}
-                    {u.pagadas > 0 && (
+                    {u.entregadas > 0 && (
                       <a href={GOOGLE_REVIEW} target="_blank" rel="noopener noreferrer"
                         className="flex items-center gap-1 text-[11px] font-bold px-3 py-1.5 rounded-lg bg-yellow-400 text-gray-900 hover:bg-yellow-500 transition-colors">
                         <Star className="w-3.5 h-3.5" /> Pedir reseña

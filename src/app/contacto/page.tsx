@@ -5,6 +5,7 @@ import Footer from '@/components/ui/Footer'
 import MailLink from '@/components/ui/MailLink'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 export default function ContactoPage() {
   const [form, setForm] = useState({ nombre: '', email: '', telefono: '', tipo: 'Consulta sobre lentes', mensaje: '' })
@@ -51,7 +52,7 @@ export default function ContactoPage() {
 
       {/* Canales rápidos */}
       <div className="grid grid-cols-2 gap-3 mb-8">
-        <a href="https://wa.me/18096942268?text=Hola%20ContactGo%20%F0%9F%91%8B" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-4 border border-gray-100 rounded-2xl hover:border-teal-200 hover:bg-teal-50/30 transition-all">
+        <a href={`${CONTACTGO_INFO.contact.whatsappUrl}?text=Hola%20ContactGo`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-4 border border-gray-100 rounded-2xl hover:border-teal-200 hover:bg-teal-50/30 transition-all">
           <div className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center shrink-0">
             <svg viewBox="0 0 32 32" className="w-5 h-5 fill-teal-700"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.619 4.587 1.773 6.56L2.667 29.333l6.907-1.747A13.244 13.244 0 0016.004 29.333c7.363 0 13.333-5.973 13.333-13.333S23.367 2.667 16.004 2.667zm5.84 15.013c-.32-.16-1.893-.933-2.187-1.04-.293-.107-.507-.16-.72.16-.213.32-.827 1.04-.96 1.28-.133.213-.267.24-.587.08s-1.147-.427-2.187-1.36c-.8-.72-1.347-1.6-1.507-1.867-.133-.267-.013-.4.107-.547.107-.107.24-.293.373-.427.133-.133.16-.24.24-.4.08-.16.04-.293-.027-.427-.08-.133-.72-1.733-.987-2.373-.267-.64-.547-.547-.72-.547H12.2c-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.667s1.147 3.093 1.307 3.307c.16.213 2.24 3.413 5.44 4.787.76.32 1.347.52 1.813.667.76.24 1.453.213 2 .133.613-.08 1.893-.773 2.16-1.52.267-.747.267-1.387.187-1.52-.08-.133-.293-.213-.613-.373z"/></svg>
           </div>
@@ -66,7 +67,7 @@ export default function ContactoPage() {
           </div>
           <div>
             <p className="text-xs text-gray-500">Email</p>
-            <p className="text-sm font-bold text-gray-900">info@contactgo.net</p>
+            <p className="text-sm font-bold text-gray-900">{CONTACTGO_INFO.contact.email}</p>
           </div>
         </MailLink>
       </div>
@@ -157,14 +158,14 @@ export default function ContactoPage() {
             {estado === 'loading' ? 'Enviando...' : 'Enviar mensaje →'}
           </button>
 
-          <p className="text-xs text-gray-400 text-center">Te respondemos en menos de 24 horas en días hábiles</p>
+          <p className="text-xs text-gray-400 text-center">Horario de atención: {CONTACTGO_INFO.supportHours.summary}</p>
         </div>
       )}
 
       {/* CTA catálogo */}
       <div className="mt-8 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
         <p className="font-bold text-gray-900 mb-1">¿Buscas lentes de contacto?</p>
-        <p className="text-sm text-gray-500 mb-4">Entrega de esféricos: 24 a 72 horas en todo el país · Pago seguro con AZUL</p>
+        <p className="text-sm text-gray-500 mb-4">{getDeliveryPolicyText()} · Pago seguro con AZUL</p>
         <Link href="/catalogo" className="inline-flex items-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
       </div>
 

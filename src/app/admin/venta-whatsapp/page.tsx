@@ -51,31 +51,37 @@ export default function VentaWhatsAppAdmin() {
 
   const [links, setLinks] = useState<any[]>([])
   const [cargandoLinks, setCargandoLinks] = useState(true)
+  const [loadError, setLoadError] = useState('')
 
   useEffect(() => {
     ;(async () => {
-      // Traer productos con tipo y variantes
-      const { data: prods } = await sb.from('products')
-        .select('id, nombre, marca, precio, tipo, variantes, activo')
-        .eq('activo', true)
-        .order('nombre')
-      setProductos(prods ?? [])
+      try {
+        const { data: prods, error: productsError } = await sb.from('products')
+          .select('id, nombre, marca, precio, tipo, variantes, activo')
+          .eq('activo', true)
+          .order('nombre')
+        if (productsError) throw productsError
+        setProductos(prods ?? [])
 
-      // Traer colores disponibles de productos tipo "color"
-      const colorProdIds = (prods ?? []).filter((p: any) => p.tipo === 'color').map((p: any) => p.id)
-      if (colorProdIds.length) {
-        const { data: inv } = await sb.from('product_inventory')
-          .select('product_id, color')
-          .in('product_id', colorProdIds)
-          .not('color', 'is', null)
-        const agrupados: Record<string, Set<string>> = {}
-        ;(inv ?? []).forEach((r: any) => {
-          if (!agrupados[r.product_id]) agrupados[r.product_id] = new Set()
-          agrupados[r.product_id].add(r.color)
-        })
-        const out: Record<string, string[]> = {}
-        Object.entries(agrupados).forEach(([k, v]) => { out[k] = Array.from(v).sort() })
-        setColoresPorProducto(out)
+        const colorProducts = (prods ?? []).filter((p: any) => p.tipo === 'color')
+        if (colorProducts.length) {
+          const results = await Promise.all(colorProducts.map(async (product: any) => {
+            const { data, error } = await sb.from('product_inventory')
+              .select('color')
+              .eq('product_id', product.id)
+              .not('color', 'is', null)
+              .gt('stock', 0)
+            if (error) throw error
+            return { id: product.id, colors: Array.from(new Set((data ?? []).map((row: any) => row.color))).sort() }
+          }))
+          const out: Record<string, string[]> = {}
+          results.forEach(result => { out[result.id] = result.colors as string[] })
+          setColoresPorProducto(out)
+        }
+      } catch (error:any) {
+        console.error('[admin/venta-whatsapp] Error cargando catálogo:', error)
+        setLoadError('No se pudo cargar el catálogo o los colores disponibles.')
+        toast.error('No se pudo cargar el catálogo de ventas por WhatsApp')
       }
     })()
     cargarLinks()
@@ -85,9 +91,14 @@ export default function VentaWhatsAppAdmin() {
   const cargarLinks = async () => {
     setCargandoLinks(true)
     try {
-      const r = await fetch('/api/venta-wa/admin')
-      const j = await r.json()
-      if (r.ok) setLinks(j.links ?? [])
+      const r = await fetch('/api/venta-wa/admin', { cache: 'no-store' })
+      const j = await r.json().catch(() => ({}))
+      if (!r.ok) throw new Error(j.error ?? 'No se pudieron cargar los links')
+      setLinks(j.links ?? [])
+    } catch (error:any) {
+      console.error('[admin/venta-whatsapp] Error cargando links:', error)
+      setLoadError(error.message ?? 'No se pudieron cargar los links de venta')
+      toast.error('No se pudieron cargar los links de venta')
     } finally {
       setCargandoLinks(false)
     }
@@ -280,6 +291,7 @@ export default function VentaWhatsAppAdmin() {
 
   const ESTADO_BADGE: Record<string, { cls: string; icon: any; label: string }> = {
     pendiente:  { cls: 'bg-amber-50 text-amber-700 border-amber-200',  icon: Clock,       label: 'Esperando cliente' },
+    procesando: { cls: 'bg-blue-50 text-blue-700 border-blue-200',     icon: Clock,       label: 'Registrando pedido' },
     completado: { cls: 'bg-blue-50 text-blue-700 border-blue-200',     icon: CheckCircle, label: 'Datos completados' },
     cancelado:  { cls: 'bg-red-50 text-red-600 border-red-200',        icon: XCircle,     label: 'Cancelado' },
     expirado:   { cls: 'bg-gray-100 text-gray-500 border-gray-200',    icon: Clock,       label: 'Expirado' },
@@ -403,6 +415,7 @@ export default function VentaWhatsAppAdmin() {
             const badge = ESTADO_BADGE[l.estado] ?? ESTADO_BADGE.pendiente
             const BadgeIcon = badge.icon
             const pagado = l.order?.pago_estado === 'pagado'
+            const editableLink = !pagado && ['pendiente', 'completado'].includes(l.estado)
             return (
               <div key={l.id} className="bg-white border rounded-xl p-4 shadow-sm">
                 <div className="flex flex-wrap items-center justify-between gap-3">
@@ -426,7 +439,7 @@ export default function VentaWhatsAppAdmin() {
                             {i.cantidad}× {i.nombre}
                             <ItemDetalleTxt i={i} />
                           </span>
-                          {!pagado && l.estado !== 'cancelado' && (l.order ? (l.orderItems ?? []).length > 1 : (l.items ?? []).length > 1) && (
+                          {editableLink && (l.order ? (l.orderItems ?? []).length > 1 : (l.items ?? []).length > 1) && (
                             <button
                               onClick={() => quitarItemExistente(l, i.id ?? null, idx)}
                               className="opacity-0 group-hover:opacity-100 text-red-400 hover:text-red-600 transition-opacity mt-0.5"
@@ -465,7 +478,7 @@ export default function VentaWhatsAppAdmin() {
                         <DollarSign className="w-4 h-4" /> Marcar pagado
                       </button>
                     )}
-                    {!pagado && l.estado !== 'cancelado' && (
+                    {editableLink && (
                       <button
                         onClick={() => { setEditandoId(editandoId === l.id ? null : l.id); setBusquedaEdit('') }}
                         className="p-2 border rounded-lg hover:bg-blue-50 text-[#0B3D66]" title="Agregar producto">
