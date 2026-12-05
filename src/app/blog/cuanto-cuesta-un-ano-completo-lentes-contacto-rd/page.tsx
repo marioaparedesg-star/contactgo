@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Guías',
   faq: [
     { q: '¿Cuánto gasto al año usando lentes de contacto en RD?',
-      a: 'Depende del tipo: lentes diarios pueden representar RD$81,360–RD$93,000 al año en cajas; mensuales esféricos, RD$13,400–RD$16,800; tóricos mensuales, desde RD$17,000; multifocales mensuales, desde RD$19,000. A los reutilizables debes sumar solución y estuches según consumo.' },
+      a: 'Depende del tipo: lentes diarios pueden representar RD$78,120–RD$93,000 al año en cajas; mensuales esféricos, RD$13,400–RD$16,800; tóricos mensuales, desde RD$18,000; multifocales mensuales, desde RD$19,000. A los reutilizables debes sumar solución y estuches según consumo.' },
     { q: '¿Es más barato usar lentes de contacto o gafas al año?',
       a: 'A corto plazo, gafas son más baratas (una compra dura 1-3 años). A largo plazo son similares si consideras que renuevas gafas cada 2-3 años. Muchos usuarios combinan ambas: lentes de contacto para el día a día, gafas de respaldo.' },
     { q: '¿Qué gastos extra aparte del lente debo considerar?',
@@ -65,17 +65,17 @@ export default function Page() {
       <h2>Presupuesto anual: lentes multifocales (presbicia)</h2>
       <ul>
         <li>4 cajas de 6 lentes al año (Biofinity Multifocal) ≈ RD$23,600</li>
-        <li>Solución + estuche: ≈ RD$12,600/año</li>
+        <li>Solución y estuche: costo variable según tamaño del frasco y consumo</li>
         <li><strong>Total anual en lentes: ≈ RD$23,600, más solución y estuches</strong></li>
       </ul>
       <p>Con Bausch+Lomb ULTRA for Presbyopia: 4 cajas al año representan aproximadamente <strong>RD$19,000 en lentes</strong>, más solución y estuches.</p>
 
       <h2>Tabla resumen comparativa</h2>
       <ul>
-        <li><strong>Diarios estándar:</strong> RD$93,000/año (1-DAY ACUVUE Moist)</li>
-        <li><strong>Diarios premium:</strong> RD$81,360/año (Precision1)</li>
+        <li><strong>Diarios disponibles:</strong> RD$78,120–RD$93,000/año en cajas</li>
+        <li><strong>Diarios Precision1:</strong> RD$81,360/año</li>
         <li><strong>Mensuales esféricos:</strong> RD$13,400–RD$16,800/año en lentes</li>
-        <li><strong>Mensuales tóricos:</strong> desde RD$17,000/año en lentes</li>
+        <li><strong>Mensuales tóricos:</strong> desde RD$18,000/año en lentes</li>
         <li><strong>Mensuales multifocales:</strong> desde RD$19,000/año en lentes</li>
       </ul>
 
