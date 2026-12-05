@@ -84,6 +84,14 @@ export default function CajaPage() {
     cargar()
   }
 
+  const ingresos = movimientos
+    .filter(m => m.tipo === 'ingreso')
+    .reduce((total, m) => total + Number(m.monto ?? 0), 0)
+  const egresos = movimientos
+    .filter(m => m.tipo === 'egreso')
+    .reduce((total, m) => total + Number(m.monto ?? 0), 0)
+  const saldo = ingresos - egresos
+
   const tipoColor = (tipo:string) => tipo==='ingreso' ? 'text-green-600' : 'text-red-600'
   const tipoIcon  = (tipo:string) => tipo==='ingreso' ? '+' : '-'
 
