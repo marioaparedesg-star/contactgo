@@ -60,7 +60,7 @@ export default function Page() {
       <ul>
         <li><strong>ACUVUE Oasys</strong> — tecnología HydraLuxe que mantiene mejor la humedad, reduciendo distorsión</li>
         <li><strong>Biofinity</strong> — superficie muy uniforme que minimiza aberraciones ópticas</li>
-        <li><strong>DAILIES Total1</strong> — gradiente de humedad que mejora la calidad óptica en condiciones difíciles</li>
+        <li><strong>PRECISION1</strong> — lente diario de Alcon disponible en el catálogo</li>
       </ul>
 
       <h2>Consejos prácticos para manejar de noche con lentes de contacto</h2>
