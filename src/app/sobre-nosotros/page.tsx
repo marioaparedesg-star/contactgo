@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const VALORES = [
   { icon: Eye, title: 'Especialización', desc: 'Nuestro catálogo se concentra en lentes de contacto, soluciones y gotas. Esto nos permite organizar la información por marca, diseño y tipo de receta.' },
   { icon: PackageCheck, title: 'Productos sellados', desc: 'Los productos se entregan en su empaque original y sellado. Trabajamos a través de canales de distribución autorizados.' },
-  { icon: Truck, title: 'Entrega según el producto', desc: '{getDeliveryPolicyText()}' },
+  { icon: Truck, title: 'Entrega según el producto', desc: getDeliveryPolicyText() },
   { icon: Headset, title: 'Atención directa', desc: 'Puedes comunicarte con nuestro equipo para consultar disponibilidad, compartir tu receta y aclarar dudas antes de realizar tu pedido.' },
 ]
 
