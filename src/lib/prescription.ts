@@ -43,44 +43,44 @@ export interface ProductRange {
   cyl_max?: number
   add_min?: number   // para multifocales
   add_max?: number
+  cyl_options?: number[]
+  add_options?: number[]
   reemplazo: string  // Diario, Quincenal, Mensual
   extended?: boolean // rango extendido (XR)
 }
 
 export const PRODUCT_RANGES: ProductRange[] = [
+  // Solo productos activos del catálogo. Rangos revisados contra la ficha del fabricante.
   // ─── ESFÉRICOS ───
   { slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', nombre: '1-DAY ACUVUE MOIST', marca: 'ACUVUE', tipo: 'esferico', sph_min: -12, sph_max: 6, reemplazo: 'Diario' },
-  { slug: 'acuvue-2-lentes-contacto-quincenales-dominicana', nombre: 'ACUVUE 2', marca: 'ACUVUE', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Quincenal' },
   { slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', nombre: 'ACUVUE OASYS', marca: 'ACUVUE', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Quincenal' },
-  { slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', nombre: 'AIR OPTIX plus HydraGlyde', marca: 'ALCON', tipo: 'esferico', sph_min: -10, sph_max: 6, reemplazo: 'Mensual' },
+  { slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', nombre: 'AIR OPTIX plus HydraGlyde', marca: 'ALCON', tipo: 'esferico', sph_min: -12, sph_max: 6, reemplazo: 'Mensual' },
+  { slug: 'avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana', nombre: 'Avaira Vitality', marca: 'COOPERVISION', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Quincenal' },
   { slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana', nombre: 'Bausch+Lomb ULTRA', marca: 'BAUSCH+LOMB', tipo: 'esferico', sph_min: -12, sph_max: 6, reemplazo: 'Mensual' },
-  { slug: 'biotrue-oneday-lentes-contacto-diarios-dominicana', nombre: 'Biotrue ONEday', marca: 'BAUSCH+LOMB', tipo: 'esferico', sph_min: -9, sph_max: 6, reemplazo: 'Diario' },
-  { slug: 'avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana', nombre: 'Avaira Vitality', marca: 'COOPERVISION', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Mensual' },
   { slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', nombre: 'Biofinity', marca: 'COOPERVISION', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Mensual' },
   { slug: 'biofinity-xr-lentes-contacto-alta-graduacion-esferica-dominicana', nombre: 'Biofinity XR', marca: 'COOPERVISION', tipo: 'esferico', sph_min: -20, sph_max: 15, reemplazo: 'Mensual', extended: true },
   { slug: 'clariti-1-day-lentes-contacto-diarios-dominicana', nombre: 'clariti 1 day', marca: 'COOPERVISION', tipo: 'esferico', sph_min: -10, sph_max: 8, reemplazo: 'Diario' },
-  { slug: 'proclear-sphere-lentes-contacto-mensuales-dominicana', nombre: 'Proclear Sphere', marca: 'COOPERVISION', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Mensual' },
+  { slug: 'precision1-lentes-contacto-diarios-dominicana', nombre: 'PRECISION1', marca: 'ALCON', tipo: 'esferico', sph_min: -12, sph_max: 8, reemplazo: 'Diario' },
 
   // ─── TÓRICOS ───
-  { slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', nombre: 'ACUVUE MOIST for Astigmatism', marca: 'ACUVUE', tipo: 'torico', sph_min: -9, sph_max: 4, cyl_min: -2.75, cyl_max: -0.75, reemplazo: 'Diario' },
-  { slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', nombre: 'ACUVUE OASYS for Astigmatism', marca: 'ACUVUE', tipo: 'torico', sph_min: -9, sph_max: 4, cyl_min: -2.75, cyl_max: -0.75, reemplazo: 'Quincenal' },
-  { slug: 'bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana', nombre: 'Bausch+Lomb ULTRA for Astigmatism', marca: 'BAUSCH+LOMB', tipo: 'torico', sph_min: -9, sph_max: 6, cyl_min: -2.75, cyl_max: -0.75, reemplazo: 'Mensual' },
-  { slug: 'avaira-vitality-toric-lentes-astigmatismo-dominicana', nombre: 'Avaira Vitality Toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -10, sph_max: 6, cyl_min: -2.25, cyl_max: -0.75, reemplazo: 'Mensual' },
-  { slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana', nombre: 'Biofinity Toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -10, sph_max: 10, cyl_min: -5.75, cyl_max: -0.75, reemplazo: 'Mensual' },
-  { slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana', nombre: 'Biofinity XR Toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -20, sph_max: 20, cyl_min: -5.75, cyl_max: -0.75, reemplazo: 'Mensual', extended: true },
-  { slug: 'clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana', nombre: 'clariti 1 day toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -9, sph_max: 4, cyl_min: -2.25, cyl_max: -0.75, reemplazo: 'Diario' },
+  { slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', nombre: '1-DAY ACUVUE MOIST for Astigmatism', marca: 'ACUVUE', tipo: 'torico', sph_min: -9, sph_max: 4, cyl_min: -2.25, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25], reemplazo: 'Diario' },
+  { slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', nombre: 'ACUVUE OASYS for Astigmatism', marca: 'ACUVUE', tipo: 'torico', sph_min: -9, sph_max: 4, cyl_min: -2.75, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25, -2.75], reemplazo: 'Quincenal' },
+  { slug: 'air-optix-hydraglyde-astigmatismo-lentes-contacto-toricos-dominicana', nombre: 'AIR OPTIX plus HydraGlyde for Astigmatism', marca: 'ALCON', tipo: 'torico', sph_min: -6, sph_max: 10, cyl_min: -2.25, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25], reemplazo: 'Mensual' },
+  { slug: 'avaira-vitality-toric-lentes-astigmatismo-dominicana', nombre: 'Avaira Vitality Toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -10, sph_max: 8, cyl_min: -2.25, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25], reemplazo: 'Quincenal' },
+  { slug: 'bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana', nombre: 'Bausch+Lomb ULTRA for Astigmatism', marca: 'BAUSCH+LOMB', tipo: 'torico', sph_min: -9, sph_max: 6, cyl_min: -2.75, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25, -2.75], reemplazo: 'Mensual' },
+  { slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana', nombre: 'Biofinity Toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -10, sph_max: 8, cyl_min: -2.25, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25], reemplazo: 'Mensual' },
+  { slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana', nombre: 'Biofinity XR Toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -20, sph_max: 20, cyl_min: -5.75, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25, -2.75, -3.25, -3.75, -4.25, -4.75, -5.25, -5.75], reemplazo: 'Mensual', extended: true },
+  { slug: 'clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana', nombre: 'clariti 1 day toric', marca: 'COOPERVISION', tipo: 'torico', sph_min: -9, sph_max: 4, cyl_min: -2.25, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25], reemplazo: 'Diario' },
 
   // ─── MULTIFOCALES ───
   { slug: 'acuvue-oasys-multifocal-lentes-contacto-dominicana', nombre: 'ACUVUE OASYS Multifocal', marca: 'ACUVUE', tipo: 'multifocal', sph_min: -9, sph_max: 6, add_min: 0.75, add_max: 2.50, reemplazo: 'Quincenal' },
-  { slug: 'air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana', nombre: 'AIR OPTIX Multifocal', marca: 'ALCON', tipo: 'multifocal', sph_min: -10, sph_max: 6, add_min: 0.75, add_max: 3.00, reemplazo: 'Mensual' },
+  { slug: 'air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana', nombre: 'AIR OPTIX plus HydraGlyde Multifocal', marca: 'ALCON', tipo: 'multifocal', sph_min: -10, sph_max: 6, add_min: 0.75, add_max: 2.50, reemplazo: 'Mensual' },
   { slug: 'bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana', nombre: 'Bausch+Lomb ULTRA for Presbyopia', marca: 'BAUSCH+LOMB', tipo: 'multifocal', sph_min: -10, sph_max: 6, add_min: 0.75, add_max: 2.50, reemplazo: 'Mensual' },
-  { slug: 'biofinity-multifocal-lentes-presbicia-coopervision-dominicana', nombre: 'Biofinity Multifocal', marca: 'COOPERVISION', tipo: 'multifocal', sph_min: -10, sph_max: 8, add_min: 0.75, add_max: 4.00, reemplazo: 'Mensual' },
-  { slug: 'clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana', nombre: 'clariti 1 day multifocal', marca: 'COOPERVISION', tipo: 'multifocal', sph_min: -6, sph_max: 5, add_min: 0.75, add_max: 2.50, reemplazo: 'Diario' },
-  { slug: 'proclear-multifocal-lentes-presbicia-mensual-dominicana', nombre: 'Proclear Multifocal', marca: 'COOPERVISION', tipo: 'multifocal', sph_min: -8, sph_max: 6, add_min: 0.75, add_max: 4.00, reemplazo: 'Mensual' },
-  { slug: 'proclear-multifocal-xr-lentes-presbicia-alta-graduacion-dominicana', nombre: 'Proclear Multifocal XR', marca: 'COOPERVISION', tipo: 'multifocal', sph_min: -20, sph_max: 20, add_min: 0.75, add_max: 4.00, reemplazo: 'Mensual', extended: true },
+  { slug: 'biofinity-multifocal-lentes-presbicia-coopervision-dominicana', nombre: 'Biofinity Multifocal', marca: 'COOPERVISION', tipo: 'multifocal', sph_min: -10, sph_max: 6, add_min: 1.00, add_max: 2.50, add_options: [1.00, 1.50, 2.00, 2.50], reemplazo: 'Mensual' },
+  { slug: 'clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana', nombre: 'clariti 1 day multifocal', marca: 'COOPERVISION', tipo: 'multifocal', sph_min: -12, sph_max: 8, add_min: 0.75, add_max: 2.50, reemplazo: 'Diario' },
 
   // ─── MULTIFOCAL TÓRICO ───
-  { slug: 'proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana', nombre: 'Proclear Multifocal Toric', marca: 'COOPERVISION', tipo: 'multifocal_torico', sph_min: -20, sph_max: 20, cyl_min: -5.75, cyl_max: -0.75, add_min: 0.75, add_max: 4.00, reemplazo: 'Mensual', extended: true },
+  { slug: 'proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana', nombre: 'Proclear Multifocal Toric', marca: 'COOPERVISION', tipo: 'multifocal_torico', sph_min: -20, sph_max: 20, cyl_min: -5.75, cyl_max: -0.75, cyl_options: [-0.75, -1.25, -1.75, -2.25, -2.75, -3.25, -3.75, -4.25, -4.75, -5.25, -5.75], add_min: 1.00, add_max: 4.00, add_options: [1.00, 1.50, 2.00, 2.50, 3.00, 3.50, 4.00], reemplazo: 'Mensual', extended: true },
 ]
 
 // ─── Conversión vertex (solo para recetas de GAFAS) ──────────────────────────
@@ -208,12 +208,14 @@ export function findCompatibleProducts(rx: ConvertedRx): { slug: string; nombre:
         if (p.cyl_min == null || p.cyl_max == null) return false
         if (maxCyl < p.cyl_min) return false // CYL demasiado alto para este producto
         if (Math.abs(maxCyl) < Math.abs(p.cyl_max)) return false // CYL demasiado bajo
+        if (p.cyl_options && [cylOD, cylOI].some(c => Math.abs(c) > 0.01 && !p.cyl_options!.some(v => Math.abs(v - c) < 0.001))) return false
       }
       
       // ADD: para multifocales
       if (rx.tipo === 'multifocal' || rx.tipo === 'multifocal_torico') {
         if (p.add_min == null || p.add_max == null) return false
         if (maxAdd < p.add_min || maxAdd > p.add_max) return false
+        if (p.add_options && [addOD, addOI].some(a => a > 0 && !p.add_options!.some(v => Math.abs(v - a) < 0.001))) return false
       }
       
       return true
