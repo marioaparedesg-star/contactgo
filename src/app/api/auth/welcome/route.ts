@@ -87,7 +87,7 @@ export async function POST(req: NextRequest) {
 
     <p style="color:#9ca3af;font-size:12px;text-align:center;margin:0;">
       ¿Necesitas ayuda? Escríbenos por
-      <a href="https://wa.me/18096942268" style="color:#01B2B7;font-weight:600;">WhatsApp</a>
+      <a href="https://contactgo.net/whatsapp" style="color:#01B2B7;font-weight:600;">WhatsApp</a>
       o a <a href="mailto:info@contactgo.net" style="color:#01B2B7;">info@contactgo.net</a>
     </p>
   </td></tr>
