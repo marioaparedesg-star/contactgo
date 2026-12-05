@@ -24,7 +24,7 @@ export default function Page() {
       <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 6 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
-      <p>Los <strong>ACUVUE® 2 fue una línea de lentes quincenales de Johnson & Johnson. Actualmente está archivada y no figura en el catálogo activo de ContactGo.</p>
+      <p>Los <strong>ACUVUE® 2</strong> fue una línea de lentes quincenales de Johnson & Johnson. Actualmente está archivada y no figura en el catálogo activo de ContactGo.</p>
     <section id="disponibilidad" className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-3">Disponibilidad actual</h2>
       <p>ACUVUE® 2 está archivado y no aparece en el catálogo activo de ContactGo. Por ese motivo, esta página no publica un precio vigente ni ofrece compra directa de ese modelo.</p>
