@@ -19,7 +19,7 @@ const meta: BlogMeta = {
     { q: '¿Qué lentes de contacto duran más tiempo?',
       a: 'Los lentes mensuales duran hasta 30 días de uso diario con limpieza nocturna con solución multipropósito. Los quincenales duran 14 días. Los diarios se descartan cada día. En términos de material, los lentes de hidrogel de silicona (Biofinity, ACUVUE Oasys, Air Optix HydraGlyde) permiten mayor paso de oxígeno y mejor durabilidad que los hidrogeles convencionales.' },
     { q: '¿Cuánto cuesta el mejor lente de contacto en RD?',
-      a: 'Los mejores lentes esféricos cuestan entre RD$3,200 y RD$5,500 por caja de 6 unidades (mensuales) o RD$1,500-RD$2,200 por caja de 30 (diarios). Los tóricos suben a RD$4,000-RD$9,775. Los multifocales van de RD$5,400 a RD$18,500 según marca y complejidad de graduación.' },
+      a: 'En el catálogo activo, los esféricos diarios van de RD$3,255 a RD$3,875 y los mensuales de RD$3,350 a RD$4,200. Los tóricos van de RD$4,250 a RD$9,400 y los multifocales de RD$4,450 a RD$12,000, según modelo y graduación.' },
   ],
   relatedSlugs: [
     'cuanto-cuestan-lentes-contacto-rd',
@@ -54,23 +54,23 @@ export default function Page() {
       <h2>Los mejores lentes de contacto por categoría (2026)</h2>
 
       <h3>🥇 Mejor lente diario: 1-DAY ACUVUE Moist</h3>
-      <p>Ganador indiscutible en la categoría &quot;diarios&quot; para uso general. El material HydraClear Plus lo hace muy cómodo durante todo el día y su filtro UV Clase 1 protege tus ojos. Cajas de 30 lentes desde <strong>RD$1,850</strong>. Ideal si tienes ojos ligeramente sensibles o si viajas mucho — no necesitas cargar solución.</p>
-      <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,000) pero excelente para uso en aire acondicionado o pantallas.</p>
+      <p>Ganador indiscutible en la categoría &quot;diarios&quot; para uso general. La tecnología LACREON ayuda a mantener la humectación durante el día. La caja de 30 lentes tiene un precio vigente de <strong>RD$3,875</strong>. Ideal si tienes ojos ligeramente sensibles o si viajas mucho — no necesitas cargar solución.</p>
+      <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,390) pero excelente para uso en aire acondicionado o pantallas.</p>
 
       <h3>🥇 Mejor lente mensual: Biofinity de CooperVision</h3>
-      <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilm (hidrogel de silicona) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$4,025</strong>. Muy buen ratio calidad/precio.</p>
-      <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Un poco más caro (RD$3,350) pero superior en confort para usuarios de pantallas o entornos secos.</p>
+      <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilm (hidrogel de silicona) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$3,650</strong>. Muy buen ratio calidad/precio.</p>
+      <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Un poco más caro (RD$3,875) pero superior en confort para usuarios de pantallas o entornos secos.</p>
 
       <h3>🥇 Mejor lente para astigmatismo: Biofinity Toric</h3>
-      <p>Estabilización óptica excelente gracias a su diseño &quot;Optimized Toric Lens Design&quot;. Cubre graduaciones hasta CYL -2.25 y prácticamente todos los ejes. Mensual, cómodo, se mantiene estable incluso al parpadear o mirar hacia arriba. Caja de 6 desde <strong>RD$5,750</strong>.</p>
+      <p>Estabilización óptica excelente gracias a su diseño &quot;Optimized Toric Lens Design&quot;. Cubre graduaciones hasta CYL -2.25 y prácticamente todos los ejes. Mensual, cómodo, se mantiene estable incluso al parpadear o mirar hacia arriba. Caja de 6 desde <strong>RD$4,800</strong>.</p>
       <p><em>Alternativa premium:</em> ACUVUE Oasys for Astigmatism, con tecnología Blink Stabilized. Superior en actividades dinámicas (correr, deportes).</p>
 
       <h3>🥇 Mejor lente multifocal (presbicia): Biofinity Multifocal</h3>
-      <p>Diseño de anillos concéntricos con zonas D (dominante) y N (no dominante) que se adapta a distintos estilos visuales. Excelente para presbicia moderada (ADD +1.00 a +2.50). Caja de 6 desde <strong>RD$8,900</strong>.</p>
+      <p>Diseño de anillos concéntricos con zonas D (dominante) y N (no dominante) que se adapta a distintos estilos visuales. Excelente para presbicia moderada (ADD +1.00 a +2.50). Caja de 6 desde <strong>RD$5,900</strong>.</p>
       <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
 
       <h3>🥇 Mejor lente de color: AIR OPTIX COLORS</h3>
-      <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Disponible en versión plano (sin graduación, <strong>RD$2,100</strong>) o graduado (<strong>RD$2,500</strong>). Mensual.</p>
+      <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Precio de catálogo: <strong>RD$1,990</strong> por caja. Consulta en la ficha las graduaciones y tonos disponibles. Mensual.</p>
 
       <h2>Ranking según tu tipo de usuario</h2>
 
@@ -81,13 +81,13 @@ export default function Page() {
       <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (mensual) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo Systane Ultra durante el día.</p>
 
       <h3>Si haces deporte o actividades físicas intensas</h3>
-      <p>Prioriza estabilización. <strong>ACUVUE Oasys 1-Day</strong> es imbatible. Si tienes astigmatismo, ve directo por <strong>ACUVUE Oasys for Astigmatism</strong>. Ambos tienen tecnología Blink Stabilized que mantiene el lente en posición durante saltos, giros y movimientos rápidos.</p>
+      <p>Prioriza estabilización. <strong>ACUVUE Oasys quincenal</strong> es una alternativa de reemplazo frecuente. Si tienes astigmatismo, ve directo por <strong>ACUVUE Oasys for Astigmatism</strong>. Ambos tienen tecnología Blink Stabilized que mantiene el lente en posición durante saltos, giros y movimientos rápidos.</p>
 
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
-      <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o <strong>DAILIES Total1</strong> si prefieres diarios. Ambos mantienen humedad significativamente más tiempo que la competencia.</p>
+      <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o lentes diarios como <strong>1-DAY ACUVUE Moist</strong> si prefieres reemplazo diario. Ambos mantienen humedad significativamente más tiempo que la competencia.</p>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
-      <p><strong>Avaira Vitality</strong> (CooperVision) — mismo fabricante de Biofinity pero en un tier más económico. Caja de 6 desde <strong>RD$3,600</strong>. Calidad muy buena para su precio.</p>
+      <p><strong>Avaira Vitality</strong> (CooperVision) — mismo fabricante de Biofinity pero en un tier más económico. Caja de 6 desde <strong>RD$3,350</strong>. Calidad muy buena para su precio.</p>
 
       <h3>Si tienes graduación alta (más de -6.00)</h3>
       <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. Requiere ordenarse (2-3 semanas de espera).</p>
@@ -108,17 +108,16 @@ export default function Page() {
       <h2>Comparativa rápida de precios (2026)</h2>
       <p>Precios de referencia en pesos dominicanos por caja de 6 lentes (mensuales) o 30 lentes (diarios):</p>
       <ul>
-        <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,350 (caja 30)</li>
-        <li><strong>Precision1</strong> — RD$3,000 (caja 30)</li>
-        <li><strong>DAILIES Total1</strong> — RD$2,400 (caja 30)</li>
-        <li><strong>Avaira Vitality</strong> — RD$3,000 (caja 6)</li>
+        <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,875 (caja 30)</li>
+        <li><strong>Precision1</strong> — RD$3,390 (caja 30)</li>
+        <li><strong>Avaira Vitality</strong> — RD$3,350 (caja 6)</li>
         <li><strong>Biofinity</strong> — RD$3,650 (caja 6)</li>
-        <li><strong>ACUVUE Oasys</strong> — RD$3,350 (caja 6)</li>
+        <li><strong>ACUVUE Oasys</strong> — RD$3,875 (caja 6)</li>
         <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (caja 6)</li>
-        <li><strong>Biofinity Toric</strong> — RD$5,750 (caja 6)</li>
-        <li><strong>ACUVUE Oasys Astigmatism</strong> — RD$3,350 (caja 6)</li>
-        <li><strong>Biofinity Multifocal</strong> — RD$8,900 (caja 6)</li>
-        <li><strong>AIR OPTIX COLORS</strong> — RD$2,100 plano / RD$2,500 graduado (caja 2)</li>
+        <li><strong>Biofinity Toric</strong> — RD$4,800 (caja 6)</li>
+        <li><strong>ACUVUE Oasys Astigmatism</strong> — RD$6,250 (caja 6)</li>
+        <li><strong>Biofinity Multifocal</strong> — RD$5,900 (caja 6)</li>
+        <li><strong>AIR OPTIX COLORS</strong> — RD$1,990 (caja 2)</li>
       </ul>
 
       <h2>¿Cómo elegir el tuyo?</h2>
