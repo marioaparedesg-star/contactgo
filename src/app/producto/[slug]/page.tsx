@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
-import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
 export const revalidate = 300
@@ -228,7 +228,7 @@ export default async function ProductoPage(
       "shippingDetails": [
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
+          "shippingRate": { "@type": "MonetaryAmount", "value": String(CONTACTGO_INFO.shipping.santoDomingo), "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
@@ -239,7 +239,7 @@ export default async function ProductoPage(
         },
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
+          "shippingRate": { "@type": "MonetaryAmount", "value": String(CONTACTGO_INFO.shipping.interior), "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
