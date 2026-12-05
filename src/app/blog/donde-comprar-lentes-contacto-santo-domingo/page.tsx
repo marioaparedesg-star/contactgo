@@ -35,7 +35,7 @@ export default function Page() {
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-01",
-            "dateModified": "2026-06-20",
+            "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/donde-comprar-lentes-contacto-santo-domingo",
             "inLanguage": "es-DO",
             "about": { "@type": "Place", "name": "Santo Domingo", "addressCountry": "DO" }
