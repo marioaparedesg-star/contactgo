@@ -114,7 +114,7 @@ export default function Page() {
         {/* Quick answer */}
         <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-5 mb-8">
           <p className="text-xs font-bold text-purple-700 uppercase tracking-wide mb-2">Respuesta directa</p>
-          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">RD$4,150 hasta RD$12,000</strong> según la marca y el tipo. Los más populares son ACUVUE Oasys for Astigmatism (RD$5,800), Biofinity Toric (RD$4,800) y BL Ultra Astigmatismo (RD$4,500). Todos disponibles con entrega estimada de 25 a 45 días laborables.</p>
+          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">RD$4,150 hasta RD$12,000</strong> según la marca y el tipo. Los más populares son ACUVUE Oasys for Astigmatism (RD$6,250), Biofinity Toric (RD$4,800) y BL Ultra Astigmatismo (RD$4,500). Todos disponibles con entrega estimada de 25 a 45 días laborables.</p>
           <Link href="/toricos" className="mt-3 inline-flex items-center gap-2 bg-purple-600 text-white font-bold px-5 py-2.5 rounded-xl hover:bg-purple-700 transition-colors text-sm">
             Ver todos los tóricos disponibles →
           </Link>
@@ -192,7 +192,7 @@ export default function Page() {
                 {
                   perfil: 'Quiero el más cómodo (uso intensivo/pantallas)',
                   recomendacion: 'ACUVUE Oasys for Astigmatism',
-                  precio: 'RD$5,800',
+                  precio: 'RD$6,250',
                   razon: 'HYDRACLEAR Plus + estabilización BLINK STABILIZED. El más prescrito por especialistas.',
                   link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
                   color: 'border-red-200 bg-red-50',
