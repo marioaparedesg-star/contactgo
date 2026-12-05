@@ -244,7 +244,6 @@ export default function Page() {
               <div className="mt-4 grid gap-2">
                 {[
                   { nombre: '1-DAY ACUVUE Moist', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
-                  { nombre: 'DAILIES AquaComfort Plus', precio: 3000, link: '/producto/dailies-aquacomfort-plus-lentes-contacto-diarios-dominicana' },
                 ].map(({ nombre, precio, link }) => (
                   <Link key={link} href={link} className="flex items-center justify-between p-2 bg-white rounded-xl border border-green-200">
                     <span className="text-sm font-semibold text-gray-900">{nombre}</span>
@@ -297,7 +296,7 @@ export default function Page() {
               <li className="flex items-start gap-2"><span className="text-amber-500">-</span> Algunos usuarios olvidan cuándo cambiarlos</li>
             </ul>
             <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="mt-3 inline-flex items-center gap-2 border border-blue-200 text-blue-700 px-4 py-2 rounded-xl text-sm font-bold hover:bg-blue-50 transition-colors">
-              ACUVUE Oasys quincenal — RD$3,350 →
+              ACUVUE Oasys quincenal — RD$3,500 →
             </Link>
           </section>
 
