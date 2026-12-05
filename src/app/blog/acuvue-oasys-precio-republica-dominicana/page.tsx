@@ -190,7 +190,7 @@ export default function Page() {
                 {
                   pregunta: 'Tengo miopía o hipermetropía simple',
                   respuesta: 'ACUVUE Oasys (6u) — quincenal',
-                  precio: 'RD$3,350',
+                  precio: 'RD$3,500',
                   link: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana',
                   color: 'border-blue-200 bg-blue-50',
                 },
