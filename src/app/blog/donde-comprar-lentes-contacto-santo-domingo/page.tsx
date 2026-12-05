@@ -46,7 +46,7 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-72h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
               { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,875, Biofinity desde RD$4,750 y Air Optix desde RD$4,375, con entrega incluida en Santo Domingo." } },
-              { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega en 24 a 72 horas en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
+              { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega según el tipo de lente y su disponibilidad en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
             ]
           },
           {
@@ -98,7 +98,7 @@ export default function Page() {
           {/* Quick answer box */}
           <div className="bg-teal-50 border-2 border-primary-200 rounded-2xl p-5">
             <p className="text-sm font-bold text-primary-800 mb-2">⚡ Respuesta rápida</p>
-            <p className="text-sm text-primary-700">La forma más rápida de comprar lentes de contacto certificados en Santo Domingo en 2026 es a través de <strong>ContactGo</strong>: entrega en 24 a 72 horas, más de 30 productos disponibles, directo del fabricante. Sin necesidad de desplazarte a ningún lugar.</p>
+            <p className="text-sm text-primary-700">La forma más rápida de comprar lentes de contacto certificados en Santo Domingo en 2026 es a través de <strong>ContactGo</strong>: entrega según el tipo de lente y su disponibilidad, más de 30 productos disponibles, directo del fabricante. Sin necesidad de desplazarte a ningún lugar.</p>
             <Link href="/catalogo" className="mt-3 inline-block bg-teal-500 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-teal-600 transition-colors">
               Ver catálogo completo →
             </Link>
@@ -116,7 +116,7 @@ export default function Page() {
                   <h3 className="font-bold text-gray-900">1. Compra online con entrega a domicilio</h3>
                   <span className="text-xs bg-teal-500 text-white font-bold px-2 py-0.5 rounded-full">⭐ Recomendado</span>
                 </div>
-                <p className="text-sm text-gray-600 mb-3">La opción más conveniente para la mayoría de habitantes de Santo Domingo. Compras desde el teléfono o computadora y recibes los lentes en tu casa u oficina en 24 a 72 horas.</p>
+                <p className="text-sm text-gray-600 mb-3">La opción más conveniente para la mayoría de habitantes de Santo Domingo. Compras desde el teléfono o computadora y recibes los lentes en tu casa u oficina según el tipo de lente y su disponibilidad.</p>
                 <div className="overflow-x-auto">
                   <table className="w-full text-xs border-collapse">
                     <thead>
@@ -129,7 +129,7 @@ export default function Page() {
                       {[
                         ['Especialización', '100% lentes de contacto'],
                         ['Marcas disponibles', 'ACUVUE, Air Optix, Biofinity, BL Ultra y más'],
-                        ['Entrega Santo Domingo', '24 a 72 horas'],
+                        ['Entrega Santo Domingo', 'según el tipo de lente y su disponibilidad'],
                         ['Autenticidad', 'directo del fabricante, directo del fabricante'],
                         ['Precios', 'Desde RD$2,250'],
                         ['Pago', 'Tarjeta VISA/Mastercard (AZUL/Banco Popular)'],
@@ -245,7 +245,7 @@ export default function Page() {
               {[
                 { paso: '1', titulo: 'Haz tu pedido online', desc: 'Selecciona tu lente, ingresa tu prescripción y paga de forma segura con tu tarjeta. El proceso toma menos de 3 minutos.' },
                 { paso: '2', titulo: 'Confirmación inmediata', desc: 'Recibes confirmación por email y WhatsApp con el número de tu pedido.' },
-                { paso: '3', titulo: 'Entrega en 24 a 72 horas', desc: 'Para Santo Domingo y el Gran Santo Domingo (Boca Chica, San Cristóbal, La Romana, etc.), la Entrega es de 24 a 72 horas.' },
+                { paso: '3', titulo: 'Entrega según el tipo de lente y su disponibilidad', desc: 'Para Santo Domingo y el Gran Santo Domingo (Boca Chica, San Cristóbal, La Romana, etc.), la Entrega depende del tipo de lente y su disponibilidad.' },
                 { paso: '4', titulo: 'Recibe en casa u oficina', desc: 'El mensajero te contacta para coordinar la entrega. Sin necesidad de estar en un punto específico.' },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-4 bg-gray-50 rounded-xl">
@@ -288,7 +288,7 @@ export default function Page() {
               {[
                 { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con entrega en 24-72h en Santo Domingo y toda la República Dominicana. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
                 { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En ContactGo los precios van desde RD$2,250 (lentes de color) hasta RD$20,000 (lentes multifocales especializados). Los lentes esféricos más populares como ACUVUE Oasys están desde RD$3,875.' },
-                { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. ContactGo entrega en 24 a 72 horas en todo el país y áreas metropolitanas (Boca Chica, San Cristóbal, La Romana, etc.).' },
+                { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. ContactGo entrega según el tipo de lente y su disponibilidad en todo el país y áreas metropolitanas (Boca Chica, San Cristóbal, La Romana, etc.).' },
                 { q: '¿Los lentes de ContactGo son certificados?', a: 'Sí, directo del fabricante. ContactGo garantiza la autenticidad de todos sus productos.' },
                 { q: '¿Necesito receta para comprar lentes en Santo Domingo?', a: 'Para lentes graduados, sí. Para lentes de color sin graduación, no. Si tienes tu prescripción de tu optometrista, puedes comprar directamente. Si no estás seguro, usa nuestra calculadora de receta gratuita.' },
               ].map(({ q, a }, i) => (
@@ -307,7 +307,7 @@ export default function Page() {
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
-            <p>Comprar lentes de contacto en Santo Domingo en 2026 es más fácil que nunca. Mientras antes la única opción era desplazarse a una clínica u óptica y esperar, hoy ContactGo te los entrega en 24 a 72 horas directamente donde estés, con los mismos productos certificados de las mejores marcas del mundo.</p>
+            <p>Comprar lentes de contacto en Santo Domingo en 2026 es más fácil que nunca. Mientras antes la única opción era desplazarse a una clínica u óptica y esperar, hoy ContactGo te los entrega según el tipo de lente y su disponibilidad directamente donde estés, con los mismos productos certificados de las mejores marcas del mundo.</p>
             <p className="mt-3">Si es la primera vez que compras lentes, visita a tu optometrista para obtener tu prescripción. Luego, el siguiente paso es simplemente elegir tu marca favorita en nuestro catálogo y coordinar la entrega a tu dirección en Santo Domingo.</p>
           </section>
 
