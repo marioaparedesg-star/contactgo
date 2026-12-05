@@ -4,9 +4,8 @@ import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
-import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 export const metadata: Metadata = {
-  title: 'Proclear® Sphere precio en República Dominicana 2026 — ContactGo', description: 'Proclear Sphere no aparece actualmente en el catálogo activo de ContactGo. Consulta disponibilidad y alternativas vigentes antes de comprar.',
+  title: 'Proclear® Sphere: disponibilidad y alternativas en RD — ContactGo', description: 'Proclear Sphere no aparece actualmente en el catálogo activo de ContactGo. Consulta disponibilidad y alternativas vigentes antes de comprar.',
   alternates: { canonical: 'https://www.contactgo.net/blog/proclear-sphere-precio-republica-dominicana' },
   openGraph: { type: 'article', title: 'Proclear® Sphere: disponibilidad y alternativas en RD', description: 'Proclear Sphere no aparece actualmente en el catálogo activo de ContactGo. Consulta disponibilidad y alternativas vigentes antes de comprar.', url: 'https://www.contactgo.net/blog/proclear-sphere-precio-republica-dominicana', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/proclear-sphere-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Proclear® Sphere precio en República Dominicana 2026' }] },
 }
