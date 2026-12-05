@@ -5,14 +5,16 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import ProductCard from '@/components/shop/ProductCard'
 
+export const revalidate = 300
+
 // canonical agregado
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto' },
-  title: 'Lentes de Contacto en República Dominicana | ContactGo',
-  description: 'Compra lentes de contacto de marcas reconocidas en República Dominicana. ACUVUE, Air Optix, Biofinity y más. Entrega según tipo de lente y destino. Canales de distribución autorizados.',
+  title: 'Catálogo de Lentes de Contacto en RD | ContactGo',
+  description: 'Explora lentes esféricos, tóricos, multifocales y de color de marcas ACUVUE, Air Optix, Biofinity y más. Entrega estimada de 24 a 72 horas para productos disponibles, con plazos especiales para otros modelos.',
   openGraph: {
-    title: 'Lentes de Contacto en República Dominicana — ContactGo',
-    description: 'La tienda especializada #1 en lentes de contacto certificados en RD.',
+    title: 'Catálogo de Lentes de Contacto — ContactGo',
+    description: 'Explora el catálogo activo de lentes de contacto en República Dominicana.',
     url: 'https://www.contactgo.net/lentes-de-contacto',
     siteName: 'ContactGo',
     locale: 'es_DO',
@@ -45,8 +47,8 @@ export default async function LentesContactoPage() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Lentes de Contacto en República Dominicana",
-    "description": "Los mejores lentes de contacto disponibles en República Dominicana",
+    "name": "Catálogo de lentes de contacto en República Dominicana",
+    "description": "Productos de lentes de contacto disponibles en el catálogo activo de ContactGo",
     "url": "https://www.contactgo.net/lentes-de-contacto",
     "numberOfItems": products?.length ?? 0,
   }
@@ -59,10 +61,10 @@ export default async function LentesContactoPage() {
         <section className="bg-gradient-to-b from-blue-50 to-white py-12 px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="font-display text-3xl md:text-5xl font-black text-gray-900 mb-4">
-              Lentes de Contacto en<br />República Dominicana
+              Catálogo de Lentes de Contacto<br />en República Dominicana
             </h1>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto mb-6">
-              Tienda especializada en lentes de contacto en RD. ACUVUE, Air Optix, Biofinity y más marcas. Esféricos: Entrega en 24 a 72 horas en todo el país. Los demás tipos tienen plazos según su preparación y disponibilidad.
+              Explora lentes esféricos, tóricos, multifocales y de color de marcas ACUVUE, Air Optix, Biofinity, Bausch+Lomb y CooperVision. Los productos disponibles suelen entregarse en 24 a 72 horas; los multifocales requieren de 1 a 5 días y los tóricos bajo pedido, de 25 a 45 días.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Link href="/catalogo" className="bg-teal-500 text-white font-bold px-6 py-3 rounded-2xl hover:bg-teal-600 transition-all">Ver catálogo completo</Link>
@@ -72,7 +74,7 @@ export default async function LentesContactoPage() {
         </section>
 
         <section className="max-w-7xl mx-auto px-4 py-10">
-          <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Lentes más populares en RD</h2>
+          <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Productos disponibles en el catálogo</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 items-start gap-4">
             {((products ?? []) as unknown as any[]).map(p => <ProductCard key={p.id} product={p} />)}
           </div>
@@ -81,8 +83,8 @@ export default async function LentesContactoPage() {
         <section className="max-w-4xl mx-auto px-4 py-10 border-t border-gray-100">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Guía completa de lentes de contacto en República Dominicana</h2>
           <div className="prose prose-gray max-w-none text-sm leading-relaxed space-y-4 text-gray-700">
-            <p>Los lentes de contacto son dispositivos médicos de uso frecuente en República Dominicana para corregir problemas visuales como miopía, hipermetropía, astigmatismo y presbicia. ContactGo es la tienda especializada líder en RD para comprar lentes de contacto certificados con entrega rápida a domicilio.</p>
-            <p>En ContactGo encontrarás las principales marcas internacionales: <strong>ACUVUE® de Johnson & Johnson</strong>, la marca #1 de lentes de contacto mundialmente; <strong>Air Optix® y FreshLook® de Alcon</strong>, conocidos por su tecnología HydraGlyde; <strong>Biofinity® y Proclear® de CooperVision</strong>, con tecnología Aquaform; y <strong>Bausch+Lomb ULTRA®</strong> con tecnología MoistureSeal.</p>
+            <p>Los lentes de contacto son dispositivos médicos de uso frecuente en República Dominicana para corregir problemas visuales como miopía, hipermetropía, astigmatismo y presbicia. ContactGo es una tienda especializada en lentes de contacto en RD, con catálogo en línea y entrega a domicilio.</p>
+            <p>En ContactGo encontrarás las principales marcas internacionales: <strong>ACUVUE® de Johnson & Johnson</strong>, ACUVUE® de Johnson & Johnson; <strong>Air Optix® de Alcon</strong>; <strong>Biofinity®, Avaira Vitality® y clariti® de CooperVision</strong>; <strong>Proclear® Multifocal Toric</strong>; y <strong>Bausch+Lomb ULTRA®</strong> con tecnología MoistureSeal.</p>
             <p>Para comprar lentes de contacto graduados necesitas una prescripción vigente (no mayor a 1 año). Puedes subir tu receta directamente en nuestra web o enviárnosla por WhatsApp al (809) 694-2268. Nuestro equipo de soporte verifica que los parámetros sean correctos antes de procesar tu pedido.</p>
             <p>Los precios dependen de la marca, el tipo de lente y la graduación. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo, y RD$350 en el interior; es gratis en compras desde RD$8,000. Los plazos de entrega también varían según el tipo de lente y el destino. Trabajamos a través de canales de distribución autorizados.</p>
           </div>
