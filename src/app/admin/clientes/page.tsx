@@ -46,24 +46,49 @@ export default function ClientesPage() {
         }
         const cs = data??[]
         setClientes(cs)
-        // Cargar LTV y conteo de pedidos para todos
-        if (cs.length>0) {
-          const ids = cs.map((c:any)=>c.id)
-          const {data:ords,error:ordersError} = await sb.from('orders')
-            .select('user_id,total,estado')
-            .in('user_id',ids)
-            .eq('pago_estado','pagado')
-            .not('estado','eq','cancelado')
+        // Cargar pedidos y pagos reales para calcular LTV cobrado, incluidos abonos.
+        if (cs.length > 0) {
+          const ids = cs.map((c:any) => c.id)
+          const { data: ords, error: ordersError } = await sb.from('orders')
+            .select('id,user_id,total,pago_estado,estado')
+            .in('user_id', ids)
+            .not('estado', 'eq', 'cancelado')
             .eq('es_prueba', false)
+            .range(0, 9999)
+
           if (ordersError) {
-            console.error('[admin/clientes] Error cargando ventas pagadas:', ordersError.message)
-            setLoadError('La lista de clientes cargó, pero no se pudieron calcular los indicadores de ventas pagadas.')
+            console.error('[admin/clientes] Error cargando pedidos:', ordersError.message)
+            setLoadError('La lista cargó, pero no se pudieron calcular los indicadores de pedidos y cobros.')
           }
+
+          const orderRows = ords ?? []
+          const orderIds = orderRows.map((o:any) => o.id)
+          let payments: any[] = []
+          if (orderIds.length > 0) {
+            const { data: paymentRows, error: paymentsError } = await sb.from('order_payments')
+              .select('order_id,monto')
+              .in('order_id', orderIds)
+              .range(0, 9999)
+            if (paymentsError) {
+              console.error('[admin/clientes] Error cargando abonos:', paymentsError.message)
+              setLoadError('Los pedidos cargaron, pero el LTV puede estar incompleto porque no se pudieron consultar los abonos.')
+            } else {
+              payments = paymentRows ?? []
+            }
+          }
+
+          const collectedByOrder: Record<string, number> = {}
+          payments.forEach((payment:any) => {
+            collectedByOrder[payment.order_id] = (collectedByOrder[payment.order_id] ?? 0) + Number(payment.monto ?? 0)
+          })
           const map: Record<string,{total:number,ltv:number}> = {}
-          ;(ords??[]).forEach((o:any)=>{
-            if(!map[o.user_id]) map[o.user_id]={total:0,ltv:0}
+          orderRows.forEach((o:any) => {
+            if (!map[o.user_id]) map[o.user_id] = { total: 0, ltv: 0 }
             map[o.user_id].total++
-            map[o.user_id].ltv+=Number(o.total??0)
+            const collected = o.pago_estado === 'pagado'
+              ? Number(o.total ?? 0)
+              : (collectedByOrder[o.id] ?? 0)
+            map[o.user_id].ltv += collected
           })
           setStatsMap(map)
         }
