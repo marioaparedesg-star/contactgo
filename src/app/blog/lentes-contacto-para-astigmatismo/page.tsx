@@ -23,12 +23,14 @@ export const metadata: Metadata = {
 export default function Page() {
   const productos = [
     { nombre: 'ACUVUE Oasys for Astigmatism 6u', freq: 'Quincenal', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
-    { nombre: '1-DAY ACUVUE Moist for Astigmatism 30u', freq: 'Diario', precio: 6250, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
+    { nombre: '1-DAY ACUVUE Moist for Astigmatism 30u', freq: 'Diario', precio: 5800, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
     { nombre: 'Biofinity Toric 6u', freq: 'Mensual', precio: 4800, link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
+    { nombre: 'AIR OPTIX HydraGlyde for Astigmatism 6u', freq: 'Mensual', precio: 6250, link: '/producto/air-optix-hydraglyde-astigmatismo-lentes-contacto-toricos-dominicana' },
     { nombre: 'Biofinity XR Toric 6u', freq: 'Mensual', precio: 9400, link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
-    { nombre: 'clariti 1 day toric 30u', freq: 'Diario', precio: 4800, link: '/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
+    { nombre: 'clariti 1 day toric 30u', freq: 'Diario', precio: 4250, link: '/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
     { nombre: 'Avaira Vitality Toric 6u', freq: 'Quincenal', precio: 4200, link: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana' },
     { nombre: 'BL ULTRA for Astigmatism 6u', freq: 'Mensual', precio: 4500, link: '/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana' },
+    { nombre: 'Proclear Multifocal Toric 6u', freq: 'Mensual', precio: 12000, link: '/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana' },
   ]
 
   return (
@@ -267,9 +269,9 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    ['Diarios (30u)', '30 lentes', '1 mes', '24 cajas', 'RD$138,000-150,000'],
-                    ['Quincenales (6u)', '6 lentes', '3 meses', '8 cajas', 'RD$37,800-56,250'],
-                    ['Mensuales (6u)', '6 lentes', '6 meses', '4 cajas', 'RD$16,000-24,000'],
+                    ['Diarios (30u)', '30 lentes', '1 mes', '24 cajas', 'RD$102,000-139,200'],
+                    ['Quincenales (6u)', '6 lentes', '3 meses por ojo', '9 cajas', 'RD$37,800-56,250'],
+                    ['Mensuales (6u)', '6 lentes', '6 meses por ojo', '4 cajas', 'RD$18,000-48,000'],
                   ].map(([tipo, cont, dur, cajas, gasto], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{tipo}</td>
