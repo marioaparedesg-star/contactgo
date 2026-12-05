@@ -54,14 +54,14 @@ export default function Page() {
           <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,500</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año</td><td>4</td><td>8</td></tr>
-          <tr><td>Costo aproximado anual (lentes)</td><td>~RD$13,400</td><td>~RD$28,000</td></tr>
+          <tr><td>Frecuencia de reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology</td><td>HYDRACLEAR® Plus</td></tr>
         </tbody>
       </table>
 
       <h2>La diferencia real: no es solo la marca, es el ritmo de reemplazo</h2>
 
-      <p>Aquí está el dato que más sorprende a los clientes: <strong>la diferencia de costo anual entre ambas no es de RD$350 (la diferencia por caja) — es de más del doble</strong>, porque ambos modelos son quincenales; el gasto anual depende de la cantidad de cajas necesarias para cada receta. Si solo miras el precio de la caja, Avaira Vitality parece “casi igual” de precio; si miras el costo anual real, la diferencia es enorme.</p>
+      <p>La diferencia de precio por caja es RD$150. Ambos modelos son quincenales; el gasto anual depende de la cantidad de cajas necesarias para cada ojo y de la receta.</p>
 
       <p>Eso no significa que Oasys sea una mala opción — el reemplazo más frecuente tiene una ventaja real: menos acumulación de depósitos, sensación más “fresca” durante toda la vida útil del lente. La pregunta es si esa ventaja justifica más del doble de costo anual para tu caso particular.</p>
 
