@@ -92,7 +92,7 @@ export default function CajaPage() {
       await cargar()
     }
     syncVentas()
-  }, [])])
+  }, [])
 
   const ingresos = movimientos.filter(m=>m.tipo==='ingreso').reduce((s,m)=>s+Number(m.monto),0)
   const egresos  = movimientos.filter(m=>m.tipo==='egreso').reduce((s,m)=>s+Number(m.monto),0)
