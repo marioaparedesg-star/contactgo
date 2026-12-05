@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Santo Domingo (provincia)?', a: 'Sí. ContactGo entrega lentes de contacto en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra) según el tipo de lente y su disponibilidad para lentes esféricos.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. El transporte estimado en Santo Domingo es de según el tipo de lente y su disponibilidad.' },
+                { q: '¿Cuánto tarda la entrega?', a: 'Los lentes esféricos se entregan en 24 a 48 horas en Santo Domingo y Gran Santo Domingo. El transporte estimado en Santo Domingo es de según el tipo de lente y su disponibilidad.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
