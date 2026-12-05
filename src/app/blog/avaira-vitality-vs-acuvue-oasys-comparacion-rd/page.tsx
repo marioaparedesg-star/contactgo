@@ -52,8 +52,8 @@ export default function Page() {
         </thead>
         <tbody>
           <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,500</td></tr>
-          <tr><td>Reemplazo</td><td>Mensual</td><td>Quincenal</td></tr>
-          <tr><td>Cajas necesarias al año</td><td>4</td><td>8</td></tr>
+          <tr><td>Reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
+          <tr><td>Cajas necesarias al año (aprox.)</td><td>9</td><td>9</td></tr>
           <tr><td>Frecuencia de reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology</td><td>HYDRACLEAR® Plus</td></tr>
         </tbody>

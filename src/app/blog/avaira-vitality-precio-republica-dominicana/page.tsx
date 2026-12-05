@@ -87,7 +87,7 @@ export default function Page() {
           <div className="grid grid-cols-2 gap-3 mt-4">
             {[
               { label: 'Material', value: 'Enfilcon A (silicona hidrogel)' },
-              { label: 'Reemplazo', value: 'Mensual (30 días)' },
+              { label: 'Reemplazo', value: 'Quincenal (14 días)' },
               { label: 'Dk/t', value: '110 — alto' },
               { label: 'Contenido agua', value: '46%' },
               { label: 'Radio base', value: '8.5 mm' },
@@ -112,7 +112,7 @@ export default function Page() {
                   ['Dk/t (oxígeno)', '110', '160 ⭐'],
                   ['Precio en RD (6u)', 'RD$3,350 ⭐', 'RD$3,650'],
                   ['Frecuencia de reemplazo', 'Quincenal', 'Mensual'],
-                  ['Reemplazo', 'Mensual', 'Mensual'],
+                  ['Reemplazo', 'Quincenal', 'Mensual'],
                   ['Disponible tórico', '✅ Avaira Toric', '✅ Biofinity Toric'],
                 ].map(([c, v1, v2], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -128,7 +128,7 @@ export default function Page() {
         </section>
 
           <section id="productos">
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Esférico: 24-72h · Tórico: 25 a 45 días</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: 25 a 45 días calendario</h2>
             <div className="space-y-2">
             <Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® 6u</p><p className="text-xs text-gray-500">Esférico quincenal CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,350</span></Link>
             <Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® Toric 6u</p><p className="text-xs text-gray-500">Tórico quincenal para astigmatismo</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$4,200</span></Link>

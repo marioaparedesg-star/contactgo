@@ -87,19 +87,19 @@ export default function Page() {
                 titulo_color: 'text-purple-900',
                 desc: 'Se cambian cada 2 semanas. Requieren limpieza diaria con solución multipropósito.',
                 ventajas: ['Balance entre comodidad y costo', 'Material premium (silicona hidrogel)', 'Menor costo por uso que los diarios', 'ACUVUE Oasys es el más vendido del mundo'],
-                ejemplos: ['ACUVUE® OASYS® with HYDRACLEAR®', 'ACUVUE® OASYS® for Astigmatism', 'ACUVUE® OASYS® Multifocal'],
+                ejemplos: ['ACUVUE® OASYS® with HYDRACLEAR®', 'ACUVUE® OASYS® for Astigmatism', 'ACUVUE® OASYS® Multifocal', 'Avaira Vitality®'],
                 nota: 'Cuenta los 14 días desde que abres la caja, no desde que los uses por primera vez.',
                 href: '/producto/acuvue-oasys-lentes-contacto-silicona-hidrogel-dominicana',
               },
               {
                 tipo: 'Lentes mensuales',
-                duracion: '48h',
+                duracion: '30 días',
                 emoji: '📆',
                 color: 'bg-green-50 border-green-200',
                 titulo_color: 'text-green-900',
                 desc: 'Se cambian cada mes. El tipo con menor costo por día de uso. Requieren limpieza y almacenamiento diarios.',
                 ventajas: ['El más económico por día de uso', 'Mayor grosor — más fáciles de manejar', 'Amplia variedad de parámetros disponibles', 'Los más usados en República Dominicana'],
-                ejemplos: ['Biofinity®', 'AIR OPTIX® plus HydraGlyde®', 'Bausch+Lomb ULTRA®', 'Avaira Vitality®'],
+                ejemplos: ['Biofinity®', 'AIR OPTIX® plus HydraGlyde®', 'Bausch+Lomb ULTRA®'],
                 nota: 'Cambia la solución del estuche cada vez — nunca la reutilices.',
                 href: '/catalogo?tipo=esferico',
               },
@@ -194,7 +194,7 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto duran los lentes de contacto mensuales?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los lentes mensuales como Biofinity, Air Optix HydraGlyde y BL Ultra duran exactamente 30 días desde que abres la caja, independientemente de cuántos días los uses. Una caja de 6 lentes alcanza para 3 meses por ojo.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los lentes mensuales como Biofinity, Air Optix HydraGlyde y BL Ultra duran exactamente 30 días desde que abres la caja, independientemente de cuántos días los uses. Una caja de 6 lentes cubre aproximadamente 3 meses para ambos ojos si comparten graduación; si cada ojo tiene una graduación distinta, se necesita una caja por graduación.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar lentes mensuales más de 30 días?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -212,7 +212,7 @@ export default function Page() {
         </section>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24-48h en toda RD</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Entrega estimada según tipo de lente y destino</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>

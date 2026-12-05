@@ -52,7 +52,7 @@ export default function Page() {
         </thead>
         <tbody>
           <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,650</td></tr>
-          <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
+          <tr><td>Reemplazo</td><td>Quincenal (14 días)</td><td>Mensual (30 días)</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (enfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Posicionamiento</td><td>Línea económica de CooperVision</td><td>Línea insignia de CooperVision</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology</td><td>Aquaform Technology (versión avanzada)</td></tr>
