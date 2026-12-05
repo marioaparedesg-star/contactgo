@@ -39,7 +39,7 @@ export async function GET(req: NextRequest) {
 
   const items = products.map(p => {
     const url        = `${BASE}/producto/${p.slug || p.id}`
-    const imageUrl   = p.imagen_url ?? `${BASE}/icon-512.png`
+    const imageUrl   = p.imagen_url ? (p.imagen_url.startsWith('http') ? p.imagen_url : `${BASE}${p.imagen_url.startsWith('/') ? '' : '/'}${p.imagen_url}`) : `${BASE}/icon-512.png`
     const precio     = Number(p.precio ?? 0).toFixed(2)
     const categoria  = TIPO_LABEL[p.tipo ?? ''] ?? 'Lentes de Contacto'
     const desc       = p.descripcion
@@ -62,7 +62,7 @@ export async function GET(req: NextRequest) {
       <g:availability>${p.stock > 0 ? 'in stock' : 'out of stock'}</g:availability>
       <g:price>${precio} ${CURRENCY}</g:price>
       <g:brand>${marca}</g:brand>
-      <g:google_product_category>2271</g:google_product_category>
+      <g:google_product_category>${p.tipo === 'solucion' ? '6509' : p.tipo === 'gota' ? '2922' : '2923'}</g:google_product_category>
       <g:product_type>${categoria}</g:product_type>
       ${gtinLine}
       ${mpn}
