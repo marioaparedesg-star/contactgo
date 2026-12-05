@@ -146,7 +146,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Bausch+Lomb ULTRA certificados en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo todos los Bausch+Lomb son directo del fabricante, directo del fabricante. Entregamos esféricos en 24–48 horas en Santo Domingo y 24–72 horas en el interior con pago seguro mediante AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los productos Bausch+Lomb se ofrecen sellados y a través de canales de distribución autorizados. Entregamos esféricos en 24–48 horas en Santo Domingo y 24–72 horas en el interior con pago seguro mediante AZUL/Banco Popular.</p>
           </details>
 
             </div>
