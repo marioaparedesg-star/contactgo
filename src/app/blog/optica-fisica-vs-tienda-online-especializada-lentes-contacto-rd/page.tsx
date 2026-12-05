@@ -97,7 +97,7 @@ export default function Page() {
       <p>No es &quot;una u otra&quot; — son complementarias. El examen visual profesional sigue siendo insustituible; la compra recurrente es donde la especialización online agrega valor real.</p>
 
       <h2>Cómo funciona en ContactGo</h2>
-      <p>En ContactGo somos exclusivamente una tienda de lentes de contacto — no hacemos exámenes visuales ni vendemos monturas. Nuestro valor está en: catálogo amplio de marcas originales, precios competitivos, entrega a domicilio en 24-48h en toda RD, y asesoría por WhatsApp para ayudarte a elegir el producto correcto según tu receta ya existente.</p>
+      <p>En ContactGo somos exclusivamente una tienda de lentes de contacto — no hacemos exámenes visuales ni vendemos monturas. Nuestro valor está en: catálogo amplio de marcas originales, precios competitivos, entrega a domicilio en 24 a 72 horas en toda RD, y asesoría por WhatsApp para ayudarte a elegir el producto correcto según tu receta ya existente.</p>
 
       <p>Si ya tienes tu receta vigente, puedes usar nuestra <Link href="/receta">calculadora gratuita</Link> para ver qué productos te corresponden. Si no la tienes, te recomendamos visitar primero un óptico para el examen — con gusto te orientamos por WhatsApp al <strong>(809) 694-2268</strong> sobre el proceso.</p>
     </BlogArticle>
