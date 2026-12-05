@@ -360,6 +360,10 @@ export async function POST(req: NextRequest) {
     if (accion === 'agregar_item') {
       const { nombre, precio, cantidad, product_id, sph, cyl, axis, add_power, ojo_mode } = body
       if (!nombre || precio == null) return NextResponse.json({ error: 'nombre y precio requeridos' }, { status: 400 })
+      if (product_id) {
+        const { data: product } = await sb.from('products').select('id,activo,archivado').eq('id', product_id).maybeSingle()
+        if (!product || !product.activo || product.archivado) return NextResponse.json({ error: 'Este producto ya no está disponible.' }, { status: 400 })
+      }
       const { error } = await sb.from('order_items').insert({
         order_id, nombre, precio: Number(precio), cantidad: Number(cantidad) || 1,
         product_id: product_id || null, precio_original: Number(precio),
