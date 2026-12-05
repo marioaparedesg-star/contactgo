@@ -48,6 +48,7 @@ export default function Page() {
           </div>
         </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Consulta alternativas diarias disponibles en el catálogo</h2>
+          <div className="grid gap-2">
             <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">1-DAY ACUVUE® MOIST® 30u</p><p className="text-xs text-gray-500">Diario J&J · LACREON</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,875</span></Link>
             <Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">clariti® 1 day 30u</p><p className="text-xs text-gray-500">Diario silicona hidrogel</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,255</span></Link></div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
