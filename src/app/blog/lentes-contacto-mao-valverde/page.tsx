@@ -73,7 +73,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Mao nunca fue tan fácil. ContactGo entrega directamente en Mao y la provincia de Valverde en 24-72 horas — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, a través de distribuidores autorizados.</p>
+          <p>Comprar lentes de contacto en Mao nunca fue tan fácil. ContactGo entrega directamente en Mao y la provincia de Valverde en 24-72 horas — sin necesidad de visitar ninguna tienda. 28 productos activos de las marcas más reconocidas del mundo, a través de distribuidores autorizados.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Mao</h2>
@@ -92,7 +92,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en Mao?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. 28 productos activos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Mao', desc: 'Al hacer checkout, ingresa tu dirección exacta en Mao y la provincia de Valverde.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe en 24-72h', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
@@ -132,7 +132,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Mao en 24-72h</h3>
-          <p className="text-sm text-gray-500 mb-4">a través de distribuidores autorizados · Directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
+          <p className="text-sm text-gray-500 mb-4">a través de distribuidores autorizados ·  Pago seguro con AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
