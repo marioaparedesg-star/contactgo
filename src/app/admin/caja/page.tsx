@@ -13,6 +13,7 @@ export default function CajaPage() {
   const sb = createClient()
   const [movimientos, setMovimientos] = useState<any[]>([])
   const [loading,  setLoading]  = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [showForm, setShowForm] = useState(false)
   const [mes, setMes] = useState(new Date().toISOString().slice(0,7))
   const [form, setForm] = useState({
@@ -21,13 +22,19 @@ export default function CajaPage() {
   })
 
   const cargar = async () => {
-    const [y,m] = mes.split('-')
-    const desde = `${y}-${m}-01`
-    const hasta = `${y}-${m}-31`
-    const {data} = await sb.from('cash_movements')
-      .select('*').gte('fecha',desde).lte('fecha',hasta)
-      .order('fecha',{ascending:false}).order('created_at',{ascending:false})
-    setMovimientos(data??[])
+    const [y, m] = mes.split('-').map(Number)
+    const desde = `${y}-${String(m).padStart(2, '0')}-01`
+    const hastaExclusivo = new Date(Date.UTC(y, m, 1)).toISOString().slice(0, 10)
+    setLoadError('')
+    const { data, error } = await sb.from('cash_movements')
+      .select('*').gte('fecha', desde).lt('fecha', hastaExclusivo)
+      .order('fecha', { ascending: false }).order('created_at', { ascending: false })
+    if (error) {
+      console.error('[admin/caja] Error cargando movimientos:', error.message)
+      setLoadError('No se pudieron cargar los movimientos de caja. Actualiza para reintentar.')
+    } else {
+      setMovimientos(data ?? [])
+    }
     setLoading(false)
   }
 
@@ -41,42 +48,71 @@ export default function CajaPage() {
   // abonos, o duplicaría esas entradas que ya se insertan ahí directamente.
   useEffect(() => {
     const syncVentas = async () => {
-      // BUG CORREGIDO (2026-08-05): sin filtro de es_prueba, esta sincronización
-      // automática ya había insertado 3 compras de prueba de Mario (RD$16,118,
-      // tel. personal) en cash_movements como si fueran ventas reales — se
-      // limpiaron esas filas por separado. Este filtro evita que se repita.
-      const {data:ventas} = await sb.from('orders')
-        .select('id,numero_orden,total,pagado_en,cliente_nombre')
-        .eq('pago_estado','pagado')
-        .eq('es_prueba', false)
-        .not('id','in',
-          `(SELECT order_id FROM cash_movements WHERE order_id IS NOT NULL)`
-        )
-      if (!ventas?.length) return
-      for (const v of ventas) {
-        await sb.from('cash_movements').insert({
-          tipo:'ingreso', categoria:'venta',
-          descripcion:`Venta ${v.numero_orden} — ${v.cliente_nombre}`,
-          monto: v.total, metodo:'azul', referencia: v.numero_orden,
-          order_id: v.id,
-          fecha: v.pagado_en ? v.pagado_en.split('T')[0] : new Date().toISOString().split('T')[0]
-        })
+      // Solo se agregan ventas pagadas automáticamente por AZUL que todavía
+      // no tengan ningún movimiento de caja. Los abonos manuales ya se registran
+      // al momento de recibirlos y no deben duplicarse.
+      const [{ data: ventas, error: ventasError }, { data: movimientosExistentes, error: movimientosError }] = await Promise.all([
+        sb.from('orders')
+          .select('id,numero_orden,total,pagado_en,cliente_nombre')
+          .eq('pago_estado', 'pagado')
+          .eq('es_prueba', false)
+          .order('pagado_en', { ascending: true })
+          .range(0, 9999),
+        sb.from('cash_movements')
+          .select('order_id')
+          .not('order_id', 'is', null)
+          .range(0, 9999),
+      ])
+
+      if (ventasError || movimientosError) {
+        console.error('[admin/caja] Error sincronizando ventas:', ventasError || movimientosError)
+        toast.error('No se pudieron sincronizar las ventas pagadas con caja')
+        return
       }
-      if (ventas.length > 0) { cargar() }
+
+      const existentes = new Set((movimientosExistentes ?? []).map(m => m.order_id).filter(Boolean))
+      const faltantes = (ventas ?? []).filter(v => !existentes.has(v.id))
+      if (!faltantes.length) return
+
+      const { error: insertError } = await sb.from('cash_movements').insert(faltantes.map(v => ({
+        tipo: 'ingreso',
+        categoria: 'venta',
+        descripcion: `Venta ${v.numero_orden} — ${v.cliente_nombre}`,
+        monto: v.total,
+        metodo: 'azul',
+        referencia: v.numero_orden,
+        order_id: v.id,
+        fecha: v.pagado_en ? v.pagado_en.split('T')[0] : new Date().toISOString().split('T')[0],
+      })))
+      if (insertError) {
+        console.error('[admin/caja] Error registrando ventas faltantes:', insertError.message)
+        toast.error('No se pudieron registrar algunas ventas en caja')
+        return
+      }
+      await cargar()
     }
     syncVentas()
-  }, [])
+  }, [])])
 
   const ingresos = movimientos.filter(m=>m.tipo==='ingreso').reduce((s,m)=>s+Number(m.monto),0)
   const egresos  = movimientos.filter(m=>m.tipo==='egreso').reduce((s,m)=>s+Number(m.monto),0)
   const saldo    = ingresos - egresos
 
   const guardar = async () => {
-    if (!form.descripcion || !form.monto) { toast.error('Completa los campos obligatorios'); return }
-    await sb.from('cash_movements').insert({
-      ...form, monto:Number(form.monto)
+    const monto = Number(form.monto)
+    if (!form.descripcion.trim() || !Number.isFinite(monto) || monto <= 0) {
+      toast.error('Completa la descripción e indica un monto mayor que cero')
+      return
+    }
+    const { error } = await sb.from('cash_movements').insert({
+      ...form, monto
     })
-    toast.success('✅ Movimiento registrado')
+    if (error) {
+      console.error('[admin/caja] Error guardando movimiento:', error.message)
+      toast.error('No se pudo registrar el movimiento')
+      return
+    }
+    toast.success('Movimiento registrado')
     setShowForm(false)
     setForm({tipo:'ingreso',categoria:'venta',descripcion:'',monto:'',metodo:'azul',referencia:'',fecha:new Date().toISOString().split('T')[0],notas:''})
     cargar()
@@ -106,6 +142,8 @@ export default function CajaPage() {
           <input type="month" value={mes} onChange={e=>setMes(e.target.value)}
             className="border border-gray-200 rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-primary-400 bg-white"/>
         </div>
+
+        {loadError && <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{loadError}</div>}
 
         {/* Resumen */}
         <div className="grid grid-cols-3 gap-3">
