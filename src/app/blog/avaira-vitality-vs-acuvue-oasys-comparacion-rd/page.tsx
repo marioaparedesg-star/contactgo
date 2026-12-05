@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Avaira Vitality o ACUVUE Oasys?',
-      a: 'Avaira Vitality es notablemente más económico: RD$3,350 la caja de 6 (reemplazo mensual), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — y además necesitas la mitad de cajas al año.' },
+      a: 'Avaira Vitality es notablemente más económico: RD$3,350 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
     { q: '¿Por qué Avaira Vitality es tan económico si es de un fabricante grande?',
       a: 'CooperVision posiciona a Avaira Vitality como su línea de entrada — usa una versión más simple del mismo tipo de material que Biofinity, pensada para ofrecer buena comodidad a un precio más accesible, no porque sea de menor calidad, sino porque el material de fabricación es distinto (más económico de producir).' },
     { q: '¿Puedo cambiar de ACUVUE Oasys a Avaira Vitality sin visitar a mi optometrista?',
@@ -61,7 +61,7 @@ export default function Page() {
 
       <h2>La diferencia real: no es solo la marca, es el ritmo de reemplazo</h2>
 
-      <p>Aquí está el dato que más sorprende a los clientes: <strong>la diferencia de costo anual entre ambas no es de RD$350 (la diferencia por caja) — es de más del doble</strong>, porque Avaira Vitality y ACUVUE Oasys son quincenales y ACUVUE Oasys cada dos semanas. Si solo miras el precio de la caja, Avaira Vitality parece “casi igual” de precio; si miras el costo anual real, la diferencia es enorme.</p>
+      <p>Aquí está el dato que más sorprende a los clientes: <strong>la diferencia de costo anual entre ambas no es de RD$350 (la diferencia por caja) — es de más del doble</strong>, porque ambos modelos son quincenales; el gasto anual depende de la cantidad de cajas necesarias para cada receta. Si solo miras el precio de la caja, Avaira Vitality parece “casi igual” de precio; si miras el costo anual real, la diferencia es enorme.</p>
 
       <p>Eso no significa que Oasys sea una mala opción — el reemplazo más frecuente tiene una ventaja real: menos acumulación de depósitos, sensación más “fresca” durante toda la vida útil del lente. La pregunta es si esa ventaja justifica más del doble de costo anual para tu caso particular.</p>
 
@@ -80,7 +80,7 @@ export default function Page() {
       </ul>
 
       <h2>¿Y si tengo astigmatismo?</h2>
-      <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>ACUVUE Oasys for Astigmatism</strong> — la misma lógica de comparación (mensual económico vs. quincenal premium) aplica entre ambas.</p>
+      <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>ACUVUE Oasys for Astigmatism</strong> — la misma lógica de comparación entre dos modelos quincenales aplica entre ambas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
       <p>Si el presupuesto es un factor importante, <strong>Avaira Vitality</strong> ofrece una relación costo-beneficio difícil de superar — es de la misma familia tecnológica que Biofinity, uno de los lentes más recetados del mundo, a una fracción del costo anual. Si el presupuesto no es la limitante y priorizas la sensación de “lente siempre fresco”, <strong>ACUVUE Oasys</strong> sigue siendo una apuesta sólida y comprobada.</p>
