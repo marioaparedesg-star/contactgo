@@ -33,15 +33,22 @@ export default function AuditoriaPage() {
   const [loading,  setLoading]  = useState(true)
   const [filtro,   setFiltro]   = useState<'todos' | 'con_errores' | 'con_advertencias'>('con_errores')
   const [ultima,   setUltima]   = useState<Date | null>(null)
+  const [loadError, setLoadError] = useState('')
   const sb = createClient()
 
   const cargar = async () => {
     setLoading(true)
-    const { data } = await sb.from('products')
+    setLoadError('')
+    const { data, error } = await sb.from('products')
       .select('id,nombre,tipo,marca,activo,archivado,imagen_url,descripcion,slug,sph_disponibles,stock,gtin,categoria_id')
       .order('tipo').order('nombre')
-    setItems(data ?? [])
-    setUltima(new Date())
+    if (error) {
+      console.error('[admin/auditoria] Error cargando catálogo:', error.message)
+      setLoadError('No se pudo cargar el catálogo para auditar. Intenta actualizar nuevamente.')
+    } else {
+      setItems(data ?? [])
+      setUltima(new Date())
+    }
     setLoading(false)
   }
 
@@ -78,6 +85,8 @@ export default function AuditoriaPage() {
             <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} /> Actualizar
           </button>
         </div>
+
+        {loadError && <div role="alert" className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{loadError}</div>}
 
         {/* Resumen */}
         <div className="grid grid-cols-3 gap-3 mb-6">
