@@ -5,9 +5,9 @@ export const dynamic = 'force-dynamic'
 export const runtime = 'nodejs'
 
 const CAT = {
-  gota:    '4758',
-  solucion:'2592',
-  default: '491',
+  gota:    '2922',
+  solucion:'6509',
+  default: '2923',
 }
 
 function esc(s = '') {
@@ -18,7 +18,7 @@ export async function GET() {
   const sb = await createServerSupabaseClient()
   const { data: products, error } = await sb
     .from('products')
-    .select('id, nombre, slug, tipo, marca, fabricante_nombre, precio, descripcion, imagen_url, gtin, upc, sku, stock')
+    .select('id, nombre, slug, tipo, marca, fabricante_nombre, precio, descripcion, imagen_url, gtin, upc, codigo_fabricante, stock')
     .eq('activo', true)
     .or('archivado.is.null,archivado.eq.false')
     .order('tipo')
@@ -54,6 +54,7 @@ export async function GET() {
       <g:condition>new</g:condition>
       <g:google_product_category>${cat}</g:google_product_category>
       <g:product_type>${esc(p.tipo)}</g:product_type>${gtinLine}${mpnLine}
+      <g:shipping_label>DO-standard</g:shipping_label>
     </item>`
   }).join('')
 
