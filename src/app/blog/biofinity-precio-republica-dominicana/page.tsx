@@ -202,7 +202,7 @@ export default function Page() {
                     ['Dk/t (oxígeno)', '160 ⭐', '147'],
                     ['Agua', '48%', '38%'],
                     ['Precio en RD (6u)', 'RD$3,650', 'RD$3,875'],
-                    ['Precio por día', '~RD$41 ⭐', '~RD$92'],
+                    ['Precio por día por ojo', '~RD$20 ⭐', '~RD$46'],
                     ['Disponible tórico', '✅ Biofinity Toric', '✅ Oasys Astig'],
                     ['Disponible multifocal', '✅ Biofinity Multi', '✅ Oasys Multi'],
                   ].map(([c, bio, acu], i) => (
