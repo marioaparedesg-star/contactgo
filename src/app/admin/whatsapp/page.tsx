@@ -99,6 +99,7 @@ export default function WhatsAppInbox() {
   const [newMessage, setNewMessage] = useState('')
   const [sending, setSending] = useState(false)
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [searchTerm, setSearchTerm] = useState('')
   const [totalUnread, setTotalUnread] = useState(0)
   const messagesEndRef = useRef<HTMLDivElement>(null)
@@ -109,9 +110,13 @@ export default function WhatsAppInbox() {
     const { data, error } = await sb
       .from('whatsapp_conversations')
       .select('*')
-    if (!error && data) {
+    if (error) {
+      console.error('[admin/whatsapp] Error cargando conversaciones:', error.message)
+      setLoadError('No se pudieron cargar las conversaciones de WhatsApp.')
+    } else if (data) {
       setConversations(data)
       setTotalUnread(data.reduce((sum: number, c: Conversation) => sum + (c.unread_count ?? 0), 0))
+      setLoadError('')
     }
     setLoading(false)
   }, [])
@@ -125,20 +130,26 @@ export default function WhatsAppInbox() {
 
   // Load messages for selected conversation
   const loadMessages = useCallback(async (phone: string) => {
-    const { data } = await sb
+    const { data, error } = await sb
       .from('whatsapp_messages')
       .select('*')
       .eq('phone', phone)
       .order('created_at', { ascending: true })
+    if (error) {
+      console.error('[admin/whatsapp] Error cargando mensajes:', error.message)
+      setLoadError('No se pudieron cargar los mensajes de esta conversación.')
+      return
+    }
     if (data) setMessages(data)
 
     // Mark as read
-    await sb
+    const { error: readError } = await sb
       .from('whatsapp_messages')
       .update({ read: true })
       .eq('phone', phone)
       .eq('direction', 'inbound')
       .eq('read', false)
+    if (readError) console.error('[admin/whatsapp] Error marcando mensajes leídos:', readError.message)
 
     // Refresh conversation list to update unread counts
     loadConversations()
@@ -214,6 +225,7 @@ export default function WhatsAppInbox() {
 
   return (
     <div className="h-[calc(100vh-6rem)] flex flex-col">
+      {loadError && <div role="alert" className="mb-2 rounded-lg border border-amber-200 bg-amber-50 p-2 text-xs text-amber-800">{loadError}</div>}
       {/* Header */}
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-3">
