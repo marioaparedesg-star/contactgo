@@ -86,7 +86,7 @@ export default async function Page() {
             </div>
             <div className="sm:text-right">
               {price !== null
-                ? <p className="text-3xl font-black text-gray-900">RD$\${price.toLocaleString('es-DO')}</p>
+                ? <p className="text-3xl font-black text-gray-900">RD${price.toLocaleString('es-DO')}</p>
                 : <p className="font-semibold text-gray-700">Consulta el precio vigente</p>}
               <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="inline-flex mt-2 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl text-sm">Ver producto y colores →</Link>
             </div>
@@ -106,9 +106,9 @@ export default async function Page() {
           <section className="bg-gray-50 border border-gray-100 rounded-2xl p-5">
             <h2 className="font-bold text-gray-900 mb-3">Envíos en República Dominicana</h2>
             <ul className="space-y-2 text-sm">
-              <li>Gran Santo Domingo: <strong>RD$\${ENVIO_SANTO_DOMINGO.toLocaleString('es-DO')}</strong></li>
-              <li>Interior del país: <strong>RD$\${ENVIO_INTERIOR.toLocaleString('es-DO')}</strong></li>
-              <li>Gratis desde <strong>RD$\${ENVIO_GRATIS_DESDE.toLocaleString('es-DO')}</strong></li>
+              <li>Gran Santo Domingo: <strong>RD${ENVIO_SANTO_DOMINGO.toLocaleString('es-DO')}</strong></li>
+              <li>Interior del país: <strong>RD${ENVIO_INTERIOR.toLocaleString('es-DO')}</strong></li>
+              <li>Gratis desde <strong>RD${ENVIO_GRATIS_DESDE.toLocaleString('es-DO')}</strong></li>
             </ul>
             <p className="text-sm mt-3">Los productos disponibles suelen entregarse en 24 a 72 horas, según ubicación y disponibilidad.</p>
             <Link href="/envios-y-entregas" className="text-sm font-semibold text-primary-700 hover:underline mt-3 inline-flex">Ver condiciones de entrega →</Link>
