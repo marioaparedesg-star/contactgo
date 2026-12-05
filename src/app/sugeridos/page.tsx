@@ -41,6 +41,7 @@ export default function SugeridosPage() {
       .in('tipo', rule.tipos)
       .not('id', 'in', '(' + idsEnCarrito.join(',') + ')')
       .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
       .gt('stock', 0)
       .order('precio', { ascending: true })
       .limit(3)
