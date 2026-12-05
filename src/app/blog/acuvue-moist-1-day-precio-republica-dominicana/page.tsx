@@ -77,7 +77,7 @@ export default function Page() {
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,800</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
-          <p className="text-[11px] text-gray-400 text-center">*directo del fabricante · Directo del fabricante · Entrega 24-72h en toda RD · Junio 2026</p>
+          <p className="text-[11px] text-gray-400 text-center">*Precios del producto; el envío se calcula aparte. Entrega estimada de 24 a 72 horas según destino y disponibilidad · Actualizado el 4 de diciembre de 2026</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
