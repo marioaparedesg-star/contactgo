@@ -56,7 +56,7 @@ export const DESCRIPCION_AD_SAFE: Record<string, string> = {
   'ACUVUE® OASYS® for Astigmatism':
     'Lente quincenal con tecnología HYDRACLEAR® Plus y sistema de estabilización BLINK STABILIZED®. Corrección de cilindro y eje con visión nítida y estable. Cilindros: -0.75, -1.25, -1.75, -2.25. Ejes en incrementos de 10°.',
   'Avaira Vitality® Toric':
-    'Lente tórico mensual de silicona hidrogel con tecnología Aquaform®. Sistema de estabilización Optimized Toric Lens Geometry™ mantiene el lente en posición. Cilindros: -0.75, -1.25, -1.75, -2.25.',
+    'Lente tórico quincenal de silicona hidrogel con tecnología Aquaform®. Sistema de estabilización Optimized Toric Lens Geometry™ mantiene el lente en posición. Cilindros: -0.75, -1.25, -1.75, -2.25.',
   'Bausch+Lomb ULTRA® for Astigmatism':
     'Lente tórico mensual con tecnología MoistureSeal® y estabilización STABILIX® para visión nítida y estable durante todo el día. Caja de 6 lentes.',
   'Biofinity® Toric':
