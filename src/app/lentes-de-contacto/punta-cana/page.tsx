@@ -46,7 +46,7 @@ export default async function Page() {
         <section className="bg-gradient-to-br from-amber-600 via-teal-500 to-teal-600 text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Envío RD$350 · entrega según producto</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes de Contacto en Punta Cana</h1>
-          <p className="text-white/90 text-lg max-w-xl mx-auto">Entrega a domicilio en Punta Cana y toda la región. ACUVUE, Biofinity, Air Optix directo del fabricante.</p>
+          <p className="text-white/90 text-lg max-w-xl mx-auto">Entrega a domicilio en Punta Cana y toda la región. ACUVUE, Biofinity, Air Optix a través de distribuidores autorizados.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
             <Link href="/receta" className="bg-white text-primary-700 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors">Usar mi receta</Link>
             <Link href="/catalogo" className="border border-white/40 text-white font-semibold px-6 py-3 rounded-xl hover:bg-white/10 transition-colors">Ver catálogo completo</Link>
@@ -67,12 +67,12 @@ export default async function Page() {
 
         <section className="max-w-3xl mx-auto px-4 py-10 space-y-4 text-gray-600 leading-relaxed border-t border-gray-100">
           <h2 className="font-display text-2xl font-bold text-gray-900">Lentes de contacto con envío a Punta Cana</h2>
-          <p>ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con envío a domicilio en <strong>Punta Cana</strong> y toda su región. No necesitas ir a una óptica — los plazos de entrega dependen del tipo de producto y se aplican de forma uniforme en todo el país.</p>
+          <p>ContactGo es una tienda online dominicana especializada en lentes de contacto, con envío a domicilio en <strong>Punta Cana</strong> y toda su región. No necesitas ir a una óptica — los plazos de entrega dependen del tipo de producto y se aplican de forma uniforme en todo el país.</p>
           <p>Trabajamos con marcas reconocidas y canales de distribución autorizados; los productos se entregan sellados y en su empaque original. El envío a Punta Cana tiene un costo de <strong>RD$350</strong>, gratis en compras desde RD$8,000.</p>
           <p>¿Tienes tu receta óptica? Usa nuestra <Link href="/receta" className="text-primary-600 font-semibold">calculadora de receta inteligente</Link> y encontramos el lente exacto en minutos.</p>
 
           <h3 className="font-bold text-gray-900 text-lg mt-6">Marcas más pedidas en Punta Cana</h3>
-          <p>En la zona turística, los lentes de color son muy populares: <strong>AIR OPTIX® COLORS</strong> y <strong>FreshLook® Colorblends</strong>. Para lentes correctivos, <strong>ACUVUE® MOIST®</strong> diarios son los favoritos por su comodidad en climas cálidos y soleados.</p>
+          <p>En la zona turística, los lentes de color son muy populares: <strong>AIR OPTIX® COLORS</strong> y <strong>AIR OPTIX® COLORS</strong>. Para lentes correctivos, <strong>ACUVUE® MOIST®</strong> diarios son los favoritos por su comodidad en climas cálidos y soleados.</p>
           
           <h3 className="font-bold text-gray-900 text-lg mt-6">Cobertura en la región Este</h3>
           <p>Hacemos entregas en toda la región: <strong>Bávaro, Punta Cana, Cap Cana, El Cortecito, Cabeza de Toro, Uvero Alto, Higüey, La Romana, San Pedro de Macorís</strong> y zonas hoteleras. </p>
