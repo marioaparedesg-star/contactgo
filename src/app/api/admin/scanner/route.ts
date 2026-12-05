@@ -155,12 +155,31 @@ export async function POST(req: NextRequest) {
     // Buscar variante existente si tenemos producto y sph
     let variant = null
     if (product && parsed.sph !== null) {
-      const { data: vars } = await sb.from('product_inventory')
+      let variantQuery = sb.from('product_inventory')
         .select('id,sph,cyl,axis,stock')
         .eq('product_id', product.id)
         .eq('sph', parsed.sph)
-        .is(parsed.cyl !== null ? null : 'cyl', parsed.cyl)
-        .limit(1)
+
+      // .is() necesita siempre el nombre de la columna; el código anterior
+      // enviaba null como columna cuando el escáner detectaba CYL.
+      variantQuery = parsed.cyl !== null
+        ? variantQuery.eq('cyl', parsed.cyl)
+        : variantQuery.is('cyl', null)
+      variantQuery = parsed.axis !== null
+        ? variantQuery.eq('axis', parsed.axis)
+        : variantQuery.is('axis', null)
+      variantQuery = parsed.add_power !== null
+        ? variantQuery.eq('add_power', parsed.add_power)
+        : variantQuery.is('add_power', null)
+      variantQuery = parsed.color !== null
+        ? variantQuery.eq('color', parsed.color)
+        : variantQuery.is('color', null)
+
+      const { data: vars, error: variantError } = await variantQuery.limit(1)
+      if (variantError) {
+        console.error('[admin/scanner] Error buscando variante:', variantError.message)
+        return NextResponse.json({ error: 'No se pudo verificar la variante de inventario' }, { status: 500 })
+      }
       variant = vars?.[0] ?? null
     }
 
