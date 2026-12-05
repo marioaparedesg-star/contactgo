@@ -29,7 +29,7 @@ export default function Page() {
       author: { '@type': 'Organization', name: 'Equipo ContactGo' },
       publisher: { '@type': 'Organization', name: 'ContactGo', url: 'https://www.contactgo.net' },
       datePublished: '2026-06-28',
-      dateModified: '2026-11-24',
+      dateModified: '2026-12-04',
       url: 'https://www.contactgo.net/blog/proclear-multifocal-precio-republica-dominicana',
       inLanguage: 'es-DO',
     },
@@ -72,7 +72,7 @@ export default function Page() {
 
         <span className="inline-flex text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Actualización de catálogo</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-4">Proclear Multifocal en República Dominicana: disponibilidad y alternativas</h1>
-        <p className="text-sm text-gray-500 mb-7">Actualizado el 24 de noviembre de 2026 · Equipo ContactGo</p>
+        <p className="text-sm text-gray-500 mb-7">Actualizado el 4 de diciembre de 2026 · Equipo ContactGo</p>
 
         <section className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mb-8">
           <h2 className="font-bold text-amber-900 text-lg mb-2">Estado actual del catálogo</h2>
@@ -122,7 +122,7 @@ export default function Page() {
             <p>La alternativa correcta depende de tu receta, graduación, adición (ADD), diseño multifocal y adaptación. No sustituyas un modelo por otro únicamente por el nombre o el precio. Si utilizabas Proclear Multifocal, comparte tu receta vigente para revisar opciones compatibles con un profesional de la salud visual.</p>
           </section>
 
-          <p className="text-xs text-gray-500">Los precios indicados son referencias contrastadas con el catálogo de ContactGo el 24 de noviembre de 2026. El precio final y la disponibilidad vigentes son los que aparecen en la ficha del producto al momento de la compra.</p>
+          <p className="text-xs text-gray-500">Los precios indicados son referencias contrastadas con el catálogo de ContactGo el 4 de diciembre de 2026. El precio final y la disponibilidad vigentes son los que aparecen en la ficha del producto al momento de la compra.</p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row gap-3">
