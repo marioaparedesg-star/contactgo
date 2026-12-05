@@ -319,9 +319,10 @@ export async function POST(
 
     // Notificar al admin por WhatsApp (mejor esfuerzo, no bloquea).
     try {
+      const { enviarWAManual, WHATSAPP_AUTOMATIONS_ENABLED } = await import('@/lib/whatsapp')
+      if (!WHATSAPP_AUTOMATIONS_ENABLED) throw new Error('Automatizaciones de WhatsApp pausadas; notificación administrativa omitida')
       const ADMIN_PHONE = process.env.WHATSAPP_ADMIN_PHONE
       if (!ADMIN_PHONE) throw new Error('WHATSAPP_ADMIN_PHONE no configurado')
-      const { enviarWAManual } = await import('@/lib/whatsapp')
       const resumen = (link.items ?? []).map((i: any) => `• ${i.cantidad}x ${i.nombre}`).join('\n')
       await enviarWAManual(
         ADMIN_PHONE,
