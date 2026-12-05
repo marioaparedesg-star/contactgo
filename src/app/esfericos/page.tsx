@@ -23,7 +23,7 @@ const faqs = [
 
 export default async function Page() {
   const sb = await createServerSupabaseClient()
-  const { data: products } = await sb.from('products').select('*').eq('activo', true).eq('tipo', 'esferico').order('nombre')
+  const { data: products } = await sb.from('products').select('*').eq('activo', true).or('archivado.is.null,archivado.eq.false').eq('tipo', 'esferico').order('nombre')
 
   return (
     <>
