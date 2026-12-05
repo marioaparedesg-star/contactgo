@@ -13,7 +13,8 @@ export default async function sitemap() {
   // puede usar fs.readdirSync() aquí en tiempo de ejecución porque Vercel
   // no empaqueta las carpetas fuente dentro de la función serverless —
   // causaba un 500 en producción la primera vez que se intentó así).
-  const blogSlugs = BLOG_SLUGS
+  // Esta URL ya no representa un producto activo; se conserva como referencia no indexable.
+  const blogSlugs = BLOG_SLUGS.filter((slug) => slug !== 'acuvue-2-precio-republica-dominicana')
 
   const now = new Date()
 
