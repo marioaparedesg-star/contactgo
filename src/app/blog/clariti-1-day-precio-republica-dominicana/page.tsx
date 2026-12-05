@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'clariti® 1 day precio en República Dominicana 2026',
-    description: 'Precio de clariti 1 day en RD: esférico RD$3,255 · tórico RD$4,250 · multifocal RD$4,450. CooperVision a través de canales de distribución autorizados. Diarios. Entrega según tipo de lente y destino.',
+    description: 'Consulta los precios vigentes de clariti 1 day esférico, tórico y multifocal directamente desde el catálogo ContactGo.',
     url: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'clariti® 1 day precio en República Dominicana 2026' }],
