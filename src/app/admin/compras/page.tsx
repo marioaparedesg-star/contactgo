@@ -214,7 +214,7 @@ export default function ComprasPage() {
                 <thead><tr className="bg-gray-50 border-b border-gray-100">
                   <th className="text-left px-4 py-3 text-xs font-bold text-gray-500 uppercase">Producto</th>
                   <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Precio venta</th>
-                  <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Costo promedio</th>
+                  <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Costo vigente</th>
                   <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Margen</th>
                   <th className="text-right px-4 py-3 text-xs font-bold text-gray-500 uppercase">Margen %</th>
                 </tr></thead>
