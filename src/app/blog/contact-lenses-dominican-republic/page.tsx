@@ -34,7 +34,7 @@ export default function Page() {
             {[
               { step: '1', title: 'Browse our catalog', desc: 'We carry ACUVUE (Johnson & Johnson), Air Optix (Alcon), Biofinity (CooperVision), Bausch+Lomb and more — all through authorized distributors.' },
               { step: '2', title: 'Enter your prescription', desc: 'You need your SPH value (and CYL/AXIS if you have astigmatism). You can also use our free prescription calculator to find compatible lenses.' },
-              { step: '3', title: 'Pay securely', desc: 'We accept Visa and Mastercard through AZUL/Banco Popular — the most trusted payment processor in the Dominican Republic.' },
+              { step: '3', title: 'Pay securely', desc: 'We accept Visa and Mastercard through AZUL/Banco Popular.' },
               { step: '4', title: 'Receive at your hotel or home', desc: 'Delivery: 24 to 72 hours for available products, depending on destination and stock. Shipping is RD$250 in Greater Santo Domingo and RD$350 in the interior; free on orders from RD$8,000.' },
             ].map(s => (
               <div key={s.step} className="flex items-start gap-3 p-4 bg-indigo-50 rounded-xl">
