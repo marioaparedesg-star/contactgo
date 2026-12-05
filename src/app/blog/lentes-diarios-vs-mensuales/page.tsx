@@ -197,7 +197,7 @@ export default function Page() {
             <div className="mt-5 bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm">
               <p className="font-bold text-amber-800 mb-2">💰 Coste anual estimado para 2 ojos:</p>
               <div className="space-y-1.5 text-amber-700">
-                <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,350 = <strong>~RD$80,400/año</strong></p>
+                <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,875 = <strong>~RD$93,000/año</strong></p>
                 <p><strong>Mensuales</strong> (Biofinity): 4 cajas × RD$3,650 + solución 12 meses ≈ <strong>~RD$17,200/año</strong></p>
                 <p className="text-amber-800 font-bold mt-2">Los mensuales pueden ser hasta 3x más económicos anualmente que los diarios.</p>
               </div>
@@ -298,7 +298,7 @@ export default function Page() {
               <li className="flex items-start gap-2"><span className="text-amber-500">-</span> Algunos usuarios olvidan cuándo cambiarlos</li>
             </ul>
             <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="mt-3 inline-flex items-center gap-2 border border-blue-200 text-blue-700 px-4 py-2 rounded-xl text-sm font-bold hover:bg-blue-50 transition-colors">
-              ACUVUE Oasys quincenal — RD$3,350 →
+              ACUVUE Oasys quincenal — RD$3,875 →
             </Link>
           </section>
 
@@ -333,7 +333,7 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Son mejores los lentes diarios o mensuales?', a: 'Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (sin mantenimiento), mientras que los mensuales tienen un coste anual mucho menor. Si usas lentes todos los días, los mensuales son más económicos. Si los usas ocasionalmente, los diarios pueden ser más rentables.' },
-                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'El coste anual de los diarios puede ser 2-3 veces mayor que los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~RD$80,400/año para 2 ojos; mensuales (Biofinity) cuestan ~RD$14,600/año para 2 ojos (sin contar solución).' },
+                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'El coste anual de los diarios puede ser 2-3 veces mayor que los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~RD$93,000/año para 2 ojos; mensuales (Biofinity) cuestan ~RD$14,600/año para 2 ojos (sin contar solución).' },
                 { q: '¿Puedo cambiar de diarios a mensuales?', a: 'Sí, pero necesitas que tu prescripción sea compatible con el modelo mensual que quieres. Algunos parámetros (BC, DIA) pueden variar entre marcas. Consulta con tu especialista si tienes dudas.' },
                 { q: '¿Los lentes mensuales son peligrosos si no los limpio bien?', a: 'No son peligrosos si se limpian correctamente. El riesgo aumenta cuando no se sigue el protocolo de limpieza, se reutiliza la solución, o se usan más tiempo del indicado. Siguiendo las instrucciones, son completamente seguros.' },
                 { q: '¿Qué necesito comprar además de los lentes mensuales?', a: 'Para lentes mensuales necesitas solución multipropósito (como Opti-Free Puremoist o Dream Eye, disponibles en ContactGo desde RD$650) y un estuche para almacenarlos cada noche. Los diarios no necesitan nada adicional.' },
@@ -369,7 +369,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">¿Ya sabes cuál quieres? Pídelos hoy.</h3>
-          <p className="text-sm text-gray-600 mb-1">Diarios, quincenales y mensuales — todos disponibles con entrega 24-48h en toda la RD.</p>
+          <p className="text-sm text-gray-600 mb-1">Diarios, quincenales y mensuales — todos disponibles con entrega 24 a 72 horas en toda la RD.</p>
           <p className="text-xs text-gray-400 mb-4">directo del fabricante · Pago seguro AZUL · Sin complicaciones</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/esfericos" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
