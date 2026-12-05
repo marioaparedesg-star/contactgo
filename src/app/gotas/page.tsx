@@ -7,12 +7,12 @@ import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
   title: 'Gotas para Ojos en República Dominicana — ContactGo',
-  description: 'Gotas lubricantes y artificiales para ojos en RD. Refresh, Systane, Manzanilla Sophia. Para ojos secos, lentes de contacto y alergia. Envío 24h.',
+  description: 'La categoría de gotas de ContactGo no tiene productos activos publicados actualmente. Consulta disponibilidad y las opciones de cuidado visual del catálogo.',
   alternates: { canonical: 'https://www.contactgo.net/gotas' },
   robots: { index: false, follow: true },
   openGraph: {
-    title: 'Gotas para Ojos en RD | Refresh, Systane — ContactGo',
-    description: 'Gotas lubricantes y artificiales para ojos en República Dominicana. Refresh Tears, Manzanilla Sophia, Systane Ultra. Alivio inmediato para ojos secos.',
+    title: 'Gotas para Ojos en RD — disponibilidad | ContactGo',
+    description: 'Consulta la disponibilidad de gotas lubricantes y productos de cuidado visual en ContactGo.',
     url: 'https://www.contactgo.net/gotas',
     locale: 'es_DO',
     siteName: 'ContactGo',
@@ -25,11 +25,11 @@ export const revalidate = 60
 const faqs = [
   {
     q: '¿Para qué sirven las gotas para ojos?',
-    a: 'Las gotas lubricantes alivian la sequedad, el picor y la irritación ocular. Son especialmente útiles para usuarios de lentes de contacto, personas que pasan muchas horas frente a pantallas, o quienes viven en climas con aire acondicionado constante.',
+    a: 'Las gotas lubricantes pueden aliviar la sequedad y la irritación ocular. Elige una fórmula indicada por tu especialista y confirma su compatibilidad con tus lentes de contacto.',
   },
   {
     q: '¿Puedo usar gotas con mis lentes de contacto puestos?',
-    a: 'Depende del tipo de gota. Las gotas sin conservantes como Refresh Tears son compatibles con lentes de contacto. Las que contienen conservantes deben usarse sin lentes o esperar 15 minutos antes de ponérselos.',
+    a: 'Depende del tipo de gota. Solo algunas gotas son compatibles con lentes de contacto. Revisa las instrucciones del envase y consulta a tu especialista antes de usarlas con los lentes puestos.',
   },
   {
     q: '¿Cuántas veces al día puedo usar las gotas?',
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: '¿Cuál es la diferencia entre Refresh Optive y Refresh Tears?',
-    a: 'Refresh Tears contiene 0.5% de carboximetilcelulosa, ideal para sequedad leve. Refresh Optive Advanced tiene una fórmula triple acción con lípidos, CMC y glicerina, para sequedad moderada a severa. Si tus ojos están muy secos, Optive Advanced es la mejor opción.',
+    a: 'Las fórmulas pueden variar en composición y viscosidad. La opción adecuada depende del diagnóstico, los síntomas y si necesitas utilizarlas con los lentes puestos.',
   },
 ]
 
@@ -73,10 +73,10 @@ export default async function Page() {
             Gotas para Ojos en República Dominicana
           </h1>
           <p className="text-sky-100 text-lg max-w-xl mx-auto">
-            Alivio inmediato para ojos secos e irritados. Refresh, Systane y más marcas certificadas con envío a domicilio.
+            La categoría de gotas lubricantes no tiene productos activos publicados en este momento. Consulta con tu especialista qué gotas son compatibles con tus lentes.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
-            {['✅ Certificados', '🚚 Envío 24h', '💊 Sin receta', '💧 Para lentes'].map(b => (
+            {['Disponibilidad por confirmar', 'Entrega 24 a 72 horas en productos activos', 'Consulta compatibilidad', 'Cuidado visual'].map(b => (
               <span key={b} className="bg-white/15 text-white text-xs font-semibold px-3 py-1.5 rounded-full">{b}</span>
             ))}
           </div>
