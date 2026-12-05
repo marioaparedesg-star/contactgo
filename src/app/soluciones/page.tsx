@@ -6,12 +6,12 @@ import { createServerSupabaseClient } from '@/lib/supabase-server'
 import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
-  title: 'Soluciones y Gotas para Lentes de Contacto RD — ContactGo',
-  description: 'Soluciones multipropósito y gotas lubricantes para lentes de contacto en República Dominicana. ReNu, Opti-Free, Systane, Refresh. Entrega estimada en 24 horas.',
+  title: 'Soluciones para Lentes de Contacto en RD — ContactGo',
+  description: 'Soluciones multipropósito para lentes de contacto en República Dominicana. Consulta Opti-Free Puremoist, Dream Eye, Prolub Hyfresh y Sprainer. Entrega estimada de 24 a 72 horas.',
   alternates: { canonical: 'https://www.contactgo.net/soluciones' },
   openGraph: {
-    title: 'Soluciones y Gotas para Lentes RD',
-    description: 'Soluciones multipropósito y gotas para lentes de contacto en RD.',
+    title: 'Soluciones para Lentes de Contacto RD',
+    description: 'Soluciones multipropósito disponibles en el catálogo activo de ContactGo.',
     url: 'https://www.contactgo.net/soluciones',
     locale: 'es_DO',
     siteName: 'ContactGo',
@@ -37,8 +37,8 @@ export default async function Page() {
         </nav>
         <section className="bg-gradient-to-br from-teal-700 via-teal-500 to-blue-600 text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Cuidado ocular</span>
-          <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Soluciones y Gotas para Lentes en RD</h1>
-          <p className="text-teal-100 text-lg max-w-xl mx-auto">ReNu, Opti-Free, Systane, Refresh y más. Todo para el cuidado y confort de tus lentes de contacto.</p>
+          <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Soluciones para Lentes de Contacto en RD</h1>
+          <p className="text-teal-100 text-lg max-w-xl mx-auto">Consulta las soluciones activas para limpiar, desinfectar y almacenar tus lentes de contacto.</p>
         </section>
         {/* ── Soluciones Multipropósito ─────────────────────────────────── */}
         <section className="max-w-7xl mx-auto px-4 pt-10 pb-6">
@@ -73,22 +73,26 @@ export default async function Page() {
               {(gotas ?? []).length} productos
             </span>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
-            {(gotas ?? []).map(p => <ProductCard key={p.id} product={p as any} />)}
-          </div>
+          {(gotas ?? []).length > 0 ? (
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
+              {(gotas ?? []).map(p => <ProductCard key={p.id} product={p as any} />)}
+            </div>
+          ) : (
+            <p className="text-sm text-gray-500 bg-gray-50 rounded-xl p-4">No tenemos gotas lubricantes publicadas en el catálogo activo en este momento.</p>
+          )}
         </section>
         <section className="max-w-3xl mx-auto px-4 py-10 space-y-4 text-gray-600 leading-relaxed border-t border-gray-100">
           <h2 className="font-display text-2xl font-bold text-gray-900">Soluciones y gotas para lentes en República Dominicana</h2>
-          <p>Para mantener tus lentes de contacto en perfectas condiciones necesitas una buena solución multipropósito. En ContactGo tenemos las mejores marcas: <strong>ReNu® Advanced</strong> (Bausch+Lomb), <strong>Opti-Free® Puremoist</strong> (Alcon) y <strong>PROLUB® Hyfresh</strong> para limpieza diaria.</p>
-          <p>También manejamos gotas lubricantes para ojos secos: <strong>Systane® Ultra</strong>, <strong>Refresh® Optive</strong>, <strong>Lagricel®</strong> y más. Ideales para días de mucha pantalla o aire acondicionado.</p>
+          <p>Para mantener tus lentes de contacto en buenas condiciones utiliza una solución multipropósito compatible con tu tipo de lente. El catálogo activo de ContactGo incluye <strong>Opti-Free® Puremoist</strong>, <strong>Dream Eye</strong>, <strong>PROLUB® Hyfresh</strong> y <strong>Sprainer</strong>. Sigue siempre las instrucciones del fabricante.</p>
+          <p>La categoría de gotas lubricantes no tiene productos activos publicados actualmente. Consulta con tu especialista qué gotas son compatibles con tus lentes de contacto y revisa esta página para conocer futuras incorporaciones.</p>
         </section>
 
         <section className="max-w-3xl mx-auto px-4 py-10 border-t border-gray-100">
           <h2 className="font-display text-xl font-bold text-gray-900 mb-6">Preguntas frecuentes</h2>
           <div className="space-y-4">
             {[
-              { q: '¿Qué solución multipropósito es mejor?', a: 'Depende de tu tipo de lente. Opti-Free Puremoist es ideal para lentes de silicona hidrogel. ReNu Advanced funciona bien con la mayoría de lentes hidrogel convencionales. Para lentes sensibles, recomendamos Prolub Hyfresh.' },
-              { q: '¿Puedo usar gotas para ojos secos con lentes de contacto?', a: 'Sí, pero deben ser gotas compatibles con lentes de contacto. Systane Ultra y Refresh Optive Advanced son las más recomendadas para uso con lentes. Evita gotas que digan "para ojos rojos" ya que pueden dañar los lentes.' },
+              { q: '¿Qué solución multipropósito es mejor?', a: 'Depende de tu tipo de lente. Opti-Free Puremoist, Dream Eye y Prolub Hyfresh son opciones disponibles en el catálogo. Verifica en la ficha las indicaciones del fabricante y la compatibilidad con tu tipo de lente.' },
+              { q: '¿Puedo usar gotas para ojos secos con lentes de contacto?', a: 'Sí, pero deben ser gotas compatibles con lentes de contacto. No todas las gotas son compatibles con lentes de contacto. Revisa que el envase indique compatibilidad y consulta a tu especialista antes de utilizarlas.' },
               { q: '¿Cuánto tiempo dura una solución multipropósito?', a: 'Una vez abierta, generalmente 90 días. Siempre revisa la fecha de vencimiento en el envase y no uses la solución después de esa fecha, incluso si queda líquido.' },
             ].map(f => (
               <div key={f.q} className="bg-gray-50 rounded-2xl p-5">
@@ -104,7 +108,7 @@ export default async function Page() {
           "@context": "https://schema.org",
           "@type": "ItemList",
           "name": "Lentes de contacto soluciones en República Dominicana",
-          "description": "Lista de lentes de contacto soluciones disponibles en ContactGo RD",
+          "description": "Lista de soluciones multipropósito disponibles en ContactGo RD",
           "url": "https://www.contactgo.net/soluciones",
           "itemListElement": productosCuidado.map((product, index) => ({
             "@type": "ListItem",
