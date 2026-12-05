@@ -9,6 +9,47 @@ import toast from 'react-hot-toast'
 const TIPOS = ['esferico','torico','multifocal','color','solucion','gota'] as const
 const SUBCATS = ['Diario','Quincenal','Mensual','Color','Multiproposito','Peroxido','Lagrima artificial','Otro']
 
+function parseCsvRows(input: string): string[][] {
+  const text = input.replace(/^\\uFEFF/, '')
+  const rows: string[][] = []
+  let row: string[] = []
+  let field = ''
+  let quoted = false
+
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i]
+    if (quoted) {
+      if (char === '"' && text[i + 1] === '"') {
+        field += '"'
+        i++
+      } else if (char === '"') {
+        quoted = false
+      } else {
+        field += char
+      }
+      continue
+    }
+
+    if (char === '"' && field.length === 0) {
+      quoted = true
+    } else if (char === ',') {
+      row.push(field)
+      field = ''
+    } else if (char === '\\n') {
+      row.push(field.replace(/\\r$/, ''))
+      if (row.some(value => value.trim() !== '')) rows.push(row)
+      row = []
+      field = ''
+    } else {
+      field += char
+    }
+  }
+
+  row.push(field.replace(/\\r$/, ''))
+  if (row.some(value => value.trim() !== '')) rows.push(row)
+  return rows
+}
+
 export default function AdminProductos() {
   const [products, setProducts] = useState<Product[]>([])
   const [search, setSearch] = useState('')
@@ -21,7 +62,12 @@ export default function AdminProductos() {
   const sb = createClient()
 
   const load = async () => {
-    const { data } = await sb.from('products').select('*').order('tipo').order('nombre')
+    const { data, error } = await sb.from('products').select('*').order('tipo').order('nombre')
+    if (error) {
+      console.error('[admin/productos] Error cargando productos:', error.message)
+      toast.error('No se pudo cargar el catálogo')
+      return
+    }
     setProducts(data ?? [])
   }
 
@@ -48,18 +94,21 @@ export default function AdminProductos() {
 
   const del = async (id: string) => {
     if (!confirm('Desactivar producto?')) return
-    await sb.from('products').update({ activo: false }).eq('id', id)
+    const { error } = await sb.from('products').update({ activo: false }).eq('id', id)
+    if (error) {
+      console.error('[admin/productos] Error desactivando producto:', error.message)
+      toast.error('No se pudo desactivar el producto')
+      return
+    }
     toast.success('Producto desactivado'); load()
   }
 
   const exportCSV = () => {
     const headers = ['nombre','marca','tipo','subcategoria','sku','precio','costo','stock','stock_minimo','descripcion','activo']
-    const rows = products.map(p => headers.map(h => {
-      const v = (p as any)[h]
-      return typeof v === 'string' && v.includes(',') ? `"${v}"` : (v ?? '')
-    }).join(','))
-    const csv = [headers.join(','), ...rows].join('\n')
-    const blob = new Blob([csv], { type: 'text/csv' })
+    const escapeCsv = (value: unknown) => '"' + String(value ?? '').replace(/"/g, '""') + '"'
+    const rows = products.map(product => headers.map(key => escapeCsv((product as any)[key])).join(','))
+    const csv = [headers.join(','), ...rows].join('\\r\\n')
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' })
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a'); a.href = url; a.download = 'productos_contactgo.csv'; a.click()
     URL.revokeObjectURL(url)
@@ -70,35 +119,60 @@ export default function AdminProductos() {
     const file = e.target.files?.[0]
     if (!file) return
     setImporting(true)
-    const text = await file.text()
-    const lines = text.trim().split('\n')
-    const headers = lines[0].split(',').map(h => h.trim().replace(/"/g,''))
     let created = 0; let updated = 0; let errors = 0
-    for (let i = 1; i < lines.length; i++) {
-      const vals = lines[i].split(',').map(v => v.trim().replace(/"/g,''))
-      const row: any = {}
-      headers.forEach((h, idx) => { row[h] = vals[idx] ?? '' })
-      if (!row.nombre) continue
-      const payload: any = {
-        nombre: row.nombre, marca: row.marca||null, tipo: row.tipo||'esferico',
-        subcategoria: row.subcategoria||null, sku: row.sku||null,
-        precio: parseFloat(row.precio)||0, costo: parseFloat(row.costo)||0,
-        stock: parseInt(row.stock)||0, stock_minimo: parseInt(row.stock_minimo)||5,
-        descripcion: row.descripcion||null, activo: row.activo!=='false'
+    try {
+      const rows = parseCsvRows(await file.text())
+      if (rows.length < 2) {
+        toast.error('El archivo CSV no contiene productos para importar')
+        return
       }
-      const { data: existing } = await sb.from('products').select('id').eq('nombre', row.nombre).single()
-      if (existing) {
-        const { error } = await sb.from('products').update(payload).eq('id', existing.id)
-        if (!error) updated++; else errors++
-      } else {
-        const { error } = await sb.from('products').insert([payload])
-        if (!error) created++; else errors++
+      const headers = rows[0].map(header => header.trim())
+      if (!headers.includes('nombre')) {
+        toast.error('El CSV debe incluir una columna nombre')
+        return
       }
+
+      for (let i = 1; i < rows.length; i++) {
+        const row: Record<string, string> = {}
+        headers.forEach((header, idx) => { row[header] = (rows[i][idx] ?? '').trim() })
+        if (!row.nombre) continue
+
+        const precio = row.precio === undefined || row.precio === '' ? 0 : Number(row.precio)
+        const costo = row.costo === undefined || row.costo === '' ? 0 : Number(row.costo)
+        const stock = row.stock === undefined || row.stock === '' ? 0 : Number(row.stock)
+        const stockMinimo = row.stock_minimo === undefined || row.stock_minimo === '' ? 5 : Number(row.stock_minimo)
+        if (![precio, costo, stock, stockMinimo].every(Number.isFinite) || precio < 0 || costo < 0 || stock < 0 || stockMinimo < 0) {
+          errors++
+          continue
+        }
+
+        const payload: any = {
+          nombre: row.nombre, marca: row.marca || null, tipo: row.tipo || 'esferico',
+          subcategoria: row.subcategoria || null, sku: row.sku || null,
+          precio, costo, stock, stock_minimo: stockMinimo,
+          descripcion: row.descripcion || null, activo: row.activo?.toLowerCase() !== 'false'
+        }
+        const { data: existing, error: lookupError } = await sb.from('products').select('id').eq('nombre', row.nombre).maybeSingle()
+        if (lookupError) { errors++; continue }
+        if (existing) {
+          const { error } = await sb.from('products').update(payload).eq('id', existing.id)
+          if (!error) updated++; else errors++
+        } else {
+          const { error } = await sb.from('products').insert([payload])
+          if (!error) created++; else errors++
+        }
+      }
+
+      if (errors) toast.error(`Importación parcial: ${created} creados, ${updated} actualizados, ${errors} con error`)
+      else toast.success(`Importación completada: ${created} creados, ${updated} actualizados`)
+      await load()
+    } catch (error) {
+      console.error('[admin/productos] Error importando CSV:', error)
+      toast.error('No se pudo procesar el archivo CSV')
+    } finally {
+      setImporting(false)
+      if (fileRef.current) fileRef.current.value = ''
     }
-    setImporting(false)
-    toast.success('Importado: ' + created + ' creados, ' + updated + ' actualizados' + (errors > 0 ? ', ' + errors + ' errores' : ''))
-    load()
-    if (fileRef.current) fileRef.current.value = ''
   }
 
   const filtered = products.filter(p =>
