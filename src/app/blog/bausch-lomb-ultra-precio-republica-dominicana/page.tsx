@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Bausch+Lomb ULTRA precio en RD 2026 — ContactGo',
-  description: 'Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Biotrue ONEday RD$3,500. Entrega según el tipo de lente.',
+  description: 'Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Entrega según el tipo de lente.',
   alternates: { canonical: 'https://www.contactgo.net/blog/bausch-lomb-ultra-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Bausch+Lomb ULTRA® precio en República Dominicana 2026',
-    description: 'Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Biotrue ONEday RD$3,500. Entrega según el tipo de lente.',
+    description: 'Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Entrega según el tipo de lente.',
     url: 'https://www.contactgo.net/blog/bausch-lomb-ultra-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/bausch-lomb-ultra-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Bausch+Lomb ULTRA® precio en República Dominicana 2026' }],
@@ -25,13 +25,13 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Bausch+Lomb ULTRA® precio en República Dominicana 2026",
-            "description": "Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Biotrue ONEday RD$3,500. Entrega según el tipo de lente.",
+            "description": "Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Entrega según el tipo de lente.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
             "url": "https://www.contactgo.net/blog/bausch-lomb-ultra-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los Bausch+Lomb ULTRA en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo: Bausch+Lomb ULTRA esf\u00e9rico RD$3,750 (6u mensual), ULTRA for Astigmatism RD$4,500 (6u mensual), ULTRA for Presbyopia RD$4,750 (6u mensual), y Biotrue ONEday RD$3,500 (30u diario)."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda tienen los Bausch+Lomb ULTRA?", "acceptedAnswer": {"@type": "Answer", "text": "Los Bausch+Lomb ULTRA usan la tecnolog\u00eda patentada MoistureSeal\u00ae que retiene 95% de la humedad inicial durante 16 horas de uso. El material es monometacrilato de 2-hidroxietilo (2-HEMA), un hidrogel de silicona de \u00faltima generaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfSon buenos los Bausch+Lomb ULTRA para ojos secos?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. La tecnolog\u00eda MoistureSeal es especialmente efectiva para personas con tendencia a ojos secos. Es uno de los lentes m\u00e1s recomendados para uso en ambientes de aire acondicionado o frente a pantallas prolongadas."}}, {"@type": "Question", "name": "\u00bfD\u00f3nde comprar Bausch+Lomb ULTRA certificados en RD?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo todos los Bausch+Lomb son directo del fabricante, sellados de f\u00e1brica. Entregamos en 24 a 72 horas en toda Rep\u00fablica Dominicana con pago seguro mediante AZUL/Banco Popular."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los Bausch+Lomb ULTRA en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo: Bausch+Lomb ULTRA esf\u00e9rico RD$3,750 (6u mensual), ULTRA for Astigmatism RD$4,500 (6u mensual), ULTRA for Presbyopia RD$4,750 (6u mensual)."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda tienen los Bausch+Lomb ULTRA?", "acceptedAnswer": {"@type": "Answer", "text": "Los Bausch+Lomb ULTRA usan la tecnolog\u00eda patentada MoistureSeal\u00ae que retiene 95% de la humedad inicial durante 16 horas de uso. El material es monometacrilato de 2-hidroxietilo (2-HEMA), un hidrogel de silicona de \u00faltima generaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfSon buenos los Bausch+Lomb ULTRA para ojos secos?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. La tecnolog\u00eda MoistureSeal es especialmente efectiva para personas con tendencia a ojos secos. Es uno de los lentes m\u00e1s recomendados para uso en ambientes de aire acondicionado o frente a pantallas prolongadas."}}, {"@type": "Question", "name": "\u00bfD\u00f3nde comprar Bausch+Lomb ULTRA certificados en RD?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo todos los Bausch+Lomb son directo del fabricante, sellados de f\u00e1brica. Entregamos en 24 a 72 horas en toda Rep\u00fablica Dominicana con pago seguro mediante AZUL/Banco Popular."}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -80,10 +80,6 @@ export default function Page() {
               <div><p className="font-bold text-gray-900 text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</p><p className="text-xs text-gray-500">Para presbicia</p></div>
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,750</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
-            <Link href="/producto/biotrue-oneday-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-orange-100 rounded-2xl hover:border-orange-300 hover:shadow-sm transition-all group bg-orange-50/20">
-              <div><p className="font-bold text-gray-900 text-sm">Biotrue® ONEday 30u</p><p className="text-xs text-gray-500">Diario B+L</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$3,500</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
-            </Link>
 
           <p className="text-[11px] text-gray-400 text-center">*directo del fabricante · Directo del fabricante · Entrega según el tipo de lente en toda RD · Junio 2026</p>
         </div>
@@ -109,15 +105,11 @@ export default function Page() {
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</Link><span className="ml-2 text-[10px] bg-orange-50 text-orange-600 px-1.5 py-0.5 rounded-full font-bold">Para presbicia</span></td>
                 <td className="py-3 text-right font-black text-gray-900">RD$4,750</td>
               </tr>
-              <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/biotrue-oneday-lentes-contacto-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biotrue® ONEday 30u</Link><span className="ml-2 text-[10px] bg-orange-50 text-orange-600 px-1.5 py-0.5 rounded-full font-bold">Diario B+L</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$3,500</td>
-              </tr>
 
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios incluyen entrega a toda República Dominicana. Actualizados junio 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">*Precios por caja. El envío se calcula por zona y se cobra aparte; los plazos dependen del tipo de lente.</p>
           </section>
 
           <section>
@@ -127,7 +119,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Selecciona tu producto', desc: 'Haz clic en cualquier producto de arriba o visita el catálogo completo.' },
                 { paso: '2', titulo: 'Elige tu graduación', desc: 'Ingresa los valores SPH (y CYL/AXIS si aplica) de tu receta óptica.' },
                 { paso: '3', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta VISA o Mastercard a través de AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24-72h', desc: 'Esféricos: 24 a 72 horas; tóricos: 25 a 45 días; multifocales: 1 a 5 días.' },
+                { paso: '4', titulo: 'Recibe según el tipo de lente', desc: 'Esféricos: 24–48 h en Santo Domingo y 24–72 h en el interior; tóricos: 25–45 días calendario; multifocales: 1–5 días laborables.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
@@ -142,7 +134,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los Bausch+Lomb ULTRA en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: Bausch+Lomb ULTRA esférico RD$3,750 (6u mensual), ULTRA for Astigmatism RD$4,500 (6u mensual), ULTRA for Presbyopia RD$4,750 (6u mensual), y Biotrue ONEday RD$3,500 (30u diario).</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: Bausch+Lomb ULTRA esférico RD$3,750 (6u mensual), ULTRA for Astigmatism RD$4,500 (6u mensual), ULTRA for Presbyopia RD$4,750 (6u mensual).</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué tecnología tienen los Bausch+Lomb ULTRA?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -154,7 +146,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Bausch+Lomb ULTRA certificados en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo todos los Bausch+Lomb son directo del fabricante, directo del fabricante. Entregamos en 24 a 72 horas para esféricos en toda República Dominicana con pago seguro mediante AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo todos los Bausch+Lomb son directo del fabricante, directo del fabricante. Entregamos esféricos en 24–48 horas en Santo Domingo y 24–72 horas en el interior con pago seguro mediante AZUL/Banco Popular.</p>
           </details>
 
             </div>
@@ -162,7 +154,7 @@ export default function Page() {
 
           <div className="grid gap-2">
             <h3 className="font-bold text-gray-900 text-lg">Artículos relacionados</h3>
-            <Link href="/marca/bausch-lomb" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Todos los productos Bausch+Lomb en ContactGo</p><p className="text-xs text-gray-500 mt-0.5">ULTRA, Biotrue y más</p></Link>
+            <Link href="/marca/bausch-lomb" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Todos los productos Bausch+Lomb en ContactGo</p><p className="text-xs text-gray-500 mt-0.5">ULTRA esférico, Astigmatism y Presbyopia</p></Link>
             <Link href="/blog/air-optix-hydraglyde-precio-republica-dominicana" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Air Optix HydraGlyde precio RD</p><p className="text-xs text-gray-500 mt-0.5">Alternativa mensual Alcon</p></Link>
             <Link href="/blog/biofinity-precio-republica-dominicana" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Biofinity precio RD</p><p className="text-xs text-gray-500 mt-0.5">Alternativa mensual CooperVision</p></Link>
             <Link href="/blog/lentes-diarios-vs-mensuales" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Diarios vs mensuales</p><p className="text-xs text-gray-500 mt-0.5">¿Cuál tipo es para ti?</p></Link>
