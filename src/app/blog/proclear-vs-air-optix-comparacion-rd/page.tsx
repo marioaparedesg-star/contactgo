@@ -1,77 +1,54 @@
-export const revalidate = 86400
+export const revalidate = 3600
+
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
-
-const meta: BlogMeta = {
-  slug: 'proclear-vs-air-optix-comparacion-rd',
-  title: 'Proclear vs Air Optix HydraGlyde — Comparación Completa RD 2026',
-  h1: 'Proclear vs Air Optix: ojo seco vs anti-depósitos',
-  description: 'CooperVision vs Alcon — dos enfoques distintos para dos problemas distintos. Comparamos precio y tecnología para que elijas según tu necesidad real. Precios reales RD 2026.',
-  publishedAt: '2026-09-04',
-  readMinutes: 7,
-  category: 'Comparativas',
-  faq: [
-    { q: '¿Cuál es más económico, Proclear o Air Optix?',
-      a: 'Proclear Sphere es más económico: RD$3,400 la caja de 6, frente a RD$3,700 de Air Optix plus HydraGlyde.' },
-    { q: '¿Proclear sirve si no tengo ojo seco?',
-      a: 'Sí — Proclear funciona bien para cualquier usuario, simplemente está optimizada específicamente para comodidad en sequedad ocular. Si no tienes ese problema, sigue siendo una opción sólida y económica.' },
-    { q: '¿Air Optix es mejor si tengo alergias estacionales?',
-      a: 'Puede ayudar — SmartShield repele depósitos que a veces se mezclan con alérgenos en el ambiente, pero para alergias activas siempre es mejor consultar con tu oftalmólogo sobre el manejo específico.' },
-  ],
-  relatedSlugs: [
-    'proclear-sphere-precio-republica-dominicana',
-    'air-optix-hydraglyde-precio-republica-dominicana',
-    'proclear-vs-biofinity-comparacion-rd',
-    'ojos-secos-lentes-contacto',
-  ],
-}
+import Navbar from '@/components/ui/Navbar'
+import Footer from '@/components/ui/Footer'
 
 export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: `https://www.contactgo.net/blog/${meta.slug}` },
-  openGraph: { title: meta.h1, description: meta.description, url: `https://www.contactgo.net/blog/${meta.slug}`, type: 'article', locale: 'es_DO', siteName: 'ContactGo' },
-  keywords: 'proclear vs air optix, proclear republica dominicana, air optix hydraglyde rd, lentes ojo seco rd',
+  title: 'Proclear Sphere vs Air Optix: disponibilidad en República Dominicana — ContactGo',
+  description: 'Proclear Sphere no figura actualmente en el catálogo activo de ContactGo. Consulta alternativas disponibles y precios vigentes en las fichas de producto.',
+  alternates: { canonical: 'https://www.contactgo.net/blog/proclear-vs-air-optix-comparacion-rd' },
+  robots: { index: false, follow: true },
+  openGraph: {
+    type: 'article',
+    title: 'Proclear Sphere vs Air Optix: disponibilidad actual',
+    description: 'Información de catálogo actualizada para evitar precios y enlaces de productos no disponibles.',
+    url: 'https://www.contactgo.net/blog/proclear-vs-air-optix-comparacion-rd',
+    siteName: 'ContactGo',
+    locale: 'es_DO',
+  },
 }
 
 export default function Page() {
   return (
-    <BlogArticle meta={meta}>
-      <p>Estas dos marcas resuelven problemas distintos: Proclear fue diseñada pensando en comodidad para ojo seco, mientras Air Optix apunta a mantener el lente libre de depósitos durante todo el mes. Si sabes cuál es tu situación, la decisión es rápida.</p>
-
-      <h2>La tabla comparativa</h2>
-      <table>
-        <thead><tr><th>Característica</th><th>Proclear® Sphere</th><th>Air Optix® plus HydraGlyde®</th></tr></thead>
-        <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,400</td><td>RD$3,700</td></tr>
-          <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
-          <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>SmartShield® + HydraGlyde®</td></tr>
-          <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Repeler depósitos</td></tr>
-          <tr><td>Fabricante</td><td>CooperVision</td><td>Alcon</td></tr>
-        </tbody>
-      </table>
-
-      <h2>Dos soluciones a problemas distintos</h2>
-      <p>PC Technology™ imita la estructura de la membrana celular natural del ojo, atrayendo y reteniendo humedad de forma biomimética — es la razón por la que Proclear tiene indicación específica para comodidad en sequedad ocular. SmartShield, en cambio, crea una capa que repele activamente grasa, proteína y maquillaje de la superficie del lente durante todo el mes de uso.</p>
-
-      <h2>¿Cuándo elegir Proclear?</h2>
-      <ul>
-        <li>✅ Sientes resequedad hacia el final del día</li>
-        <li>✅ Buscas el precio más bajo entre las dos opciones</li>
-        <li>✅ Pasas muchas horas frente a pantallas o con A/C</li>
-      </ul>
-
-      <h2>¿Cuándo elegir Air Optix HydraGlyde?</h2>
-      <ul>
-        <li>✅ Usas maquillaje o vives en ambiente con polvo</li>
-        <li>✅ No tienes problemas particulares de sequedad</li>
-        <li>✅ Te interesa la línea Air Optix Colors dentro de la misma familia</li>
-      </ul>
-
-      <h2>Nuestra recomendación honesta</h2>
-      <p>Si tu problema principal es sequedad, <strong>Proclear</strong> fue diseñada exactamente para eso — y además es la más económica de las dos. Si tu prioridad es mantener el lente “limpio” todo el mes en un ambiente con polvo o maquillaje, <strong>Air Optix</strong> tiene la ventaja técnica.</p>
-      <p>¿Quieres ver ambas con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
-    </BlogArticle>
+    <>
+      <Navbar />
+      <main className="max-w-2xl mx-auto px-4 py-12 pb-24">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-gray-400 mb-5">
+          <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span>
+          <Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span>
+          <span className="text-gray-600">Proclear Sphere</span>
+        </nav>
+        <span className="inline-flex text-xs font-semibold text-amber-700 bg-amber-50 px-3 py-1 rounded-full">Disponibilidad de catálogo</span>
+        <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-4">Proclear Sphere vs Air Optix: disponibilidad actual en ContactGo</h1>
+        <p className="text-sm text-gray-500 mb-7">Información revisada el 4 de diciembre de 2026 · Equipo ContactGo</p>
+        <section className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mb-8">
+          <h2 className="font-bold text-amber-900 text-lg mb-2">Estado actual</h2>
+          <p className="text-sm text-amber-900 leading-relaxed">
+            Proclear Sphere está archivado y no figura actualmente en el catálogo activo de ContactGo. Por eso retiramos el precio anterior y los enlaces de compra. No debes interpretar esos importes como precios vigentes.
+          </p>
+        </section>
+        <div className="space-y-5 text-gray-700 leading-relaxed">
+          <p>Si buscas lentes mensuales de CooperVision, consulta Biofinity o Avaira Vitality. Si necesitas una alternativa multifocal, revisa los modelos activos y confirma que coincidan con tu receta y adaptación.</p>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="inline-flex items-center justify-center bg-primary-700 text-white font-semibold rounded-xl px-5 py-3 text-sm">Ver Biofinity</Link>
+            <Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="inline-flex items-center justify-center border border-gray-200 text-primary-700 font-semibold rounded-xl px-5 py-3 text-sm">Ver Avaira Vitality</Link>
+          </div>
+          <p className="text-sm text-gray-500">Los productos disponibles suelen entregarse en 24 a 72 horas, según ubicación y disponibilidad. Los modelos multifocales o tóricos pueden requerir plazos especiales.</p>
+        </div>
+      </main>
+      <Footer />
+    </>
   )
 }
