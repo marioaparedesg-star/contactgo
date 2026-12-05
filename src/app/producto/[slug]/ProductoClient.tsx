@@ -1126,7 +1126,7 @@ export default function ProductoClient({ product, variants }: Props) {
               {isColor && precioPlano != null && (
                 <ModalidadSelector modalidad={modalidad} onChange={setModalidad} precioPlano={precioPlano} precioGraduado={product.precio ?? 0} />
               )}
-              {isLente && !(isColor && precioPlano != null && !modalidad) && (<EyeFlowSelector state={eyeFlow} onChange={handleColorChange} soloColor={isColor && modalidad === 'plano'} needsCyl={needsToric} needsAdd={isMulti} needsColor={isColor} sphOpts={selectorOpts.sphOpts} cylOpts={selectorOpts.cylOpts} axisOpts={selectorOpts.axisOpts} addOpts={selectorOpts.addOpts} colorOpts={selectorOpts.colorOpts} colorImages={imagenesPorColor}
+              {isLente && !(isColor && precioPlano != null && !modalidad) && (<EyeFlowSelector state={eyeFlow} onChange={handleColorChange} soloColor={isColor && modalidad === 'plano'} needsCyl={needsToric} needsAdd={isMulti} needsColor={isColor} sphOpts={selectorOpts.sphOpts} cylOpts={selectorOpts.cylOpts} axisOpts={selectorOpts.axisOpts} axisRules={selectorOpts.axisRules} addOpts={selectorOpts.addOpts} colorOpts={selectorOpts.colorOpts} colorImages={imagenesPorColor}
                     sphMin={Number(product.sph_min ?? -20)} sphMax={Number(product.sph_max ?? 8)}
                     sphStep={Number(product.sph_step ?? 0.25)} sphPlano={Boolean(product.sph_plano)} />)}
               {isSolucion && sizes.length>0 && (
