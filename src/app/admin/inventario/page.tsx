@@ -15,6 +15,7 @@ type Producto = {
 type InvItem = { id:string; product_id:string; sph:number; cyl?:number; stock:number }
 
 const TIPOS_CON_DIOPTRÍAS = ['esferico', 'color']
+const TIPOS_CON_VARIANTES = ['esferico', 'color', 'torico', 'multifocal']
 const TIPO_META: Record<string,{label:string;color:string;bg:string}> = {
   esferico:   {label:'Esférico',   color:'#1d4ed8',bg:'#eff6ff'},
   color:      {label:'Color',      color:'#be185d',bg:'#fdf2f8'},
@@ -167,7 +168,7 @@ export default function InventarioPage() {
     }
     if (nuevoEstado) {
       update.archivado_en = new Date().toISOString()
-      update.archivado_razon = 'stock_agotado'
+      update.archivado_razon = 'manual_admin'
     } else {
       update.archivado_en = null
       update.archivado_razon = null
@@ -214,6 +215,7 @@ export default function InventarioPage() {
     if (soloProblemas) {
       const its = inventario[p.id]??[]
       if (its.length>0) return its.some(i=>(editando[`${p.id}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`]??i.stock)<=umbral)
+      if (TIPOS_CON_VARIANTES.includes(p.tipo)) return p.stock<=umbral
       return p.stock<=umbral
     }
     return true
@@ -323,6 +325,7 @@ export default function InventarioPage() {
           const meta = TIPO_META[p.tipo]??{label:p.tipo,color:'#6b7280',bg:'#f9fafb'}
           const abierto = expandido===p.id
           const tieneDioptrias = TIPOS_CON_DIOPTRÍAS.includes(p.tipo)
+          const variantManaged = TIPOS_CON_VARIANTES.includes(p.tipo)
           const its = inventario[p.id]??[]
           const pendientes = its.filter(i=>{
             const k=`${p.id}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`
@@ -361,7 +364,7 @@ export default function InventarioPage() {
                 {/* Acciones rápidas */}
                 <div className="flex items-center gap-2 shrink-0">
                   {/* Stock badge / edit para productos SIN dioptrías */}
-                  {!tieneDioptrias&&abierto&&(
+                  {!variantManaged&&abierto&&(
                     <div className="flex items-center gap-1.5" onClick={e=>e.stopPropagation()}>
                       <input type="number" min="0" value={stockEdit[p.id]??p.stock}
                         onChange={e=>setStockEdit(prev=>({...prev,[p.id]:parseInt(e.target.value)||0}))}
@@ -371,12 +374,12 @@ export default function InventarioPage() {
                       <span className="text-xs text-gray-400">u</span>
                     </div>
                   )}
-                  {!tieneDioptrias&&!abierto&&(
+                  {!variantManaged&&!abierto&&(
                     <span className={`text-xs font-bold px-2 py-0.5 rounded-full ${p.stock===0?'bg-red-100 text-red-600':p.stock<=umbral?'bg-amber-100 text-amber-600':'bg-green-100 text-green-700'}`}>
                       {p.stock}u
                     </span>
                   )}
-                  {tieneDioptrias&&!abierto&&(
+                  {variantManaged&&!abierto&&(
                     <div className="flex items-center gap-1.5">
                       {agotadas>0&&<span className="text-[10px] font-bold bg-red-100 text-red-600 px-2 py-0.5 rounded-full">{agotadas} agot.</span>}
                       {bajas>0&&<span className="text-[10px] font-bold bg-amber-100 text-amber-600 px-2 py-0.5 rounded-full">{bajas} bajas</span>}
@@ -403,7 +406,16 @@ export default function InventarioPage() {
                 </div>
               </button>
 
-              {/* Panel expandido — dioptrías */}
+              {/* Variantes editables de esféricos y color */}
+              {abierto&&variantManaged&&!tieneDioptrias&&(
+                <div className="border-t border-gray-100 px-4 py-4 bg-blue-50/50">
+                  <p className="text-sm font-semibold text-gray-800">Disponibilidad por combinación</p>
+                  <p className="text-xs text-gray-500 mt-1">Las variantes tóricas y multifocales no se cargan en bloque porque contienen cientos de miles de combinaciones. Registra las entradas por escáner o mediante órdenes de compra para actualizar una combinación específica.</p>
+                  <p className="text-xs font-semibold text-teal-700 mt-2">{p.stock>=900?'Disponible para pedido':`Máximo registrado: ${p.stock} por variante`}</p>
+                </div>
+              )}
+
+              {/* Panel expandido — variantes editables */}
               {abierto&&tieneDioptrias&&(
                 <div className="border-t border-gray-100 px-4 py-4 bg-gray-50/50">
                   {its.length===0?(
@@ -425,7 +437,7 @@ export default function InventarioPage() {
                           return (
                             <div key={item.id} className={`border rounded-xl p-2 text-center transition-all ${bgClass}`}>
                               <p className="text-[10px] font-bold text-gray-500 mb-1 leading-none">{sphLabel}</p>
-                              <input type="number" min="0" max="999" value={val}
+                              <input type="number" min="0" max="100000" value={val}
                                 onChange={e=>setEditando(prev=>({...prev,[key]:Math.max(0,parseInt(e.target.value)||0)}))}
                                 onBlur={()=>guardarItem(item)}
                                 onKeyDown={e=>e.key==='Enter'&&guardarItem(item)}
