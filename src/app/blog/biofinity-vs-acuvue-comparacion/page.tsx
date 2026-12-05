@@ -5,8 +5,6 @@ import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
 import { getDeliveryPolicyText } from '@/lib/contactgo-policy'
-import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
-import { getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 // canonical
 export const metadata = {
