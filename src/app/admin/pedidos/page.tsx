@@ -200,9 +200,8 @@ export default function PedidosPage() {
 
   const printOrder = () => {
     if (!selected) return
-    const safe = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, char => ({
-      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-    }[char] as string))
+    const escapeMap: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }
+    const safe = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, char => escapeMap[char])
     const pedidoId = safe((selected.numero_orden??selected.id.slice(0,8)).toUpperCase())
     const fecha = new Date(selected.created_at??Date.now()).toLocaleDateString('es-DO',{day:'numeric',month:'long',year:'numeric'})
     const its = items[selected.id]??[]
