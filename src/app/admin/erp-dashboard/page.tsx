@@ -23,6 +23,7 @@ export default function ERPDashboard() {
   const [compras,   setCompras]   = useState<any[]>([])
   const [costos,    setCostos]    = useState<any[]>([])
   const [loading,   setLoading]   = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [showGasto, setShowGasto] = useState(false)
   const [tab,       setTab]       = useState<'dashboard'|'gastos'|'roi'>('dashboard')
   const [gasto, setGasto] = useState({
@@ -37,8 +38,9 @@ export default function ERPDashboard() {
     const siguienteMes = new Date(y, m, 1)
     const hastaExclusivo = `${siguienteMes.getFullYear()}-${String(siguienteMes.getMonth()+1).padStart(2,'0')}-01`
 
+    setLoadError('')
     const [
-      {data:g}, {data:v}, {data:c}, {data:cost}
+      {data:g, error:gError}, {data:v, error:vError}, {data:c, error:cError}, {data:cost, error:costError}
     ] = await Promise.all([
       sb.from('expenses').select('*').gte('fecha',desde).lt('fecha',hastaExclusivo).order('fecha',{ascending:false}),
       // FIX (2026-09-04): antes sumaba orders.total de pedidos 100% pagados
@@ -53,6 +55,11 @@ export default function ERPDashboard() {
       sb.from('product_costs').select('*,products(nombre,precio,sku,stock)'),
     ])
 
+    const error = gError || vError || cError || costError
+    if (error) {
+      console.error('[admin/erp-dashboard] Error cargando métricas:', error.message)
+      setLoadError('No se pudieron cargar todos los datos financieros. Actualiza para reintentar.')
+    }
     setGastos(g??[]); setVentas(v??[]); setCompras(c??[]); setCostos(cost??[])
     setLoading(false)
   }
@@ -82,19 +89,36 @@ export default function ERPDashboard() {
   })
 
   const guardarGasto = async () => {
-    if (!gasto.descripcion || !gasto.monto) { toast.error('Completa campos obligatorios'); return }
-    await sb.from('expenses').insert({...gasto, monto:Number(gasto.monto)})
-    // Registrar también en caja
-    await sb.from('cash_movements').insert({
-      tipo:'egreso', categoria:'gasto_operativo',
-      descripcion:`${gasto.categoria}: ${gasto.descripcion}`,
-      monto:Number(gasto.monto), metodo:'transferencia',
-      fecha:gasto.fecha
+    const monto = Number(gasto.monto)
+    if (!gasto.descripcion.trim() || !Number.isFinite(monto) || monto <= 0) {
+      toast.error('Completa la descripción e indica un monto mayor que cero')
+      return
+    }
+    if (gasto.moneda !== 'DOP') {
+      toast.error('La caja está configurada en DOP. Convierte el importe antes de registrarlo.')
+      return
+    }
+    const { error } = await sb.rpc('create_expense_with_cash', {
+      p_categoria: gasto.categoria,
+      p_subcategoria: gasto.subcategoria || null,
+      p_descripcion: gasto.descripcion,
+      p_monto: monto,
+      p_moneda: 'DOP',
+      p_fecha: gasto.fecha,
+      p_recurrente: gasto.recurrente,
+      p_frecuencia: gasto.frecuencia || null,
+      p_canal_mkt: gasto.canal_mkt || null,
+      p_notas: gasto.notas || null,
     })
-    toast.success('✅ Gasto registrado')
+    if (error) {
+      console.error('[admin/erp-dashboard] Error registrando gasto:', error.message)
+      toast.error(error.message || 'No se pudo registrar el gasto')
+      return
+    }
+    toast.success('Gasto registrado y reflejado en caja')
     setShowGasto(false)
     setGasto({categoria:'tecnologia',subcategoria:'vercel',descripcion:'',monto:'',moneda:'DOP',fecha:new Date().toISOString().split('T')[0],recurrente:false,frecuencia:'mensual',canal_mkt:'',notas:''})
-    cargar()
+    await cargar()
   }
 
   const cardClass = "bg-white rounded-2xl border border-gray-100 shadow-sm p-5"
@@ -120,6 +144,8 @@ export default function ERPDashboard() {
             </button>
           </div>
         </div>
+
+        {loadError && <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">{loadError}</div>}
 
         {/* Tabs */}
         <div className="flex gap-2">
