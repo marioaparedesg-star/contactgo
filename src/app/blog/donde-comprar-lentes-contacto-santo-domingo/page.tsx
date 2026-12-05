@@ -187,7 +187,7 @@ export default function Page() {
                 { marca: 'ACUVUE®', productos: ['ACUVUE Oasys', '1-DAY ACUVUE Moist', 'ACUVUE Oasys Astig', 'ACUVUE Multifocal'], link: '/marca/acuvue' },
                 { marca: 'AIR OPTIX®', productos: ['Air Optix HydraGlyde', 'Air Optix Colors', 'Air Optix Multifocal'], link: '/marca/alcon' },
                 { marca: 'CooperVision', productos: ['Biofinity', 'Biofinity Toric', 'clariti 1 day', 'Proclear'], link: '/marca/coopervision' },
-                { marca: 'Bausch+Lomb', productos: ['BL ULTRA', 'BL Ultra Astig', 'Biotrue ONEday'], link: '/marca/bausch-lomb' },
+                { marca: 'Bausch+Lomb', productos: ['BL ULTRA', 'BL Ultra Astig', 'PRECISION1'], link: '/marca/bausch-lomb' },
               ].map(({ marca, productos, link }) => (
                 <Link key={link} href={link} className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:shadow-sm transition-all">
                   <p className="font-bold text-gray-900 text-sm mb-2">{marca}</p>
@@ -221,10 +221,10 @@ export default function Page() {
                     ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,350'],
                     ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,700'],
                     ['Biofinity 6u', 'Mensual', 'RD$3,650'],
-                    ['clariti 1 day 30u', 'Diario', 'RD$3,050'],
+                    ['clariti 1 day 30u', 'Diario', 'RD$3,255'],
                     ['BL ULTRA 6u', 'Mensual', 'RD$4,500'],
                     ['Air Optix Colors 2u', 'Mensual/color', 'RD$1,990'],
-                    ['Lunare Tri-Kolor 2u', 'Color', 'RD$1,990'],
+                    ['AIR OPTIX Colors 2u', 'Color', 'RD$1,990'],
                   ].map(([prod, tipo, precio], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{prod}</td>
