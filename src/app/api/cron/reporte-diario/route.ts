@@ -365,7 +365,7 @@ export async function GET(req: Request) {
       p.costUnits > 0 ? fmt(p.revenue - p.cost) : badge('Costo sin dato', '#92400e', '#fef3c7'),
     ])
     const productSection = table(['Producto · unidades', 'Venta de pedidos pagados', 'Ganancia bruta estimada'], productRows) +
-      '<p style="font-size:10px;color:#94a3b8;margin:9px 0 0">Productos de pedidos pagados creados este mes. El margen es una estimación con el costo promedio vigente del producto; no es utilidad neta ni costo histórico. Cobertura de costo: ' +
+      '<p style="font-size:10px;color:#94a3b8;margin:9px 0 0">Productos de pedidos pagados creados este mes. El margen es una estimación con el costo vigente registrado del producto; no es utilidad neta ni costo histórico. Cobertura de costo: ' +
       costCoveredUnits + ' de ' + totalMonthUnits + ' unidades (' + (totalMonthUnits ? Math.round(costCoveredUnits / totalMonthUnits * 100) : 0) + '%).</p>'
 
     const todayProductsSection = productsToday.length
