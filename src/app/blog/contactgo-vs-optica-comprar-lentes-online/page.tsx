@@ -44,7 +44,7 @@ export default function Page() {
         <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Por que comprar online conviene mas</h2>
         <div className="space-y-3">
           <div className="p-4 bg-teal-50 border border-primary-100 rounded-2xl"><p className="font-bold text-primary-800 mb-1">Especializacion total</p><p className="text-sm text-primary-700">ContactGo solo vende lentes de contacto. Mejor seleccion, mayor conocimiento y asesoria mas especializada que en una optica general.</p></div>
-          <div className="p-4 bg-green-50 border border-green-100 rounded-2xl"><p className="font-bold text-green-800 mb-1">Precios significativamente mas bajos</p><p className="text-sm text-green-700">Sin costo de local fisico, podemos ofrecer precios 20-40% mas bajos. El mismo Biofinity que en optica cuesta RD$6,000+, en ContactGo esta a RD$4,750.</p></div>
+          <div className="p-4 bg-green-50 border border-green-100 rounded-2xl"><p className="font-bold text-green-800 mb-1">Precios significativamente mas bajos</p><p className="text-sm text-green-700">Compara los precios vigentes y las presentaciones disponibles en nuestro catálogo. Consulta el precio vigente de cada presentación directamente en nuestro catálogo; los precios pueden cambiar según el producto y la disponibilidad.</p></div>
           <div className="p-4 bg-blue-50 border border-blue-100 rounded-2xl"><p className="font-bold text-blue-800 mb-1">Entrega en las 31 provincias</p><p className="text-sm text-blue-700">Las opticas fisicas solo estan en ciudades grandes. ContactGo entrega en toda la Republica Dominicana — Constanza, Pedernales, Las Terrenas, donde estes.</p></div>
         </div>
       </section>
