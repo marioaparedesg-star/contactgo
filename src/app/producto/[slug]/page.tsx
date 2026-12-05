@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
@@ -33,16 +33,26 @@ async function getProduct(slug: string) {
   // Cubre links viejos que usaban el UUID como identificador
   let { data } = await sb.from('products')
     .select('*, reviews:product_reviews(id, rating, comment, user_name, ciudad, verified, approved, created_at)')
-    .eq('slug', slug).eq('activo', true).or('archivado.is.null,archivado.eq.false').single()
-  
+    .eq('slug', slug).maybeSingle()
+
   if (!data) {
     // Fallback: buscar por id (para links históricos con UUID)
     const { data: byId } = await sb.from('products')
       .select('*, reviews:product_reviews(id, rating, comment, user_name, ciudad, verified, approved, created_at)')
-      .eq('id', slug).eq('activo', true).or('archivado.is.null,archivado.eq.false').single()
+      .eq('id', slug).maybeSingle()
     data = byId
   }
   if (!data) return null
+
+  // Los productos archivados dejan de ser páginas de venta e indexación.
+  // Redirigir sus enlaces históricos a una categoría activa evita enlaces rotos.
+  if (!data.activo || data.archivado) {
+    const destino = data.tipo === 'color' ? '/color'
+      : data.tipo === 'solucion' ? '/soluciones'
+      : data.tipo === 'gota' ? '/gotas'
+      : '/catalogo'
+    permanentRedirect(destino)
+  }
 
   // ── CAPA 1: Parámetros oficiales ────────────────────────────────
   // Vienen directamente de products.*_disponibles.
