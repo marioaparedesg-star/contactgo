@@ -2,7 +2,7 @@ export const revalidate = 86400
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
-import { getShippingPolicyText } from '@/lib/contactgo-policy'
+import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -147,7 +147,7 @@ export default function Page() {
 
             <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4 text-sm">
               <p className="font-bold text-green-800 mb-1">🚀 Entrega según tipo de lente y destino</p>
-              <p className="text-green-700">Entrega: esféricos, 24–48 horas en Santo Domingo y Santiago y 24–72 horas en el resto del país; multifocales, 1–5 días; tóricos, 25–45 días.</p>
+              <p className="text-green-700">Entrega: ${getDeliveryPolicyText()}</p>
             </div>
           </section>
 
