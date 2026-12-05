@@ -241,7 +241,7 @@ export default async function LentesRDPage() {
             Lentes de contacto en <span className="text-primary-600">República Dominicana</span>
           </h1>
           <p className="mt-4 text-gray-600 text-base md:text-lg leading-relaxed max-w-3xl">
-            Somos la primera tienda dominicana <strong>dedicada exclusivamente a lentes de contacto</strong>. Marcas
+            Somos una tienda dominicana <strong>especializada exclusivamente en lentes de contacto</strong>. Marcas
             originales (Acuvue, Biofinity, Air Optix, Ultra, Precision1), entrega a domicilio en toda RD y
             pago con tarjetas de crédito y débito, procesado de forma segura por <AzulLogo size="sm" /> AZUL.
           </p>
@@ -425,7 +425,7 @@ export default async function LentesRDPage() {
               {[
                 {
                   q: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
-                  a: 'En ContactGo. Somos la primera tienda especializada exclusivamente en lentes de contacto en RD, con marcas originales de Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Avaira Vitality, clariti y Precision1. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+                  a: 'En ContactGo. Somos una tienda especializada exclusivamente en lentes de contacto en RD, con un catálogo activo de ACUVUE, Biofinity, Air Optix, Bausch+Lomb ULTRA, Avaira Vitality, clariti, Precision1 y Proclear Multifocal Toric. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
                 },
                 {
                   q: '¿Cuánto cuestan los lentes de contacto en República Dominicana?',
