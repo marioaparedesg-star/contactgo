@@ -71,7 +71,7 @@ export default function FrequentlyBoughtTogether({ productId, tipo, precio }: Pr
           <div>
             <p className="text-xs text-gray-500">Precio del paquete</p>
             <p className="font-black text-lg text-gray-900">RD${totalBundle.toLocaleString()}</p>
-            <p className="text-[10px] text-green-600 font-semibold">Envío gratis en pedidos +RD$3,000</p>
+            <p className="text-[10px] text-green-600 font-semibold">Envío gratis en pedidos +RD$8,000</p>
           </div>
           <button
             onClick={() => {
