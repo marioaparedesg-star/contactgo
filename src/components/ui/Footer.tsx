@@ -18,7 +18,7 @@ export default function Footer() {
             {/* MEJORA-7: Ubicación física visible */}
             <span className="text-gray-400 text-[10px]">Tienda en línea 100% especializada en lentes de contacto · RD</span>
             {/* WhatsApp clickeable */}
-            <a href="https://wa.me/18096942268?text=Hola%20ContactGo" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')} className="text-teal-300 text-[11px] font-semibold hover:text-white transition-colors">
+            <a href="/whatsapp?text=Hola%20ContactGo" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')} className="text-teal-300 text-[11px] font-semibold hover:text-white transition-colors">
               💬 Escríbenos por WhatsApp
             </a>
           </div>
@@ -91,7 +91,7 @@ export default function Footer() {
             <p className="text-white text-[10px] font-bold uppercase tracking-widest mb-2.5">Contacto</p>
             <ul className="space-y-1.5 text-xs">
               <li>
-                <a href="https://wa.me/18096942268?text=Hola%20ContactGo%20%F0%9F%91%8B" target="_blank" rel="noopener noreferrer"
+                <a href="/whatsapp?text=Hola%20ContactGo%20%F0%9F%91%8B" target="_blank" rel="noopener noreferrer"
                   aria-label="WhatsApp ContactGo" onClick={() => trackWhatsappHelp('footer')}
                   className="text-gray-400 hover:text-white transition-colors">
                   💬 WhatsApp
