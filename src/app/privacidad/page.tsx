@@ -5,6 +5,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import MailLink from '@/components/ui/MailLink'
 import Link from 'next/link'
+import { CONTACTGO_INFO, getContactPolicyText } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
   title: 'Política de Privacidad — ContactGo',
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 const secciones = [
   {
     title: '1. Responsable del tratamiento',
-    body: 'ContactGo (en adelante "la Empresa") es responsable del tratamiento de los datos personales recopilados a través del sitio web contactgo.net. Correo de contacto: info@contactgo.net | Teléfono: (809) 694-2268 | Santo Domingo, República Dominicana.'
+    body: `ContactGo (en adelante "la Empresa") es responsable del tratamiento de los datos personales recopilados a través del sitio web contactgo.net. ${getContactPolicyText()} ${CONTACTGO_INFO.contact.addressNote}`
   },
   {
     title: '2. Base legal (Ley 172-13)',
