@@ -433,7 +433,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Cuánto tarda la entrega en toda República Dominicana?',
-                  a: 'El tiempo depende del tipo de lente, no de la ciudad: esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario; soluciones y gotas: 1 día laborable. Los pedidos recibidos fuera del horario operativo comienzan a procesarse el siguiente día laborable. Todos los pedidos incluyen seguimiento.',
+                  a: 'El tiempo depende del tipo de lente y del destino: esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario; soluciones y gotas: 1 día laborable. Los pedidos recibidos fuera del horario operativo comienzan a procesarse el siguiente día laborable. Todos los pedidos incluyen seguimiento.',
                 },
                 {
                   q: '¿Necesito receta médica para comprar lentes de contacto en RD?',
