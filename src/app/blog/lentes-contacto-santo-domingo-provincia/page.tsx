@@ -37,14 +37,14 @@ export default function Page() {
             "description": "Compra lentes de contacto con entrega en Santo Domingo (provincia). ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h para lentes esféricos. Sin salir de casa. Pago con AZUL.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-07-24", "dateModified": "2026-07-24",
+            "datePublished": "2026-07-24", "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/lentes-contacto-santo-domingo-provincia", "inLanguage": "es-DO",
             "about": { "@type": "Place", "name": "Santo Domingo (provincia)", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra) en 24 a 72 horas para lentes esféricos. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "El envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
-              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 a 72 horas hábiles para la mayoría de los pedidos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
+              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 a 72 horas hábiles para la mayoría de los pedidos. No se garantiza entrega el mismo día; el plazo estándar es de 24 a 72 horas para productos disponibles." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
