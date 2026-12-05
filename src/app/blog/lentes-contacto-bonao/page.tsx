@@ -43,7 +43,7 @@ export default function Page() {
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Bonao?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Bonao y la provincia de Monseñor Nouel en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Bonao?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Bonao se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
+              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Bonao?", "acceptedAnswer": { "@type": "Answer", "text": "El envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Bonao?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Bonao es en 24-72 horas hábiles para la mayoría de los pedidos. El plazo de transporte estimado para el interior es de 24 a 72 horas." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Bonao?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
@@ -73,7 +73,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Bonao nunca fue tan fácil. ContactGo entrega directamente en Bonao y la provincia de Monseñor Nouel en 24-72 horas — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, a través de distribuidores autorizados.</p>
+          <p>Comprar lentes de contacto en Bonao nunca fue tan fácil. ContactGo entrega directamente en Bonao y la provincia de Monseñor Nouel en 24-72 horas — sin necesidad de visitar ninguna tienda. 28 productos activos de las marcas más reconocidas del mundo, a través de distribuidores autorizados.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Bonao</h2>
@@ -92,7 +92,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo recibir lentes en Bonao?</h2>
             <div className="space-y-3">
               {[
-                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
+                { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. 28 productos activos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Bonao', desc: 'Al hacer checkout, ingresa tu dirección exacta en Bonao y la provincia de Monseñor Nouel.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
                 { paso: '4', titulo: 'Recibe en 24-72h', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
@@ -132,7 +132,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Bonao en 24-72h</h3>
-          <p className="text-sm text-gray-500 mb-4">a través de distribuidores autorizados · Directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
+          <p className="text-sm text-gray-500 mb-4">a través de distribuidores autorizados ·  Pago seguro con AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
