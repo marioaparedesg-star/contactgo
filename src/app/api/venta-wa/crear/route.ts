@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
     const ids = items.map((i: any) => i.product_id).filter(Boolean)
     const { data: productos, error: prodErr } = await sb
       .from('products')
-      .select('id, nombre, precio, activo')
+      .select('id, nombre, precio, activo, archivado')
       .in('id', ids)
 
     if (prodErr) return NextResponse.json({ error: prodErr.message }, { status: 500 })
@@ -49,7 +49,7 @@ export async function POST(req: NextRequest) {
     try {
       itemsFinal = items.map((i: any) => {
         const p = mapProd.get(i.product_id)
-        if (!p) throw new Error(`Producto no encontrado: ${i.product_id}`)
+        if (!p || !p.activo || p.archivado) throw new Error('Uno de los productos ya no está disponible.')
         const precio = i.precio != null && Number(i.precio) > 0 ? Number(i.precio) : Number(p.precio)
         return {
           product_id: i.product_id,
