@@ -338,7 +338,7 @@ const FAQS_BY_TYPE: Record<string, { q: string; a: string }[]> = {
 
 const FAQS_GENERAL = [
   { q: '¿Hacen envíos a toda República Dominicana?', a: 'Los plazos de entrega son iguales en todo el país: esféricos y lentes de colores, de 24 a 72 horas; multifocales, de 1 a 5 días; tóricos bajo pedido, de 25 a 45 días.' },
-  { q: '¿Los productos son directo del fabricante?', a: 'Sí. Todos los productos de ContactGo son directo del fabricante o su distribuidor autorizado en el país, con código de autenticidad. Nunca vendemos imitaciones.' },
+  { q: '¿Cómo garantizan la autenticidad de los productos?', a: 'Trabajamos a través de canales de distribución autorizados. Los productos se entregan sellados y en su empaque original, con la información de lote y vencimiento indicada por el fabricante.' },
   { q: '¿Puedo devolver mi pedido?', a: 'Sí, en 30 días si el producto viene defectuoso o no es lo que pediste. Los lentes sin abrir y en su empaque original también son elegibles para devolución.' },
 ]
 
