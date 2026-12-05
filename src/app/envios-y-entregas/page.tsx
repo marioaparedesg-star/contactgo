@@ -23,7 +23,6 @@ const shippingSettingsSchema = {
     {
       "@type": "ShippingRateSettings",
       "@id": "https://www.contactgo.net/envios-y-entregas#gran-santo-domingo",
-      "shippingLabel": "DO-standard",
       "shippingDestination": [
         { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
         { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo" },
@@ -42,7 +41,6 @@ const shippingSettingsSchema = {
     {
       "@type": "ShippingRateSettings",
       "@id": "https://www.contactgo.net/envios-y-entregas#interior",
-      "shippingLabel": "DO-standard",
       "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
       "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
       "freeShippingThreshold": { "@type": "MonetaryAmount", "value": "8000", "currency": "DOP" }
