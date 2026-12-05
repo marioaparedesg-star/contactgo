@@ -141,7 +141,7 @@ export default async function Page() {
             <p>Los lentes de contacto de color requieren el mismo cuidado que los lentes transparentes. Como son mensuales, necesitas solución multipropósito para limpiarlos y almacenarlos:</p>
             <div className="space-y-2 mt-3">
               {[
-                { nombre: 'Opti-Free Puremoist 90ml', precio: 'RD$750', slug: 'opti-free-puremoist-solucion-multiproposito-dominicana' },
+                { nombre: 'Opti-Free Puremoist 90ml', precio: 'RD$650', slug: 'opti-free-puremoist-solucion-multiproposito-dominicana' },
                 { nombre: 'Dream Eye Solución 80ml', precio: 'RD$750', slug: 'dream-eye-solucion-lentes-contacto-dominicana' },
               ].map(s => (
                 <Link key={s.slug} href={`/producto/${s.slug}`} className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all">
@@ -157,7 +157,7 @@ export default async function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los Air Optix COLORS cuestan RD$1,990 la caja de 2 lentes (uso mensual) y los Air Optix COLORS RD$1,990. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo, Air Optix COLORS cuesta {formatPrecio(precio)} la caja de 2 lentes (uso mensual). Consulta la ficha para confirmar colores y disponibilidad.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de contacto de colores necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -173,7 +173,7 @@ export default async function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. ContactGo entrega Air Optix COLORS en toda la República Dominicana en al siguiente día laborable. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. ContactGo entrega Air Optix COLORS en toda la República Dominicana al siguiente día laborable. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué tonos de Air Optix COLORS están disponibles?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
