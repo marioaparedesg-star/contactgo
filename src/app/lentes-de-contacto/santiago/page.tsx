@@ -7,11 +7,11 @@ import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto en Santiago RD | Envío a Domicilio — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Santiago. ACUVUE, Biofinity y Air Optix de canales de distribución autorizados. Envío RD$350. Entrega según el tipo de lente. Los esféricos se entregan en 24 a 72 horas.',
+  description: 'Compra lentes de contacto con entrega en Santiago. ACUVUE, Biofinity y Air Optix de canales de distribución autorizados. Envío RD$350. Entrega según el tipo de lente. Los esféricos se entregan según el tipo de lente y su disponibilidad.',
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto/santiago' },
   openGraph: {
     title: 'Lentes de Contacto en Santiago | ContactGo',
-    description: 'Plazos: esféricos 24 a 72 horas; color, siguiente día laborable; multifocales 1 a 5 días laborables; tóricos 25 a 45 días calendario. Directo del fabricante.',
+    description: 'Plazos: esféricos según el tipo de lente y su disponibilidad; color, siguiente día laborable; multifocales 1 a 5 días laborables; tóricos 25 a 45 días calendario. Directo del fabricante.',
     url: 'https://www.contactgo.net/lentes-de-contacto/santiago',
     locale: 'es_DO', siteName: 'ContactGo', type: 'website',
   },
