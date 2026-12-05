@@ -223,7 +223,7 @@ export default function Page() {
                     ['Biofinity 6u', 'Mensual', 'RD$3,650'],
                     ['clariti 1 day 30u', 'Diario', 'RD$3,050'],
                     ['BL ULTRA 6u', 'Mensual', 'RD$4,500'],
-                    ['Air Optix Colors 2u', 'Mensual/color', 'RD$2,000'],
+                    ['Air Optix Colors 2u', 'Mensual/color', 'RD$1,990'],
                     ['Lunare Tri-Kolor 2u', 'Color', 'RD$1,990'],
                   ].map(([prod, tipo, precio], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
