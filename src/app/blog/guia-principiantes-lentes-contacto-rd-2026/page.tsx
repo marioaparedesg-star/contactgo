@@ -74,7 +74,7 @@ export default function Page() {
         <li>❌ Más caros a largo plazo</li>
         <li>❌ Más residuo plástico</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 30 lentes = 15 días de uso. Un mes ~ RD$3,700. Un año ~ RD$44,000.</p>
+      <p><strong>Costo:</strong> caja de 30 lentes = 15 días para ambos ojos. A RD$3,350 por caja, calcula 2 cajas al mes: aproximadamente RD$6,700 mensuales o RD$80,400 al año.</p>
 
       <h3>Lentes mensuales</h3>
       <ul>
@@ -85,7 +85,7 @@ export default function Page() {
         <li>❌ Necesitas comprar solución multipropósito</li>
         <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,340. Un año ~ RD$16,100 + solución RD$12,000 = <strong>RD$28,100 anuales</strong>.</p>
+      <p><strong>Costo:</strong> caja de 6 lentes = aproximadamente 3 meses para ambos ojos si comparten graduación. Con Biofinity a RD$3,650, equivale a unos RD$1,217 al mes; la solución se calcula aparte.</p>
 
       <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
 
