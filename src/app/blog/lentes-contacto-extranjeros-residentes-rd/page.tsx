@@ -21,7 +21,7 @@ export default function Page() {
   const FAQS = [
                 { q: "¿Puedo comprar lentes de contacto en RD con receta de mi país de origen?", a: "Sí. La notación de graduación (SPH, CYL, AXIS, BC, DIA) es estándar internacional, así que tu receta de Estados Unidos, Canadá o Europa funciona igual en República Dominicana." },
                 { q: "¿Necesito hacerme un examen de la vista de nuevo en RD?", a: "No es obligatorio si ya tienes tu receta vigente de tu país. Solo se recomienda un nuevo examen si tu receta tiene más de un año o has notado cambios en tu visión." },
-                { q: "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", a: "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, en 24-72 horas según la ubicación exacta." },
+                { q: "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", a: "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, según el tipo de lente y su disponibilidad según la ubicación exacta." },
                 { q: "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", a: "Sí, el sistema de pago acepta tarjetas VISA y Mastercard internacionales a través de AZUL/Banco Popular." }
   ]
 
@@ -41,7 +41,7 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Puedo comprar lentes de contacto en RD con receta de mi país de origen?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La notación de graduación (SPH, CYL, AXIS, BC, DIA) es estándar internacional, así que tu receta de Estados Unidos, Canadá o Europa funciona igual en República Dominicana." } },
               { "@type": "Question", "name": "¿Necesito hacerme un examen de la vista de nuevo en RD?", "acceptedAnswer": { "@type": "Answer", "text": "No es obligatorio si ya tienes tu receta vigente de tu país. Solo se recomienda un nuevo examen si tu receta tiene más de un año o has notado cambios en tu visión." } },
-              { "@type": "Question", "name": "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, en 24-72 horas según la ubicación exacta." } },
+              { "@type": "Question", "name": "¿ContactGo entrega en zonas de expatriados como Sosúa, Cabarete o Las Terrenas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, entregamos en toda República Dominicana, incluyendo las zonas norte con alta población extranjera, según el tipo de lente y su disponibilidad según la ubicación exacta." } },
               { "@type": "Question", "name": "¿Puedo pagar con tarjeta de crédito de mi banco extranjero?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, el sistema de pago acepta tarjetas VISA y Mastercard internacionales a través de AZUL/Banco Popular." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
