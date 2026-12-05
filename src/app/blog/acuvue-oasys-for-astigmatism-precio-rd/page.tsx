@@ -28,7 +28,7 @@ export default function Page() {
     { q: '¿Cuánto cuestan los ACUVUE Oasys for Astigmatism en RD?', a: 'En ContactGo el ACUVUE Oasys for Astigmatism cuesta RD$6,250 la caja de 6 lentes (uso quincenal). El 1-DAY ACUVUE Moist for Astigmatism también está disponible a RD$5,800 la caja de 30 lentes.' },
     { q: '¿Qué es el ACUVUE Oasys for Astigmatism?', a: 'Es un lente de contacto quincenal diseñado específicamente para personas con astigmatismo. Combina la tecnología HYDRACLEAR® Plus con el sistema BLINK STABILISED® que mantiene el lente orientado correctamente con cada parpadeo para una visión nítida constante.' },
     { q: '¿Sirve el ACUVUE Oasys normal para el astigmatismo?', a: 'No. El ACUVUE Oasys estándar es para miopía e hipermetropía sin astigmatismo. Para astigmatismo necesitas específicamente el ACUVUE Oasys for Astigmatism o el 1-DAY ACUVUE Moist for Astigmatism.' },
-    { q: '¿Cuántos cilindros corrige el ACUVUE Oasys for Astigmatism?', a: 'El ACUVUE Oasys for Astigmatism está disponible en CYL de -0.75, -1.25, -1.75 y -2.25. Para cilindros mayores (-2.75 o más), otras opciones como Biofinity XR Toric pueden ser más adecuadas.' },
+    { q: '¿Cuántos cilindros corrige el ACUVUE Oasys for Astigmatism?', a: 'El ACUVUE Oasys for Astigmatism está disponible en CYL de -0.75, -1.25, -1.75, -2.25 y -2.75. Para cilindros mayores (-2.75 o más), otras opciones como Biofinity XR Toric pueden ser más adecuadas.' },
     { q: '¿Cómo sé si necesito lentes tóricos?', a: 'Si tu receta tiene valores de CYL (cilindro) y AXIS (eje), entonces tienes astigmatismo y necesitas lentes tóricos. Puedes verificarlo con nuestra calculadora de receta gratuita.' },
     { q: '¿Dónde comprar ACUVUE Oasys for Astigmatism en República Dominicana?', a: 'ContactGo ofrece el ACUVUE Oasys for Astigmatism y el 1-DAY ACUVUE Moist for Astigmatism con entrega de 25 a 45 días. Son a través de canales de distribución autorizados.' },
   ]
@@ -197,7 +197,7 @@ export default function Page() {
               <p><strong>OD (ojo derecho):</strong> SPH -2.50 / CYL -1.25 / AXIS 90°</p>
               <p className="mt-1"><strong>OI (ojo izquierdo):</strong> SPH -3.00 / CYL -0.75 / AXIS 180°</p>
             </div>
-            <p className="mt-3 text-sm">Si ves <strong>CYL y AXIS</strong> en tu receta, necesitas lentes tóricos. El ACUVUE Oasys for Astigmatism cubre CYL de -0.75 a -2.25. ¿Tu CYL es mayor? Consulta el <Link href="/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana" className="text-primary-600 hover:underline">Biofinity XR Toric</Link> o escríbenos por WhatsApp.</p>
+            <p className="mt-3 text-sm">Si ves <strong>CYL y AXIS</strong> en tu receta, necesitas lentes tóricos. El ACUVUE Oasys for Astigmatism cubre CYL de -0.75 a -2.75. ¿Tu CYL es mayor? Consulta el <Link href="/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana" className="text-primary-600 hover:underline">Biofinity XR Toric</Link> o escríbenos por WhatsApp.</p>
           </section>
 
           <section id="comparativa">
