@@ -25,7 +25,7 @@ export default function AvisoLegalPage() {
           </section>
           <section>
             <h2 className="font-bold text-gray-900 text-base mb-2">2. Contacto</h2>
-            <p>Para consultas relacionadas con el sitio, productos, pedidos o privacidad, puedes comunicarte por correo electrónico a <a className="text-primary-600 underline" href="mailto:info@contactgo.net">info@contactgo.net</a> o por WhatsApp al <a className="text-primary-600 underline" href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>.</p>
+            <p>Para consultas relacionadas con el sitio, productos, pedidos o privacidad, puedes comunicarte por correo electrónico a <a className="text-primary-600 underline" href="mailto:info@contactgo.net">info@contactgo.net</a> o por WhatsApp al <a className="text-primary-600 underline" href="/whatsapp" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>.</p>
           </section>
           <section>
             <h2 className="font-bold text-gray-900 text-base mb-2">3. Propiedad intelectual</h2>
