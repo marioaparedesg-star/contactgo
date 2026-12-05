@@ -37,13 +37,13 @@ export default function Page() {
             "description": "Compra lentes de contacto con entrega en Punta Cana, La Altagracia. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h. Sin salir de casa. Pago con AZUL.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-06-20", "dateModified": "2026-06-20",
+            "datePublished": "2026-06-20", "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/lentes-contacto-punta-cana-entrega", "inLanguage": "es-DO",
             "about": { "@type": "Place", "name": "Punta Cana", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Punta Cana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Bávaro, Cap Cana y toda La Altagracia en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Punta Cana?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Punta Cana se calcula al momento del checkout. Los pedidos superiores a el envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
+              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Punta Cana?", "acceptedAnswer": { "@type": "Answer", "text": "El envío a Punta Cana cuesta RD$350; es gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Punta Cana?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Punta Cana es en 24-72 horas hábiles para la mayoría de los pedidos. El plazo de transporte estimado para el interior es de 24 a 72 horas." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Punta Cana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
