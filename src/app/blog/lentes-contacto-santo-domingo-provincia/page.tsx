@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto en Santo Domingo (provincia) — Entrega a domicilio 2026 — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Santo Domingo (provincia). ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
+  description: 'Compra lentes de contacto con entrega en Santo Domingo (provincia). ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-santo-domingo-provincia' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto en Santo Domingo (provincia) — Entrega a tu puerta 2026',
@@ -19,11 +19,11 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const MARCAS = [
-    { nombre: 'ACUVUE® Oasys', precio: 'RD$3,700', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
+    { nombre: 'ACUVUE® Oasys', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
     { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
     { nombre: 'Biofinity®', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
     { nombre: '1-DAY ACUVUE® MOIST®', precio: 'RD$3,350', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
-    { nombre: 'Air Optix® COLORS', precio: 'RD$2,000', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
+    { nombre: 'Air Optix® COLORS', precio: 'RD$1,990', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
     { nombre: 'Bausch+Lomb ULTRA®', precio: 'RD$3,750', slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
   ]
 
@@ -44,7 +44,7 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra) según el tipo de lente y su disponibilidad para lentes esféricos. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío se calcula al momento del checkout según tu dirección exacta. Consulta el costo exacto al agregar tu dirección de entrega." } },
-              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
+              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas para lentes esféricos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -95,7 +95,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Santo Domingo (provincia)', desc: 'Al hacer checkout, ingresa tu dirección exacta en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra).' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24-72h para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
+                { paso: '4', titulo: 'Recibe en 24-48h para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
