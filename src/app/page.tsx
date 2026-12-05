@@ -71,7 +71,7 @@ async function getFeaturedProducts(): Promise<{ products: Product[], reseñasCou
     products: (data ?? []) as unknown as Product[],
     reseñasCount: reseñasCount ?? 0,
     reseñasAvg,
-    precioOasys: oasysData ? Number(oasysData.precio) : 3350,
+    precioOasys: oasysData ? Number(oasysData.precio) : 3875,
     preciosHero,
   }
 }
@@ -80,7 +80,7 @@ const SCHEMA_ORG = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "¿Cuánto tarda el envío en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "24 a 72 horas para lentes esféricos y de colores en todo el país." } },
+    { "@type": "Question", "name": "¿Cuánto tarda el envío en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Los productos disponibles suelen entregarse en 24 a 72 horas; el plazo depende de la ubicación, disponibilidad y tipo de lente. Los productos especiales pueden requerir más tiempo." } },
     { "@type": "Question", "name": "¿Son certificados los lentes de ContactGo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trabajamos con productos de marcas reconocidas y distribuidores autorizados. Nunca vendemos imitaciones." } },
     { "@type": "Question", "name": "¿Necesito receta médica?", "acceptedAnswer": { "@type": "Answer", "text": "Para lentes graduados sí. Para lentes de color sin graduación no es necesaria." } },
     { "@type": "Question", "name": "¿Cómo pago mis lentes?", "acceptedAnswer": { "@type": "Answer", "text": "Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa a través de AZUL, nuestra plataforma de procesamiento de pagos. ContactGo no almacena los datos de tu tarjeta." } }
