@@ -58,7 +58,7 @@ export default function Page() {
       <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,390) pero excelente para uso en aire acondicionado o pantallas.</p>
 
       <h3>🥇 Mejor lente mensual: Biofinity de CooperVision</h3>
-      <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilm (hidrogel de silicona) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$3,650</strong>. Muy buen ratio calidad/precio.</p>
+      <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilcon A (silicona hidrogel) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$3,650</strong>. Muy buen ratio calidad/precio.</p>
       <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Un poco más caro (RD$3,875) pero superior en confort para usuarios de pantallas o entornos secos.</p>
 
       <h3>🥇 Mejor lente para astigmatismo: Biofinity Toric</h3>
@@ -70,7 +70,7 @@ export default function Page() {
       <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
 
       <h3>🥇 Mejor lente de color: AIR OPTIX COLORS</h3>
-      <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Precio de catálogo: <strong>RD$1,990</strong> por caja. Consulta en la ficha las graduaciones y tonos disponibles. Mensual.</p>
+      <p>AIR OPTIX COLORS es una opción de lentes de color disponible en el catálogo activo de ContactGo. Consulta en la ficha los tonos y graduaciones disponibles. Precio de catálogo: <strong>RD$1,990</strong> por caja. Mensual.</p>
 
       <h2>Ranking según tu tipo de usuario</h2>
 
