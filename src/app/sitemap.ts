@@ -16,7 +16,6 @@ export default async function sitemap() {
   // Esta URL ya no representa un producto activo; se conserva como referencia no indexable.
   const blogSlugs = BLOG_SLUGS.filter((slug) => !['acuvue-2-precio-republica-dominicana', 'biotrue-oneday-precio-republica-dominicana', 'refresh-tears-precio-republica-dominicana', 'refresh-optive-precio-republica-dominicana', 'proclear-sphere-precio-republica-dominicana', 'proclear-vs-air-optix-comparacion-rd', 'proclear-vs-biofinity-comparacion-rd'].includes(slug))
 
-  const now = new Date()
 
   const staticUrls = [
     { url: 'https://www.contactgo.net',                                             priority: 1.00, changeFrequency: 'daily'   },
@@ -54,7 +53,7 @@ export default async function sitemap() {
 
   const productUrls = (products ?? []).map(p => ({
     url: `https://www.contactgo.net/producto/${p.slug || p.id}`,
-    lastModified: p.updated_at ? new Date(p.updated_at) : now,
+    lastModified: p.updated_at ? new Date(p.updated_at) : undefined,
     changeFrequency: 'weekly' as const,
     priority: 0.85,
   }))
