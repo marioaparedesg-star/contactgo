@@ -260,7 +260,7 @@ export default function Page() {
                 { paso: '2', titulo: 'Selecciona tu producto', desc: 'Busca "Air Optix HydraGlyde" en nuestro catálogo o haz clic en el botón de arriba para ir directamente al producto.' },
                 { paso: '3', titulo: 'Elige tu graduación', desc: 'Ingresa el SPH de cada ojo según tu receta. Para dos ojos con diferente graduación, puedes seleccionarla individualmente.' },
                 { paso: '4', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta de crédito/débito a través de AZUL/Banco Popular. El proceso es 100% seguro.' },
-                { paso: '5', titulo: 'Entrega según tipo de lente y destino', desc: 'Te contactamos para coordinar la entrega. Esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país; multifocales y tóricos tienen plazos según su categoría.' },
+                { paso: '5', titulo: 'Entrega según tipo de lente y destino', desc: `Te contactamos para coordinar la entrega. ${getDeliveryPolicyText()}` },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{paso}</div>
