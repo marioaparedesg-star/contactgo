@@ -252,7 +252,7 @@ export default function Page() {
                 { paso: '2', titulo: 'Aplica gotas lubricantes o solución salina', desc: 'Varias veces durante 5-10 minutos. Esto rehidrata el lente y la superficie ocular.' },
                 { paso: '3', titulo: 'Parpadea suavemente', desc: 'Cuando el lente se mueva libremente, ya puedes retirarlo con cuidado.' },
                 { paso: '4', titulo: 'Descansa el ojo', desc: 'No vuelvas a ponerte lentes ese día. Usa tus gafas si las tienes.' },
-                { paso: '5', titulo: 'Observa los síntomas', desc: 'Si tienes dolor, visión borrosa persistente, enrojecimiento intenso o secreción en las siguientes 24-48h, consulta al oftalmólogo.' },
+                { paso: '5', titulo: 'Observa los síntomas', desc: 'Si tienes dolor, visión borrosa persistente, enrojecimiento intenso o secreción en las siguientes 24-72h, consulta al oftalmólogo.' },
                 { paso: '6', titulo: 'Desecha el lente si es reutilizable', desc: 'Un lente que ha estado toda la noche en el ojo debe desecharse aunque le quede vida útil.' },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 text-sm p-3 bg-blue-50 rounded-xl">
@@ -359,7 +359,7 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Qué pasa si duermo con lentes de contacto una noche?', a: 'Una sola noche aumenta el riesgo de infección hasta 8 veces. Al despertar, aplica solución para hidratar el lente antes de retirarlo. Observa los síntomas durante las siguientes 24-48 horas y descansa el ojo.' },
+                { q: '¿Qué pasa si duermo con lentes de contacto una noche?', a: 'Una sola noche aumenta el riesgo de infección hasta 8 veces. Al despertar, aplica solución para hidratar el lente antes de retirarlo. Observa los síntomas durante las siguientes 24-72 horas y descansa el ojo.' },
                 { q: '¿Cuánto tiempo puede durar el daño?', a: 'Depende de si se produce infección y de su gravedad. Una infección bacteriana tratada a tiempo generalmente se resuelve en días sin secuelas. Una queratitis grave sin tratar puede dejar daño permanente.' },
                 { q: '¿Existen lentes de contacto para dormir?', a: 'Sí, los lentes de ortoqueratología (Ortho-K) están diseñados para usarse de noche y remodelан la córnea mientras duermes. Deben ser prescritos por un especialista.' },
                 { q: '¿Qué hago si me dormí con los lentes puestos?', a: 'No los retires de inmediato. Aplica gotas lubricantes o solución salina y parpadea suavemente hasta que el lente se mueva con libertad. Luego retíralo con cuidado y descansa los ojos.' },
