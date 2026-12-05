@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Air Optix HydraGlyde precio en RD 2026 — ContactGo',
-  description: 'Precio de Air Optix Plus HydraGlyde en República Dominicana. Disponibles desde RD$3,700. Entrega según tipo de lente y destino. Originales de Alcon con garantía de autenticidad.',
+  description: 'Precio de Air Optix Plus HydraGlyde en República Dominicana. Disponibles desde RD$3,700. Entrega según tipo de lente y destino. Trabajamos a través de canales de distribución autorizados.',
   alternates: { canonical: 'https://www.contactgo.net/blog/air-optix-hydraglyde-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
@@ -91,7 +91,7 @@ export default function Page() {
             <span className="text-4xl font-black text-gray-900">RD$3,700</span>
             <span className="text-gray-500 text-sm">caja de 6 lentes</span>
           </div>
-          <p className="text-xs text-gray-500 mt-1">≈ RD$729 por lente · Lente mensual por ojo</p>
+          <p className="text-xs text-gray-500 mt-1">≈ RD$617 por lente · Lente mensual por ojo</p>
           <div className="flex flex-col sm:flex-row gap-2 mt-4">
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana"
               className="flex-1 bg-teal-600 text-white font-bold px-5 py-3 rounded-xl text-sm text-center hover:bg-teal-700 transition-colors">
@@ -146,7 +146,7 @@ export default function Page() {
 
             <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4 text-sm">
               <p className="font-bold text-green-800 mb-1">🚀 Entrega según tipo de lente y destino</p>
-              <p className="text-green-700">Entrega: esféricos, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.</p>
+              <p className="text-green-700">Entrega: esféricos, 24–48 horas en Santo Domingo y Santiago y 24–72 horas en el resto del país; multifocales, 1–5 días; tóricos, 25–45 días.</p>
             </div>
           </section>
 
@@ -230,7 +230,7 @@ export default function Page() {
                     ['Dk/t (oxígeno)', '138', '147'],
                     ['Tecnología', 'HydraGlyde + SmartShield', 'HYDRACLEAR Plus'],
                     ['Precio en RD', 'RD$3,700 (6u)', 'RD$3,350 (6u)'],
-                    ['Precio por día de uso', '~RD$73', '~RD$92'],
+                    ['Reemplazo', 'Mensual', 'Mensual'],
                     ['Mejor para', 'Uso diario extendido, pantallas', 'Sensibilidad, cambio frecuente'],
                   ].map(([c, ao, ac], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -259,7 +259,7 @@ export default function Page() {
                 { paso: '2', titulo: 'Selecciona tu producto', desc: 'Busca "Air Optix HydraGlyde" en nuestro catálogo o haz clic en el botón de arriba para ir directamente al producto.' },
                 { paso: '3', titulo: 'Elige tu graduación', desc: 'Ingresa el SPH de cada ojo según tu receta. Para dos ojos con diferente graduación, puedes seleccionarla individualmente.' },
                 { paso: '4', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta de crédito/débito a través de AZUL/Banco Popular. El proceso es 100% seguro.' },
-                { paso: '5', titulo: 'Entrega según tipo de lente y destino', desc: 'Te contactamos para coordinar la entrega. Esféricos: 24 a 72 horas en todo el país; multifocales y tóricos tienen plazos según su categoría.' },
+                { paso: '5', titulo: 'Entrega según tipo de lente y destino', desc: 'Te contactamos para coordinar la entrega. Esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país; multifocales y tóricos tienen plazos según su categoría.' },
               ].map(({ paso, titulo, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{paso}</div>
@@ -319,7 +319,7 @@ export default function Page() {
 
         <div className="mt-8 bg-gradient-to-br from-teal-50 to-blue-50 border border-teal-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Air Optix HydraGlyde — en tu puerta en 24h</h3>
-          <p className="text-sm text-gray-600 mb-4">directo del fabricante de Alcon · Directo del fabricante · Entrega en toda República Dominicana</p>
+          <p className="text-sm text-gray-600 mb-4">a través de canales de distribución autorizados de Alcon · Canales de distribución autorizados · Entrega en toda República Dominicana</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana"
               className="inline-flex items-center justify-center gap-2 bg-teal-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-700 transition-colors text-sm">
