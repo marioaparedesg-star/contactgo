@@ -11,7 +11,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/envios-y-entregas' },
   title: 'Envíos y Entregas | ContactGo — Lentes de Contacto RD',
-  description: 'Información sobre envíos y entregas de lentes de contacto en República Dominicana. Esféricos: Entrega en 24 a 72 horas en todo el país. Los tiempos estimados de entrega varían según el tipo de lente.',
+  description: 'Información sobre envíos y entregas de lentes de contacto en República Dominicana. Esféricos: 1 a 3 días laborables. Color: siguiente día laborable. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.',
 }
 
 export default function EnviosPage() {
@@ -32,9 +32,9 @@ export default function EnviosPage() {
             <p className="text-gray-500 text-sm mb-4">Los plazos se aplican de forma uniforme en todo el país y dependen del tipo de lente.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
-                <p className="font-bold text-green-800 text-lg mb-1">🚀 24 a 72 horas</p>
+                <p className="font-bold text-green-800 text-lg mb-1">🚀 1 a 3 días laborables</p>
                 <p className="text-green-700 text-sm font-semibold mb-2">Lentes esféricos</p>
-                <p className="text-gray-600 text-sm">Entrega de 24 a 72 horas en todo el país.</p>
+                <p className="text-gray-600 text-sm">Entrega de 1 a 3 días laborables para esféricos; los demás plazos dependen del tipo de lente.</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
                 <p className="font-bold text-amber-800 text-lg mb-1">📦 1 a 5 días</p>
@@ -47,9 +47,9 @@ export default function EnviosPage() {
                 <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de 25 a 45 días.</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
-                <p className="font-bold text-pink-800 text-lg mb-1">🚀 24 a 72 horas</p>
+                <p className="font-bold text-pink-800 text-lg mb-1">🚀 1 a 3 días laborables</p>
                 <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
-                <p className="text-gray-600 text-sm">Entrega de 24 a 72 horas en todo el país.</p>
+                <p className="text-gray-600 text-sm">Entrega de 1 a 3 días laborables para esféricos; los demás plazos dependen del tipo de lente.</p>
               </div>
               <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
                 <p className="font-bold text-teal-800 text-lg mb-1">🚀 24 horas</p>
