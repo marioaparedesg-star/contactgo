@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys Astigmatism precio en RD 2026 — ContactGo',
-  description: 'Precio de ACUVUE Oasys for Astigmatism en República Dominicana: RD$5,800 la caja de 6. También 1-DAY ACUVUE Moist Astig. Entrega de 25 a 45 días. Originales J&J.',
+  description: 'Precio de ACUVUE Oasys for Astigmatism en República Dominicana: RD$6,250 la caja de 6. También 1-DAY ACUVUE Moist Astig. Entrega de 25 a 45 días. Originales J&J.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-oasys-for-astigmatism-precio-rd' },
   openGraph: {
     type: 'article',
@@ -25,7 +25,7 @@ export default function Page() {
   ]
 
   const FAQS = [
-    { q: '¿Cuánto cuestan los ACUVUE Oasys for Astigmatism en RD?', a: 'En ContactGo el ACUVUE Oasys for Astigmatism cuesta RD$5,800 la caja de 6 lentes (uso quincenal). El 1-DAY ACUVUE Moist for Astigmatism también está disponible a RD$5,800 la caja de 30 lentes.' },
+    { q: '¿Cuánto cuestan los ACUVUE Oasys for Astigmatism en RD?', a: 'En ContactGo el ACUVUE Oasys for Astigmatism cuesta RD$6,250 la caja de 6 lentes (uso quincenal). El 1-DAY ACUVUE Moist for Astigmatism también está disponible a RD$6,250 la caja de 30 lentes.' },
     { q: '¿Qué es el ACUVUE Oasys for Astigmatism?', a: 'Es un lente de contacto quincenal diseñado específicamente para personas con astigmatismo. Combina la tecnología HYDRACLEAR® Plus con el sistema BLINK STABILISED® que mantiene el lente orientado correctamente con cada parpadeo para una visión nítida constante.' },
     { q: '¿Sirve el ACUVUE Oasys normal para el astigmatismo?', a: 'No. El ACUVUE Oasys estándar es para miopía e hipermetropía sin astigmatismo. Para astigmatismo necesitas específicamente el ACUVUE Oasys for Astigmatism o el 1-DAY ACUVUE Moist for Astigmatism.' },
     { q: '¿Cuántos cilindros corrige el ACUVUE Oasys for Astigmatism?', a: 'El ACUVUE Oasys for Astigmatism está disponible en CYL de -0.75, -1.25, -1.75 y -2.25. Para cilindros mayores (-2.75 o más), otras opciones como Biofinity XR Toric pueden ser más adecuadas.' },
@@ -151,7 +151,7 @@ export default function Page() {
                   {[
                     ['Reemplazo', 'Quincenal (14 días)', 'Diario (1 día)'],
                     ['Presentación', '6 lentes por caja', '30 lentes por caja'],
-                    ['Precio en RD', 'RD$5,800', 'RD$5,800'],
+                    ['Precio en RD', 'RD$6,250', 'RD$6,250'],
                     ['Reemplazo', 'Quincenal', 'Diario'],
                     ['Requiere solución', 'Sí', 'No'],
                     ['Higiene', 'Buena', 'Máxima'],
@@ -214,11 +214,11 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    { nombre: 'ACUVUE Oasys for Astig.', precio: 'RD$5,800', tipo: 'Quincenal', cyl: '-2.25', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
-                    { nombre: '1-DAY ACUVUE Moist Astig.', precio: 'RD$5,800', tipo: 'Diario', cyl: '-1.75', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
+                    { nombre: 'ACUVUE Oasys for Astig.', precio: 'RD$6,250', tipo: 'Quincenal', cyl: '-2.25', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
+                    { nombre: '1-DAY ACUVUE Moist Astig.', precio: 'RD$6,250', tipo: 'Diario', cyl: '-1.75', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
                     { nombre: 'Biofinity® Toric', precio: 'RD$4,800', tipo: 'Mensual', cyl: '-2.25', slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
                     { nombre: 'clariti® 1 day toric', precio: 'RD$4,250', tipo: 'Diario', cyl: '-1.75', slug: 'clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
-                    { nombre: 'Avaira Vitality® Toric', precio: 'RD$4,150', tipo: 'Mensual', cyl: '-2.25', slug: 'avaira-vitality-toric-lentes-astigmatismo-dominicana' },
+                    { nombre: 'Avaira Vitality® Toric', precio: 'RD$4,875', tipo: 'Mensual', cyl: '-2.25', slug: 'avaira-vitality-toric-lentes-astigmatismo-dominicana' },
                     { nombre: 'Biofinity® XR Toric', precio: 'RD$4,800', tipo: 'Mensual', cyl: '-5.75', slug: 'biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
                   ].map(({ nombre, precio, tipo, cyl, slug }, i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
