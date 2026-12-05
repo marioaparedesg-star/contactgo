@@ -17,7 +17,7 @@ const meta: BlogMeta = {
     { q: '¿Cuál es mejor para ojo seco?',
       a: 'Proclear es la línea que CooperVision diseñó específicamente pensando en comodidad para ojo seco — es, de hecho, la única línea de lentes de contacto con indicación específica de la FDA para "comodidad ocular relacionada con sequedad" en Estados Unidos.' },
     { q: '¿Cuál es más económica?',
-      a: 'Proclear Sphere es más económica: RD$3,400 la caja de 6, frente a RD$3,650 de Biofinity.' },
+      a: 'Proclear Sphere no aparece actualmente en el catálogo activo de ContactGo. Biofinity esférico está disponible por RD$3,650 la caja de 6.' },
   ],
   relatedSlugs: [
     'proclear-sphere-precio-republica-dominicana',
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Proclear® Sphere</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,400</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>No disponible actualmente</td><td>RD$3,650</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>Aquaform Technology</td></tr>
           <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Comodidad general + oxígeno</td></tr>
@@ -80,10 +80,10 @@ export default function Page() {
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>
-      <p>Biofinity tiene toda la gama (Toric, XR, XR Toric, Multifocal). Proclear también ofrece <strong>Proclear Multifocal</strong>, <strong>Proclear Multifocal Toric</strong> y <strong>Proclear Multifocal XR</strong> — con el mismo enfoque en comodidad para ojo seco, ahora combinado con corrección de presbicia.</p>
+      <p>Biofinity tiene toda la gama (Toric, XR, XR Toric, Multifocal). Actualmente, el modelo Proclear que aparece en el catálogo activo es <strong>Proclear Multifocal Toric</strong>; otras variantes pueden no estar disponibles.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si tu problema principal es sequedad ocular, <strong>Proclear es la opción diseñada específicamente para eso</strong> — no lo pienses dos veces. Si tus ojos son “normales” y solo buscas la opción más recetada y con más variantes disponibles, <strong>Biofinity</strong> es la apuesta más segura.</p>
+      <p>Si estás considerando Proclear por comodidad ocular, confirma primero la disponibilidad del modelo y consulta con tu especialista si se ajusta a tu caso. Si tus ojos son “normales” y solo buscas la opción más recetada y con más variantes disponibles, <strong>Biofinity</strong> es la apuesta más segura.</p>
 
       <p>¿Quieres ver ambas opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>
