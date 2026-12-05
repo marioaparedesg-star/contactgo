@@ -48,55 +48,21 @@ export default function CajaPage() {
   // abonos, o duplicaría esas entradas que ya se insertan ahí directamente.
   useEffect(() => {
     const syncVentas = async () => {
-      // Solo se agregan ventas pagadas automáticamente por AZUL que todavía
-      // no tengan ningún movimiento de caja. Los abonos manuales ya se registran
-      // al momento de recibirlos y no deben duplicarse.
-      const [{ data: ventas, error: ventasError }, { data: movimientosExistentes, error: movimientosError }] = await Promise.all([
-        sb.from('orders')
-          .select('id,numero_orden,total,pagado_en,cliente_nombre')
-          .eq('pago_estado', 'pagado')
-          .eq('es_prueba', false)
-          .order('pagado_en', { ascending: true })
-          .range(0, 9999),
-        sb.from('cash_movements')
-          .select('order_id')
-          .not('order_id', 'is', null)
-          .range(0, 9999),
-      ])
-
-      if (ventasError || movimientosError) {
-        console.error('[admin/caja] Error sincronizando ventas:', ventasError || movimientosError)
-        toast.error('No se pudieron sincronizar las ventas pagadas con caja')
+      const { data, error } = await sb.rpc('sync_paid_orders_cash')
+      if (error) {
+        console.error('[admin/caja] Error conciliando ventas pagadas:', error.message)
+        toast.error('No se pudieron conciliar las ventas pagadas con caja')
         return
       }
-
-      const existentes = new Set((movimientosExistentes ?? []).map(m => m.order_id).filter(Boolean))
-      const faltantes = (ventas ?? []).filter(v => !existentes.has(v.id))
-      if (!faltantes.length) return
-
-      const { error: insertError } = await sb.from('cash_movements').insert(faltantes.map(v => ({
-        tipo: 'ingreso',
-        categoria: 'venta',
-        descripcion: `Venta ${v.numero_orden} — ${v.cliente_nombre}`,
-        monto: v.total,
-        metodo: 'azul',
-        referencia: v.numero_orden,
-        order_id: v.id,
-        fecha: v.pagado_en ? v.pagado_en.split('T')[0] : new Date().toISOString().split('T')[0],
-      })))
-      if (insertError) {
-        console.error('[admin/caja] Error registrando ventas faltantes:', insertError.message)
-        toast.error('No se pudieron registrar algunas ventas en caja')
-        return
+      const inserted = Number(data?.inserted_count ?? 0)
+      const reconciled = Number(data?.total_reconciled ?? 0)
+      if (inserted > 0) {
+        toast.success(`${inserted} ventas conciliadas · RD$${reconciled.toLocaleString('es-DO')}`)
+        await cargar()
       }
-      await cargar()
     }
     syncVentas()
   }, [])
-
-  const ingresos = movimientos.filter(m=>m.tipo==='ingreso').reduce((s,m)=>s+Number(m.monto),0)
-  const egresos  = movimientos.filter(m=>m.tipo==='egreso').reduce((s,m)=>s+Number(m.monto),0)
-  const saldo    = ingresos - egresos
 
   const guardar = async () => {
     const monto = Number(form.monto)
