@@ -19,9 +19,9 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const FAQS = [
-                { q: "¿Puedo pedir lentes de contacto durante una escala de crucero en RD?", a: "Es posible pero muy ajustado, ya que la entrega estimada de lentes esféricos es de 24 a 72 horas; otros tipos tienen plazos distintos y la mayoría de escalas duran menos de 10 horas. Lo más seguro es pedirlos antes del crucero si te hospedas en tierra unos días, o llevar suficiente cantidad desde casa." },
+                { q: "¿Puedo pedir lentes de contacto durante una escala de crucero en RD?", a: "Es posible pero muy ajustado, ya que la entrega estimada de lentes esféricos depende del tipo de lente y su disponibilidad; otros tipos tienen plazos distintos y la mayoría de escalas duran menos de 10 horas. Lo más seguro es pedirlos antes del crucero si te hospedas en tierra unos días, o llevar suficiente cantidad desde casa." },
                 { q: "¿Qué puertos de crucero tiene República Dominicana?", a: "Los principales son Amber Cove (Puerto Plata), La Romana, Santo Domingo (Sans Souci) y Samaná." },
-                { q: "¿ContactGo entrega cerca de Amber Cove en Puerto Plata?", a: "Sí, entregamos en toda la provincia de Puerto Plata, con un plazo estimado de 24 a 72 horas para lentes esféricos, incluyendo hoteles y zonas cercanas al puerto." },
+                { q: "¿ContactGo entrega cerca de Amber Cove en Puerto Plata?", a: "Sí, entregamos en toda la provincia de Puerto Plata, con un plazo estimado según el tipo de lente y su disponibilidad para lentes esféricos, incluyendo hoteles y zonas cercanas al puerto." },
                 { q: "¿Cuánto tiempo antes debo pedir si voy a embarcar en un crucero desde RD?", a: "Recomendamos pedir con al menos 2-3 días de anticipación a tu hotel antes del embarque para asegurar que llegue a tiempo." }
   ]
 
@@ -39,9 +39,9 @@ export default function Page() {
             "url": "https://www.contactgo.net/blog/lentes-contacto-crucero-puertos-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Puedo pedir lentes de contacto durante una escala de crucero en RD?", "acceptedAnswer": { "@type": "Answer", "text": "Es posible pero muy ajustado, ya que los lentes esféricos tienen una entrega estimada de 24 a 72 horas; otros tipos tienen plazos distintos y la mayoría de escalas duran menos de 10 horas. Lo más seguro es pedirlos antes del crucero si te hospedas en tierra unos días, o llevar suficiente cantidad desde casa." } },
+              { "@type": "Question", "name": "¿Puedo pedir lentes de contacto durante una escala de crucero en RD?", "acceptedAnswer": { "@type": "Answer", "text": "Es posible pero muy ajustado, ya que los lentes esféricos tienen una entrega estimada según el tipo de lente y su disponibilidad; otros tipos tienen plazos distintos y la mayoría de escalas duran menos de 10 horas. Lo más seguro es pedirlos antes del crucero si te hospedas en tierra unos días, o llevar suficiente cantidad desde casa." } },
               { "@type": "Question", "name": "¿Qué puertos de crucero tiene República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Los principales son Amber Cove (Puerto Plata), La Romana, Santo Domingo (Sans Souci) y Samaná." } },
-              { "@type": "Question", "name": "¿ContactGo entrega cerca de Amber Cove en Puerto Plata?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, entregamos en toda la provincia de Puerto Plata, con una entrega estimada de 24 a 72 horas para lentes esféricos, incluyendo hoteles y zonas cercanas al puerto." } },
+              { "@type": "Question", "name": "¿ContactGo entrega cerca de Amber Cove en Puerto Plata?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, entregamos en toda la provincia de Puerto Plata, con una entrega estimada según el tipo de lente y su disponibilidad para lentes esféricos, incluyendo hoteles y zonas cercanas al puerto." } },
               { "@type": "Question", "name": "¿Cuánto tiempo antes debo pedir si voy a embarcar en un crucero desde RD?", "acceptedAnswer": { "@type": "Answer", "text": "Recomendamos pedir con al menos 2-3 días de anticipación a tu hotel antes del embarque para asegurar que llegue a tiempo." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
