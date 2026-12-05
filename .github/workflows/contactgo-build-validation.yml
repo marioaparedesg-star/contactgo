@@ -1,4 +1,5 @@
 name: ContactGo Build Validation
+# La compilación se valida también desde Passkeys CI en el PR.
 on:
   pull_request:
     types: [ready_for_review]
