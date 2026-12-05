@@ -31,7 +31,7 @@ export default function Page() {
             "datePublished": "2026-06-28", "dateModified": "2026-06-28",
             "url": "https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuestan los Avaira Vitality en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo: Avaira Vitality esférico RD$3,350 la caja de 6 (mensual) y Avaira Vitality Toric RD$4,875 la caja de 6. Son los lentes mensuales de silicona hidrogel con mejor precio por día de uso disponibles en RD (precio por caja).'}},{"@type":"Question","name":'¿Son buenos los Avaira Vitality?',"acceptedAnswer":{"@type":"Answer","text":'Sí. Fabricados por CooperVision (la misma empresa del Biofinity), usan la tecnología Aquaform que retiene agua naturalmente. Con un Dk/t de 100, transmiten suficiente oxígeno para uso diario cómodo. Son una excelente relación calidad-precio.'}},{"@type":"Question","name":'¿Avaira Vitality o Biofinity — cuál es mejor?',"acceptedAnswer":{"@type":"Answer","text":'Depende de tu prioridad. Avaira Vitality es más económico (RD$3,350 vs RD$3,650). Biofinity tiene mayor Dk/t (160 vs 100). Para uso diario normal (hasta 10h), Avaira Vitality es suficiente. Para uso muy intensivo (12h+), Biofinity puede ser más cómodo.'}},{"@type":"Question","name":'¿Dónde comprar Avaira Vitality certificados en RD?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo tienes Avaira Vitality y Avaira Vitality Toric a través de canales de distribución autorizados de CooperVision con entrega en 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país para Avaira Vitality esférico; 25 a 45 días para Avaira Vitality Toric. Pago seguro con AZUL/Banco Popular.'}}] },
+            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuestan los Avaira Vitality en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo: Avaira Vitality esférico RD$3,350 la caja de 6 (mensual) y Avaira Vitality Toric RD$4,875 la caja de 6. Son lentes mensuales de silicona hidrogel con precios visibles en el catálogo ContactGo.'}},{"@type":"Question","name":'¿Son buenos los Avaira Vitality?',"acceptedAnswer":{"@type":"Answer","text":'Sí. Fabricados por CooperVision (la misma empresa del Biofinity), usan la tecnología Aquaform que retiene agua naturalmente. Con un Dk/t de 100, transmiten suficiente oxígeno para uso diario cómodo. Son una excelente relación calidad-precio.'}},{"@type":"Question","name":'¿Avaira Vitality o Biofinity — cuál es mejor?',"acceptedAnswer":{"@type":"Answer","text":'Depende de tu prioridad. Avaira Vitality es más económico (RD$3,350 vs RD$3,650). Biofinity tiene mayor Dk/t (160 vs 100). Para uso diario normal (hasta 10h), Avaira Vitality es suficiente. Para uso muy intensivo (12h+), Biofinity puede ser más cómodo.'}},{"@type":"Question","name":'¿Dónde comprar Avaira Vitality certificados en RD?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo tienes Avaira Vitality y Avaira Vitality Toric a través de canales de distribución autorizados de CooperVision con entrega en 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país para Avaira Vitality esférico; 25 a 45 días para Avaira Vitality Toric. Pago seguro con AZUL/Banco Popular.'}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -79,7 +79,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-400 mt-2">*Precio por caja de 6 lentes. precio por caja por ojo (esférico). Precio consultado en el catálogo vigente.</p>
+          <p className="text-xs text-gray-400 mt-2">*Precio por caja de 6 lentes. Consulta el precio vigente en la ficha antes de comprar.</p>
         </section>
         <section id="que-es">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Qué son los Avaira Vitality?</h2>
@@ -111,7 +111,7 @@ export default function Page() {
                   ['Material', 'Enfilcon A', 'Comfilcon A'],
                   ['Dk/t (oxígeno)', '100', '160 ⭐'],
                   ['Precio en RD (6u)', 'RD$3,350 ⭐', 'RD$3,650'],
-                  ['Precio por día', 'precio por caja ⭐', '~RD$20'],
+                  ['Reemplazo', 'Mensual', 'Mensual'],
                   ['Reemplazo', 'Mensual', 'Mensual'],
                   ['Disponible tórico', '✅ Avaira Toric', '✅ Biofinity Toric'],
                 ].map(([c, v1, v2], i) => (
@@ -124,7 +124,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-sm bg-gray-50 rounded-xl p-3 mt-4"><strong>Resumen:</strong> Avaira Vitality es el más económico (precio por caja). Biofinity tiene mayor Dk/t (160 vs 100). Si el precio por día es tu prioridad, Avaira Vitality. Si quieres el máximo oxígeno disponible en mensual, Biofinity.</p>
+          <p className="text-sm bg-gray-50 rounded-xl p-3 mt-4"><strong>Resumen:</strong> Avaira Vitality tiene un precio de catálogo menor que Biofinity en la presentación esférica. Biofinity tiene mayor Dk/t (160 vs 100). Si quieres el máximo oxígeno disponible en mensual, Biofinity.</p>
         </section>
 
           <section id="productos">
