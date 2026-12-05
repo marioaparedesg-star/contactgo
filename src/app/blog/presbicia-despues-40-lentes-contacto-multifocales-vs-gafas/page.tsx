@@ -19,7 +19,7 @@ const meta: BlogMeta = {
     { q: '¿Es mejor mono-vision (un ojo cerca, otro lejos) o multifocales?',
       a: 'Multifocales para la mayoría. Mono-vision funciona pero sacrifica visión 3D y estereoscópica — mala idea si manejas de noche o haces deportes. Los multifocales modernos (Biofinity Multifocal, Air Optix Multifocal) son claramente superiores en calidad visual global.' },
     { q: '¿Cuánto cuestan los lentes multifocales en RD?',
-      a: 'Biofinity Multifocal cuesta RD$8,900 la caja de 6 (3 meses de uso). Bausch+Lomb Ultra for Presbyopia cuesta RD$5,400. Air Optix Multifocal cuesta RD$7,800. Son más caros que esféricos regulares por la complejidad óptica pero al año siguen siendo más económicos que gafas progresivas premium.' },
+      a: 'Biofinity Multifocal cuesta RD$5,900 la caja de 6; Bausch+Lomb ULTRA for Presbyopia RD$4,750; AIR OPTIX HydraGlyde Multifocal RD$6,500; y ACUVUE Oasys Multifocal RD$5,900. Proclear Multifocal Toric cuesta RD$12,000 y es para presbicia con astigmatismo. Son más caros que esféricos regulares por la complejidad óptica pero al año siguen siendo más económicos que gafas progresivas premium.' },
   ],
   relatedSlugs: [
     'lentes-multifocales-presbicia-rd',
@@ -133,8 +133,8 @@ export default function Page() {
       <ul>
         <li><strong>Gafas de lectura simples:</strong> RD$1,500/año (compras 2-3 pares baratos)</li>
         <li><strong>Gafas progresivas premium:</strong> RD$25,000 dividido en 2 años = RD$12,500/año</li>
-        <li><strong>Lentes de contacto multifocales Biofinity:</strong> RD$36,000/año (4 cajas × RD$8,900) + solución RD$12,000 = <strong>RD$48,000/año</strong></li>
-        <li><strong>Lentes multifocales Bausch+Lomb Ultra:</strong> RD$21,600/año (4 cajas × RD$5,400) + solución = <strong>RD$33,600/año</strong></li>
+        <li><strong>Lentes de contacto multifocales Biofinity:</strong> RD$23,600/año (4 cajas × RD$5,900) + solución estimada RD$12,000 = <strong>RD$35,600/año</strong></li>
+        <li><strong>Lentes multifocales Bausch+Lomb Ultra:</strong> RD$19,000/año (4 cajas × RD$4,750) + solución estimada RD$12,000 = <strong>RD$31,000/año</strong></li>
       </ul>
 
       <h2>Nuestra recomendación según tu perfil</h2>
@@ -165,10 +165,11 @@ export default function Page() {
       <h2>Marcas disponibles en RD (2026)</h2>
       <p>Los mejores lentes multifocales para presbicia disponibles con distribución oficial:</p>
       <ul>
-        <li><strong>Biofinity Multifocal</strong> (CooperVision) — el más recomendado. RD$8,900</li>
-        <li><strong>Air Optix Multifocal</strong> (Alcon) — excelente para ojo seco. RD$7,800</li>
-        <li><strong>Bausch+Lomb Ultra for Presbyopia</strong> — el más económico. RD$5,400</li>
-        <li><strong>Proclear Multifocal</strong> (CooperVision) — para ojos muy secos. RD$5,400</li>
+        <li><strong>Biofinity Multifocal</strong> (CooperVision) — RD$5,900</li>
+        <li><strong>AIR OPTIX HydraGlyde Multifocal</strong> (Alcon) — RD$6,500</li>
+        <li><strong>Bausch+Lomb ULTRA for Presbyopia</strong> — RD$4,750</li>
+        <li><strong>ACUVUE Oasys Multifocal</strong> — RD$5,900</li>
+        <li><strong>Proclear Multifocal Toric</strong> — RD$12,000 para presbicia con astigmatismo combinado</li>
       </ul>
 
       <h2>Cómo empezar</h2>
@@ -176,7 +177,7 @@ export default function Page() {
         <li>Visita un óptico y actualiza tu receta óptica. Necesitas ADD medido correctamente.</li>
         <li>Pide un lente de prueba (muchos ópticos los tienen gratis para adaptación).</li>
         <li>Úsalo 1 semana para ver adaptación.</li>
-        <li>Si te va bien, pide tu caja completa. En ContactGo entregamos en 24-48h en toda RD.</li>
+        <li>Si te va bien, pide tu caja completa. En ContactGo los multifocales estándar tienen entrega estimada de 1 a 5 días laborables; Proclear Multifocal Toric, de 25 a 45 días calendario.</li>
       </ol>
 
       <p>Si ya tienes tu receta con ADD y quieres saber qué multifocal te queda mejor, escríbenos por <strong>WhatsApp (809) 694-2268</strong> o mira nuestro <Link href="/multifocales">catálogo de lentes multifocales</Link>. Somos especialistas en presbicia y podemos guiarte.</p>
