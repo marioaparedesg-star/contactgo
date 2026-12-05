@@ -83,7 +83,7 @@ export default function Page() {
         <div className="bg-indigo-50 border border-indigo-200 rounded-2xl p-4 mb-6">
           <p className="text-sm font-bold text-indigo-800 mb-2">⚡ Veredicto rápido</p>
           <p className="text-sm text-indigo-700"><strong>Elige ACUVUE Oasys</strong> si usas pantallas intensivamente, prefieres cambiar cada 2 semanas, o tu optometrista lo recomienda específicamente.</p>
-          <p className="text-sm text-indigo-700 mt-2"><strong>Elige Air Optix HydraGlyde</strong> si buscas el menor costo por día de uso (~RD$21 vs ~RD$80), usas los lentes todo el día o prefieres un lente mensual.</p>
+          <p className="text-sm text-indigo-700 mt-2"><strong>Elige Air Optix HydraGlyde</strong> si tu profesional indica un lente mensual y buscas un ciclo de reemplazo más largo.</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
@@ -158,7 +158,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿ACUVUE Oasys o Air Optix HydraGlyde — cuál es mejor?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Depende del uso. ACUVUE Oasys tiene mayor Dk/t (147 vs 138) y es mensual con menor costo por día (~RD$21 vs ~RD$80). ACUVUE Oasys es quincenal, con tecnología HYDRACLEAR Plus ideal para pantallas. Para uso diario intensivo, Air Optix. Para renovación más frecuente o uso con pantallas, ACUVUE Oasys.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Depende del uso. ACUVUE Oasys tiene mayor Dk/t (147 vs 138) y es mensual con menor costo por día (~RD$21 vs ~RD$80). ACUVUE Oasys es quincenal y Air Optix HydraGlyde mensual. La adaptación y la indicación profesional determinan cuál conviene.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuál es más barato: ACUVUE Oasys o Air Optix HydraGlyde?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
