@@ -10,7 +10,7 @@ export const PRECIOS_BLOG = {
   "ACUVUE_2":            3600,
   "1DAY_MOIST":          3350,
   "AIR_OPTIX_HG":        3700,
-  "AVAIRA_VITALITY":     4200,
+  "AVAIRA_VITALITY":     3350,
   "BL_ULTRA":            3750,
   "BIOFINITY":           3650,
   "BIOFINITY_XR":        4200,
