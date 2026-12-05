@@ -291,6 +291,7 @@ export default function VentaWhatsAppAdmin() {
 
   const ESTADO_BADGE: Record<string, { cls: string; icon: any; label: string }> = {
     pendiente:  { cls: 'bg-amber-50 text-amber-700 border-amber-200',  icon: Clock,       label: 'Esperando cliente' },
+    procesando: { cls: 'bg-blue-50 text-blue-700 border-blue-200',     icon: Clock,       label: 'Registrando pedido' },
     completado: { cls: 'bg-blue-50 text-blue-700 border-blue-200',     icon: CheckCircle, label: 'Datos completados' },
     cancelado:  { cls: 'bg-red-50 text-red-600 border-red-200',        icon: XCircle,     label: 'Cancelado' },
     expirado:   { cls: 'bg-gray-100 text-gray-500 border-gray-200',    icon: Clock,       label: 'Expirado' },
@@ -414,6 +415,7 @@ export default function VentaWhatsAppAdmin() {
             const badge = ESTADO_BADGE[l.estado] ?? ESTADO_BADGE.pendiente
             const BadgeIcon = badge.icon
             const pagado = l.order?.pago_estado === 'pagado'
+            const editableLink = !pagado && ['pendiente', 'completado'].includes(l.estado)
             return (
               <div key={l.id} className="bg-white border rounded-xl p-4 shadow-sm">
                 <div className="flex flex-wrap items-center justify-between gap-3">
@@ -437,7 +439,7 @@ export default function VentaWhatsAppAdmin() {
                             {i.cantidad}× {i.nombre}
                             <ItemDetalleTxt i={i} />
                           </span>
-                          {!pagado && l.estado !== 'cancelado' && (l.order ? (l.orderItems ?? []).length > 1 : (l.items ?? []).length > 1) && (
+                          {editableLink && (l.order ? (l.orderItems ?? []).length > 1 : (l.items ?? []).length > 1) && (
                             <button
                               onClick={() => quitarItemExistente(l, i.id ?? null, idx)}
                               className="opacity-0 group-hover:opacity-100 text-red-400 hover:text-red-600 transition-opacity mt-0.5"
@@ -476,7 +478,7 @@ export default function VentaWhatsAppAdmin() {
                         <DollarSign className="w-4 h-4" /> Marcar pagado
                       </button>
                     )}
-                    {!pagado && l.estado !== 'cancelado' && (
+                    {editableLink && (
                       <button
                         onClick={() => { setEditandoId(editandoId === l.id ? null : l.id); setBusquedaEdit('') }}
                         className="p-2 border rounded-lg hover:bg-blue-50 text-[#0B3D66]" title="Agregar producto">
