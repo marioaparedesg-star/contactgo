@@ -16,7 +16,7 @@ export const PRECIOS_BLOG = {
   "BIOFINITY_XR":        4200,
   "BIOTRUE_ONEDAY":      3500,
   "CLARITI_1DAY":        3255,
-  "PROCLEAR_SPHERE":     3200,
+  "PROCLEAR_SPHERE":     3400,
   // ── TÓRICOS ───────────────────────────────────────────────────
   "ACUVUE_OASYS_ASTIG":  6250,
   "1DAY_MOIST_ASTIG":    5800,
@@ -32,11 +32,11 @@ export const PRECIOS_BLOG = {
   "BIOFINITY_MULTI":     5900,
   "CLARITI_1DAY_MULTI":  4450,
   "PROCLEAR_MULTI":      7250,
-  "PROCLEAR_MULTI_XR":   18500,
+  "PROCLEAR_MULTI_XR":   12550,
   "PROCLEAR_MULTI_TOR":  12000,
   // ── COLOR ─────────────────────────────────────────────────────
   "AIR_OPTIX_COLORS":    1990,
-  "LUNARE":              2250,
+  "LUNARE":              2300,
   // ── SOLUCIONES ────────────────────────────────────────────────
   "OPTI_FREE_90ML":      650,
   "DREAM_EYE_80ML":      650,
