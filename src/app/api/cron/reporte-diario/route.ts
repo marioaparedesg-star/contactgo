@@ -314,7 +314,7 @@ export async function GET(req: Request) {
     const subscriptionsDue = activeSubscriptions.filter(s => s.proximo_envio && s.proximo_envio <= dueLimit)
     const subscriptionsOverdue = subscriptionsDue.filter(s => s.proximo_envio < today)
     const subscriptionsNext7 = subscriptionsDue.filter(s => s.proximo_envio >= today)
-    const cashSalesLifetime = sum(allSalesMovements)
+    const cashSalesLifetime = sum(allSalesMovements.filter(r => Boolean(r.order_payment_id)))
     const paymentRowsLifetime = sum(allPayments)
     const reconciliationGap = cashSalesLifetime - paymentRowsLifetime
     const unlinkedSalesLifetime = allSalesMovements.filter(r => !r.order_id && !r.order_payment_id).length
@@ -431,7 +431,7 @@ export async function GET(req: Request) {
     const dataWarnings: string[] = []
     if (testOrdersInMonth.length > 0) dataWarnings.push(testOrdersInMonth.length + ' pedido(s) con artículos llamados “Producto de prueba” están marcados como reales. Se excluyen de los indicadores; corrige su clasificación.')
     if (Math.abs(reconciliationGap) > 1) {
-      dataWarnings.push('Diferencia histórica entre movimientos de caja de ventas y order_payments: ' + fmt(reconciliationGap) +
+      dataWarnings.push('Diferencia entre movimientos de caja vinculados a order_payments y registros de pagos: ' + fmt(reconciliationGap) +
         '. Caja: ' + fmt(cashSalesLifetime) + '; order_payments: ' + fmt(paymentRowsLifetime) +
         '. Requiere conciliación; no debe interpretarse automáticamente como dinero faltante.')
     }
