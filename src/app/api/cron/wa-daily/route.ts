@@ -278,14 +278,14 @@ export async function GET(req: NextRequest) {
           sugerenciaHtml = `
             <p style="color:#374151;font-size:14px">Complementa tus lentes con:</p>
             <ul style="color:#374151;font-size:14px;padding-left:20px">
-              <li>💧 <strong>Opti-Free Puremoist</strong> (solución) — RD$750</li>
+              <li>💧 <strong>Opti-Free Puremoist</strong> (solución) — RD$650</li>
               <li>👁️ <strong>Refresh Tears</strong> (gotas) — RD$800</li>
             </ul>
             <p style="color:#374151;font-size:14px">Mantén tus lentes limpios y tus ojos frescos todo el día.</p>`
         } else if (!tieneSolucion) {
           sugerenciaHtml = `
             <p style="color:#374151;font-size:14px">💧 Notamos que no llevaste solución de limpieza.</p>
-            <p style="color:#374151;font-size:14px"><strong>Opti-Free Puremoist</strong> (RD$750) protege tus lentes y prolonga su vida útil.</p>`
+            <p style="color:#374151;font-size:14px"><strong>Opti-Free Puremoist</strong> (RD$650) protege tus lentes y prolonga su vida útil.</p>`
         } else {
           sugerenciaHtml = `
             <p style="color:#374151;font-size:14px">👁️ Notamos que no llevaste gotas lubricantes.</p>
