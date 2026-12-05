@@ -47,6 +47,7 @@ export default async function Page() {
     .from('products')
     .select('*')
     .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
     .eq('tipo', 'gota')
     .order('nombre')
 
