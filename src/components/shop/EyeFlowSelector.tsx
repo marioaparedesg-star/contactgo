@@ -54,6 +54,7 @@ interface Props {
   sphPlano?:   boolean
   cylOpts:     (number|string)[]
   axisOpts:    (number|string)[]
+  axisRules?:  { cyl: number; sph_min: number; sph_max: number; axes: number[] }[]
   addOpts:     string[]
   colorOpts:   string[]
   colorImages?: Record<string, string>
@@ -140,11 +141,17 @@ function SelectField({
 // ── Componente principal ──────────────────────────────────────────────────
 export default function EyeFlowSelector({
   state, onChange, needsCyl, needsAdd, needsColor, soloColor = false,
-  sphOpts, cylOpts, axisOpts, addOpts, colorOpts, colorImages = {}, prefilledRx,
+  sphOpts, cylOpts, axisOpts, axisRules = [], addOpts, colorOpts, colorImages = {}, prefilledRx,
   sphMin = -20, sphMax = 8, sphStep = 0.25, sphPlano = false
 }: Props) {
   const s = state
   const set = (patch: Partial<EyeFlowState>) => onChange({ ...s, ...patch })
+  const getAxisOptions = (sphValue: string, cylValue: string) => {
+    if (!axisRules.length || !sphValue || !cylValue) return axisOpts
+    const sphNum = Number(sphValue), cylNum = Number(cylValue)
+    const rule = axisRules.find(r => Math.abs(Number(r.cyl) - cylNum) < 0.001 && sphNum >= Number(r.sph_min) && sphNum <= Number(r.sph_max))
+    return rule ? rule.axes.map(String) : []
+  }
   const [colorPickerOpen, setColorPickerOpen] = useState(false)
 
   // Pre-llenar desde calculadora/cuenta si disponible
@@ -292,19 +299,19 @@ export default function EyeFlowSelector({
           : s.ojoMode === 'OD' ? 'Graduación — Ojo Derecho' : 'Graduación — Ojo Izquierdo'
       } />
       <SPHPicker label="Esfera (SPH)" value={s.sph}
-        onChange={v => set({ sph: v })}
+        onChange={v => set({ sph: v, axis: '' })}
         placeholder="Selecciona tu graduación"
         sphMin={sphMin} sphMax={sphMax} sphStep={sphStep} sphPlano={sphPlano} availableValues={sphOpts}
         hint="Es el número principal de tu receta" />
       {needsCyl && (
         <SelectField label="Cilindro (CYL)" value={s.cyl}
-          onChange={v => set({ cyl: v })}
+          onChange={v => set({ cyl: v, axis: '' })}
           options={cylOpts} placeholder="Selecciona el cilindro" />
       )}
       {needsCyl && s.cyl && (
         <SelectField label="Eje (AXIS) — obligatorio" value={s.axis}
           onChange={v => set({ axis: v })}
-          options={axisOpts} placeholder="Selecciona el eje de tu receta"
+          options={getAxisOptions(s.sph, s.cyl)} placeholder="Selecciona el eje de tu receta"
           hint="Indica la orientación del astigmatismo (1°–180° según las opciones disponibles para este modelo)." />
       )}
       {needsAdd && (
@@ -324,18 +331,18 @@ export default function EyeFlowSelector({
       <div className="w-full min-w-0 bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3">
         <p className="text-xs font-black text-[#002455] uppercase tracking-wide">Ojo Derecho (OD)</p>
         <SPHPicker label="Esfera (SPH) — Ojo Derecho" value={s.sph_od}
-          onChange={v => set({ sph_od: v })}
+          onChange={v => set({ sph_od: v, axis_od: '' })}
           placeholder="Graduación ojo derecho"
           sphMin={sphMin} sphMax={sphMax} sphStep={sphStep} sphPlano={sphPlano} availableValues={sphOpts} />
         {needsCyl && (
           <SelectField label="Cilindro (CYL)" value={s.cyl_od}
-            onChange={v => set({ cyl_od: v })}
+            onChange={v => set({ cyl_od: v, axis_od: '' })}
             options={cylOpts} placeholder="CYL ojo derecho" />
         )}
         {needsCyl && s.cyl_od && (
           <SelectField label="Eje (AXIS) — Ojo derecho (OD) · obligatorio" value={s.axis_od}
             onChange={v => set({ axis_od: v })}
-            options={axisOpts} placeholder="Selecciona el eje OD"
+            options={getAxisOptions(s.sph_od, s.cyl_od)} placeholder="Selecciona el eje OD"
             hint="Orientación del astigmatismo para el ojo derecho." />
         )}
       </div>
@@ -343,18 +350,18 @@ export default function EyeFlowSelector({
       <div className="w-full min-w-0 bg-[#F4F8FA] border border-[#D5E4EA] rounded-2xl p-4 space-y-3">
         <p className="text-xs font-black text-[#002455] uppercase tracking-wide">Ojo Izquierdo (OI)</p>
         <SPHPicker label="Esfera (SPH) — Ojo Izquierdo" value={s.sph_oi}
-          onChange={v => set({ sph_oi: v })}
+          onChange={v => set({ sph_oi: v, axis_oi: '' })}
           placeholder="Graduación ojo izquierdo"
           sphMin={sphMin} sphMax={sphMax} sphStep={sphStep} sphPlano={sphPlano} availableValues={sphOpts} />
         {needsCyl && (
           <SelectField label="Cilindro (CYL)" value={s.cyl_oi}
-            onChange={v => set({ cyl_oi: v })}
+            onChange={v => set({ cyl_oi: v, axis_oi: '' })}
             options={cylOpts} placeholder="CYL ojo izquierdo" />
         )}
         {needsCyl && s.cyl_oi && (
           <SelectField label="Eje (AXIS) — Ojo izquierdo (OI) · obligatorio" value={s.axis_oi}
             onChange={v => set({ axis_oi: v })}
-            options={axisOpts} placeholder="Selecciona el eje OI"
+            options={getAxisOptions(s.sph_oi, s.cyl_oi)} placeholder="Selecciona el eje OI"
             hint="Orientación del astigmatismo para el ojo izquierdo." />
         )}
       </div>
