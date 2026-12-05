@@ -120,7 +120,7 @@ export default function Page() {
                 <p className="text-xs font-bold text-red-600 mb-1">Johnson & Johnson</p>
                 <p className="font-bold text-gray-900">ACUVUE® Oasys® 6u</p>
                 <p className="text-xs text-gray-500 mt-0.5">Quincenal · 14 días</p>
-                <p className="text-2xl font-black text-gray-900 mt-2">RD$3,350</p>
+                <p className="text-2xl font-black text-gray-900 mt-2">RD$3,500</p>
                 <p className="text-xs text-gray-500">Quincenal</p>
                 <p className="text-xs text-red-600 font-semibold mt-2">Ver producto →</p>
               </Link>
