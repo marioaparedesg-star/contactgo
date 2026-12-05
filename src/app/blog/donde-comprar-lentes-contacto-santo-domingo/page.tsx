@@ -1,9 +1,10 @@
-export const revalidate = 86400
+export const revalidate = 300
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import { CONTACTGO_INFO, getShippingPolicyText } from '@/lib/contactgo-policy'
+import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -21,7 +22,17 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const precios = await getPreciosActuales([
+    'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana',
+    '1-day-acuvue-moist-lentes-contacto-diarios-dominicana',
+    'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana',
+    'biofinity-lentes-contacto-mensuales-coopervision-dominicana',
+    'clariti-1-day-lentes-contacto-diarios-dominicana',
+    'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana',
+    'air-optix-colors-lentes-contacto-color-dominicana',
+    'proclear-multifocal-toric-lentes-contacto-dominicana',
+  ])
   return (
     <>
       <Navbar />
@@ -218,13 +229,13 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    ['ACUVUE Oasys 6u', 'Quincenal', 'RD$3,875'],
-                    ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,875'],
-                    ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,700'],
-                    ['Biofinity 6u', 'Mensual', 'RD$3,650'],
-                    ['clariti 1 day 30u', 'Diario', 'RD$3,255'],
-                    ['BL ULTRA 6u', 'Mensual', 'RD$3,750'],
-                    ['Air Optix Colors 2u', 'Mensual/color', 'RD$1,990'],
+                    ['ACUVUE Oasys 6u', 'Quincenal', formatPrecio(precios['acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana'])],
+                    ['1-DAY ACUVUE Moist 30u', 'Diario', formatPrecio(precios['1-day-acuvue-moist-lentes-contacto-diarios-dominicana'])],
+                    ['Air Optix HydraGlyde 6u', 'Mensual', formatPrecio(precios['air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana'])],
+                    ['Biofinity 6u', 'Mensual', formatPrecio(precios['biofinity-lentes-contacto-mensuales-coopervision-dominicana'])],
+                    ['clariti 1 day 30u', 'Diario', formatPrecio(precios['clariti-1-day-lentes-contacto-diarios-dominicana'])],
+                    ['BL ULTRA 6u', 'Mensual', formatPrecio(precios['bausch-lomb-ultra-lentes-contacto-mensuales-dominicana'])],
+                    ['Air Optix Colors 2u', 'Mensual/color', formatPrecio(precios['air-optix-colors-lentes-contacto-color-dominicana'])],
                   ].map(([prod, tipo, precio], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{prod}</td>
@@ -287,7 +298,7 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es una tienda en línea 100% especializada en lentes de contacto. Para lentes esféricos, el plazo estimado en Santo Domingo es de 24–48 horas; otros tipos de lente tienen plazos específicos. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
-                { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En el catálogo ContactGo puedes consultar precios vigentes por marca, categoría y presentación. Air Optix COLORS está a RD$1,990; ACUVUE Oasys a RD$3,875; Biofinity esférico a RD$3,650; y Proclear Multifocal Toric a RD$12,000.' },
+                { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En el catálogo ContactGo puedes consultar los precios vigentes por marca, categoría y presentación: Air Optix COLORS {formatPrecio(precios['air-optix-colors-lentes-contacto-color-dominicana'])}; ACUVUE Oasys {formatPrecio(precios['acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana'])}; Biofinity esférico {formatPrecio(precios['biofinity-lentes-contacto-mensuales-coopervision-dominicana'])}; y Proclear Multifocal Toric {formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])}.' },
                 { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. Realizamos entregas a domicilio. En Santo Domingo, los lentes esféricos tienen un plazo estimado de 24–48 horas; los demás productos dependen de su categoría y disponibilidad.' },
                 { q: '¿Los lentes de ContactGo son certificados?', a: 'Trabajamos a través de canales de distribución autorizados y entregamos los productos sellados en su empaque original.' },
                 { q: '¿Necesito receta para comprar lentes en Santo Domingo?', a: 'Para lentes graduados, sí. Para lentes de color sin graduación, no. Si tienes tu prescripción de tu optometrista, puedes comprar directamente. Si no estás seguro, usa nuestra calculadora de receta gratuita.' },
