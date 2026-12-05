@@ -55,7 +55,7 @@ export default function Page() {
         <li>Aplica gotas humectantes compatibles con lentes: <strong>Systane Ultra, Refresh Contacts, Blink Contacts</strong> — 1 gota por ojo cada 3-4 horas.</li>
         <li>Aléjate del aire acondicionado directo si puedes.</li>
         <li>Toma más agua (2-3 litros al día).</li>
-        <li>Considera cambiar a lentes de material más humectante como <Link href="/producto/dailies-total-1">DAILIES Total1</Link> o <Link href="/producto/bausch-lomb-ultra">Bausch+Lomb Ultra</Link>.</li>
+        <li>Considera cambiar a lentes de material más humectante como <strong>PRECISION1</strong> o <Link href="/producto/bausch-lomb-ultra">Bausch+Lomb Ultra</Link>.</li>
       </ul>
 
       <h2>Causa 2: El lente está al revés</h2>
