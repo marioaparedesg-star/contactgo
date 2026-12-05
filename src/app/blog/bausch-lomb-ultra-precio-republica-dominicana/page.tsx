@@ -2,6 +2,7 @@ export const revalidate = 86400
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -109,7 +110,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios incluyen entrega a toda República Dominicana. Consulta el precio vigente en cada ficha de producto.</p>
+            <p className="text-xs text-gray-400 mt-2">{getShippingPolicyText()} Los precios de producto se consultan en cada ficha.</p>
           </section>
 
           <section>
