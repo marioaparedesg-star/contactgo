@@ -21,6 +21,15 @@ const BRAND = 'ContactGo'
 const CURRENCY = 'DOP'
 const BASE = 'https://www.contactgo.net'
 
+function getValidGtin(value: unknown): string {
+  const raw = String(value ?? '').replace(/[^0-9]/g, '')
+  if (![8, 12, 13, 14].includes(raw.length)) return ''
+  const digits = raw.split('').map(Number)
+  const check = digits.pop()!
+  const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
+  return check === (10 - (sum % 10)) % 10 ? raw : ''
+}
+
 export async function GET(req: NextRequest) {
   const guardErr = guardRequest(req, { limitPerMin: 60, requireOrigin: false })
   if (guardErr) return guardErr
@@ -47,8 +56,8 @@ export async function GET(req: NextRequest) {
       : `${p.nombre} — disponible en ContactGo República Dominicana con entrega a domicilio.`
     const nombre     = (p.nombre ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
     const marca      = (p.marca ?? BRAND).replace(/&/g,'&amp;')
-    const gtin = String(p.gtin ?? p.ean ?? p.upc ?? '').replace(/[^0-9]/g, '')
-    const gtinLine = [8, 12, 13, 14].includes(gtin.length) ? `<g:gtin>${gtin}</g:gtin>` : ''
+    const gtin = getValidGtin(p.gtin ?? p.ean ?? p.upc)
+    const gtinLine = gtin ? `<g:gtin>${gtin}</g:gtin>` : ''
     const mpn = p.codigo_fabricante ? `<g:mpn>${String(p.codigo_fabricante).replace(/&/g,'&amp;')}</g:mpn>` : ''
     const identifierExists = gtinLine || mpn ? 'yes' : 'no'
 
