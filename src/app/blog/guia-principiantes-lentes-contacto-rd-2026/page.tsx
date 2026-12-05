@@ -85,7 +85,7 @@ export default function Page() {
         <li>❌ Necesitas comprar solución multipropósito</li>
         <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,217. Un año ~ RD$14,600 en lentes. Añade la solución según consumo; una botella de RD$650 al mes representaría unos RD$7,800 al año.</p>
+      <p><strong>Costo:</strong> una caja de 6 lentes cubre 6 meses para un ojo; para ambos ojos se usan 2 cajas durante esos 6 meses. Un mes ~ RD$1,217 en lentes. Un año ~ RD$14,600 en lentes. Añade la solución según consumo; una botella de RD$650 al mes representaría unos RD$7,800 al año.</p>
 
       <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
 
