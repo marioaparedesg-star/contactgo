@@ -80,10 +80,7 @@ export default function Page() {
               <div><p className="font-bold text-gray-900 text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</p><p className="text-xs text-gray-500">Para presbicia</p></div>
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,750</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
-            <Link href="/producto/biotrue-oneday-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-orange-100 rounded-2xl hover:border-orange-300 hover:shadow-sm transition-all group bg-orange-50/20">
-              <div><p className="font-bold text-gray-900 text-sm">Biotrue® ONEday 30u</p><p className="text-xs text-gray-500">Diario B+L</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$3,500</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
-            </Link>
+            <p className="text-xs text-gray-500">Biotrue ONEday no aparece actualmente en el catálogo activo.</p>
 
           <p className="text-[11px] text-gray-400 text-center">*distribuidor autorizado · Distribuidor autorizado · Entrega según el tipo de lente en toda RD · Junio 2026</p>
         </div>
@@ -142,7 +139,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los Bausch+Lomb ULTRA en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: Bausch+Lomb ULTRA esférico RD$3,750 (6u mensual), ULTRA for Astigmatism RD$4,500 (6u mensual), ULTRA for Presbyopia RD$4,750 (6u mensual), </p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo: Bausch+Lomb ULTRA esférico RD$3,750, ULTRA for Astigmatism RD$4,500 y ULTRA for Presbyopia RD$4,750.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué tecnología tienen los Bausch+Lomb ULTRA?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -162,7 +159,7 @@ export default function Page() {
 
           <div className="grid gap-2">
             <h3 className="font-bold text-gray-900 text-lg">Artículos relacionados</h3>
-            <Link href="/marca/bausch-lomb" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Todos los productos Bausch+Lomb en ContactGo</p><p className="text-xs text-gray-500 mt-0.5">ULTRA, Biotrue y más</p></Link>
+            <Link href="/marca/bausch-lomb" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Todos los productos Bausch+Lomb en ContactGo</p><p className="text-xs text-gray-500 mt-0.5">ULTRA y otros productos activos</p></Link>
             <Link href="/blog/air-optix-hydraglyde-precio-republica-dominicana" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Air Optix HydraGlyde precio RD</p><p className="text-xs text-gray-500 mt-0.5">Alternativa mensual Alcon</p></Link>
             <Link href="/blog/biofinity-precio-republica-dominicana" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Biofinity precio RD</p><p className="text-xs text-gray-500 mt-0.5">Alternativa mensual CooperVision</p></Link>
             <Link href="/blog/lentes-diarios-vs-mensuales" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Diarios vs mensuales</p><p className="text-xs text-gray-500 mt-0.5">¿Cuál tipo es para ti?</p></Link>
