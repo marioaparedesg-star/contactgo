@@ -32,7 +32,7 @@ const SECCIONES = [
       { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos (para astigmatismo) se elaboran según la graduación exacta de cada paciente. Su entrega es de 25 a 45 días. Te notificaremos por WhatsApp sobre el estado de tu pedido.' },
       { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Pedidos desde RD$8,000: envío GRATIS.' },
       { q: '¿Cómo sé dónde está mi pedido?', a: 'Recibirás un mensaje de WhatsApp con tu número de seguimiento. También puedes ver el estado en Mi cuenta → Pedidos.' },
-      { q: '¿Entregan en toda la República Dominicana?', a: 'Sí, hacemos envíos a todo el país. En zonas de difícil acceso, el plazo puede variar; te confirmaremos cualquier ajuste antes del despacho.' },
+      { q: '¿Entregan en toda la República Dominicana?', a: 'Sí, hacemos envíos a todo el país. El costo y el plazo dependen de la zona, la disponibilidad y el tipo de lente. En zonas de difícil acceso puede variar; te confirmaremos cualquier ajuste antes del despacho.' },
       { q: '¿Puedo cambiar la dirección después de hacer el pedido?', a: 'Sí, siempre que el pedido no haya sido enviado. Escríbenos por WhatsApp lo antes posible.' },
     ],
   },
