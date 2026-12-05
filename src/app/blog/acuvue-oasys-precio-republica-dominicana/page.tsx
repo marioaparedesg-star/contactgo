@@ -26,7 +26,7 @@ export default function Page() {
     { nombre: 'ACUVUE® 2 (6u)', tipo: 'Quincenal esférico', precio: 3600, link: '/catalogo', disponible: false },
     { nombre: '1-DAY ACUVUE® Moist® (30u)', tipo: 'Diario esférico', precio: 3875, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana', disponible: true },
     { nombre: 'ACUVUE® Oasys® Astigmatismo (6u)', tipo: 'Quincenal tórico', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', disponible: true },
-    { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: 6250, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
+    { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: 5800, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
     { nombre: 'ACUVUE® Oasys® Multifocal (6u)', tipo: 'Quincenal multifocal', precio: 5900, link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana', disponible: true },
   ]
 
@@ -261,8 +261,8 @@ export default function Page() {
                     ['Material', 'Silicona hidrogel', 'Silicona hidrogel', 'Silicona hidrogel'],
                     ['Dk/t (oxígeno)', '147', '160', '138'],
                     ['Tecnología hidratación', 'HYDRACLEAR Plus', 'Aquaform', 'HydraGlyde'],
-                    ['Precio en ContactGo', 'RD$3,500', 'RD$3,650', 'RD$3,700'],
-                    ['Precio de caja', 'RD$3,500', 'RD$3,650', 'RD$3,700'],
+                    ['Precio en ContactGo', 'RD$3,875', 'RD$3,650', 'RD$3,700'],
+                    ['Precio de caja', 'RD$3,875', 'RD$3,650', 'RD$3,700'],
                     ['Protección UV', '✅ Clase 1', '❌', '❌'],
                     ['Mejor para', 'Pantallas + comodidad', 'Precio/mes bajo', 'Ojos secos'],
                   ].map(([car, acu, bio, air], i) => (
@@ -310,10 +310,10 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes sobre ACUVUE Oasys en RD</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Cuánto cuesta ACUVUE Oasys en República Dominicana?', a: 'En ContactGo, ACUVUE Oasys (6 lentes quincenales) cuesta RD$3,500. El modelo para astigmatismo está en RD$5,800 y el multifocal en RD$5,900. Consulta el precio vigente en la ficha de cada producto. El envío depende del destino.' },
+                { q: '¿Cuánto cuesta ACUVUE Oasys en República Dominicana?', a: 'En ContactGo, ACUVUE Oasys (6 lentes quincenales) cuesta RD$3,875. El modelo para astigmatismo está en RD$6,250 y el multifocal en RD$5,900. Consulta el precio vigente en la ficha de cada producto. El envío depende del destino.' },
                 { q: '¿Dónde comprar ACUVUE Oasys certificados en RD?', a: 'En ContactGo encontrarás ACUVUE Oasys a través de canales de distribución autorizados. transporte: 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Son los mismos lentes de Johnson & Johnson que encuentras en clínicas físicas.' },
                 { q: '¿Cuánto duran los ACUVUE Oasys?', a: 'Son lentes quincenales — se usan durante 14 días consecutivos y luego se descartan. Una caja de 6 lentes equivale a aproximadamente 3 meses de uso para ambos ojos.' },
-                { q: '¿Cuál es la diferencia entre ACUVUE Oasys y ACUVUE 2?', a: 'ACUVUE Oasys usa silicona hidrogel con HYDRACLEAR Plus (mayor oxígeno, mayor comodidad). ACUVUE 2 usa hidrogel convencional y es una opción más económica a RD$3,500.' },
+                { q: '¿Cuál es la diferencia entre ACUVUE Oasys y ACUVUE 2?', a: 'ACUVUE Oasys usa silicona hidrogel con HYDRACLEAR Plus (mayor oxígeno, mayor comodidad). ACUVUE 2 no aparece actualmente en el catálogo activo; consulta las alternativas disponibles.' },
                 { q: '¿ACUVUE Oasys sirve para astigmatismo?', a: 'Sí, pero necesitas el modelo específico: ACUVUE Oasys for Astigmatism. Este tiene un diseño tórico que estabiliza el lente para corregir el astigmatismo con precisión. Cuesta RD$6,250 en ContactGo.' },
                 { q: '¿Hay que tener receta para comprar ACUVUE Oasys en RD?', a: 'Sí, necesitas una prescripción médica actualizada con los valores SPH (y CYL/AXIS si tienes astigmatismo) emitida por tu optometrista u oftalmólogo.' },
               ].map(({ q, a }, i) => (
