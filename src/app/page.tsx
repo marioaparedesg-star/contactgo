@@ -16,6 +16,7 @@ import { createServerSupabaseClient } from '@/lib/supabase-server'
 import ProductCard from '@/components/shop/ProductCard'
 import PersonalizedSection from '@/components/shop/PersonalizedSection'
 import type { Product } from '@/types'
+import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 // Menos regeneraciones en Vercel Hobby: datos públicos pueden tardar hasta 10 min en refrescar.
 export const revalidate = 600
@@ -80,8 +81,8 @@ const SCHEMA_ORG = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "¿Cuánto tarda el envío en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "24 a 72 horas para lentes esféricos y de colores en todo el país." } },
-    { "@type": "Question", "name": "¿Son certificados los lentes de ContactGo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trabajamos con productos de marcas reconocidas y distribuidores autorizados. Nunca vendemos imitaciones." } },
+    { "@type": "Question", "name": "¿Cuánto tarda el envío en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": getDeliveryPolicyText() } },
+    { "@type": "Question", "name": "¿Son certificados los lentes de ContactGo?", "acceptedAnswer": { "@type": "Answer", "text": `${CONTACTGO_INFO.brand.distribution} ${CONTACTGO_INFO.brand.authenticity}` } },
     { "@type": "Question", "name": "¿Necesito receta médica?", "acceptedAnswer": { "@type": "Answer", "text": "Para lentes graduados sí. Para lentes de color sin graduación no es necesaria." } },
     { "@type": "Question", "name": "¿Cómo pago mis lentes?", "acceptedAnswer": { "@type": "Answer", "text": "Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa a través de AZUL, nuestra plataforma de procesamiento de pagos. ContactGo no almacena los datos de tu tarjeta." } }
   ]
@@ -237,8 +238,8 @@ export default async function HomePage() {
           <div className="max-w-7xl mx-auto px-4 py-4 md:py-6">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
               {[
-                { icon: Truck,    title: 'Envíos a todo el país',  desc: 'Esféricos: 24 a 72 horas en todo el país',    color: 'text-[#002455]',   bg: 'bg-slate-100' },
-                { icon: Package,  title: 'Marcas originales',   desc: 'Distribuidores autorizados de cada marca',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
+                { icon: Truck,    title: 'Envíos a todo el país',  desc: 'Entrega según tipo de lente y destino',    color: 'text-[#002455]',   bg: 'bg-slate-100' },
+                { icon: Package,  title: 'Marcas originales',   desc: 'Canales de distribución autorizados',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
                 { icon: Shield, title: 'Pago seguro', desc: 'Tarjetas de crédito y débito · AZUL', color: 'text-[#002455]', bg: 'bg-slate-100' },
                 { icon: Clock,    title: 'Atención personalizada', desc: 'WhatsApp · Email · Chat',  color: 'text-[#002455]', bg: 'bg-slate-100' },
               ].map(({ icon: Icon, title, desc, color, bg }) => (
@@ -304,11 +305,11 @@ export default async function HomePage() {
           <div className="space-y-3">
             {[
               { q: '¿Cuánto tarda el envío?', a: 'El tiempo depende de tu ubicación y del tipo de lente. Los productos bajo pedido pueden requerir un plazo de preparación adicional.' },
-              { q: '¿Los productos son originales?', a: 'Trabajamos con distribuidores oficiales. Recibes los productos sellados y en su empaque original.' },
+              { q: '¿Los productos son originales?', a: '`${CONTACTGO_INFO.brand.distribution} ${CONTACTGO_INFO.brand.authenticity}`' },
               { q: '¿Necesito receta médica?', a: 'Para lentes graduados necesitas conocer los parámetros de tu receta. Si tienes dudas, podemos orientarte antes de comprar. Los lentes de color sin graduación no requieren graduación.' },
               { q: '¿Cómo pago?', a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa de forma segura a través de AZUL. ContactGo no almacena los datos de tu tarjeta.' },
               { q: '¿Qué marcas tienen?', a: 'Acuvue, Air Optix, FreshLook, Biofinity, CooperVision, Bausch+Lomb Ultra, clariti, Proclear y más.' },
-              { q: '¿Puedo suscribirme para recompra automática?', a: 'Sí. Te enviamos recordatorio cuando tus lentes estén por terminarse para que puedas recomprar sin complicaciones.' },
+              { q: '¿Puedo programar recordatorios de reposición?', a: 'Puedes elegir una frecuencia de reposición en la ficha del producto. Recibirás recordatorios por WhatsApp; no se realizan cobros automáticos y tú decides cuándo volver a comprar.' },
             ].map((faq, i) => (
               <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 cursor-pointer font-semibold text-gray-900 text-sm md:text-base list-none">
