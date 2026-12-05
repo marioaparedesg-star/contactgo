@@ -17,7 +17,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto en República Dominicana — Marcas Originales · ContactGo',
-  description: 'Compra lentes de contacto originales en toda República Dominicana: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Avaira Vitality, clariti y Precision1. Entrega estimada según tipo de lente y destino. Pago seguro con AZUL. Especialistas exclusivos en lentes de contacto.',
+  description: 'Compra lentes de contacto en toda República Dominicana: ACUVUE, Biofinity, Air Optix, Bausch+Lomb ULTRA, Avaira Vitality, clariti, Precision1 y Proclear. Entrega estimada de 24 a 72 horas para productos disponibles; multifocales de 1 a 5 días y tóricos bajo pedido de 25 a 45 días. Pago seguro con AZUL.'
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana' },
   openGraph: {
     title: 'Lentes de Contacto en República Dominicana — ContactGo®',
