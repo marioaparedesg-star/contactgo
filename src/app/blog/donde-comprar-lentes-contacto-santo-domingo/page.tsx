@@ -44,7 +44,7 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-72h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
+              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es una tienda online especializada en lentes de contacto en República Dominicana, con entrega estimada de 24 a 72 horas para productos disponibles en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
               { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,875, Biofinity desde RD$3,650 y Air Optix desde RD$3,700, con envío de RD$250 en Santo Domingo; gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega en 24 a 72 horas en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
             ]
@@ -98,7 +98,7 @@ export default function Page() {
           {/* Quick answer box */}
           <div className="bg-teal-50 border-2 border-primary-200 rounded-2xl p-5">
             <p className="text-sm font-bold text-primary-800 mb-2">⚡ Respuesta rápida</p>
-            <p className="text-sm text-primary-700">La forma más rápida de comprar lentes de contacto certificados en Santo Domingo en 2026 es a través de <strong>ContactGo</strong>: entrega en 24 a 72 horas, más de 30 productos disponibles, directo del fabricante. Sin necesidad de desplazarte a ningún lugar.</p>
+            <p className="text-sm text-primary-700">Compra lentes de contacto online en ContactGo: 28 productos activos, canales de distribución autorizados y entrega estimada de 24 a 72 horas para productos disponibles. Sin necesidad de desplazarte.</p>
             <Link href="/catalogo" className="mt-3 inline-block bg-teal-500 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-teal-600 transition-colors">
               Ver catálogo completo →
             </Link>
@@ -130,8 +130,8 @@ export default function Page() {
                         ['Especialización', '100% lentes de contacto'],
                         ['Marcas disponibles', 'ACUVUE, Air Optix, Biofinity, BL Ultra y más'],
                         ['Entrega Santo Domingo', '24 a 72 horas'],
-                        ['Autenticidad', 'directo del fabricante, directo del fabricante'],
-                        ['Precios', 'Desde RD$2,250'],
+                        ['Autenticidad', 'Productos de distribuidores autorizados, en empaque original y sellado'],
+                        ['Precios', 'Desde RD$1,990'],
                         ['Pago', 'Tarjeta VISA/Mastercard (AZUL/Banco Popular)'],
                         ['Asesoría', 'WhatsApp + email'],
                         ['Calculadora de receta', '✅ Gratuita'],
@@ -187,7 +187,7 @@ export default function Page() {
                 { marca: 'ACUVUE®', productos: ['ACUVUE Oasys', '1-DAY ACUVUE Moist', 'ACUVUE Oasys Astig', 'ACUVUE Multifocal'], link: '/marca/acuvue' },
                 { marca: 'AIR OPTIX®', productos: ['Air Optix HydraGlyde', 'Air Optix Colors', 'Air Optix Multifocal'], link: '/marca/alcon' },
                 { marca: 'CooperVision', productos: ['Biofinity', 'Biofinity Toric', 'clariti 1 day', 'Proclear'], link: '/marca/coopervision' },
-                { marca: 'Bausch+Lomb', productos: ['BL ULTRA', 'BL Ultra Astig', 'Biotrue ONEday'], link: '/marca/bausch-lomb' },
+                { marca: 'Bausch+Lomb', productos: ['ULTRA', 'ULTRA Astigmatism', 'ULTRA for Presbyopia'], link: '/marca/bausch-lomb' },
               ].map(({ marca, productos, link }) => (
                 <Link key={link} href={link} className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:shadow-sm transition-all">
                   <p className="font-bold text-gray-900 text-sm mb-2">{marca}</p>
@@ -217,14 +217,14 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    ['ACUVUE Oasys 6u', 'Quincenal', 'RD$3,350'],
-                    ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,350'],
+                    ['ACUVUE Oasys 6u', 'Quincenal', 'RD$3,875'],
+                    ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,875'],
                     ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,700'],
                     ['Biofinity 6u', 'Mensual', 'RD$3,650'],
-                    ['clariti 1 day 30u', 'Diario', 'RD$3,050'],
-                    ['BL ULTRA 6u', 'Mensual', 'RD$4,500'],
-                    ['Air Optix Colors 2u', 'Mensual/color', 'RD$2,000'],
-                    ['Lunare Tri-Kolor 2u', 'Color', 'RD$2,250'],
+                    ['clariti 1 day 30u', 'Diario', 'RD$3,255'],
+                    ['BL ULTRA 6u', 'Mensual', 'RD$3,750'],
+                    ['Air Optix Colors 6u', 'Mensual/color', 'RD$1,990'],
+                    ['Biofinity Toric 6u', 'Tórico mensual', 'RD$4,800'],
                   ].map(([prod, tipo, precio], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{prod}</td>
@@ -286,10 +286,10 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con entrega en 24-72h en Santo Domingo y toda la República Dominicana. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
-                { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En ContactGo los precios van desde RD$2,250 (lentes de color) hasta RD$20,000 (lentes multifocales especializados). Los lentes esféricos más populares como ACUVUE Oasys están desde RD$3,875.' },
+                { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es una tienda online especializada en lentes de contacto, con entrega estimada de 24 a 72 horas para productos disponibles en Santo Domingo y otras zonas del país. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
+                { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En ContactGo los precios del catálogo activo van desde RD$1,990 (Air Optix Colors) hasta RD$12,000 (Proclear Multifocal Toric). Los lentes esféricos más populares como ACUVUE Oasys están desde RD$3,875.' },
                 { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. ContactGo entrega en 24 a 72 horas en todo el país y áreas metropolitanas (Boca Chica, San Cristóbal, La Romana, etc.).' },
-                { q: '¿Los lentes de ContactGo son certificados?', a: 'Sí, directo del fabricante. ContactGo garantiza la autenticidad de todos sus productos.' },
+                { q: '¿Los lentes de ContactGo son certificados?', a: 'Trabajamos con productos de marcas reconocidas adquiridos a través de distribuidores autorizados y entregados en su empaque original y sellado.' },
                 { q: '¿Necesito receta para comprar lentes en Santo Domingo?', a: 'Para lentes graduados, sí. Para lentes de color sin graduación, no. Si tienes tu prescripción de tu optometrista, puedes comprar directamente. Si no estás seguro, usa nuestra calculadora de receta gratuita.' },
               ].map(({ q, a }, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
@@ -330,7 +330,7 @@ export default function Page() {
         {/* CTA */}
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Tu pedido llega a Santo Domingo en 24-72h</h3>
-          <p className="text-sm text-gray-600 mb-1">Más de 30 productos, directo del fabricante. Pago seguro con AZUL.</p>
+          <p className="text-sm text-gray-600 mb-1">28 productos activos, distribuidores autorizados y pago seguro con AZUL.</p>
           <p className="text-xs text-gray-400 mb-4">Sin salir de casa · Sin esperas · Sin complicaciones</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
