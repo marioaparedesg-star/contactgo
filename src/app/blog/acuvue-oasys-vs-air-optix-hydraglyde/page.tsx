@@ -158,7 +158,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿ACUVUE Oasys o Air Optix HydraGlyde — cuál es mejor?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Depende del uso. ACUVUE Oasys tiene mayor Dk/t (147 vs 138) y es mensual con menor costo por día (~RD$21 vs ~RD$80). ACUVUE Oasys es quincenal y Air Optix HydraGlyde mensual. La adaptación y la indicación profesional determinan cuál conviene.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Depende del uso. ACUVUE Oasys tiene mayor Dk/t (147 vs 138) y es quincenal; Air Optix HydraGlyde es mensual. La adaptación y la indicación profesional determinan cuál conviene.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuál es más barato: ACUVUE Oasys o Air Optix HydraGlyde?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
