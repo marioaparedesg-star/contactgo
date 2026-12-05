@@ -86,7 +86,7 @@ const organizationSchema = {
     "@type": "Country",
     "name": "República Dominicana"
   },
-  "priceRange": "RD$500 - RD$15,000",
+  "priceRange": "RD$650 - RD$12,000",
   "currenciesAccepted": "DOP",
   "paymentAccepted": "Tarjetas de crédito y débito Visa y Mastercard; procesamiento de pagos a través de AZUL",
   "sameAs": [
