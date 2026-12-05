@@ -5,6 +5,7 @@
 // ============================================================
 import { guardRequest } from '@/lib/api-guard'
 import { requireAdmin } from '@/lib/admin-guard'
+import { WHATSAPP_AUTOMATIONS_ENABLED } from '@/lib/whatsapp'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 
@@ -88,73 +89,57 @@ export async function POST(req: NextRequest) {
     }
 
     if (accion === 'marcar_pagado' && order_id) {
-      const { data: order, error: getErr } = await sb
-        .from('orders')
-        .select('id, pago_estado, numero_orden, total, estado')
-        .eq('id', order_id)
-        .single()
-      if (getErr || !order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
-      if (order.pago_estado === 'pagado') return NextResponse.json({ error: 'Ya estaba marcada como pagada' }, { status: 409 })
-
-      // FIX (2026-09-16): esta acción nunca creaba el movimiento de caja
-      // correspondiente, y ponía estado='confirmado' (valor huérfano, no es
-      // una de las 6 etapas reales del admin) sin importar la etapa actual.
-      // Resultado real encontrado: pedidos de esta misma ruta (venta por
-      // WhatsApp) estaban entre los 11 que sumaban RD$62,288 nunca
-      // reflejados en Caja. Mismo fix que ya se aplicó en /api/admin/pedidos.
-      const ETAPAS_ORDEN = ['recibido', 'pago_aprobado', 'preparando', 'fabricante', 'transito', 'entregado']
-      const debeAvanzarAPagoAprobado = order.estado === 'recibido' || !ETAPAS_ORDEN.includes(order.estado)
-      const updateData: Record<string, any> = {
-        pago_estado: 'pagado',
-        pagado_en: new Date().toISOString(),
-        pago_referencia: 'AZUL manual — venta WhatsApp',
-      }
-      if (debeAvanzarAPagoAprobado) updateData.estado = 'pago_aprobado'
-
-      const { error: updErr } = await sb
-        .from('orders')
-        .update(updateData)
-        .eq('id', order_id)
-      if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
-
-      await sb.from('cash_movements').insert({
-        tipo: 'ingreso', categoria: 'venta',
-        descripcion: `Venta ${order.numero_orden} (marcado pagado — venta WhatsApp)`,
-        monto: order.total, metodo: 'tarjeta', referencia: order.numero_orden,
-        order_id, fecha: new Date().toISOString().split('T')[0],
-      }).then(({ error }) => {
-        if (error) console.error('[venta-wa marcar_pagado] cash_movements insert falló (no bloquea):', error.message)
+      const { data: paymentResult, error: paymentError } = await sb.rpc('admin_record_order_payment', {
+        p_order_id: order_id,
+        p_monto: null,
+        p_metodo: 'tarjeta',
+        p_nota: 'Marcado pagado desde venta WhatsApp',
+        p_notified: true,
+        p_fill_remaining: true,
       })
+      if (paymentError) {
+        const status = paymentError.code === 'P0002' ? 404 : paymentError.code === '22023' ? 400 : paymentError.code === '55000' ? 409 : 500
+        return NextResponse.json({ error: paymentError.message }, { status })
+      }
+      if (paymentResult?.already_paid) {
+        return NextResponse.json({ error: 'La orden ya estaba marcada como pagada' }, { status: 409 })
+      }
 
-      // Al confirmar el pago SÍ se notifica al cliente (WhatsApp + email) como cualquier
-      // pedido pagado — ya es una venta confirmada real.
-      try {
-        await fetch(`${BASE}/api/notify`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ order_id, evento: 'estado_cambio', nuevo_estado: 'confirmado' }),
-        })
-      } catch { /* silencioso */ }
+      let notification: any = { email_cliente: 'skipped' }
+      if (paymentResult?.estado_avanzado) {
+        try {
+          const { enviarNotificacionPedido } = await import('@/lib/email/order-notifications')
+          notification = await enviarNotificacionPedido(order_id, 'pago_aprobado', 'pago_aprobado')
+        } catch (error) {
+          console.error('[venta-wa marcar_pagado] Error notificando pago:', error)
+          notification = { email_cliente: 'error' }
+        }
+      }
 
-      // Confirmación completa de pedido por WhatsApp (dedup incorporado, seguro de llamar siempre)
-      fetch(`${BASE}/api/wa/dispatch`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
-        body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
-      }).catch(() => {})
+      if (paymentResult?.cubrio_total) {
+        if (WHATSAPP_AUTOMATIONS_ENABLED && process.env.CRON_SECRET) {
+          fetch(`${BASE}/api/wa/dispatch`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET },
+            body: JSON.stringify({ tipo: 'pedido_pagado', order_id }),
+          }).catch(error => console.error('[venta-wa marcar_pagado] wa/dispatch falló:', error))
+        }
+        fetch(`${BASE}/api/recompra/registrar`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ order_id }),
+        }).catch(error => console.error('[venta-wa marcar_pagado] recompra/registrar falló:', error))
+        fetch(`${BASE}/api/suscripciones/auto-crear`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ order_id }),
+        }).catch(error => console.error('[venta-wa marcar_pagado] auto-crear suscripción falló:', error))
+      }
 
-      // Registrar recordatorios de recompra (7/3/0 días) — dedup incorporado por order_id
-      fetch(`${BASE}/api/recompra/registrar`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ order_id }),
-      }).catch(() => {})
-
-      // Reposición automática: suscripción con duración exacta calculada
-      fetch(`${BASE}/api/suscripciones/auto-crear`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ order_id }),
-      }).catch(() => {})
-
-      return NextResponse.json({ ok: true, numero_orden: order.numero_orden })
+      return NextResponse.json({
+        ok: true,
+        numero_orden: paymentResult.numero_orden,
+        ...paymentResult,
+        notification,
+      })
     }
 
     // Agregar un producto adicional — funciona en un link AÚN pendiente (el cliente
