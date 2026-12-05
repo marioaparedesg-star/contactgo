@@ -12,6 +12,7 @@ export default function ClientesPage() {
   const [selected, setSelected]   = useState<any>(null)
   const [search,   setSearch]     = useState('')
   const [loading,  setLoading]    = useState(true)
+  const [loadError, setLoadError] = useState('')
   const [statsMap, setStatsMap]   = useState<Record<string,{total:number,ltv:number}>>({})
   const [regularizando, setRegularizando] = useState(false)
   const [regularizacion, setRegularizacion] = useState<any>(null)
@@ -36,7 +37,13 @@ export default function ClientesPage() {
 
   useEffect(()=>{
     sb.from('profiles').select('id,nombre,email,telefono,created_at,activo').eq('role','customer').order('created_at',{ascending:false})
-      .then(async ({data})=>{
+      .then(async ({data,error})=>{
+        if (error) {
+          console.error('[admin/clientes] Error cargando clientes:', error.message)
+          setLoadError('No se pudo cargar la lista de clientes.')
+          setLoading(false)
+          return
+        }
         const cs = data??[]
         setClientes(cs)
         // Cargar LTV y conteo de pedidos para todos
@@ -45,9 +52,13 @@ export default function ClientesPage() {
           const {data:ords} = await sb.from('orders')
             .select('user_id,total,estado')
             .in('user_id',ids)
-            .not('pago_estado','eq','declinado')
+            .eq('pago_estado','pagado')
             .not('estado','eq','cancelado')
             .eq('es_prueba', false)
+          if (ordersError) {
+            console.error('[admin/clientes] Error cargando ventas pagadas:', ordersError.message)
+            setLoadError('La lista de clientes cargó, pero no se pudieron calcular los indicadores de ventas pagadas.')
+          }
           const map: Record<string,{total:number,ltv:number}> = {}
           ;(ords??[]).forEach((o:any)=>{
             if(!map[o.user_id]) map[o.user_id]={total:0,ltv:0}
@@ -56,6 +67,11 @@ export default function ClientesPage() {
           })
           setStatsMap(map)
         }
+        setLoading(false)
+      })
+      .catch((error:any) => {
+        console.error('[admin/clientes] Error inesperado:', error)
+        setLoadError('Ocurrió un error al cargar los clientes.')
         setLoading(false)
       })
   },[])
