@@ -77,11 +77,11 @@ export default function Page() {
               </tr></thead>
               <tbody>
                 {[
-                  { nombre: 'Acuvue Moist (30u)', tienda_fisica: 'RD$4,166', online: 'RD$3,875' },
-                  { nombre: 'Acuvue Oasys (6u)', tienda_fisica: 'RD$4,166', online: 'RD$3,875' },
-                  { nombre: 'Air Optix HydraGlyde', tienda_fisica: 'RD$4,704', online: 'RD$4,200' },
+                  { nombre: 'Acuvue Moist (30u)', tienda_fisica: 'RD$4,166', online: 'RD$3,350' },
+                  { nombre: 'Acuvue Oasys (6u)', tienda_fisica: 'RD$4,166', online: 'RD$3,500' },
+                  { nombre: 'Air Optix HydraGlyde', tienda_fisica: 'RD$4,704', online: 'RD$3,700' },
                   { nombre: 'Biofinity mensual', tienda_fisica: 'RD$5,107', online: 'RD$4,750' },
-                  { nombre: 'Air Optix Colors', tienda_fisica: 'RD$2,822', online: 'RD$2,520' },
+                  { nombre: 'Air Optix Colors', tienda_fisica: 'RD$2,822', online: 'RD$1,990' },
                 ].map(r => (
                   <tr key={r.nombre} className="border-b border-green-100">
                     <td className="py-2 pr-4 text-gray-700">{r.nombre}</td>
@@ -105,7 +105,7 @@ export default function Page() {
           <h2 className="font-display text-xl font-bold text-gray-900 mb-3">¿Cuánto ahorro al mes comprando online?</h2>
           <div className="grid grid-cols-2 gap-3">
             {[
-              { tipo: 'Lentes diarios', tienda_fisica: 'RD$4,166/mes', online: 'RD$3,875/mes', ahorro: 'RD$446' },
+              { tipo: 'Lentes diarios', tienda_fisica: 'RD$4,166/mes', online: 'RD$6,700/mes', ahorro: 'RD$446' },
               { tipo: 'Lentes mensuales', tienda_fisica: '~RD$20,520/año', online: '~RD$18,240/año', ahorro: '~RD$2,280' },
             ].map(c => (
               <div key={c.tipo} className="bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
@@ -173,11 +173,11 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los precios van desde RD$2,250 (Lunare color) hasta RD$20,000 (Proclear Multifocal Toric). Los más populares: ACUVUE Oasys RD$3,875, Biofinity RD$4,750, Air Optix HydraGlyde RD$4,375.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los precios van desde RD$2,250 (Lunare color) hasta RD$20,000 (Proclear Multifocal Toric). Los más populares: ACUVUE Oasys RD$3,500, Biofinity RD$3,650, Air Optix HydraGlyde RD$3,700.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué lentes de contacto son más baratos en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los más accesibles en ContactGo son Lunare Tri-Kolor a RD$2,250, ACUVUE 2 a RD$3,600, Avaira Vitality a RD$3,690 y 1-DAY ACUVUE Moist a RD$3,875. Todos con entrega en 24-48h en toda la República Dominicana.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los más accesibles en ContactGo son Lunare Tri-Kolor a RD$2,250, ACUVUE 2 a RD$3,600, Avaira Vitality esférico a RD$3,350 y 1-DAY ACUVUE Moist a RD$3,350. Los plazos dependen del producto y destino: esféricos 24–48 h en Santo Domingo y 24–72 h en el interior; colores al siguiente día laborable.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Por qué hay tanta diferencia de precios entre marcas?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -193,9 +193,9 @@ export default function Page() {
         <div className="mt-6 p-4 bg-gray-50 rounded-2xl">
           <p className="text-sm font-bold text-gray-900 mb-3">Productos recomendados en ContactGo</p>
           <div className="grid gap-2">
-            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,350</Link>
+            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,500</Link>
             <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual alto oxígeno desde RD$3,650</Link>
-            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$4,375</Link>
+            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$3,700</Link>
           </div>
         </div>
       </main>
