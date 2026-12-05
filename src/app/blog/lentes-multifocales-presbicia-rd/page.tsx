@@ -76,7 +76,8 @@ export default function Page() {
               { nombre: 'ACUVUE® OASYS® Multifocal', reemplazo: 'Quincenal', precio: 'RD$5,900', add: 'Low / Mid / High', desc: 'Diseño PUPIL OPTIMIZED — se adapta automáticamente al tamaño de tu pupila. Excelente para trabajo con pantallas.', href: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana' },
               { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal', reemplazo: 'Mensual', precio: 'RD$6,500', add: 'LOW / MID / HIGH', desc: 'De Alcon. Silicona hidrogel con capa HydraGlyde. Buena opción mensual con alta transmisión de oxígeno.', href: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
               { nombre: 'Biofinity® Multifocal', reemplazo: 'Mensual', precio: 'RD$5,900', add: '+1.00 a +2.50', desc: 'Diseño Balanced Progressive — zonas suaves de transición. Adaptación muy natural, especialmente para presbicia inicial.', href: '/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana' },
-              { nombre: 'Bausch+Lomb® ULTRA for Presbyopia', reemplazo: 'Mensual', precio: 'RD$4,750', add: '+1.00 a +4.00', desc: 'Para presbicia avanzada con ADD alto. Disponible hasta +4.00 de adición — la mayor disponibilidad del mercado.', href: '/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana' },
+              { nombre: 'Bausch+Lomb® ULTRA for Presbyopia', reemplazo: 'Mensual', precio: 'RD$4,750', add: 'Low (+0.75 a +1.50) / High (+1.75 a +2.50)', desc: 'Diseño progresivo de 3 zonas para visión cercana, intermedia y lejana.', href: '/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana' },
+              { nombre: 'Proclear® Multifocal Toric', reemplazo: 'Mensual', precio: 'RD$12,000', add: 'LOW / HIGH', desc: 'Alternativa multifocal tórica para quienes requieren corrección de astigmatismo y presbicia; disponibilidad sujeta a parámetros.', href: '/producto/proclear-multifocal-toric-lentes-contacto-dominicana' },
               { nombre: 'clariti® 1 day multifocal', reemplazo: 'Diario', precio: 'RD$4,450', add: 'LOW / MED / HIGH', desc: 'El único multifocal diario disponible en RD. Sin mantenimiento, máxima comodidad para presbicia leve a moderada.', href: '/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana' },
             ].map(p => (
               <div key={p.nombre} className="bg-white border border-gray-100 rounded-2xl p-4 mb-3">
@@ -124,7 +125,7 @@ export default function Page() {
         "author": {"@type": "Organization", "name": "Equipo Editorial ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo"},
         "publisher": {"@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": {"@type": "ImageObject", "url": "https://www.contactgo.net/logo.png"}},
         "datePublished": "2026-05-10",
-        "dateModified": "2026-05-17", "lastReviewed": "2026-05-19",
+        "dateModified": "2026-12-04", "lastReviewed": "2026-12-04",
       "reviewedBy": {
         "@type": "Organization",
         "name": "Comité de Optometría de ContactGo",
