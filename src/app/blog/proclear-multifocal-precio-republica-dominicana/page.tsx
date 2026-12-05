@@ -1,9 +1,11 @@
-export const revalidate = 3600
+export const revalidate = 300
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
   title: 'Proclear Multifocal en RD: disponibilidad y alternativas actuales — ContactGo',
@@ -19,7 +21,15 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const precios = await getPreciosActuales([
+    'proclear-multifocal-toric-lentes-contacto-dominicana',
+    'biofinity-multifocal-lentes-presbicia-coopervision-dominicana',
+    'acuvue-oasys-multifocal-lentes-contacto-dominicana',
+    'air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana',
+    'clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana',
+    'bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana',
+  ])
   const schema = [
     {
       '@context': 'https://schema.org',
@@ -29,7 +39,7 @@ export default function Page() {
       author: { '@type': 'Organization', name: 'Equipo ContactGo' },
       publisher: { '@type': 'Organization', name: 'ContactGo', url: 'https://www.contactgo.net' },
       datePublished: '2026-06-28',
-      dateModified: '2026-11-24',
+      dateModified: '2026-12-05',
       url: 'https://www.contactgo.net/blog/proclear-multifocal-precio-republica-dominicana',
       inLanguage: 'es-DO',
     },
@@ -45,7 +55,7 @@ export default function Page() {
         {
           '@type': 'Question',
           name: '¿Proclear Multifocal Toric sigue disponible?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Proclear Multifocal Toric sí aparece en el catálogo actual. Su precio de referencia es RD$12,000 y, por ser tórico, el plazo es de 25 a 45 días. Confirma precio y disponibilidad en su ficha antes de comprar.' },
+          acceptedAnswer: { '@type': 'Answer', text: `Proclear Multifocal Toric sí aparece en el catálogo actual. Su precio vigente es ${formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])} y, por ser tórico, el plazo estimado es ${CONTACTGO_INFO.delivery.toric}. Confirma disponibilidad en su ficha antes de comprar.` },
         },
         {
           '@type': 'Question',
@@ -88,30 +98,30 @@ export default function Page() {
             <div className="space-y-3">
               <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>Biofinity Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$5,900</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio vigente {formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana'])}</p>
               </Link>
               <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>ACUVUE OASYS Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal quincenal · precio de catálogo de referencia RD$5,900</p>
+                <p className="text-sm text-gray-500">Multifocal quincenal · precio vigente {formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana'])}</p>
               </Link>
               <Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>AIR OPTIX HydraGlyde Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,500</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio vigente {formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana'])}</p>
               </Link>
               <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>clariti 1 day multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal diario · precio de catálogo de referencia RD$4,450</p>
+                <p className="text-sm text-gray-500">Multifocal diario · precio vigente {formatPrecio(precios['clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana'])}</p>
               </Link>
               <Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>Bausch+Lomb ULTRA for Presbyopia</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$4,750</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio vigente {formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])}</p>
               </Link>
             </div>
           </section>
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-3">¿Y Proclear Multifocal Toric?</h2>
-            <p className="mb-3">La versión Proclear Multifocal Toric sí aparece en el catálogo actual. Combina corrección multifocal y tórica para usuarios que necesitan corregir presbicia y astigmatismo. Su precio de referencia es RD$12,000 y el plazo de entrega es de 25 a 45 días.</p>
+            <p className="mb-3">La versión Proclear Multifocal Toric sí aparece en el catálogo actual. Combina corrección multifocal y tórica para usuarios que necesitan corregir presbicia y astigmatismo. Su precio vigente es {formatPrecio(precios['proclear-multifocal-toric-lentes-contacto-dominicana'])} y el plazo estimado es {CONTACTGO_INFO.delivery.toric}.</p>
             <Link href="/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" className="inline-flex items-center justify-center bg-primary-700 text-white font-semibold rounded-xl px-5 py-3 text-sm">
               Consultar Proclear Multifocal Toric
             </Link>
