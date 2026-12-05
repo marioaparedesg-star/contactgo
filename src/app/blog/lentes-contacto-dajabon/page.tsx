@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Dajabón?', a: 'Sí. ContactGo entrega lentes de contacto en Dajabón y la frontera norte según el tipo de lente y su disponibilidad.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Dajabón?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
+                { q: '¿Cuánto tarda la entrega en Dajabón?', a: 'Los lentes esféricos se entregan en 24 a 72 horas en el interior. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
