@@ -35,7 +35,7 @@ export default function RegistradosPage() {
 
         if (ids.length > 0) {
           const ordersResult = await sb.from('orders')
-            .select('id,user_id,total,pago_estado,numero_orden,created_at')
+            .select('id,user_id,total,pago_estado,estado,numero_orden,created_at')
             .in('user_id', ids)
             .not('estado','eq','cancelado')
             .eq('es_prueba', false)
@@ -68,6 +68,7 @@ export default function RegistradosPage() {
           abonadoPorOrden[a.order_id] = (abonadoPorOrden[a.order_id] ?? 0) + Number(a.monto ?? 0)
         })
         const cobradoDe = (o: any) => o.pago_estado === 'pagado' ? Number(o.total ?? 0) : (abonadoPorOrden[o.id] ?? 0)
+        const estaPagado = (o: any) => o.pago_estado === 'pagado' || cobradoDe(o) >= Number(o.total ?? 0) - 0.5
 
         const ordMap: Record<string, any[]> = {}
         ords.forEach((o: any) => {
@@ -78,7 +79,15 @@ export default function RegistradosPage() {
         setUsers(ps.map((p: any) => {
           const userOrds = ordMap[p.id] ?? []
           const conCobro = userOrds.filter((o: any) => cobradoDe(o) > 0)
-          return { ...p, ordenes: userOrds.length, pagadas: conCobro.length, ltv: conCobro.reduce((sum: number, o: any) => sum + cobradoDe(o), 0) }
+          const pagadas = userOrds.filter((o: any) => estaPagado(o))
+          const entregadas = userOrds.filter((o: any) => o.estado === 'entregado' && estaPagado(o))
+          return {
+            ...p,
+            ordenes: userOrds.length,
+            pagadas: pagadas.length,
+            entregadas: entregadas.length,
+            ltv: conCobro.reduce((sum: number, o: any) => sum + cobradoDe(o), 0),
+          }
         }))
         setLoading(false)
       })
@@ -178,7 +187,7 @@ export default function RegistradosPage() {
                         <WhatsAppIcon className="w-3.5 h-3.5" /> WhatsApp
                       </a>
                     )}
-                    {u.pagadas > 0 && (
+                    {u.entregadas > 0 && (
                       <a href={GOOGLE_REVIEW} target="_blank" rel="noopener noreferrer"
                         className="flex items-center gap-1 text-[11px] font-bold px-3 py-1.5 rounded-lg bg-yellow-400 text-gray-900 hover:bg-yellow-500 transition-colors">
                         <Star className="w-3.5 h-3.5" /> Pedir reseña
