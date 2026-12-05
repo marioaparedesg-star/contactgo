@@ -49,7 +49,7 @@ export default function ClientesPage() {
         // Cargar LTV y conteo de pedidos para todos
         if (cs.length>0) {
           const ids = cs.map((c:any)=>c.id)
-          const {data:ords} = await sb.from('orders')
+          const {data:ords,error:ordersError} = await sb.from('orders')
             .select('user_id,total,estado')
             .in('user_id',ids)
             .eq('pago_estado','pagado')
