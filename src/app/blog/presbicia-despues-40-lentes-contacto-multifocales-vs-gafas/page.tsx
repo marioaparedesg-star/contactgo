@@ -176,7 +176,7 @@ export default function Page() {
         <li>Visita un óptico y actualiza tu receta óptica. Necesitas ADD medido correctamente.</li>
         <li>Pide un lente de prueba (muchos ópticos los tienen gratis para adaptación).</li>
         <li>Úsalo 1 semana para ver adaptación.</li>
-        <li>Si te va bien, pide tu caja completa. En ContactGo entregamos en 24-48h en toda RD.</li>
+        <li>Si te va bien, pide tu caja completa. En ContactGo entregamos en 24 a 72 horas en toda RD.</li>
       </ol>
 
       <p>Si ya tienes tu receta con ADD y quieres saber qué multifocal te queda mejor, escríbenos por <strong>WhatsApp (809) 694-2268</strong> o mira nuestro <Link href="/multifocales">catálogo de lentes multifocales</Link>. Somos especialistas en presbicia y podemos guiarte.</p>
