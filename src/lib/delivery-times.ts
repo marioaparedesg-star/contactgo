@@ -18,14 +18,6 @@ export interface EntregaInfo {
   icono:    string
 }
 
-const T_24H: EntregaInfo = {
-  etiqueta: 'Entrega de 24 horas',
-  detalle: 'Entrega de 24 horas.',
-  dias_min: 1, dias_max: 1,
-  especial: false,
-  icono: '🚀',
-}
-
 const T_24_72H: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 72 horas',
   detalle:  'Entrega de 24 a 72 horas.',
@@ -180,7 +172,7 @@ export function getFechaEntregaISODesdeFecha(fechaCreacion: string | Date, tipo:
   const fecha = fechaCreacion instanceof Date ? fechaCreacion : new Date(fechaCreacion)
   if (Number.isNaN(fecha.getTime())) return getFechaEntregaISO(tipo, nombre, sph)
   if (esEntregaPorHoras(tipo)) {
-    const horasMax = (tipo === 'esferico' || tipo === 'color') ? 72 : 24
+    const horasMax = 72
     return isoFecha(sumarHorasHastaDiaLaborable(fecha, horasMax))
   }
   const local = partesFechaDR(fecha)
@@ -203,7 +195,7 @@ export function getRangoEntregaDesdeFecha(
   let max: Date
   if (esEntregaPorHoras(tipo)) {
     const horasMin = 24
-    const horasMax = (tipo === 'esferico' || tipo === 'color') ? 72 : 24
+    const horasMax = 72
     min = sumarHorasHastaDiaLaborable(fecha, horasMin)
     max = sumarHorasHastaDiaLaborable(fecha, horasMax)
   } else {
