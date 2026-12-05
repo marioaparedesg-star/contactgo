@@ -1,16 +1,19 @@
 'use client'
-import { getEntrega, getFechaEntrega } from '@/lib/delivery-times'
+import { getEntrega, getFechaEntrega, getRangoEntregaEstimado } from '@/lib/delivery-times'
 
 interface Props {
-  tipo:    string
+  tipo: string
   nombre?: string
-  sph?:    string | number | null
+  sph?: string | number | null
   variant?: 'pdp' | 'cart' | 'checkout' | 'compact'
 }
 
 export default function EntregaBadge({ tipo, nombre = '', sph, variant = 'pdp' }: Props) {
-  const info  = getEntrega(tipo, nombre, sph)
-  const fecha = getFechaEntrega(tipo, nombre, sph)
+  const info = getEntrega(tipo, nombre, sph)
+  const fechaProducto = getFechaEntrega(tipo, nombre, sph)
+  const estimacion = variant === 'cart' || variant === 'checkout'
+    ? getRangoEntregaEstimado(tipo, nombre)
+    : null
 
   if (variant === 'compact') {
     return (
@@ -23,23 +26,28 @@ export default function EntregaBadge({ tipo, nombre = '', sph, variant = 'pdp' }
 
   if (variant === 'cart' || variant === 'checkout') {
     return (
-      <div className={`flex items-center gap-1.5 mt-1 ${info.especial ? 'text-amber-700' : 'text-teal-800'}`}>
-        <span className="text-sm">{info.icono}</span>
+      <div className={`flex items-start gap-1.5 mt-1 ${info.especial ? 'text-amber-700' : 'text-teal-800'}`}>
+        <span className="text-sm" aria-hidden="true">{info.icono}</span>
         <div>
-          <p className="text-[11px] font-bold leading-none">{fecha.texto}</p>
+          <p className="text-[11px] font-bold leading-snug">
+            Entrega estimada: {estimacion?.texto ?? fechaProducto.texto}
+          </p>
+          <p className="text-[10px] leading-snug text-slate-500">
+            {info.etiqueta} · Según calendario laboral de República Dominicana
+          </p>
         </div>
       </div>
     )
   }
 
-  // PDP — bloque completo Amazon-style
+  // Ficha de producto: conservar el plazo comercial general, sin fecharlo.
   return (
     <div className={`rounded-xl px-3 py-2.5 flex items-start gap-2 border
       ${info.especial ? 'bg-amber-50 border-amber-100' : 'bg-teal-50 border-teal-100'}`}>
       <span className="text-lg shrink-0 mt-0.5">{info.icono}</span>
       <div>
         <p className={`font-black text-sm leading-none ${info.especial ? 'text-amber-800' : 'text-teal-900'}`}>
-          {fecha.texto}
+          {fechaProducto.texto}
         </p>
       </div>
     </div>
