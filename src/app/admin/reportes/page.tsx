@@ -12,6 +12,7 @@ export default function ReportesPage() {
   const [recent, setRecent]   = useState<any[]>([])
   const [loading, setLoading] = useState(true)
   const [updated, setUpdated] = useState<Date>(new Date())
+  const [loadError, setLoadError] = useState('')
 
   const cargar = async () => {
     setLoading(true)
