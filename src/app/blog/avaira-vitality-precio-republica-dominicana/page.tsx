@@ -26,7 +26,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Avaira Vitality® precio en República Dominicana 2026",
-            "description": "Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,875. Lentes mensuales CooperVision certificados. Esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país · Tóricos: 25–45 días en toda República Dominicana.",
+            "description": "Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,875. Lentes mensuales CooperVision certificados. Plazos estimados según categoría y destino; consulta la política oficial de envíos.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-28", "dateModified": "2026-06-28",
