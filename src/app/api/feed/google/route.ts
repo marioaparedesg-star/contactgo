@@ -7,7 +7,7 @@ const BASE = 'https://www.contactgo.net'
 
 export async function GET() {
   const { data: products } = await getSb()
-    .from('products').select('*').eq('activo', true).gt('stock', 0).order('nombre')
+    .from('products').select('*').eq('activo', true).or('archivado.is.null,archivado.eq.false').gt('stock', 0).order('nombre')
 
   const items = (products ?? []).map(p => {
     // Sanitizar slug: remover caracteres no-ASCII que causan 404 en Next.js
@@ -31,7 +31,7 @@ export async function GET() {
         : p.tipo === 'solucion' || p.tipo === 'gota'
           ? { minHandling: 0, maxHandling: 1, minTransit: 0, maxTransit: 0 }
           : { minHandling: 0, maxHandling: 1, minTransit: 1, maxTransit: 2 }
-    const gtin = p.ean ?? p.upc ?? ''
+    const gtin = p.gtin ?? p.ean ?? p.upc ?? ''
     const mpn = p.sku ?? `CG-${p.id?.slice(0,8)}`
     return `<item>
       <g:id>${p.id}</g:id>
@@ -41,23 +41,17 @@ export async function GET() {
       <g:image_link>${p.imagen_url ?? BASE + '/icon-512.png'}</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>${(p.stock ?? 0) > 0 ? 'in stock' : 'out of stock'}</g:availability>
-      <g:price>${p.precio}.00 DOP</g:price>
+      <g:price>${Number(p.precio ?? 0).toFixed(2)} DOP</g:price>
       <g:brand><![CDATA[${p.marca}]]></g:brand>
       <g:mpn>${mpn}</g:mpn>
       ${gtin ? `<g:gtin>${gtin}</g:gtin>` : '<g:identifier_exists>false</g:identifier_exists>'}
       <g:google_product_category>2271</g:google_product_category>
       <g:product_type><![CDATA[Salud > Óptica > ${tipo}]]></g:product_type>
-      <g:shipping>
-        <g:country>DO</g:country>
-        <g:service>Envío estándar</g:service>
-        <g:price>200.00 DOP</g:price>
-        <g:min_handling_time>${shippingTime.minHandling}</g:min_handling_time>
-        <g:max_handling_time>${shippingTime.maxHandling}</g:max_handling_time>
-        <g:min_transit_time>${shippingTime.minTransit}</g:min_transit_time>
-        <g:max_transit_time>${shippingTime.maxTransit}</g:max_transit_time>
-        <g:handling_cutoff_time>1500</g:handling_cutoff_time>
-        <g:handling_cutoff_timezone>America/Santo_Domingo</g:handling_cutoff_timezone>
-      </g:shipping>
+      <!-- El costo por zona y el envío gratis desde RD$8,000 se administran en Merchant Center; no enviar una tarifa plana que contradiga el checkout. -->
+      <g:min_handling_time>${shippingTime.minHandling}</g:min_handling_time>
+      <g:max_handling_time>${shippingTime.maxHandling}</g:max_handling_time>
+      <g:min_transit_time>${shippingTime.minTransit}</g:min_transit_time>
+      <g:max_transit_time>${shippingTime.maxTransit}</g:max_transit_time>
       <g:return_policy_label>standard-return-policy</g:return_policy_label>
       <g:custom_label_0>${p.tipo ?? 'lente'}</g:custom_label_0>
       <g:custom_label_1>${p.marca}</g:custom_label_1>
