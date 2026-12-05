@@ -7,7 +7,7 @@ const meta: BlogMeta = {
   slug: 'lentes-multifocales-biofinity-proclear-air-optix-comparacion-rd',
   title: 'Lentes multifocales en RD: Biofinity, Proclear Toric y Air Optix — precios actuales',
   h1: 'Lentes multifocales en RD: Biofinity, ACUVUE, Air Optix, clariti y Proclear Toric',
-  description: 'Las tres opciones multifocales mensuales más pedidas en ContactGo para presbicia (+40 años), comparadas en precio y para quién es cada una. Precios reales RD 2026.',
+  description: 'Compara modelos multifocales activos para presbicia en República Dominicana, sus precios vigentes y las diferencias de adaptación.',
   publishedAt: '2026-09-03',
   readMinutes: 9,
   category: 'Presbicia',
