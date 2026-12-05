@@ -7,6 +7,7 @@ import Image from 'next/image'
 import toast from 'react-hot-toast'
 
 const TIPOS = ['esferico','torico','multifocal','color','solucion','gota'] as const
+const VARIANT_TYPES = ['esferico','torico','multifocal','color'] as const
 const SUBCATS = ['Diario','Quincenal','Mensual','Color','Multiproposito','Peroxido','Lagrima artificial','Otro']
 
 function parseCsvRows(input: string): string[][] {
@@ -80,15 +81,50 @@ export default function AdminProductos() {
   }
 
   const save = async () => {
-    const payload: any = { nombre: form.nombre, marca: form.marca, precio: parseFloat(form.precio), costo: parseFloat(form.costo), stock: parseInt(form.stock), stock_minimo: parseInt(form.stock_minimo)||5, tipo: form.tipo, subcategoria: form.subcategoria||null, sku: form.sku||null, descripcion: form.descripcion||null }
+    const nombre = form.nombre.trim()
+    const precio = Number(form.precio)
+    const costo = Number(form.costo || 0)
+    const stock = Number(form.stock || 0)
+    const stockMinimo = Number(form.stock_minimo || 5)
+    if (!nombre) { toast.error('El nombre del producto es obligatorio'); return }
+    if (!Number.isFinite(precio) || precio < 0 || !Number.isFinite(costo) || costo < 0) {
+      toast.error('Precio y costo deben ser números válidos y no negativos')
+      return
+    }
+    if (!Number.isSafeInteger(stock) || stock < 0 || !Number.isSafeInteger(stockMinimo) || stockMinimo < 0) {
+      toast.error('Stock y stock mínimo deben ser enteros no negativos')
+      return
+    }
+
+    if (editing) {
+      const { count, error: variantError } = await sb.from('product_inventory')
+        .select('id', { count: 'exact', head: true })
+        .eq('product_id', editing.id)
+      if (variantError) { toast.error('No se pudo validar el inventario del producto'); return }
+      if ((count ?? 0) > 0 && form.tipo !== editing.tipo) {
+        toast.error('No se puede cambiar el tipo de un producto que ya tiene variantes de inventario')
+        return
+      }
+    }
+
+    const variantManaged = VARIANT_TYPES.includes(form.tipo as any)
+    const payload: any = {
+      nombre, marca: form.marca.trim() || null, precio, costo,
+      stock: variantManaged ? (editing?.stock ?? 0) : stock,
+      stock_minimo: stockMinimo,
+      tipo: form.tipo,
+      subcategoria: form.subcategoria || null,
+      sku: form.sku.trim() || null,
+      descripcion: form.descripcion.trim() || null,
+    }
     if (editing) {
       const { error } = await sb.from('products').update(payload).eq('id', editing.id)
       if (!error) { toast.success('Producto actualizado'); setShowForm(false); setEditing(null); load() }
-      else toast.error('Error al actualizar')
+      else { console.error('[admin/productos] Error actualizando:', error.message); toast.error('Error al actualizar el producto') }
     } else {
       const { error } = await sb.from('products').insert([{ ...payload, activo: true }])
       if (!error) { toast.success('Producto creado'); setShowForm(false); load() }
-      else toast.error('Error al crear')
+      else { console.error('[admin/productos] Error creando:', error.message); toast.error('Error al crear el producto') }
     }
   }
 
@@ -146,18 +182,30 @@ export default function AdminProductos() {
           continue
         }
 
+        const tipo = row.tipo || 'esferico'
+        if (!TIPOS.includes(tipo as any) || !Number.isSafeInteger(stock) || !Number.isSafeInteger(stockMinimo)) {
+          errors++
+          continue
+        }
         const payload: any = {
-          nombre: row.nombre, marca: row.marca || null, tipo: row.tipo || 'esferico',
+          nombre: row.nombre, marca: row.marca || null, tipo,
           subcategoria: row.subcategoria || null, sku: row.sku || null,
           precio, costo, stock, stock_minimo: stockMinimo,
           descripcion: row.descripcion || null, activo: row.activo?.toLowerCase() !== 'false'
         }
-        const { data: existing, error: lookupError } = await sb.from('products').select('id').eq('nombre', row.nombre).maybeSingle()
+        const { data: existing, error: lookupError } = await sb.from('products').select('id,stock,tipo').eq('nombre', row.nombre).maybeSingle()
         if (lookupError) { errors++; continue }
         if (existing) {
+          if (existing.tipo !== tipo) {
+            const { count: variantCount, error: variantError } = await sb.from('product_inventory')
+              .select('id', { count: 'exact', head: true }).eq('product_id', existing.id)
+            if (variantError || (variantCount ?? 0) > 0) { errors++; continue }
+          }
+          if (VARIANT_TYPES.includes(tipo as any)) payload.stock = existing.stock ?? 0
           const { error } = await sb.from('products').update(payload).eq('id', existing.id)
           if (!error) updated++; else errors++
         } else {
+          if (VARIANT_TYPES.includes(tipo as any)) payload.stock = 0
           const { error } = await sb.from('products').insert([payload])
           if (!error) created++; else errors++
         }
@@ -225,7 +273,9 @@ export default function AdminProductos() {
                   {filtered.map((p: any) => {
                     const margen = p.costo > 0 ? Math.round(((p.precio - p.costo) / p.precio) * 100) : 0
                     const stockMin = p.stock_minimo ?? 5
-                    const ss = p.stock === 0 ? 'sin' : p.stock <= stockMin ? 'bajo' : 'ok'
+                    const variantManaged = VARIANT_TYPES.includes(p.tipo as any)
+                    const ss = p.stock === 0 ? 'sin' : (variantManaged && p.stock >= 900) ? 'ok' : p.stock <= stockMin ? 'bajo' : 'ok'
+                    const stockLabel = variantManaged && p.stock >= 900 ? 'Disponible' : p.stock
                     return (
                       <tr key={p.id} className="hover:bg-gray-50 transition-colors">
                         <td className="px-4 py-3"><span className="text-xs font-mono bg-gray-100 px-2 py-1 rounded text-gray-400">{p.sku??'—'}</span></td>
@@ -241,9 +291,9 @@ export default function AdminProductos() {
                         <td className="px-4 py-3 text-gray-500 text-sm">{p.costo>0?'RD$'+p.costo?.toLocaleString():'—'}</td>
                         <td className="px-4 py-3"><span className={"text-sm font-bold "+(margen>=40?'text-green-600':margen>=20?'text-yellow-600':'text-red-500')}>{p.costo>0?margen+'%':'—'}</span></td>
                         <td className="px-4 py-3">
-                          <span className={"font-bold "+(ss==='sin'?'text-red-500':ss==='bajo'?'text-yellow-500':'text-green-600')}>{p.stock}</span>
+                          <span className={"font-bold "+(ss==='sin'?'text-red-500':ss==='bajo'?'text-yellow-500':'text-green-600')}>{stockLabel}</span>
                           {ss!=='ok' && <AlertTriangle className="w-3 h-3 inline ml-1 text-amber-400" />}
-                          <p className="text-xs text-gray-400">min:{stockMin}</p>
+                          <p className="text-xs text-gray-400">{variantManaged ? 'máximo por variante' : `mínimo: ${stockMin}`}</p>
                         </td>
                         <td className="px-4 py-3"><span className={"px-2 py-1 rounded-full text-xs font-semibold "+(p.activo?'bg-green-50 text-green-700':'bg-gray-100 text-gray-400')}>{p.activo?'Activo':'Inactivo'}</span></td>
                         <td className="px-4 py-3">
@@ -307,15 +357,23 @@ export default function AdminProductos() {
                   <label className="block text-xs font-semibold text-gray-500 mb-1 uppercase">Costo RD$</label>
                   <input type="number" value={form.costo} onChange={e => setForm(f => ({...f, costo: e.target.value}))} className="input" />
                 </div>
+                {VARIANT_TYPES.includes(form.tipo as any) ? (
+                  <div className="col-span-3 rounded-xl border border-blue-100 bg-blue-50 p-3 text-xs text-blue-800">
+                    La disponibilidad de lentes se administra por variante. El stock general se calcula automáticamente y no se modifica desde este formulario.
+                  </div>
+                ) : (
+                  <div>
+                    <label className="block text-xs font-semibold text-gray-500 mb-1 uppercase">Stock</label>
+                    <input type="number" min="0" step="1" value={form.stock} onChange={e => setForm(f => ({...f, stock: e.target.value}))} className="input" />
+                  </div>
+                )}
+              </div>
+              {!VARIANT_TYPES.includes(form.tipo as any) && (
                 <div>
-                  <label className="block text-xs font-semibold text-gray-500 mb-1 uppercase">Stock</label>
-                  <input type="number" value={form.stock} onChange={e => setForm(f => ({...f, stock: e.target.value}))} className="input" />
+                  <label className="block text-xs font-semibold text-gray-500 mb-1 uppercase">Stock mínimo</label>
+                  <input type="number" min="0" step="1" value={form.stock_minimo} onChange={e => setForm(f => ({...f, stock_minimo: e.target.value}))} className="input" />
                 </div>
-              </div>
-              <div>
-                <label className="block text-xs font-semibold text-gray-500 mb-1 uppercase">Stock Minimo</label>
-                <input type="number" value={form.stock_minimo} onChange={e => setForm(f => ({...f, stock_minimo: e.target.value}))} className="input" />
-              </div>
+              )}
               <div>
                 <label className="block text-xs font-semibold text-gray-500 mb-1 uppercase">Descripcion</label>
                 <textarea rows={2} value={form.descripcion} onChange={e => setForm(f => ({...f, descripcion: e.target.value}))} className="input resize-none" />
