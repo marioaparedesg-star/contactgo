@@ -13,12 +13,21 @@ export default function LeadsPage() {
   const [loading, setLoading] = useState(true)
   const [search, setSearch] = useState('')
   const [filtro, setFiltro] = useState<'todos'|'con_email'|'sin_convertir'>('todos')
+  const [loadError, setLoadError] = useState('')
 
   useEffect(() => {
     sb.from('calculator_leads')
       .select('*')
       .order('created_at', { ascending: false })
-      .then(({ data }) => { setLeads(data ?? []); setLoading(false) })
+      .then(({ data, error }) => {
+        if (error) {
+          console.error('[admin/leads] Error cargando leads:', error.message)
+          setLoadError('No se pudieron cargar los leads. Intenta actualizar la página.')
+        } else {
+          setLeads(data ?? [])
+        }
+        setLoading(false)
+      })
   }, [])
 
   const filtered = leads.filter(l => {
@@ -100,6 +109,8 @@ export default function LeadsPage() {
             </button>
           ))}
         </div>
+
+        {loadError && <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{loadError}</div>}
 
         {/* Lista */}
         {loading ? (
