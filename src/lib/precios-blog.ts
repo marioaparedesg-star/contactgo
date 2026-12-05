@@ -6,11 +6,11 @@
 
 export const PRECIOS_BLOG = {
   // ── ESFÉRICOS ─────────────────────────────────────────────────
-  "ACUVUE_OASYS":        3350,
+  "ACUVUE_OASYS":        3500,
   "ACUVUE_2":            3600,
   "1DAY_MOIST":          3350,
   "AIR_OPTIX_HG":        3700,
-  "AVAIRA_VITALITY":     3350,
+  "AVAIRA_VITALITY":     4200,
   "BL_ULTRA":            3750,
   "BIOFINITY":           3650,
   "BIOFINITY_XR":        4200,
@@ -20,7 +20,7 @@ export const PRECIOS_BLOG = {
   // ── TÓRICOS ───────────────────────────────────────────────────
   "ACUVUE_OASYS_ASTIG":  6250,
   "1DAY_MOIST_ASTIG":    5800,
-  "AVAIRA_VITALITY_TOR": 3900,
+  "AVAIRA_VITALITY_TOR": 4200,
   "BL_ULTRA_ASTIG":      4500,
   "BIOFINITY_TORIC":     4800,
   "BIOFINITY_XR_TORIC":  9400,
