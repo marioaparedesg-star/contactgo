@@ -246,12 +246,25 @@ export default async function ProductoPage(
         },
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
-          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
+          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo" },
+          "shippingLabel": "DO-standard",
+          "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
+          }
+        },
+        {
+          "@type": "OfferShippingDetails",
+          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
+          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
+          "shippingLabel": "DO-standard",
+          "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
             "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
           }
         }
