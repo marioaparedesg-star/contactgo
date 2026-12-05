@@ -47,8 +47,6 @@ export const DESCRIPCION_AD_SAFE: Record<string, string> = {
     'Lente multifocal mensual con PC Technology™ — retiene 4 veces más agua que lentes convencionales para mayor comodidad. ADD: +1.00, +1.50, +2.00, +2.50.',
   'Proclear® Multifocal Toric':
     'Lente multifocal-tórico especializado de CooperVision: combina corrección multifocal y tórica en un solo lente. PC Technology™ con máxima hidratación. Cilindros: -2.75 a -5.75. ADD: +1.00 a +4.00.',
-  'Proclear® Multifocal XR':
-    'Lente multifocal de rango extendido, cubre graduaciones esféricas de +20.00 a -20.00. PC Technology™ para máxima hidratación. ADD disponible hasta +4.00.',
 
   // ── Tóricos ──────────────────────────────────────────────────────────────
   '1-DAY ACUVUE® MOIST® for Astigmatism':
