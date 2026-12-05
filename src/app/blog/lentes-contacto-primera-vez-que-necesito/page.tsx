@@ -48,7 +48,7 @@ export default function Page() {
         <tbody>
           {[
             ['Solo vista (SPH)', 'ACUVUE Oasys® — quincenal, muy cómodo para principiantes', 'RD$3,500'],
-            ['Vista + pantallas 8h+', 'Air Optix® HydraGlyde® — hidratación 16h', 'RD$4,375'],
+            ['Vista + pantallas 8h+', 'Air Optix® HydraGlyde® — hidratación 16h', 'RD$3,700'],
             ['Astigmatismo (CYL)', 'Biofinity® Toric — mensual, estabilización probada', 'RD$3,650'],
             ['Presbicia (ADD)', 'Biofinity® Multifocal — ver cerca y lejos', 'RD$3,650'],
             ['Quiere diarios (sin solución)', '1-DAY ACUVUE® MOIST® — abres y tiras cada día', 'RD$3,350'],
