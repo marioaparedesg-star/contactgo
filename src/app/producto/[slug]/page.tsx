@@ -170,6 +170,12 @@ export default async function ProductoPage(
 
   const entregaInfo = getEntrega(product.tipo, product.nombre)
   const esTorico = product.tipo === 'torico' || product.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(product.nombre)
+  const esMultifocal = product.tipo === 'multifocal' && !esTorico
+  const esCuidado = product.tipo === 'solucion' || product.tipo === 'gota'
+  const handlingMin = esTorico || esMultifocal ? entregaInfo.dias_min : esCuidado ? 1 : 0
+  const handlingMax = esTorico || esMultifocal ? entregaInfo.dias_max : 1
+  const transitMin = esTorico || esMultifocal || esCuidado ? 0 : 1
+  const transitMax = esTorico || esMultifocal || esCuidado ? 0 : 2
 
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {
@@ -181,7 +187,7 @@ export default async function ProductoPage(
     "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
     "sku": product.id,
-    "mpn": product.sku ? String(product.sku) : `CG-${String(product.id).slice(0,8).toUpperCase()}`,
+    "mpn": product.codigo_fabricante ? String(product.codigo_fabricante) : undefined,
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
       const raw = String((product as any).gtin ?? (product as any).ean ?? '').replace(/[^0-9]/g, '')
@@ -222,7 +228,7 @@ export default async function ProductoPage(
           "merchantReturnDays": 7,
           "returnMethod": "https://schema.org/ReturnByMail",
           "returnFees": "https://schema.org/FreeReturn",
-          "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
+          "merchantReturnLink": "https://www.contactgo.net/devoluciones",
           "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en empaque original. Pedidos tóricos: corrección o cancelación dentro de 48 horas desde la confirmación del pedido. No aplica a productos excluidos en la política publicada."
         },
       "shippingDetails": [
@@ -230,11 +236,12 @@ export default async function ProductoPage(
           "@type": "OfferShippingDetails",
           "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+          "shippingLabel": "DO-standard",
+          "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": handlingMin, "maxValue": handlingMax, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
           }
         },
         {
@@ -245,11 +252,11 @@ export default async function ProductoPage(
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
             "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
+            "transitTime": { "@type": "QuantitativeValue", "minValue": transitMin, "maxValue": transitMax, "unitCode": "DAY" }
           }
         }
       ],
-      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color al día siguiente; esféricos 24–48 h en Santo Domingo y Santiago, 24–72 h en el interior; multifocales 1–5 días; tóricos 25–45 días; soluciones y gotas 24 h. Consulta https://www.contactgo.net/ayuda/envios."
+      "description": "Envío: RD$250 en Santo Domingo y Gran Santo Domingo; RD$350 en el interior. Gratis desde RD$8,000. Los productos disponibles suelen entregarse en 24 a 72 horas, según ciudad y disponibilidad; multifocales, 1 a 5 días; tóricos bajo pedido, 25 a 45 días; soluciones y gotas, normalmente 24 horas. Consulta https://www.contactgo.net/envios-y-entregas."
     }
   }
 
