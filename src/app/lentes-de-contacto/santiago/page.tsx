@@ -67,12 +67,12 @@ export default async function Page() {
 
         <section className="max-w-3xl mx-auto px-4 py-10 space-y-4 text-gray-600 leading-relaxed border-t border-gray-100">
           <h2 className="font-display text-2xl font-bold text-gray-900">Lentes de contacto con envío a Santiago</h2>
-          <p>ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con envío a domicilio en <strong>Santiago</strong> y toda su región. No necesitas ir a una óptica — los plazos de entrega dependen del tipo de producto y se aplican de forma uniforme en todo el país.</p>
+          <p>ContactGo es una tienda online dominicana especializada en lentes de contacto, con envío a domicilio en <strong>Santiago</strong> y toda su región. No necesitas ir a una óptica — los plazos de entrega dependen del tipo de producto y se aplican de forma uniforme en todo el país.</p>
           <p>Trabajamos con marcas reconocidas y canales de distribución autorizados; los productos se entregan sellados y en su empaque original. El envío a Santiago tiene un costo de <strong>RD$350</strong>, gratis en compras desde RD$8,000.</p>
           <p>¿Tienes tu receta óptica? Usa nuestra <Link href="/receta" className="text-primary-600 font-semibold">calculadora de receta inteligente</Link> y encontramos el lente exacto en minutos.</p>
 
           <h3 className="font-bold text-gray-900 text-lg mt-6">Marcas más pedidas en Santiago</h3>
-          <p>Los clientes de Santiago prefieren <strong>ACUVUE® OASYS®</strong> para uso diario intenso y <strong>Biofinity®</strong> para uso mensual. Los lentes de color <strong>FreshLook® Colorblends</strong> son muy populares entre jóvenes del Cibao.</p>
+          <p>Los clientes de Santiago prefieren <strong>ACUVUE® OASYS®</strong> para uso frecuente y <strong>Biofinity®</strong> para uso mensual. Los lentes de color <strong>AIR OPTIX® COLORS</strong> son muy populares entre jóvenes del Cibao.</p>
           
           <h3 className="font-bold text-gray-900 text-lg mt-6">Sectores con cobertura de entrega</h3>
           <p>Cubrimos todos los sectores de Santiago: <strong>Centro de la Ciudad, Los Jardines, Pueblo Nuevo, Las Colinas, La Trinitaria, Bella Vista, Ensanche Bermúdez, Gurabo</strong> y todos los municipios del Gran Santiago incluyendo Licey al Medio, Tamboril, Villa González y Puñal.</p>
