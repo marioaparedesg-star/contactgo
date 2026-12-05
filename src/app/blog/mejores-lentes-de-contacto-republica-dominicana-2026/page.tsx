@@ -89,7 +89,7 @@ export default function Page() {
       <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong>RD$3,350</strong>. Calidad muy buena para su precio.</p>
 
       <h3>Si tienes graduación alta (más de -6.00)</h3>
-      <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. Requiere ordenarse (2-3 semanas de espera).</p>
+      <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. El plazo de entrega de la versión esférica se estima en 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; las graduaciones especiales se confirman según disponibilidad.</p>
 
       <h2>¿Marca original o &quot;genérica&quot;?</h2>
       <p>En el mercado dominicano circulan lentes de contacto de origen incierto vendidos en tiendas online y redes sociales a precios sospechosamente bajos (RD$500-1,500 por &quot;caja de 6&quot;). <strong>No los uses.</strong></p>
