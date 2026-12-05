@@ -1,13 +1,14 @@
-export const revalidate = 86400
+export const revalidate = 300
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
+import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Bausch+Lomb ULTRA precio en RD 2026 — ContactGo',
-  description: 'Precio de Bausch+Lomb ULTRA en República Dominicana. Esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750. Entrega según el tipo de lente.',
+  description: 'Consulta los precios vigentes de Bausch+Lomb ULTRA esférico, tórico y multifocal en el catálogo ContactGo.',
   alternates: { canonical: 'https://www.contactgo.net/blog/bausch-lomb-ultra-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Bausch+Lomb ULTRA® precio en República Dominicana 2026',
@@ -18,7 +19,12 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
+export default async function Page() {
+  const precios = await getPreciosActuales([
+    'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana',
+    'bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana',
+    'bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana',
+  ])
   return (
     <>
       <Navbar />
@@ -32,7 +38,7 @@ export default function Page() {
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
             "url": "https://www.contactgo.net/blog/bausch-lomb-ultra-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los Bausch+Lomb ULTRA en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo: Bausch+Lomb ULTRA esf\u00e9rico RD$3,750 (6u mensual), ULTRA for Astigmatism RD$4,500 (6u mensual), ULTRA for Presbyopia RD$4,750 (6u mensual)."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda tienen los Bausch+Lomb ULTRA?", "acceptedAnswer": {"@type": "Answer", "text": "Los Bausch+Lomb ULTRA usan la tecnolog\u00eda patentada MoistureSeal\u00ae que retiene 95% de la humedad inicial durante 16 horas de uso. El material es monometacrilato de 2-hidroxietilo (2-HEMA), un hidrogel de silicona de \u00faltima generaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfSon buenos los Bausch+Lomb ULTRA para ojos secos?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. La tecnolog\u00eda MoistureSeal es especialmente efectiva para personas con tendencia a ojos secos. Es uno de los lentes m\u00e1s recomendados para uso en ambientes de aire acondicionado o frente a pantallas prolongadas."}}, {"@type": "Question", "name": "\u00bfD\u00f3nde comprar Bausch+Lomb ULTRA certificados en RD?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo todos los Bausch+Lomb son a través de canales de distribución autorizados, sellados de f\u00e1brica. Entregamos en 24 a 72 horas en toda Rep\u00fablica Dominicana con pago seguro mediante AZUL/Banco Popular."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los Bausch+Lomb ULTRA en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo: Bausch+Lomb ULTRA esf\u00e9rico {formatPrecio(precios['bausch-lomb-ultra-lentes-contacto-mensuales-dominicana'])} (6u mensual), ULTRA for Astigmatism {formatPrecio(precios['bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana'])} (6u mensual), ULTRA for Presbyopia {formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])} (6u mensual)."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 tecnolog\u00eda tienen los Bausch+Lomb ULTRA?", "acceptedAnswer": {"@type": "Answer", "text": "Los Bausch+Lomb ULTRA usan la tecnolog\u00eda patentada MoistureSeal\u00ae que retiene 95% de la humedad inicial durante 16 horas de uso. El material es monometacrilato de 2-hidroxietilo (2-HEMA), un hidrogel de silicona de \u00faltima generaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfSon buenos los Bausch+Lomb ULTRA para ojos secos?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. La tecnolog\u00eda MoistureSeal es especialmente efectiva para personas con tendencia a ojos secos. Es uno de los lentes m\u00e1s recomendados para uso en ambientes de aire acondicionado o frente a pantallas prolongadas."}}, {"@type": "Question", "name": "\u00bfD\u00f3nde comprar Bausch+Lomb ULTRA certificados en RD?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo todos los Bausch+Lomb son a través de canales de distribución autorizados, sellados de f\u00e1brica. Entregamos en 24 a 72 horas en toda Rep\u00fablica Dominicana con pago seguro mediante AZUL/Banco Popular."}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
