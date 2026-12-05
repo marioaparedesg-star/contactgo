@@ -30,7 +30,7 @@ export default function Page() {
         <div className="border border-green-100 rounded-2xl p-4 bg-green-50/30">
           <h3 className="font-bold text-gray-900 mb-2">Lentes diarios — caja de 30 unidades</h3>
           <p className="text-sm text-gray-700">Cada lente se usa 1 día y se descarta. Una caja de 30 = <strong>30 días de uso por un ojo</strong>. Para ambos ojos necesitas 2 cajas = 60 días (2 meses).</p>
-          <p className="text-sm font-bold text-green-700 mt-1">Ejemplos: 1-DAY ACUVUE Moist · clariti 1 day · Biotrue ONEday</p>
+          <p className="text-sm font-bold text-green-700 mt-1">Ejemplos: 1-DAY ACUVUE Moist · clariti 1 day · PRECISION1</p>
         </div>
         <div className="border border-blue-100 rounded-2xl p-4 bg-blue-50/30">
           <h3 className="font-bold text-gray-900 mb-2">Lentes quincenales — caja de 6 unidades</h3>
