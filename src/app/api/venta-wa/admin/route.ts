@@ -79,12 +79,15 @@ export async function POST(req: NextRequest) {
     const sb = getSb()
 
     if (accion === 'cancelar_link' && link_id) {
-      const { error } = await sb
+      const { data: cancelled, error } = await sb
         .from('venta_whatsapp_links')
         .update({ estado: 'cancelado' })
         .eq('id', link_id)
         .eq('estado', 'pendiente')
+        .select('id')
+        .maybeSingle()
       if (error) return NextResponse.json({ error: error.message }, { status: 500 })
+      if (!cancelled) return NextResponse.json({ error: 'El enlace ya no está pendiente y no se puede cancelar.' }, { status: 409 })
       return NextResponse.json({ ok: true })
     }
 
@@ -201,11 +204,15 @@ export async function POST(req: NextRequest) {
         const nuevoSubtotal = itemsActualizados.reduce((s: number, i: any) => s + Number(i.precio) * Number(i.cantidad), 0)
         const nuevoTotal = nuevoSubtotal + Number(link.envio ?? 0)
 
-        const { error: updErr } = await sb
+        const { data: updatedLink, error: updErr } = await sb
           .from('venta_whatsapp_links')
           .update({ items: itemsActualizados, subtotal: nuevoSubtotal, total: nuevoTotal })
           .eq('id', link.id)
+          .eq('estado', 'pendiente')
+          .select('id')
+          .maybeSingle()
         if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
+        if (!updatedLink) return NextResponse.json({ error: 'El cliente ya está registrando el pedido; no se puede modificar el enlace.' }, { status: 409 })
 
         return NextResponse.json({ ok: true, tipo: 'link', total: nuevoTotal, url: `${BASE}/venta/${link.token}` })
       }
@@ -241,19 +248,27 @@ export async function POST(req: NextRequest) {
         if (link.estado !== 'pendiente') return NextResponse.json({ error: 'Este link ya no está pendiente' }, { status: 409 })
 
         const itemsActuales = link.items ?? []
+        const index = Number(item_index)
+        if (!Number.isSafeInteger(index) || index < 0 || index >= itemsActuales.length) {
+          return NextResponse.json({ error: 'Índice de producto inválido' }, { status: 400 })
+        }
         if (itemsActuales.length <= 1) {
           return NextResponse.json({ error: 'No puedes quitar el único producto del link. Cancela el link en su lugar.' }, { status: 400 })
         }
 
-        const itemsNuevos = itemsActuales.filter((_: any, idx: number) => idx !== Number(item_index))
+        const itemsNuevos = itemsActuales.filter((_: any, idx: number) => idx !== index)
         const nuevoSubtotal = itemsNuevos.reduce((s: number, i: any) => s + Number(i.precio) * Number(i.cantidad), 0)
         const nuevoTotal = nuevoSubtotal + Number(link.envio ?? 0)
 
-        const { error: updErr } = await sb
+        const { data: updatedLink, error: updErr } = await sb
           .from('venta_whatsapp_links')
           .update({ items: itemsNuevos, subtotal: nuevoSubtotal, total: nuevoTotal })
           .eq('id', link_id)
+          .eq('estado', 'pendiente')
+          .select('id')
+          .maybeSingle()
         if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
+        if (!updatedLink) return NextResponse.json({ error: 'El cliente ya está registrando el pedido; no se puede modificar el enlace.' }, { status: 409 })
 
         return NextResponse.json({ ok: true, total: nuevoTotal })
       }
