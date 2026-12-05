@@ -12,6 +12,7 @@ export const CONTACTGO_INFO = {
   contact: {
     whatsappDisplay: '(809) 694-2268',
     whatsappDigits: '18096942268',
+    telephone: '+1-809-694-2268',
     whatsappUrl: 'https://wa.me/18096942268',
     email: 'info@contactgo.net',
     address: 'Av. Winston Churchill No. 95, Torre Empresarial Blue Mall, Piso 23, Ensanche Piantini, Santo Domingo, República Dominicana',
