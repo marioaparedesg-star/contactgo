@@ -45,7 +45,7 @@ export default function Page() {
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-01",
-            "dateModified": "2026-11-24",
+            "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/lentes-contacto-para-astigmatismo",
             "inLanguage": "es-DO"
           },
