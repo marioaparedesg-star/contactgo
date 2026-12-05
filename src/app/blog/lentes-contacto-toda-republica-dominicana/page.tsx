@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en República Dominicana?', a: 'Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD, con entrega de 1 a 3 días laborables para lentes esféricos en todo el país.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda La entrega en República Dominicana?', a: 'Los lentes esféricos tienen entrega de 24 a 72 horas en todo el país. Los demás productos tienen plazos según su categoría y disponibilidad.' },
+                { q: '¿Cuánto tarda La entrega en República Dominicana?', a: 'Los lentes esféricos tienen entrega según el tipo de lente y su disponibilidad en todo el país. Los demás productos tienen plazos según su categoría y disponibilidad.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
