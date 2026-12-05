@@ -78,7 +78,7 @@ export default function Page() {
 
       <h2>¿Y si además tienes miopía, astigmatismo o necesitas graduación?</h2>
 
-      <p>Eso sí es algo que resolvemos directamente. Si tienes daltonismo pero también necesitas corrección visual normal (miopía, astigmatismo, presbicia), en ContactGo tenemos lentes de contacto convencionales certificados de las mejores marcas del mundo — con entrega en 24-48h en toda RD.</p>
+      <p>Eso sí es algo que resolvemos directamente. Si tienes daltonismo pero también necesitas corrección visual normal (miopía, astigmatismo, presbicia), en ContactGo tenemos lentes de contacto convencionales certificados de las mejores marcas del mundo — con entrega en 24 a 72 horas en toda RD.</p>
 
       <p>Usa nuestra <Link href="/receta">calculadora gratuita</Link> con tu graduación, o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> si tienes dudas sobre qué lente corresponde a tu receta.</p>
     </BlogArticle>
