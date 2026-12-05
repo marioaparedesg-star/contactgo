@@ -166,7 +166,7 @@ export default async function Page() {
           </div>
       
         <div className="mt-10 bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <p className="text-sm text-gray-600 mb-3">ACUVUE, Air Optix y Proclear para presbicia</p>
+          <p className="text-sm text-gray-600 mb-3">ACUVUE, Air Optix, Biofinity, clariti 1 day y Bausch+Lomb para presbicia</p>
           <Link href="/multifocales" className="inline-flex items-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
             Ver lentes multifocales →
           </Link>
@@ -189,7 +189,7 @@ export default async function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes multifocales en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo puedes consultar los precios vigentes de Bausch+Lomb ULTRA for Presbyopia ({formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])}), Biofinity Multifocal ({formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana']}), Air Optix HydraGlyde Multifocal ({formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana']}) y ACUVUE Oasys Multifocal ({formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana']}). {getDeliveryPolicyText()}</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo puedes consultar los precios vigentes de Bausch+Lomb ULTRA for Presbyopia ({formatPrecio(precios['bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana'])}), Biofinity Multifocal ({formatPrecio(precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana'])}), Air Optix HydraGlyde Multifocal ({formatPrecio(precios['air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana'])}) y ACUVUE Oasys Multifocal ({formatPrecio(precios['acuvue-oasys-multifocal-lentes-contacto-dominicana'])}). {getDeliveryPolicyText()}</p>
           </details>
           </div>
         </section>
