@@ -55,7 +55,7 @@ export default async function AcuvuePage() {
                 {t:'Tecnología HYDRACLEAR®',d:'Hidratación superior durante todo el día, incluso con pantallas.'},
                 {t:'UV Protection',d:'Los únicos lentes de contacto con protección UV clase 1 y clase 2.'},
                 {t:'BLINK STABILIZED®',d:'Diseño que se estabiliza con cada parpadeo para visión nítida y estable.'},
-                {t:'Disponibles en RD',d:'Entrega estimada: esféricos, 1 a 3 días laborables; multifocales, 1 a 5 días laborables; tóricos, 25 a 45 días calendario.'},
+                {t:'Disponibles en RD',d:'Entrega estimada: esféricos, 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; multifocales, 1 a 5 días laborables; tóricos, 25 a 45 días calendario.'},
               ].map((item,i) => (
                 <div key={i} className="bg-white rounded-xl p-4 border border-primary-100">
                   <p className="font-bold text-gray-900 text-sm mb-1">{item.t}</p>
