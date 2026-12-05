@@ -56,7 +56,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Modalidad</th><th>Costo anual (lente + solución)</th></tr></thead>
         <tbody>
-          <tr><td>Diario</td><td>~RD$73,000</td></tr>
+          <tr><td>Diario</td><td>~RD$81,360</td></tr>
           <tr><td>Quincenal</td><td>~RD$39,300</td></tr>
           <tr><td>Mensual</td><td>~RD$22,400</td></tr>
         </tbody>
