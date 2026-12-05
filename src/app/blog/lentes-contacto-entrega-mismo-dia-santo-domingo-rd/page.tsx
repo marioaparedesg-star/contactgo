@@ -13,11 +13,11 @@ const meta: BlogMeta = {
   category: 'Entrega',
   faq: [
     { q: '¿Hasta qué hora puedo pedir para que llegue el mismo día?',
-      a: 'Generalmente, pedidos confirmados y pagados antes de las 3pm en Santo Domingo tienen mejor probabilidad de salir el mismo día, dependiendo del horario de corte del transportista y la disponibilidad del producto.' },
-    { q: '¿Todos los productos califican para entrega el mismo día?',
-      a: 'No — productos en stock regular sí, pero pedidos especiales (graduaciones muy altas, versiones XR que requieren pedido especial al proveedor) pueden tardar más, ya que no están disponibles de inmediato.' },
-    { q: '¿Qué hago si necesito lentes urgente y ya es tarde para el mismo día?',
-      a: 'La mayoría de tiendas ofrecen entrega en 24-72h como estándar — sigue siendo rápido. Si es una emergencia real (perdiste tu único lente y lo necesitas para mañana temprano), escríbele directo a la tienda por WhatsApp para ver si hay alguna opción más urgente.' },
+      a: 'ContactGo no garantiza entrega el mismo día. El plazo estándar para productos disponibles es de 24 a 72 horas, según destino y disponibilidad. Escríbenos por WhatsApp si necesitas una opción más rápida para confirmar si existe una ruta disponible.' },
+    { q: '¿Todos los productos se entregan en 24 a 72 horas?',
+      a: 'No. Los multifocales suelen requerir de 1 a 5 días y los tóricos bajo pedido, de 25 a 45 días. La disponibilidad y el destino también pueden cambiar el plazo.' },
+    { q: '¿Qué hago si necesito lentes con urgencia?',
+      a: 'Escríbenos por WhatsApp para confirmar disponibilidad y la próxima ruta posible. No podemos garantizar entrega el mismo día; el plazo estándar es de 24 a 72 horas para productos disponibles.' },
   ],
   relatedSlugs: [
     'lentes-contacto-piantini-naco-bella-vista-santo-domingo',
