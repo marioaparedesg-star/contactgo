@@ -5,9 +5,9 @@ import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'lentes-contacto-entrega-mismo-dia-santo-domingo-rd',
-  title: 'Lentes de Contacto con Entrega el Mismo Día en Santo Domingo',
-  h1: '¿Necesitas lentes de contacto hoy mismo en Santo Domingo?',
-  description: 'Qué esperar realmente de la entrega el mismo día de lentes de contacto en Santo Domingo: horarios de corte, qué productos califican, y alternativas si no llegas a tiempo.',
+  title: 'Entrega de Lentes de Contacto en Santo Domingo: Plazos Reales',
+  h1: '¿Necesitas lentes de contacto hoy en Santo Domingo? Conoce los plazos reales',
+  description: 'Conoce los tiempos reales de entrega de lentes de contacto en Santo Domingo: 24 a 72 horas para productos disponibles, con plazos especiales para multifocales y tóricos. La entrega el mismo día no está garantizada.',
   publishedAt: '2026-08-27',
   readMinutes: 5,
   category: 'Entrega',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     url: `https://www.contactgo.net/blog/${meta.slug}`,
     type: 'article', locale: 'es_DO', siteName: 'ContactGo',
   },
-  keywords: 'lentes de contacto entrega mismo dia santo domingo, lentes de contacto urgente rd, lentes de contacto hoy santo domingo',
+  keywords: 'tiempos de entrega lentes de contacto santo domingo, entrega urgente lentes de contacto RD, plazos ContactGo',
 }
 
 export default function Page() {
