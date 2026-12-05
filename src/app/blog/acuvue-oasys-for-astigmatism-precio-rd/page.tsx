@@ -214,7 +214,7 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    { nombre: 'ACUVUE Oasys for Astig.', precio: 'RD$5,800', tipo: 'Quincenal', cyl: '-2.25', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
+                    { nombre: 'ACUVUE Oasys for Astig.', precio: 'RD$6,250', tipo: 'Quincenal', cyl: '-2.25', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
                     { nombre: '1-DAY ACUVUE Moist Astig.', precio: 'RD$5,800', tipo: 'Diario', cyl: '-1.75', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
                     { nombre: 'Biofinity® Toric', precio: 'RD$4,800', tipo: 'Mensual', cyl: '-2.25', slug: 'biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
                     { nombre: 'clariti® 1 day toric', precio: 'RD$4,250', tipo: 'Diario', cyl: '-1.75', slug: 'clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
