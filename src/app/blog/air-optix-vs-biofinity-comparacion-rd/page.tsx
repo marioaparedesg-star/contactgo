@@ -14,7 +14,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Biofinity?',
-      a: `Biofinity cuesta ${formatPrecio(precios['biofinity-lentes-contacto-mensuales-coopervision-dominicana'])} la caja de 6 y Air Optix HydraGlyde ${formatPrecio(precios['air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana'])}. Consulta los precios vigentes en sus fichas.` },
+      a: 'Los precios vigentes de Biofinity y Air Optix HydraGlyde se muestran en sus fichas de producto y se actualizan desde el catálogo ContactGo.' },
     { q: '¿Cuál tiene mejor transmisión de oxígeno?',
       a: 'Ambos usan materiales de silicona hidrogel de alta transmisión de oxígeno de última generación — Air Optix usa lotrafilcon B y Biofinity usa comfilcon A. Ambos son aptos para uso prolongado.' },
     { q: '¿Alguno es mejor si uso pantallas todo el día?',
