@@ -43,7 +43,7 @@ export default function Page() {
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Distrito Nacional?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Ciudad de Santo Domingo y el Distrito Nacional en 24 a 72 horas para lentes esféricos. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Distrito Nacional?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Distrito Nacional se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
+              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Distrito Nacional?", "acceptedAnswer": { "@type": "Answer", "text": "El envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Distrito Nacional?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Distrito Nacional es en 24 a 72 horas para lentes esféricos en Santo Domingo." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Distrito Nacional?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
