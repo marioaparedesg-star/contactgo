@@ -23,7 +23,7 @@ const FAQS = [
   {
     categoria: '🚚 Envíos',
     preguntas: [
-      { q: '¿Cuánto tarda el envío?', a: 'Los plazos se aplican de forma uniforme en todo el país: lentes esféricos, 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días; soluciones y gotas disponibles, 24 horas. ' },
+      { q: '¿Cuánto tarda el envío?', a: getDeliveryPolicyText() },
       { q: '¿Cuánto cuesta el envío?', a: getShippingPolicyText() },
       { q: '¿Envían a todo el país?', a: 'Sí, hacemos envíos a todas las provincias de República Dominicana.' },
       { q: '¿Puedo rastrear mi pedido?', a: 'Sí. Una vez confirmado tu pedido, te notificamos por WhatsApp cuando esté en camino con los datos del mensajero.' },
