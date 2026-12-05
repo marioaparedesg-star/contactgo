@@ -168,8 +168,6 @@ export default async function ProductoPage(
     : null
 
   const entregaInfo = getEntrega(product.tipo, product.nombre)
-  const esTorico = product.tipo === 'torico' || product.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(product.nombre)
-
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {
     "@context": "https://schema.org",
@@ -221,7 +219,7 @@ export default async function ProductoPage(
           "merchantReturnDays": 7,
           "returnMethod": "https://schema.org/ReturnByMail",
           "returnFees": "https://schema.org/FreeReturn",
-          "merchantReturnLink": "https://www.contactgo.net/ayuda/devoluciones",
+          "merchantReturnLink": "https://www.contactgo.net/devoluciones",
           "description": "Devolución dentro de 7 días de la entrega solo para cajas selladas, sin abrir y en empaque original. Pedidos tóricos: corrección o cancelación dentro de 48 horas desde la confirmación del pedido. No aplica a productos excluidos en la política publicada."
         },
       "shippingDetails": [
@@ -229,26 +227,26 @@ export default async function ProductoPage(
           "@type": "OfferShippingDetails",
           "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+          "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": entregaInfo.dias_min, "maxValue": entregaInfo.dias_max, "unitCode": "DAY" }
           }
         },
         {
           "@type": "OfferShippingDetails",
           "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
-          "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
+          "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": entregaInfo.dias_min, "maxValue": entregaInfo.dias_max, "unitCode": "DAY" }
           }
         }
       ],
-      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color al día siguiente; esféricos 24–48 h en Santo Domingo y Santiago, 24–72 h en el interior; multifocales 1–5 días; tóricos 25–45 días; soluciones y gotas 24 h. Consulta https://www.contactgo.net/ayuda/envios."
+      "description": `Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazo estimado para este producto: ${entregaInfo.etiqueta}. El tiempo depende de la ubicación, disponibilidad y tipo de lente. Consulta https://www.contactgo.net/envios-y-entregas.`
     }
   }
 
