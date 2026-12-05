@@ -24,7 +24,7 @@ export default function Page() {
   const productos = [
     { nombre: 'ACUVUE® Oasys® (6u)', tipo: 'Quincenal esférico', precio: 3350, link: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', disponible: true },
     { nombre: 'ACUVUE® 2 (6u)', tipo: 'Quincenal esférico', precio: 3600, link: '/producto/acuvue-2-lentes-contacto-quincenales-dominicana', disponible: false },
-    { nombre: '1-DAY ACUVUE® Moist® (30u)', tipo: 'Diario esférico', precio: 3875, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana', disponible: true },
+    { nombre: '1-DAY ACUVUE® Moist® (30u)', tipo: 'Diario esférico', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana', disponible: true },
     { nombre: 'ACUVUE® Oasys® Astigmatismo (6u)', tipo: 'Quincenal tórico', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', disponible: true },
     { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: 6250, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
     { nombre: 'ACUVUE® Oasys® Multifocal (6u)', tipo: 'Quincenal multifocal', precio: 8200, link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana', disponible: true },
@@ -113,7 +113,7 @@ export default function Page() {
 
         {/* Precio destacado */}
         <div className="bg-gradient-to-br from-red-50 to-orange-50 border-2 border-red-200 rounded-2xl p-5 mb-8">
-          <p className="text-xs font-bold text-red-600 uppercase tracking-wide mb-1">Precio de referencia consultado el 24 de noviembre de 2026</p>
+          <p className="text-xs font-bold text-red-600 uppercase tracking-wide mb-1">Precio de referencia consultado el 5 de diciembre de 2026</p>
           <div className="flex items-baseline gap-2">
             <p className="text-4xl font-black text-gray-900">RD$3,350</p>
             <p className="text-gray-500 text-sm">caja de 6 lentes</p>
@@ -131,7 +131,7 @@ export default function Page() {
 
           {/* Tabla de precios */}
           <section>
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precios ACUVUE de referencia en RD — 24 de noviembre de 2026</h2>
+            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precios ACUVUE de referencia en RD — 5 de diciembre de 2026</h2>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
                 <thead>
@@ -159,7 +159,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Consultados el 24 de noviembre de 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Consultados el 5 de diciembre de 2026.</p>
           </section>
 
           {/* Por qué ACUVUE Oasys */}
