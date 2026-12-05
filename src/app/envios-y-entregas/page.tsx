@@ -29,12 +29,12 @@ export default function EnviosPage() {
           {/* Tiempos */}
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">⏱️ Tiempos de entrega por tipo de lente</h2>
-            <p className="text-gray-500 text-sm mb-4">Los plazos se aplican de forma uniforme en todo el país y dependen del tipo de lente.</p>
+            <p className="text-gray-500 text-sm mb-4">Los plazos dependen del tipo de lente y del destino. Son estimaciones sujetas al horario de corte, fines de semana y feriados.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
                 <p className="font-bold text-green-800 text-lg mb-1">24–48 h Santo Domingo · 24–72 h interior</p>
                 <p className="text-green-700 text-sm font-semibold mb-2">Lentes esféricos</p>
-                <p className="text-gray-600 text-sm">Entrega el siguiente día laborable.</p>
+                <p className="text-gray-600 text-sm">Santo Domingo y Gran Santo Domingo: 24 a 48 horas. Interior del país: 24 a 72 horas.</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
                 <p className="font-bold text-amber-800 text-lg mb-1">📦 1 a 5 días</p>
