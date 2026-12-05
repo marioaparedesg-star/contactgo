@@ -51,31 +51,37 @@ export default function VentaWhatsAppAdmin() {
 
   const [links, setLinks] = useState<any[]>([])
   const [cargandoLinks, setCargandoLinks] = useState(true)
+  const [loadError, setLoadError] = useState('')
 
   useEffect(() => {
     ;(async () => {
-      // Traer productos con tipo y variantes
-      const { data: prods } = await sb.from('products')
-        .select('id, nombre, marca, precio, tipo, variantes, activo')
-        .eq('activo', true)
-        .order('nombre')
-      setProductos(prods ?? [])
+      try {
+        const { data: prods, error: productsError } = await sb.from('products')
+          .select('id, nombre, marca, precio, tipo, variantes, activo')
+          .eq('activo', true)
+          .order('nombre')
+        if (productsError) throw productsError
+        setProductos(prods ?? [])
 
-      // Traer colores disponibles de productos tipo "color"
-      const colorProdIds = (prods ?? []).filter((p: any) => p.tipo === 'color').map((p: any) => p.id)
-      if (colorProdIds.length) {
-        const { data: inv } = await sb.from('product_inventory')
-          .select('product_id, color')
-          .in('product_id', colorProdIds)
-          .not('color', 'is', null)
-        const agrupados: Record<string, Set<string>> = {}
-        ;(inv ?? []).forEach((r: any) => {
-          if (!agrupados[r.product_id]) agrupados[r.product_id] = new Set()
-          agrupados[r.product_id].add(r.color)
-        })
-        const out: Record<string, string[]> = {}
-        Object.entries(agrupados).forEach(([k, v]) => { out[k] = Array.from(v).sort() })
-        setColoresPorProducto(out)
+        const colorProducts = (prods ?? []).filter((p: any) => p.tipo === 'color')
+        if (colorProducts.length) {
+          const results = await Promise.all(colorProducts.map(async (product: any) => {
+            const { data, error } = await sb.from('product_inventory')
+              .select('color')
+              .eq('product_id', product.id)
+              .not('color', 'is', null)
+              .gt('stock', 0)
+            if (error) throw error
+            return { id: product.id, colors: Array.from(new Set((data ?? []).map((row: any) => row.color))).sort() }
+          }))
+          const out: Record<string, string[]> = {}
+          results.forEach(result => { out[result.id] = result.colors as string[] })
+          setColoresPorProducto(out)
+        }
+      } catch (error:any) {
+        console.error('[admin/venta-whatsapp] Error cargando catálogo:', error)
+        setLoadError('No se pudo cargar el catálogo o los colores disponibles.')
+        toast.error('No se pudo cargar el catálogo de ventas por WhatsApp')
       }
     })()
     cargarLinks()
@@ -85,9 +91,14 @@ export default function VentaWhatsAppAdmin() {
   const cargarLinks = async () => {
     setCargandoLinks(true)
     try {
-      const r = await fetch('/api/venta-wa/admin')
-      const j = await r.json()
-      if (r.ok) setLinks(j.links ?? [])
+      const r = await fetch('/api/venta-wa/admin', { cache: 'no-store' })
+      const j = await r.json().catch(() => ({}))
+      if (!r.ok) throw new Error(j.error ?? 'No se pudieron cargar los links')
+      setLinks(j.links ?? [])
+    } catch (error:any) {
+      console.error('[admin/venta-whatsapp] Error cargando links:', error)
+      setLoadError(error.message ?? 'No se pudieron cargar los links de venta')
+      toast.error('No se pudieron cargar los links de venta')
     } finally {
       setCargandoLinks(false)
     }
