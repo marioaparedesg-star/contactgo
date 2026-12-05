@@ -369,9 +369,10 @@ export default function ProductoClient({ product, variants }: Props) {
     const axisOpts = [...(product.axis_disponibles ?? [])].map(String)
     const addOpts = [...(product.add_disponibles ?? [])]
     const colorOpts = (product as any).colores_disponibles ?? []
-    return { sphOpts, cylOpts, axisOpts, addOpts, colorOpts }
+    const axisRules = (product as any).variantes?.axis_rules ?? []
+    return { sphOpts, cylOpts, axisOpts, axisRules, addOpts, colorOpts }
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [product.id, product.sph_min, product.sph_max, product.sph_step, product.sph_plano, (product as any).sph_disponibles, product.cyl_disponibles, product.axis_disponibles, product.add_disponibles])
+  }, [product.id, product.sph_min, product.sph_max, product.sph_step, product.sph_plano, (product as any).sph_disponibles, product.cyl_disponibles, product.axis_disponibles, (product as any).variantes, product.add_disponibles])
 
   // ── Imagen dinámica por color ─────────────────────────────────────────
   const imagenesPorColor: Record<string, string> = (product as any).imagenes_por_color ?? {}
@@ -949,7 +950,7 @@ export default function ProductoClient({ product, variants }: Props) {
                     state={eyeFlow} onChange={handleColorChange}
                     soloColor={isColor && modalidad === 'plano'}
                     needsCyl={needsToric} needsAdd={isMulti} needsColor={isColor}
-                    sphOpts={selectorOpts.sphOpts} cylOpts={selectorOpts.cylOpts} axisOpts={selectorOpts.axisOpts} addOpts={selectorOpts.addOpts} colorOpts={selectorOpts.colorOpts} colorImages={imagenesPorColor}
+                    sphOpts={selectorOpts.sphOpts} cylOpts={selectorOpts.cylOpts} axisOpts={selectorOpts.axisOpts} axisRules={selectorOpts.axisRules} addOpts={selectorOpts.addOpts} colorOpts={selectorOpts.colorOpts} colorImages={imagenesPorColor}
                     sphMin={Number(product.sph_min ?? -20)} sphMax={Number(product.sph_max ?? 8)}
                     sphStep={Number(product.sph_step ?? 0.25)} sphPlano={Boolean(product.sph_plano)}
                   />
