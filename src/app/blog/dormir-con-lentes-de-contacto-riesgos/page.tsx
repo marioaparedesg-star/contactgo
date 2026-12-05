@@ -359,7 +359,7 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Qué pasa si duermo con lentes de contacto una noche?', a: 'Una sola noche aumenta el riesgo de infección hasta 8 veces. Al despertar, aplica solución para hidratar el lente antes de retirarlo. Observa los síntomas durante las siguientes 24-48 horas y descansa el ojo.' },
+                { q: '¿Qué pasa si duermo con lentes de contacto una noche?', a: 'Una sola noche aumenta el riesgo de infección hasta 8 veces. Al despertar, aplica solución para hidratar el lente antes de retirarlo. Observa los síntomas durante las siguientes según el tipo de lente y su disponibilidad y descansa el ojo.' },
                 { q: '¿Cuánto tiempo puede durar el daño?', a: 'Depende de si se produce infección y de su gravedad. Una infección bacteriana tratada a tiempo generalmente se resuelve en días sin secuelas. Una queratitis grave sin tratar puede dejar daño permanente.' },
                 { q: '¿Existen lentes de contacto para dormir?', a: 'Sí, los lentes de ortoqueratología (Ortho-K) están diseñados para usarse de noche y remodelан la córnea mientras duermes. Deben ser prescritos por un especialista.' },
                 { q: '¿Qué hago si me dormí con los lentes puestos?', a: 'No los retires de inmediato. Aplica gotas lubricantes o solución salina y parpadea suavemente hasta que el lente se mueva con libertad. Luego retíralo con cuidado y descansa los ojos.' },
@@ -382,7 +382,7 @@ export default function Page() {
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
             <p>La regla es clara: <strong>nunca duermas con lentes de contacto convencionales</strong>. El riesgo simplemente no vale la pena. Una infección ocular grave puede tratarse, pero en casos severos puede dejar secuelas permanentes. Y la visión es demasiado valiosa para arriesgarla por algo tan evitable.</p>
-            <p className="mt-3">Si frecuentemente olvidas quitarte los lentes, considera los lentes <Link href="/esfericos" className="text-primary-600 hover:underline font-semibold">diarios</Link> — al final del día los descartas y nunca hay lente que quitarse. En ContactGo los encontrarás disponibles con entrega estimada de 24 a 72 horas en todo el país.</p>
+            <p className="mt-3">Si frecuentemente olvidas quitarte los lentes, considera los lentes <Link href="/esfericos" className="text-primary-600 hover:underline font-semibold">diarios</Link> — al final del día los descartas y nunca hay lente que quitarse. En ContactGo los encontrarás disponibles con entrega estimada según el tipo de lente y su disponibilidad en todo el país.</p>
           </section>
         </div>
 
