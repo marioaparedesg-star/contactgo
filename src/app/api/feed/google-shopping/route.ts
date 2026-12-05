@@ -10,6 +10,15 @@ const CAT = {
   default: '2923',
 }
 
+function getValidGtin(value: unknown): string {
+  const raw = String(value ?? '').replace(/[^0-9]/g, '')
+  if (![8, 12, 13, 14].includes(raw.length)) return ''
+  const digits = raw.split('').map(Number)
+  const check = digits.pop()!
+  const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
+  return check === (10 - (sum % 10)) % 10 ? raw : ''
+}
+
 function esc(s = '') {
   return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
 }
@@ -53,7 +62,7 @@ export async function GET() {
       <g:brand>${brand}</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>${cat}</g:google_product_category>
-      <g:product_type>${esc(p.tipo)}</g:product_type>${gtinLine}${mpnLine}
+      <g:product_type>${esc(p.tipo)}</g:product_type>${gtinLine}${mpnLine}${identifierLine}
       <g:shipping_label>DO-standard</g:shipping_label>
     </item>`
   }).join('')
