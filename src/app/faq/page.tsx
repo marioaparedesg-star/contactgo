@@ -18,7 +18,6 @@ export const metadata: Metadata = {
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
-import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 const FAQS = [
   {
