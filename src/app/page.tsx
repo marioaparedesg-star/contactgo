@@ -71,7 +71,7 @@ async function getFeaturedProducts(): Promise<{ products: Product[], reseñasCou
     products: (data ?? []) as unknown as Product[],
     reseñasCount: reseñasCount ?? 0,
     reseñasAvg,
-    precioOasys: oasysData ? Number(oasysData.precio) : 3350,
+    precioOasys: oasysData ? Number(oasysData.precio) : 3875,
     preciosHero,
   }
 }
@@ -326,7 +326,7 @@ export default async function HomePage() {
           <div className="max-w-7xl mx-auto px-4">
             <p className="text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-5">Marcas originales y canales autorizados</p>
             <div className="flex flex-wrap justify-center gap-x-10 gap-y-3 mb-5">
-              {['ACUVUE®', 'AIR OPTIX®', 'FreshLook®', 'Bausch+Lomb', 'CooperVision®', 'Biofinity®', 'Opti-Free®', 'Prolub®'].map(m => (
+              {['ACUVUE®', 'AIR OPTIX®', 'Bausch+Lomb', 'CooperVision®', 'Biofinity®', 'clariti®', 'Opti-Free®', 'Prolub®'].map(m => (
                 <span key={m} className="text-gray-700 font-bold text-sm">{m}</span>
               ))}
             </div>
