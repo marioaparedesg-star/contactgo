@@ -43,7 +43,7 @@ export default function Page() {
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Jimaní?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Jimaní y la provincia de Independencia en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Jimaní?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Jimaní se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
+              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Jimaní?", "acceptedAnswer": { "@type": "Answer", "text": "El envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Jimaní?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Jimaní es en 24-72 horas hábiles para la mayoría de los pedidos. El plazo de transporte estimado para el interior es de 24 a 72 horas." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Jimaní?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
