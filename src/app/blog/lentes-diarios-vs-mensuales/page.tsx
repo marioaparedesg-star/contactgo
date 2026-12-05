@@ -179,7 +179,7 @@ export default function Page() {
                 { nombre: 'Biofinity 6u (CooperVision)', precio: 3650, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
                 { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: 3700, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
                 { nombre: 'Bausch+Lomb ULTRA 6u', precio: 3750, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Avaira Vitality 6u (CooperVision)', precio: 4200, meses: 6, link: '/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana' },
+                { nombre: 'Avaira Vitality 6u (CooperVision)', precio: 3350, meses: 6, link: '/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana' },
               ].map(({ nombre, precio, meses, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-purple-100 bg-purple-50 rounded-xl hover:border-purple-300 transition-all">
                   <div>
