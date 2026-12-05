@@ -15,7 +15,7 @@ const meta: BlogMeta = {
     { q: '¿Avaira Vitality y Biofinity son de la misma marca?',
       a: 'Sí, ambos son fabricados por CooperVision — pero son líneas de producto distintas, con materiales y tecnologías diferentes, pensadas para necesidades y presupuestos distintos.' },
     { q: '¿Cuál es más económico, Avaira Vitality o Biofinity?',
-      a: 'Avaira Vitality es más económico — cuesta RD$3,100 la caja de 6 lentes, comparado con RD$3,650 de Biofinity. La diferencia es de RD$550 por caja (3 meses de uso).' },
+      a: 'Avaira Vitality es más económico — cuesta RD$3,350 la caja de 6 lentes, comparado con RD$3,650 de Biofinity. La diferencia es de RD$300 por caja (3 meses de uso).' },
     { q: '¿Puedo cambiar de Biofinity a Avaira Vitality sin problema?',
       a: 'En muchos casos sí, si tu graduación está disponible en ambas líneas — pero cualquier cambio de marca de lentes de contacto debería confirmarse con tu receta actual, ya que la curva base y otros parámetros pueden variar ligeramente entre marcas.' },
   ],
@@ -70,7 +70,7 @@ export default function Page() {
         <li>✅ Buscas la mejor relación costo-beneficio dentro de CooperVision</li>
         <li>✅ Tienes ojos &quot;normales&quot;, sin sensibilidad particular</li>
         <li>✅ Es tu primera vez probando lentes mensuales y no quieres invertir de más antes de confirmar que te adaptas bien</li>
-        <li>✅ El ahorro de RD$550 por caja (RD$2,200 al año, considerando 4 cajas) es significativo para tu presupuesto</li>
+        <li>✅ El ahorro de RD$550 por caja (RD$1,200 al año, considerando 4 cajas) es significativo para tu presupuesto</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
@@ -78,14 +78,14 @@ export default function Page() {
         <li>✅ Ya usaste Avaira Vitality y sientes que tus ojos se resecan hacia el final del día</li>
         <li>✅ Priorizas la tecnología más avanzada disponible sin importar el costo adicional</li>
         <li>✅ Tienes ojos sensibles o pasas muchas horas frente a pantallas</li>
-        <li>✅ Buscas la opción con más historial y reputación (Biofinity es uno de los lentes mensuales más recetados a nivel mundial)</li>
+        <li>✅ Buscas la opción con más historial y reputación (Biofinity es una línea mensual ampliamente conocida)</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo?</h2>
       <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>Biofinity Toric</strong> — la misma lógica de comparación aplica entre ambas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si nunca has probado ninguna de las dos, <strong>empieza con Avaira Vitality</strong> — es la opción más inteligente para probar la tecnología Aquaform sin pagar de más. Si después de 1-2 cajas sientes que tus ojos podrían beneficiarse de algo más avanzado, el salto a Biofinity es sencillo porque son curvas base y diseños compatibles de la misma marca.</p>
+      <p>Si nunca has probado ninguna de las dos, <strong>empieza con Avaira Vitality</strong> — es la opción más inteligente para probar la tecnología Aquaform sin pagar de más. Si después de 1-2 cajas sientes que tus ojos podrían beneficiarse de algo más avanzado, el salto a Biofinity es sencillo porque la adaptación de cada lente debe confirmarla el profesional que lleva tu receta.</p>
 
       <p>¿Quieres ver ambas opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>
