@@ -29,6 +29,8 @@ export default async function Page() {
     'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
     'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana',
     'acuvue-oasys-multifocal-lentes-contacto-dominicana',
+    'biofinity-lentes-contacto-mensuales-coopervision-dominicana',
+    'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana',
   ]
   const precios = await getPreciosActuales(slugs)
   const productos = [
