@@ -148,7 +148,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los Air Optix COLORS cuestan RD$1,990 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor (archivado) . Son el modelo de color actualmente publicado en el catálogo activo con entrega a domicilio.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">AIR OPTIX COLORS cuesta RD$1,990 la caja de 2 lentes (uso mensual). Lunare Tri-Kolor está archivado y no se ofrece para compra; AIR OPTIX COLORS es el modelo de color activo en el catálogo.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de contacto de colores necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -160,15 +160,15 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto duran los lentes de contacto de colores?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los Air Optix COLORS y Lunare Tri-Kolor (archivado) son de uso mensual — duran 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">AIR OPTIX COLORS es de uso mensual — dura 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. ContactGo entrega Air Optix COLORS y Lunare Tri-Kolor (archivado) en toda la República Dominicana según el tipo de lente y su disponibilidad. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. ContactGo entrega AIR OPTIX COLORS el siguiente día laborable, sujeto a disponibilidad del tono. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Air Optix Colors o Lunare — cuál elegir?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Air Optix COLORS de Alcon ofrece 12 colores y silicona hidrogel de alta calidad (Dk/t 138), ideal para uso diario hasta 16 horas. Lunare Tri-Kolor (archivado) es la opción más accesible para uso ocasional. Si usas lentes frecuentemente, Air Optix COLORS es la mejor inversión.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">AIR OPTIX COLORS de Alcon ofrece 12 colores y silicona hidrogel (Dk/t 138). Es el modelo de color activo en el catálogo de ContactGo; consulta los tonos disponibles en su ficha.</p>
           </details>
 
             </div>
@@ -178,7 +178,7 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 text-lg mb-3">Artículos relacionados</h3>
                       <div className="grid gap-2 mt-3">
             <Link href="/blog/lentes-contacto-colores-rd" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Guía completa de lentes de color en RD</p><p className="text-xs text-gray-500 mt-0.5">Cómo elegir y usar lentes de color</p></Link>
-            <Link href="/color" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Ver todos los lentes de color disponibles</p><p className="text-xs text-gray-500 mt-0.5">Air Optix Colors y Lunare en ContactGo</p></Link>
+            <Link href="/color" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Ver todos los lentes de color disponibles</p><p className="text-xs text-gray-500 mt-0.5">AIR OPTIX COLORS disponible en ContactGo</p></Link>
             <Link href="/blog/como-usar-lentes-de-contacto-primera-vez" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Primera vez con lentes de contacto</p><p className="text-xs text-gray-500 mt-0.5">Guía para principiantes</p></Link>
             <Link href="/soluciones" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Soluciones para lentes de color</p><p className="text-xs text-gray-500 mt-0.5">Opti-Free y Dream Eye disponibles</p></Link>
           </div>
