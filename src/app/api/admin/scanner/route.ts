@@ -13,6 +13,7 @@ function getSb() {
 const BRAND_MAP: Record<string, { marca: string; tipo_default: string }> = {
   'acuvue':          { marca: 'ACUVUE',          tipo_default: 'esferico' },
   'acuvue oasys':    { marca: 'ACUVUE',          tipo_default: 'esferico' },
+  'air optix colors':{ marca: 'AIR OPTIX',       tipo_default: 'color'    },
   'air optix':       { marca: 'AIR OPTIX',       tipo_default: 'esferico' },
   'biofinity':       { marca: 'Biofinity',       tipo_default: 'esferico' },
   'dailies':         { marca: 'Alcon',           tipo_default: 'esferico' },
@@ -29,6 +30,8 @@ const BRAND_MAP: Record<string, { marca: string; tipo_default: string }> = {
 
 // ── Detectar tipo por campos clínicos ─────────────────────────────────────
 function detectTipo(parsed: ParsedScan): string {
+  const raw = parsed.raw.toUpperCase()
+  if (parsed.color !== null || /\\b(FRESHLOOK|AIR OPTIX COLORS|COLOR(?:ED)? LENSES?)\\b/.test(raw)) return 'color'
   if (parsed.cyl !== null || parsed.axis !== null) return 'torico'
   if (parsed.add_power !== null)                   return 'multifocal'
   if (parsed.sph !== null)                         return 'esferico'
@@ -64,13 +67,23 @@ function parseScanText(text: string): ParsedScan {
   }
 
   // Detectar marca/producto en primera línea o full text
-  for (const [key, val] of Object.entries(BRAND_MAP)) {
+  // Priorizar nombres específicos: "Acuvue Oasys" antes que "Acuvue".
+  for (const [key, val] of Object.entries(BRAND_MAP).sort(([a], [b]) => b.length - a.length)) {
     if (full.includes(key.toUpperCase())) {
       result.marca             = val.marca
       result.nombre_detectado  = key.split(' ').map(w => w[0].toUpperCase() + w.slice(1).toLowerCase()).join(' ')
       break
     }
   }
+
+  const knownColors = [
+    'Caribbean Aqua', 'Brilliant Blue', 'Gemstone Green', 'True Sapphire',
+    'Sterling Gray', 'Pure Hazel', 'Amethyst', 'Turquoise', 'Caramel',
+    'Avellana', 'Honey', 'Brown', 'Green', 'Gray', 'Blue', 'Azul', 'Gris', 'Verde',
+  ]
+  const detectedColor = knownColors.sort((a, b) => b.length - a.length)
+    .find(color => full.includes(color.toUpperCase()))
+  if (detectedColor) result.color = detectedColor
 
   for (const line of lines) {
     // SPH: D -6.50 | SPH -6.50 | PWR -6.50 | POWER -6.50
@@ -189,9 +202,27 @@ export async function POST(req: NextRequest) {
   // ── action: commit — guardar en DB ──────────────────────────────────────
   if (action === 'commit') {
     const { product_id, parsed, cantidad = 1, lot, expiry, create_product } = body
+    const qty = Number(cantidad)
 
-    if (!product_id && !create_product) {
-      return NextResponse.json({ error: 'product_id o create_product requerido' }, { status: 400 })
+    if (!parsed || typeof parsed !== 'object') {
+      return NextResponse.json({ error: 'Datos del escaneo inválidos' }, { status: 400 })
+    }
+    if (!Number.isSafeInteger(qty) || qty < 1 || qty > 10000) {
+      return NextResponse.json({ error: 'La cantidad debe ser un entero entre 1 y 10,000' }, { status: 400 })
+    }
+    if (Boolean(lot) !== Boolean(expiry)) {
+      return NextResponse.json({ error: 'Lote y fecha de vencimiento deben enviarse juntos' }, { status: 400 })
+    }
+    if (expiry && (!/^\\d{4}-\\d{2}-\\d{2}$/.test(String(expiry)) || Number.isNaN(Date.parse(String(expiry))))) {
+      return NextResponse.json({ error: 'Fecha de vencimiento inválida' }, { status: 400 })
+    }
+    if (!product_id && (!create_product || !String(create_product.nombre ?? '').trim())) {
+      return NextResponse.json({ error: 'product_id o nombre de producto requerido' }, { status: 400 })
+    }
+
+    const hasSph = parsed.sph !== null && parsed.sph !== undefined
+    if (hasSph && !Number.isFinite(Number(parsed.sph))) {
+      return NextResponse.json({ error: 'La graduación SPH no es válida' }, { status: 400 })
     }
 
     let pid = product_id
@@ -213,55 +244,95 @@ export async function POST(req: NextRequest) {
       pid = newP.id
     }
 
-    // Upsert de stock por dioptría (atómico)
-    const { data: upsertResult, error: uErr } = await sb.rpc('upsert_inventory_stock', {
-      p_product_id: pid,
-      p_sph:        parsed.sph,
-      p_cyl:        parsed.cyl,
-      p_axis:       parsed.axis,
-      p_add_power:  parsed.add_power,
-      p_color:      parsed.color,
-      p_bc:         parsed.bc,
-      p_dia:        parsed.dia,
-      p_cantidad:   cantidad,
-    })
+    // Las lentes graduadas usan inventario por variante; soluciones y gotas
+    // actualizan el stock del producto directamente.
+    let inventoryId: string | null = null
+    let stockAnterior = 0
+    let stockNuevo = qty
+    let esNuevo = false
 
-    if (uErr) return NextResponse.json({ error: 'Error actualizando stock', detail: uErr.message }, { status: 500 })
+    if (hasSph) {
+      const { data: upsertResult, error: uErr } = await sb.rpc('upsert_inventory_stock', {
+        p_product_id: pid,
+        p_sph: Number(parsed.sph),
+        p_cyl: parsed.cyl ?? null,
+        p_axis: parsed.axis ?? null,
+        p_add_power: parsed.add_power ?? null,
+        p_color: parsed.color ?? null,
+        p_bc: parsed.bc ?? null,
+        p_dia: parsed.dia ?? null,
+        p_cantidad: qty,
+      })
 
-    const inv = Array.isArray(upsertResult) ? upsertResult[0] : upsertResult
+      if (uErr) {
+        if (!product_id && pid) await sb.from('products').delete().eq('id', pid)
+        console.error('[admin/scanner] Error actualizando variante:', uErr.message)
+        return NextResponse.json({ error: 'Error actualizando stock', detail: uErr.message }, { status: 500 })
+      }
 
-    // Registrar lote si se proporcionó
+      const inv = Array.isArray(upsertResult) ? upsertResult[0] : upsertResult
+      inventoryId = inv?.inventory_id ?? null
+      stockAnterior = Number(inv?.stock_anterior ?? 0)
+      stockNuevo = Number(inv?.stock_nuevo ?? qty)
+      esNuevo = Boolean(inv?.es_nuevo)
+    } else {
+      const { data: productStockResult, error: stockError } = await sb.rpc('increment_product_stock', {
+        p_product_id: pid,
+        p_cantidad: qty,
+      })
+      if (stockError) {
+        if (!product_id && pid) await sb.from('products').delete().eq('id', pid)
+        console.error('[admin/scanner] Error actualizando stock de producto:', stockError.message)
+        return NextResponse.json({ error: 'Error actualizando stock del producto', detail: stockError.message }, { status: 500 })
+      }
+      const stock = Array.isArray(productStockResult) ? productStockResult[0] : productStockResult
+      stockAnterior = Number(stock?.stock_anterior ?? 0)
+      stockNuevo = Number(stock?.stock_nuevo ?? qty)
+      esNuevo = stockAnterior === 0
+    }
+
+    // Registrar lote si se proporcionó. inventory_id puede ser null para
+    // soluciones/gotas: inventory_lots también admite product_id directo.
     let lot_id = null
-    if (lot && expiry && inv?.inventory_id) {
-      const { data: lotData } = await sb.from('inventory_lots').insert({
-        inventory_id: inv.inventory_id,
-        product_id:   pid,
-        lot_number:   lot.toUpperCase(),
-        expiry_date:  expiry,
-        cantidad,
+    let lotWarning: string | null = null
+    if (lot && expiry) {
+      const { data: lotData, error: lotError } = await sb.from('inventory_lots').insert({
+        inventory_id: inventoryId,
+        product_id: pid,
+        lot_number: String(lot).trim().toUpperCase(),
+        expiry_date: expiry,
+        cantidad: qty,
       }).select('id').single()
-      lot_id = lotData?.id ?? null
+      if (lotError) {
+        console.error('[admin/scanner] Stock actualizado, pero falló el lote:', lotError.message)
+        lotWarning = 'El stock se actualizó, pero no se pudo registrar el lote.'
+      } else {
+        lot_id = lotData?.id ?? null
+      }
     }
 
     // Log del escaneo
-    await sb.from('scan_log').insert({
+    const { error: scanLogError } = await sb.from('scan_log').insert({
       product_id:   pid,
-      inventory_id: inv?.inventory_id ?? null,
+      inventory_id: inventoryId,
       lot_id,
-      raw_input:    parsed.raw,
+      raw_input:    String(parsed.raw ?? ''),
       parsed_data:  parsed,
-      cantidad,
+      cantidad:     qty,
       accion:       'entrada',
       resultado:    !product_id && create_product ? 'nuevo_producto' : 'ok',
     })
+    if (scanLogError) console.error('[admin/scanner] No se pudo guardar scan_log:', scanLogError.message)
 
+    const warnings = [lotWarning, scanLogError ? 'No se pudo guardar el historial del escaneo.' : null].filter(Boolean)
     return NextResponse.json({
       ok: true,
-      inventory_id:   inv?.inventory_id,
-      stock_anterior: inv?.stock_anterior ?? 0,
-      stock_nuevo:    inv?.stock_nuevo ?? cantidad,
-      es_nuevo:       inv?.es_nuevo ?? false,
+      inventory_id: inventoryId,
+      stock_anterior: stockAnterior,
+      stock_nuevo: stockNuevo,
+      es_nuevo: esNuevo,
       lot_id,
+      warnings,
     })
   }
 
