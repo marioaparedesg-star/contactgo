@@ -71,6 +71,7 @@ export default function VentaWhatsAppPage() {
   const [loading, setLoading] = useState(true)
   const [enviando, setEnviando] = useState(false)
   const [ordenCreada, setOrdenCreada] = useState<string | null>(null)
+  const [accountSetupUrl, setAccountSetupUrl] = useState<string | null>(null)
   const [showDisclaimer, setShowDisclaimer] = useState(false)
 
   const [form, setForm] = useState({
@@ -87,6 +88,7 @@ export default function VentaWhatsAppPage() {
         const j = await r.json()
         if (!r.ok) { setErrorMsg(j.error ?? 'Link no válido'); return }
         if (j.estado === 'completado') { setErrorMsg('Este pedido ya fue registrado. Si tienes dudas, escríbenos por WhatsApp.'); return }
+        if (j.estado === 'procesando') { setErrorMsg('Tu pedido se está registrando. Espera unos segundos; si no recibes confirmación, escríbenos por WhatsApp.'); return }
         setData(j)
       })
       .catch(() => setErrorMsg('Error de conexión. Intenta de nuevo.'))
@@ -148,7 +150,13 @@ export default function VentaWhatsAppPage() {
         }),
       })
       const j = await r.json()
-      if (!r.ok) { toast.error(j.error ?? 'Error al registrar'); setEnviando(false); return }
+      if (!r.ok) {
+        if (r.status === 409) setErrorMsg(j.error ?? 'Tu pedido ya se está registrando.')
+        else toast.error(j.error ?? 'Error al registrar')
+        setEnviando(false)
+        return
+      }
+      setAccountSetupUrl(j.account_setup_url ?? null)
       setOrdenCreada(j.numero_orden)
     } catch {
       toast.error('Error de conexión. Intenta de nuevo.')
@@ -185,8 +193,15 @@ export default function VentaWhatsAppPage() {
           Tu número de pedido es <span className="font-bold text-[#002455]">{ordenCreada}</span>.
         </p>
         <p className="text-gray-600 mt-3 text-sm">
-          En unos minutos te enviaremos por WhatsApp el <b>link de pago seguro</b> para completar tu compra. 💙
+          En unos minutos te enviaremos por WhatsApp el <b>link de pago seguro</b> para completar tu compra.
         </p>
+        {accountSetupUrl && (
+          <div className="mt-5 rounded-xl border border-blue-100 bg-blue-50 p-4 text-left">
+            <p className="text-sm font-semibold text-[#002455]">Configura la contraseña de tu cuenta</p>
+            <p className="mt-1 text-xs text-gray-600">Guarda este enlace seguro para establecer tu contraseña y consultar tus pedidos.</p>
+            <a href={accountSetupUrl} className="mt-3 inline-flex rounded-lg bg-[#002455] px-4 py-2 text-sm font-semibold text-white">Crear mi contraseña</a>
+          </div>
+        )}
       </div>
     </div>
   )
