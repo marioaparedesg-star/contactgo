@@ -172,7 +172,7 @@ return [
         name: '¿ContactGo entrega lentes de contacto en Santo Domingo?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Sí. Entregamos en toda el área metropolitana de Santo Domingo (Distrito Nacional, Santo Domingo Este, Norte y Oeste), igual que en Santiago, Punta Cana, La Romana, Higüey, San Pedro, Puerto Plata, Barahona y el resto del país. Los plazos se aplican de forma uniforme en todo el país: color plano disponible, 24 a 72 horas; esféricos, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.',
+          text: 'Sí. Entregamos en toda el área metropolitana de Santo Domingo (Distrito Nacional, Santo Domingo Este, Norte y Oeste), igual que en Santiago, Punta Cana, La Romana, Higüey, San Pedro, Puerto Plata, Barahona y el resto del país. Los plazos son estimados y pueden variar según ciudad, disponibilidad y coordinación logística: color plano disponible y esféricos, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.',
         },
       },
     ],
@@ -257,7 +257,7 @@ export default async function LentesRDPage() {
             </div>
             <div className="flex items-center gap-1.5 bg-green-50 border border-green-200 rounded-full px-3 py-1.5">
               <Truck className="w-4 h-4 text-green-600" />
-              <span className="text-xs font-semibold text-green-700">Entrega de esféricos: 24-72 horas en todo el país</span>
+              <span className="text-xs font-semibold text-green-700">Entrega estimada de esféricos: 24-72 horas, según destino</span>
             </div>
           </div>
 
@@ -433,7 +433,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Cuánto tarda la entrega en toda República Dominicana?',
-                  a: 'El tiempo depende del tipo de lente, no de la ciudad: esféricos, 24 a 72 horas; color plano disponible, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Los pedidos de fin de semana o fuera del horario operativo comienzan a procesarse el 24 a 72 horas. Todos los pedidos incluyen seguimiento.',
+                  a: 'El plazo depende del tipo de lente, la ciudad y la disponibilidad: esféricos y color plano disponible, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días. Los pedidos de fin de semana o fuera del horario operativo comienzan a procesarse el siguiente día laborable. Todos los pedidos incluyen seguimiento.',
                 },
                 {
                   q: '¿Necesito receta médica para comprar lentes de contacto en RD?',
