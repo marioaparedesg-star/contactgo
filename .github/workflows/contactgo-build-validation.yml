@@ -1,9 +1,7 @@
 name: ContactGo Build Validation
 on:
-  push:
-    branches:
-      - fix/contactgo-build-repair
   pull_request:
+    types: [ready_for_review]
     branches:
       - main
 permissions:
