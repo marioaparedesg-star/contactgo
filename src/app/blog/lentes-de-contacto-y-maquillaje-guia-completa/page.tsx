@@ -97,7 +97,7 @@ export default function Page() {
       <p>Las pestañas postizas de un solo uso están OK si se aplican con pegamento hipoalergénico y se retiran antes de dormir. Las <strong>extensiones semi-permanentes</strong> requieren más precauciones:</p>
       <ul>
         <li>Verifica que la técnica no use vapores del pegamento cerca del ojo abierto (deberías estar con ojos cerrados)</li>
-        <li>No mojar el área durante 24-48h después de la aplicación</li>
+        <li>No mojar el área durante 24-72h después de la aplicación</li>
         <li>Reemplaza tu solución de lentes por una nueva después del procedimiento</li>
         <li>Si sientes irritación, retira los lentes inmediatamente</li>
       </ul>
