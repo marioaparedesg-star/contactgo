@@ -19,7 +19,7 @@ const meta: BlogMeta = {
     { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
       a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. Cuesta RD$800-1,500 la consulta.' },
     { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$1,850 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$4,025 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) RD$750-1,200 y un estuche de lentes RD$150.' },
+      a: 'Para empezar, 1-DAY ACUVUE Moist cuesta RD$3,875 la caja de 30 lentes (aprox. 15 días para ambos ojos). Biofinity mensual cuesta RD$3,650 la caja de 6 lentes (aprox. 3 meses para ambos ojos). Las soluciones activas van de RD$650 a RD$1,200; confirma compatibilidad con tu lente.' },
   ],
   relatedSlugs: [
     'primeros-pasos-lentes-contacto-rd',
@@ -85,7 +85,7 @@ export default function Page() {
         <li>❌ Necesitas comprar solución multipropósito</li>
         <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,340. Un año ~ RD$16,100 + solución RD$12,000 = <strong>RD$28,100 anuales</strong>.</p>
+      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes de lentes ~RD$1,217. Un año de lentes ~RD$14,600 (4 cajas) + solución desde RD$7,800/año = <strong>~RD$22,400 anuales</strong>.</p>
 
       <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
 
@@ -107,7 +107,7 @@ export default function Page() {
 
       <h3>Con presbicia (+40 años)</h3>
       <ul>
-        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$8,900)</li>
+        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$5,900)</li>
       </ul>
 
       <h2>Paso 4: Aprende a ponerlos correctamente</h2>
