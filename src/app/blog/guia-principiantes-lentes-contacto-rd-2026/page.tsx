@@ -1,7 +1,8 @@
-export const revalidate = 86400
+export const revalidate = 300
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import { getPreciosActuales, formatPrecio } from '@/lib/precios-blog'
 
 const meta: BlogMeta = {
   slug: 'guia-principiantes-lentes-contacto-rd-2026',
@@ -17,9 +18,9 @@ const meta: BlogMeta = {
     { q: '¿Duele ponerse los lentes de contacto por primera vez?',
       a: 'No duele — pero es raro al principio. Sientes el lente como una pestaña extraña por unos segundos hasta que el ojo se acostumbra. Con práctica de 3-4 días, no lo sientes en absoluto. Si sientes dolor real (no molestia), retira el lente inmediatamente: puede estar al revés o tener una impureza.' },
     { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
-      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. Cuesta RD$800-1,500 la consulta.' },
+      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. El costo de la evaluación depende del profesional y el centro de atención.' },
     { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$1,850 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$4,025 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) RD$750-1,200 y un estuche de lentes RD$150.' },
+      a: 'El precio depende del tipo de lente, la marca y la presentación. Consulta el catálogo ContactGo para ver precios y disponibilidad vigentes.' },
   ],
   relatedSlugs: [
     'primeros-pasos-lentes-contacto-rd',
@@ -41,7 +42,19 @@ export const metadata: Metadata = {
   keywords: 'guia principiantes lentes contacto, primera vez lentes contacto RD, como empezar a usar lentes de contacto, todo lo que debo saber lentes contacto',
 }
 
-export default function Page() {
+export default async function Page() {
+  const precios = await getPreciosActuales([
+    '1-day-acuvue-moist-lentes-contacto-diarios-dominicana',
+    'biofinity-lentes-contacto-mensuales-coopervision-dominicana',
+    'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana',
+    'biofinity-toric-lentes-astigmatismo-coopervision-dominicana',
+    'biofinity-multifocal-lentes-presbicia-coopervision-dominicana',
+  ])
+  const diario = precios['1-day-acuvue-moist-lentes-contacto-diarios-dominicana']
+  const mensual = precios['biofinity-lentes-contacto-mensuales-coopervision-dominicana']
+  const diarioTorico = precios['acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana']
+  const mensualTorico = precios['biofinity-toric-lentes-astigmatismo-coopervision-dominicana']
+  const multifocal = precios['biofinity-multifocal-lentes-presbicia-coopervision-dominicana']
   return (
     <BlogArticle meta={meta}>
       <p>Estás pensando en pasarte a los lentes de contacto. Buena decisión: campo visual completo, sin monturas pesadas, mejor para deportes, cambio estético. Pero seguro tienes preguntas: ¿duele? ¿son difíciles de poner? ¿qué marca? ¿cuánto invertir al inicio?</p>
@@ -57,7 +70,7 @@ export default function Page() {
         <li><strong>Diámetro (DIA):</strong> tamaño del lente. Suele ser 14.0 a 14.5.</li>
       </ul>
 
-      <p>Si tienes receta reciente de gafas (menos de 12 meses), puedes usarla temporalmente asumiendo curvatura estándar. Pero lo ideal es visitar un óptico para una &quot;adaptación&quot; formal de lentes de contacto — cuesta RD$800-1,500 en RD y toma 30 minutos.</p>
+      <p>Si tienes receta reciente de gafas (menos de 12 meses), puedes usarla temporalmente asumiendo curvatura estándar. Pero lo ideal es visitar un óptico para una &quot;adaptación&quot; formal de lentes de contacto — el costo y la duración dependen del profesional y el centro de atención.</p>
 
       <p>Si ya tienes tu receta de gafas y quieres saber qué lentes de contacto corresponden, usa nuestra <Link href="/receta">calculadora gratuita</Link>: ingresas tu graduación y te dice los productos compatibles con precios reales.</p>
 
@@ -74,7 +87,7 @@ export default function Page() {
         <li>❌ Más caros a largo plazo</li>
         <li>❌ Más residuo plástico</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 30 lentes = 15 días de uso. Un mes ~ RD$3,700. Un año ~ RD$44,000.</p>
+      <p><strong>Costo:</strong> caja de 30 lentes = 15 días de uso. Un mes ~ {formatPrecio(diario)}. Un año ~ {formatPrecio(diario != null ? diario * 24 : undefined)}.</p>
 
       <h3>Lentes mensuales</h3>
       <ul>
@@ -85,7 +98,7 @@ export default function Page() {
         <li>❌ Necesitas comprar solución multipropósito</li>
         <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,340. Un año ~ RD$16,100 + solución RD$12,000 = <strong>RD$28,100 anuales</strong>.</p>
+      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ {formatPrecio(mensual != null ? (mensual * 4) / 12 : undefined)}. Un año ~ {formatPrecio(mensual != null ? mensual * 4 : undefined)} en lentes, más solución según consumo.</p>
 
       <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
 
@@ -95,19 +108,19 @@ export default function Page() {
 
       <h3>Sin astigmatismo (esféricos simples)</h3>
       <ul>
-        <li><strong>Diario:</strong> 1-DAY ACUVUE Moist (RD$3,350)</li>
-        <li><strong>Mensual:</strong> Biofinity (RD$3,650)</li>
+        <li><strong>Diario:</strong> 1-DAY ACUVUE Moist ({formatPrecio(diario)})</li>
+        <li><strong>Mensual:</strong> Biofinity ({formatPrecio(mensual)})</li>
       </ul>
 
       <h3>Con astigmatismo (necesitas tóricos)</h3>
       <ul>
-        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$2,400)</li>
-        <li><strong>Mensual:</strong> Biofinity Toric (RD$5,750)</li>
+        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism ({formatPrecio(diarioTorico)})</li>
+        <li><strong>Mensual:</strong> Biofinity Toric ({formatPrecio(mensualTorico)})</li>
       </ul>
 
       <h3>Con presbicia (+40 años)</h3>
       <ul>
-        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$8,900)</li>
+        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal ({formatPrecio(multifocal)})</li>
       </ul>
 
       <h2>Paso 4: Aprende a ponerlos correctamente</h2>
