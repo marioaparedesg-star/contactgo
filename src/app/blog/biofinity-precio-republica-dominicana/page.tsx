@@ -44,7 +44,7 @@ export default async function Page() {
     { q: '¿Cuánto duran los lentes Biofinity?', a: 'Los Biofinity son lentes de reemplazo mensual — se usan hasta 30 días consecutivos y luego se descartan. Una caja de 6 lentes es suficiente para 3 meses de uso por un ojo (6 meses si es para un solo ojo).' },
     { q: '¿Biofinity sirve para astigmatismo?', a: `No el Biofinity estándar, pero sí el Biofinity Toric, diseñado específicamente para corregir el astigmatismo. Su precio vigente es ${formatPrecio(precios['biofinity-toric-lentes-astigmatismo-coopervision-dominicana'])}; el plazo estimado es de 25 a 45 días.` },
     { q: '¿Dónde comprar Biofinity certificados en RD?', a: `En ContactGo trabajamos a través de canales de distribución autorizados y entregamos los productos sellados. ${getDeliveryPolicyText()} Pago seguro mediante AZUL/Banco Popular.` },
-    { q: '¿Biofinity o ACUVUE Oasys — cuál es mejor?', a: 'Depende del uso. Biofinity es mensual con mayor Dk/t (160 vs 147) y menor costo por día de uso. ACUVUE Oasys es quincenal, con tecnología HYDRACLEAR Plus ideal para pantallas. Para uso intensivo diario, Biofinity suele ser más económico. Para renovación frecuente, ACUVUE Oasys.' },
+    { q: '¿Biofinity o ACUVUE Oasys — cuál es mejor?', a: 'Depende de tu adaptación y preferencia de reemplazo. Biofinity es mensual; ACUVUE Oasys es quincenal. La elección debe considerar la receta y la recomendación del profesional.' },
   ]
 
   return (
