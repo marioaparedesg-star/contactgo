@@ -23,7 +23,7 @@ export default function Page() {
       <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 6 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
-      <p>Los <strong>Proclear® Sphere</strong> son lentes de contacto disponibles en ContactGo a <strong>RD$3,400</strong> con entrega en 24 a 72 horas en toda República Dominicana. Esta guía tiene el precio actualizado, características principales y cómo pedirlos.</p>
+      <p>Los <strong>Proclear® Sphere</strong> son lentes de contacto disponibles en ContactGo a <strong>RD$3,400</strong> con entrega según el tipo de lente y su disponibilidad en toda República Dominicana. Esta guía tiene el precio actualizado, características principales y cómo pedirlos.</p>
     <section id="precio">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precio en República Dominicana — Julio 2026</h2>
       <div className="bg-green-50 border-2 border-green-200 rounded-2xl p-5 mb-4">
