@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Avaira Vitality o ACUVUE Oasys?',
-      a: 'Avaira Vitality es notablemente más económico: RD$3,350 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
+      a: 'Avaira Vitality es notablemente más económico: RD$3,500 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
     { q: '¿Por qué Avaira Vitality es tan económico si es de un fabricante grande?',
       a: 'CooperVision posiciona a Avaira Vitality como su línea de entrada — usa una versión más simple del mismo tipo de material que Biofinity, pensada para ofrecer buena comodidad a un precio más accesible, no porque sea de menor calidad, sino porque el material de fabricación es distinto (más económico de producir).' },
     { q: '¿Puedo cambiar de ACUVUE Oasys a Avaira Vitality sin visitar a mi optometrista?',
