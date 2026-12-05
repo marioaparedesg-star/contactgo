@@ -5,13 +5,14 @@ import Footer from '@/components/ui/Footer'
 import AzulLogo from '@/components/ui/AzulLogo'
 import { ShieldCheck } from 'lucide-react'
 import Link from 'next/link'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import type { Metadata } from 'next'
 
 // canonical agregado
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/envios-y-entregas' },
   title: 'Envíos y Entregas | ContactGo — Lentes de Contacto RD',
-  description: 'Información sobre envíos y entregas de lentes de contacto en República Dominicana. Esféricos: Entrega en 24 a 72 horas en todo el país. Los tiempos estimados de entrega varían según el tipo de lente.',
+  description: `Información sobre envíos y entregas en República Dominicana. ${getShippingPolicyText()} ${getDeliveryPolicyText()}`,
 }
 
 export default function EnviosPage() {
@@ -29,32 +30,32 @@ export default function EnviosPage() {
           {/* Tiempos */}
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">⏱️ Tiempos de entrega por tipo de lente</h2>
-            <p className="text-gray-500 text-sm mb-4">Los plazos se aplican de forma uniforme en todo el país y dependen del tipo de lente.</p>
+            <p className="text-gray-500 text-sm mb-4">Los tiempos dependen de la categoría, el destino y la disponibilidad del producto.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
-                <p className="font-bold text-green-800 text-lg mb-1">🚀 24 a 72 horas</p>
+                <p className="font-bold text-green-800 text-lg mb-1">Según destino</p>
                 <p className="text-green-700 text-sm font-semibold mb-2">Lentes esféricos</p>
-                <p className="text-gray-600 text-sm">Entrega de 24 a 72 horas en todo el país.</p>
+                <p className="text-gray-600 text-sm">{CONTACTGO_INFO.delivery.spherical}</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-                <p className="font-bold text-amber-800 text-lg mb-1">📦 1 a 5 días</p>
+                <p className="font-bold text-amber-800 text-lg mb-1">{CONTACTGO_INFO.delivery.multifocal}</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes multifocales</p>
-                <p className="text-gray-600 text-sm">Presbicia / vista cansada. Entrega de 1 a 5 días.</p>
+                <p className="text-gray-600 text-sm">Presbicia / vista cansada. {CONTACTGO_INFO.delivery.multifocal}</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-                <p className="font-bold text-amber-800 text-lg mb-1">⏱️ 25 a 45 días</p>
+                <p className="font-bold text-amber-800 text-lg mb-1">{CONTACTGO_INFO.delivery.toric}</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes tóricos</p>
-                <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de 25 a 45 días.</p>
+                <p className="text-gray-600 text-sm">Astigmatismo. {CONTACTGO_INFO.delivery.toric}</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
-                <p className="font-bold text-pink-800 text-lg mb-1">🚀 24 a 72 horas</p>
+                <p className="font-bold text-pink-800 text-lg mb-1">Siguiente día laborable</p>
                 <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
-                <p className="text-gray-600 text-sm">Entrega de 24 a 72 horas en todo el país.</p>
+                <p className="text-gray-600 text-sm">{CONTACTGO_INFO.delivery.color}</p>
               </div>
               <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
-                <p className="font-bold text-teal-800 text-lg mb-1">🚀 24 horas</p>
+                <p className="font-bold text-teal-800 text-lg mb-1">24 horas</p>
                 <p className="text-teal-700 text-sm font-semibold mb-2">Soluciones y gotas</p>
-                <p className="text-gray-600 text-sm">Soluciones y gotas: entrega de 24 horas.</p>
+                <p className="text-gray-600 text-sm">{CONTACTGO_INFO.delivery.care}</p>
               </div>
             </div>
           </div>
@@ -65,12 +66,12 @@ export default function EnviosPage() {
             <p className="text-gray-500 text-sm mb-4">El costo se calcula por zona. El plazo depende del tipo de producto y se aplica en todo el país. Los pedidos recibidos en fines de semana o feriados comienzan a procesarse el próximo día laborable.</p>
             <div className="bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-sm">
               {[
-                { zona: 'Santo Domingo y Gran Santo Domingo', costo: 'RD$250' },
-                { zona: 'Santiago de los Caballeros', costo: 'RD$350' },
-                { zona: 'La Romana / San Pedro de Macorís', costo: 'RD$350' },
-                { zona: 'Punta Cana / Bávaro', costo: 'RD$350' },
-                { zona: 'Puerto Plata', costo: 'RD$350' },
-                { zona: 'Otras provincias', costo: 'RD$350' },
+                { zona: 'Santo Domingo y Gran Santo Domingo', costo: `RD${CONTACTGO_INFO.shipping.santoDomingo}` },
+                { zona: 'Santiago de los Caballeros', costo: `RD${CONTACTGO_INFO.shipping.interior}` },
+                { zona: 'La Romana / San Pedro de Macorís', costo: `RD${CONTACTGO_INFO.shipping.interior}` },
+                { zona: 'Punta Cana / Bávaro', costo: `RD${CONTACTGO_INFO.shipping.interior}` },
+                { zona: 'Puerto Plata', costo: `RD${CONTACTGO_INFO.shipping.interior}` },
+                { zona: 'Otras provincias', costo: `RD${CONTACTGO_INFO.shipping.interior}` },
               ].map((z, i) => (
                 <div key={i} className={`flex items-center justify-between px-5 py-4 ${i % 2 === 0 ? 'bg-gray-50' : 'bg-white'}`}>
                   <p className="font-semibold text-gray-900 text-sm">{z.zona}</p>
@@ -78,7 +79,7 @@ export default function EnviosPage() {
                 </div>
               ))}
             </div>
-            <p className="text-xs text-gray-400 mt-2">En compras desde RD$8,000, el envío es GRATIS en todo el país.</p>
+            <p className="text-xs text-gray-400 mt-2">{getShippingPolicyText()} El envío gratis aplica en todo el país.</p>
           </div>
 
           {/* Proceso */}
@@ -127,7 +128,7 @@ export default function EnviosPage() {
             <p className="font-bold text-gray-900 mb-2">¿Tienes alguna pregunta?</p>
             <p className="text-gray-500 text-sm mb-4">Nuestro equipo está disponible por WhatsApp para ayudarte.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer"
+              <a href={CONTACTGO_INFO.contact.whatsappUrl} target="_blank" rel="noopener noreferrer"
                 className="bg-green-500 text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-green-600 transition-colors">
                 WhatsApp
               </a>
