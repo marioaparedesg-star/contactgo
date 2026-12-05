@@ -17,7 +17,6 @@ import ProductCard from '@/components/shop/ProductCard'
 import PersonalizedSection from '@/components/shop/PersonalizedSection'
 import type { Product } from '@/types'
 import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
-import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 // Menos regeneraciones en Vercel Hobby: datos públicos pueden tardar hasta 10 min en refrescar.
 export const revalidate = 600
