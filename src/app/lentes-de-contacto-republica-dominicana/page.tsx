@@ -206,14 +206,20 @@ const ciudadesData = [
 ]
 
 export default async function LentesRDPage() {
-  const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!)
-  const { data: reseñasData, count: reseñasCount } = await sb.from('product_reviews')
-    .select('rating', { count: 'exact' })
-    .eq('approved', true)
-    .eq('verified', true)
-    .gte('rating', 1)
-    .lte('rating', 5)
-    .not('comment', 'is', null)
+  let reseñasData: any[] | null = null
+  let reseñasCount: number | null = null
+  if (process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+    const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)
+    const result = await sb.from('product_reviews')
+      .select('rating', { count: 'exact' })
+      .eq('approved', true)
+      .eq('verified', true)
+      .gte('rating', 1)
+      .lte('rating', 5)
+      .not('comment', 'is', null)
+    reseñasData = result.data
+    reseñasCount = result.count
+  }
   const reseñasAvg = reseñasData?.length
     ? reseñasData.reduce((s, r: any) => s + Number(r.rating), 0) / reseñasData.length
     : 0
