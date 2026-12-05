@@ -1281,7 +1281,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 {icon:'',t:'Envío gratis',d:`Desde RD${CONTACTGO_INFO.shipping.freeFrom.toLocaleString('es-DO')}`, azul:false},
                 {icon:null,t:'Pago AZUL',d:'100% protegido', azul:true},
                 {icon:'↩️',t:'7 días dev.',d:'Sin preguntas', azul:false},
-                {icon:'✅',t:'Originales',d:'Dist. oficial', azul:false},
+                {icon:'✅',t:'Sellados',d:'Canales autorizados', azul:false},
               ] as any[]).map(b => (
                 <div key={b.t} className="flex items-center gap-2.5">
                   {b.azul ? <AzulLogo size="md" /> : <span className="text-2xl shrink-0">{b.icon}</span>}
