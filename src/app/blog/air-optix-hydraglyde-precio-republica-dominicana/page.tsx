@@ -230,7 +230,7 @@ export default function Page() {
                     ['Dk/t (oxígeno)', '138', '147'],
                     ['Tecnología', 'HydraGlyde + SmartShield', 'HYDRACLEAR Plus'],
                     ['Precio en RD', 'RD$3,700 (6u)', 'RD$3,875 (6u)'],
-                    ['Precio por día de uso', '~RD$41', '~RD$92'],
+                    ['Precio por día por ojo', '~RD$21', '~RD$46'],
                     ['Mejor para', 'Uso diario extendido, pantallas', 'Sensibilidad, cambio frecuente'],
                   ].map(([c, ao, ac], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
