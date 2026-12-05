@@ -3,6 +3,7 @@ export const revalidate = 86400
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
+import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -159,7 +160,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Precios y costos de envío sujetos a actualización; consulta la ficha y la política de envíos vigente.</p>
+            <p className="text-xs text-gray-400 mt-2">{getShippingPolicyText()} Los precios de los productos se muestran en sus fichas y pueden cambiar.</p>
           </section>
 
           {/* Por qué ACUVUE Oasys */}
