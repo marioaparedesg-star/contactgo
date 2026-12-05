@@ -74,7 +74,7 @@ export default function Page() {
       <p>El fabricante con más variedad en nuestro catálogo, con cuatro líneas pensadas para necesidades distintas:</p>
       <ul>
         <li><strong>Biofinity</strong> — línea insignia, la más recetada a nivel mundial, con <strong>Aquaform Technology</strong> integrada en todo el material</li>
-        <li><strong>Proclear</strong> — diseñada específicamente para comodidad en ojo seco, con <strong>PC Technology™</strong></li>
+        <li><strong>Proclear</strong> — línea con PC Technology™; actualmente el modelo activo en catálogo es Proclear Multifocal Toric</li>
         <li><strong>clariti</strong> — su línea diaria más accesible</li>
         <li><strong>Avaira Vitality</strong> — la opción de entrada, misma familia tecnológica que Biofinity a menor costo</li>
       </ul>
