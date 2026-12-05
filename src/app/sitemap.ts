@@ -14,7 +14,7 @@ export default async function sitemap() {
   // no empaqueta las carpetas fuente dentro de la función serverless —
   // causaba un 500 en producción la primera vez que se intentó así).
   // Esta URL ya no representa un producto activo; se conserva como referencia no indexable.
-  const blogSlugs = BLOG_SLUGS.filter((slug) => !['acuvue-2-precio-republica-dominicana', 'biotrue-oneday-precio-republica-dominicana', 'refresh-tears-precio-republica-dominicana', 'refresh-optive-precio-republica-dominicana', 'proclear-sphere-precio-republica-dominicana', 'proclear-vs-air-optix-comparacion-rd', 'proclear-vs-biofinity-comparacion-rd'].includes(slug))
+  const blogSlugs = BLOG_SLUGS.filter((slug) => !['acuvue-2-precio-republica-dominicana', 'biotrue-oneday-precio-republica-dominicana', 'refresh-tears-precio-republica-dominicana', 'refresh-optive-precio-republica-dominicana', 'proclear-sphere-precio-republica-dominicana', 'proclear-vs-air-optix-comparacion-rd', 'proclear-vs-biofinity-comparacion-rd', 'gotas-para-ojos-secos-republica-dominicana'].includes(slug))
 
 
   const staticUrls = [
