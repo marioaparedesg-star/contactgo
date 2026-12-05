@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Guías',
   faq: [
     { q: '¿Cuál es la mejor marca de lentes de contacto en República Dominicana?',
-      a: 'No hay una única "mejor marca" — depende de tu tipo de uso. Para diario y comodidad máxima, ACUVUE Oasys 1-Day. Para uso mensual económico, Biofinity. Para astigmatismo, ACUVUE Oasys for Astigmatism o Biofinity Toric. Para presbicia, Biofinity Multifocal. Para color, AIR OPTIX Colors es la única opción realmente disponible en RD hoy.' },
+      a: 'No hay una única "mejor marca" — depende de tu tipo de uso. Para uso diario y comodidad, 1-DAY ACUVUE Moist. Para uso mensual económico, Biofinity. Para astigmatismo, ACUVUE Oasys for Astigmatism o Biofinity Toric. Para presbicia, Biofinity Multifocal. Para color, AIR OPTIX COLORS es el modelo actualmente listado en el catálogo activo de ContactGo.' },
     { q: '¿Los lentes de marca original valen la pena vs los baratos?',
       a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos que están en contacto directo con tu córnea. Marcas originales garantizan control de calidad estricto, materiales aprobados por FDA y trazabilidad. Los "lentes baratos" de origen incierto pueden causar infecciones graves y úlceras corneales.' },
     { q: '¿Qué lentes de contacto duran más tiempo?',
@@ -58,7 +58,7 @@ export default function Page() {
       <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,390) pero excelente para uso en aire acondicionado o pantallas.</p>
 
       <h3>🥇 Mejor lente mensual: Biofinity de CooperVision</h3>
-      <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilcon A (silicona hidrogel) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$3,650</strong>. Muy buen ratio calidad/precio.</p>
+      <p>Biofinity es una opción mensual de CooperVision fabricada en Comfilcon A (silicona hidrogel), con parámetros que deben coincidir con tu receta. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong>RD$3,650</strong>. Muy buen ratio calidad/precio.</p>
       <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Un poco más caro (RD$3,875) pero superior en confort para usuarios de pantallas o entornos secos.</p>
 
       <h3>🥇 Mejor lente para astigmatismo: Biofinity Toric</h3>
@@ -78,10 +78,10 @@ export default function Page() {
       <p>Empieza con <strong>1-DAY ACUVUE Moist</strong>. Los diarios son más higiénicos, no necesitas rutina de limpieza y si algo sale mal simplemente tiras el lente. Cuando ya tengas hábito (2-3 meses), evalúa pasar a mensuales para ahorrar dinero.</p>
 
       <h3>Si trabajas frente a pantallas 8+ horas al día</h3>
-      <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (mensual) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo Systane Ultra durante el día.</p>
+      <p>Si tienes sequedad ocular, consulta con tu especialista qué gotas lubricantes son compatibles con tus lentes. Actualmente ContactGo no tiene gotas lubricantes activas en el catálogo. Entre los lentes disponibles, revisa Biofinity, Air Optix HydraGlyde y 1-DAY ACUVUE Moist según tu receta.</p>
 
       <h3>Si haces deporte o actividades físicas intensas</h3>
-      <p>Prioriza estabilización. <strong>ACUVUE Oasys quincenal</strong> es una alternativa de reemplazo frecuente. Si tienes astigmatismo, ve directo por <strong>ACUVUE Oasys for Astigmatism</strong>. Ambos tienen tecnología Blink Stabilized que mantiene el lente en posición durante saltos, giros y movimientos rápidos.</p>
+      <p>Prioriza estabilización. <strong>ACUVUE Oasys quincenal</strong> es una alternativa de reemplazo frecuente. Si tienes astigmatismo, consulta la ficha de <strong>ACUVUE Oasys for Astigmatism</strong> y confirma que sus parámetros coincidan con tu receta.</p>
 
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
       <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o lentes diarios como <strong>1-DAY ACUVUE Moist</strong> si prefieres reemplazo diario. Ambos mantienen humedad significativamente más tiempo que la competencia.</p>
