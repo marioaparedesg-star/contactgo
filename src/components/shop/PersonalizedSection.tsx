@@ -43,7 +43,7 @@ export default function PersonalizedSection() {
       const tipos = DIAGNOSTICO_TIPOS[dx] || ['esferico']
       const { data: prods } = await sb
         .from('products').select('*, categories(*)')
-        .eq('activo', true).gt('stock', 0)
+        .eq('activo', true).or('archivado.is.null,archivado.eq.false').gt('stock', 0)
         .in('tipo', tipos).limit(4)
       setProductos(prods || [])
       setLoading(false)
