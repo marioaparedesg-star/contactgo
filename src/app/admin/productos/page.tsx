@@ -10,7 +10,7 @@ const TIPOS = ['esferico','torico','multifocal','color','solucion','gota'] as co
 const SUBCATS = ['Diario','Quincenal','Mensual','Color','Multiproposito','Peroxido','Lagrima artificial','Otro']
 
 function parseCsvRows(input: string): string[][] {
-  const text = input.replace(/^\\uFEFF/, '')
+  const text = input.charCodeAt(0) === 0xfeff ? input.slice(1) : input
   const rows: string[][] = []
   let row: string[] = []
   let field = ''
@@ -35,8 +35,8 @@ function parseCsvRows(input: string): string[][] {
     } else if (char === ',') {
       row.push(field)
       field = ''
-    } else if (char === '\\n') {
-      row.push(field.replace(/\\r$/, ''))
+    } else if (char.charCodeAt(0) === 10) {
+      row.push(field.charCodeAt(field.length - 1) === 13 ? field.slice(0, -1) : field)
       if (row.some(value => value.trim() !== '')) rows.push(row)
       row = []
       field = ''
@@ -45,7 +45,7 @@ function parseCsvRows(input: string): string[][] {
     }
   }
 
-  row.push(field.replace(/\\r$/, ''))
+  row.push(field.charCodeAt(field.length - 1) === 13 ? field.slice(0, -1) : field)
   if (row.some(value => value.trim() !== '')) rows.push(row)
   return rows
 }
