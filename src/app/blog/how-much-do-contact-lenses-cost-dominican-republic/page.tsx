@@ -43,7 +43,7 @@ export default function Page() {
       <p>A box of 6 (about six weeks of wear for both eyes with biweekly replacement) typically runs <strong>RD$3,500</strong> for standard spherical prescriptions, such as ACUVUE Oasys.</p>
 
       <h2>Monthly lenses</h2>
-      <p>A box of 6 (about 3 months of wear with monthly replacement) ranges from <strong>RD$3,650 to RD$4,200</strong> depending on brand — Avaira Vitality on the lower end, Biofinity XR on the higher end.</p>
+      <p>A box of 6 (about 3 months of wear with monthly replacement) ranges from <strong>RD$3,650 to RD$4,200</strong> depending on brand — Biofinity starts at RD$3,650 and Biofinity XR reaches RD$4,200. Avaira Vitality is biweekly, not monthly, at RD$3,350 per box.</p>
 
       <h2>Astigmatism (toric) lenses</h2>
       <p>These run higher than standard spherical lenses due to more complex manufacturing — typically <strong>RD$4,200 to RD$9,400</strong> depending on brand, modality, and whether your cylinder/axis combination is a standard stock parameter or requires special-order fabrication.</p>
