@@ -236,7 +236,7 @@ export async function GET(req: NextRequest) {
               <li>¿Tienes alguna molestia que no sabes si es normal?</li>
             </ul>
             <p style="color:#4b5563;font-size:14px;line-height:1.6">Escríbenos — respondemos rápido y sin compromiso.</p>`,
-            'Escribir por WhatsApp →', 'https://wa.me/18096942268', o.cliente_email),
+            'Escribir por WhatsApp →', 'https://contactgo.net/whatsapp', o.cliente_email),
         })
         await sb.from('orders').update({ email_dudas_enviado: true }).eq('id', o.id)
         results.dudas++
