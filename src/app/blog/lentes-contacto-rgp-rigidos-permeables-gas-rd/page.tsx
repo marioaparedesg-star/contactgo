@@ -97,7 +97,7 @@ export default function Page() {
 
       <p>Sí, pero al igual que los lentes esclerales, requieren evaluación presencial y ajuste personalizado por un especialista en contactología, ya que se fabrican según las medidas exactas de tu córnea.</p>
 
-      <p>En ContactGo nos especializamos en lentes de contacto <strong>blandos</strong> convencionales — diarios, quincenales y mensuales, de las marcas más reconocidas del mundo, con entrega en 24-48h en toda RD. Si tu caso es de graduación estándar sin condiciones especiales, es muy probable que un lente blando sea la opción correcta para ti. Usa nuestra <Link href="/receta">calculadora gratuita</Link> para verificarlo, o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
+      <p>En ContactGo nos especializamos en lentes de contacto <strong>blandos</strong> convencionales — diarios, quincenales y mensuales, de las marcas más reconocidas del mundo, con entrega en 24 a 72 horas en toda RD. Si tu caso es de graduación estándar sin condiciones especiales, es muy probable que un lente blando sea la opción correcta para ti. Usa nuestra <Link href="/receta">calculadora gratuita</Link> para verificarlo, o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
     </BlogArticle>
   )
 }
