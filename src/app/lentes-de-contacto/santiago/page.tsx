@@ -4,14 +4,15 @@ import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import { createServerSupabaseClient } from '@/lib/supabase-server'
 import ProductCard from '@/components/shop/ProductCard'
+import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto en Santiago RD | Envío a Domicilio — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Santiago. ACUVUE, Biofinity y Air Optix de canales de distribución autorizados. Envío RD$350. Entrega según el tipo de lente. Los esféricos se entregan en 24 a 72 horas.',
+  description: `Compra lentes de contacto con entrega en Santiago. ACUVUE, Biofinity y Air Optix de canales de distribución autorizados. Envío RD${CONTACTGO_INFO.shipping.interior}. ${CONTACTGO_INFO.delivery.spherical}`,
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto/santiago' },
   openGraph: {
     title: 'Lentes de Contacto en Santiago | ContactGo',
-    description: 'Los lentes esféricos tienen entrega de 24 a 72 horas; los demás productos tienen plazos según su categoría. Directo del fabricante.',
+    description: `Tiempos de entrega por categoría: ${getDeliveryPolicyText()} ${CONTACTGO_INFO.brand.distribution}`,
     url: 'https://www.contactgo.net/lentes-de-contacto/santiago',
     locale: 'es_DO', siteName: 'ContactGo', type: 'website',
   },
@@ -20,8 +21,8 @@ export const metadata: Metadata = {
 export const revalidate = 60
 
 const faqs = [
-              { q: '¿Cuánto tarda el envío a Santiago?', a: 'La entrega depende del tipo de producto: esféricos, 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días;' },
-              { q: '¿Cuánto cuesta el envío a Santiago?', a: 'El envío a Santiago tiene un costo de RD$350. Es gratuito en compras desde RD$8,000.' },
+              { q: '¿Cuánto tarda el envío a Santiago?', a: getDeliveryPolicyText() },
+              { q: '¿Cuánto cuesta el envío a Santiago?', a: `El envío a Santiago tiene un costo de RD${CONTACTGO_INFO.shipping.interior}. El envío es gratis en compras desde RD${CONTACTGO_INFO.shipping.freeFrom.toLocaleString('es-DO')}.` },
               { q: '¿Hacen entregas en toda la región del Cibao?', a: 'Sí, cubrimos Santiago, Villa González, Licey al Medio, Tamboril, Moca, La Vega y otros municipios del Cibao.' },
               { q: '¿Qué métodos de pago aceptan?', a: 'Aceptamos tarjeta de crédito/débito Visa y Mastercard procesado por AZUL — Banco Popular. Pago 100% seguro con tecnología 3D Secure.' },
 ]
@@ -46,7 +47,7 @@ export default async function Page() {
         <section className="bg-gradient-to-br from-teal-700 via-teal-500 to-blue-600 text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Envío RD$350 · entrega según producto</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes de Contacto en Santiago</h1>
-          <p className="text-white/90 text-lg max-w-xl mx-auto">Entrega a domicilio en Santiago y toda la región. ACUVUE, Biofinity, Air Optix directo del fabricante.</p>
+          <p className="text-white/90 text-lg max-w-xl mx-auto">Entrega a domicilio en Santiago y toda la región. ACUVUE, Biofinity y Air Optix a través de canales de distribución autorizados.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
             <Link href="/receta" className="bg-white text-primary-700 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors">Usar mi receta</Link>
             <Link href="/catalogo" className="border border-white/40 text-white font-semibold px-6 py-3 rounded-xl hover:bg-white/10 transition-colors">Ver catálogo completo</Link>
@@ -67,12 +68,12 @@ export default async function Page() {
 
         <section className="max-w-3xl mx-auto px-4 py-10 space-y-4 text-gray-600 leading-relaxed border-t border-gray-100">
           <h2 className="font-display text-2xl font-bold text-gray-900">Lentes de contacto con envío a Santiago</h2>
-          <p>ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con envío a domicilio en <strong>Santiago</strong> y toda su región. No necesitas ir a una óptica — los plazos de entrega dependen del tipo de producto y se aplican de forma uniforme en todo el país.</p>
-          <p>Trabajamos con marcas reconocidas y canales de distribución autorizados; los productos se entregan sellados y en su empaque original. El envío a Santiago tiene un costo de <strong>RD$350</strong>, gratis en compras desde RD$8,000.</p>
+          <p>ContactGo es una tienda en línea 100% especializada en lentes de contacto, con envío a domicilio en <strong>Santiago</strong> y toda su región. No necesitas ir a una óptica — los plazos de entrega dependen del tipo de producto y se aplican de forma uniforme en todo el país.</p>
+          <p>Trabajamos con marcas reconocidas y canales de distribución autorizados; los productos se entregan sellados y en su empaque original. El envío a Santiago tiene un costo de <strong>RD${CONTACTGO_INFO.shipping.interior}</strong>, gratis en compras desde RD${CONTACTGO_INFO.shipping.freeFrom.toLocaleString('es-DO')}.</p>
           <p>¿Tienes tu receta óptica? Usa nuestra <Link href="/receta" className="text-primary-600 font-semibold">calculadora de receta inteligente</Link> y encontramos el lente exacto en minutos.</p>
 
           <h3 className="font-bold text-gray-900 text-lg mt-6">Marcas más pedidas en Santiago</h3>
-          <p>Los clientes de Santiago prefieren <strong>ACUVUE® OASYS®</strong> para uso diario intenso y <strong>Biofinity®</strong> para uso mensual. Los lentes de color <strong>FreshLook® Colorblends</strong> son muy populares entre jóvenes del Cibao.</p>
+          <p>En el catálogo puedes encontrar <strong>ACUVUE® OASYS®</strong> para uso diario intenso y <strong>Biofinity®</strong> para uso mensual. Los lentes de color <strong>FreshLook® Colorblends</strong> son otra opción disponible en el catálogo.</p>
           
           <h3 className="font-bold text-gray-900 text-lg mt-6">Sectores con cobertura de entrega</h3>
           <p>Cubrimos todos los sectores de Santiago: <strong>Centro de la Ciudad, Los Jardines, Pueblo Nuevo, Las Colinas, La Trinitaria, Bella Vista, Ensanche Bermúdez, Gurabo</strong> y todos los municipios del Gran Santiago incluyendo Licey al Medio, Tamboril, Villa González y Puñal.</p>
