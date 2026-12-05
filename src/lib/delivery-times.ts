@@ -142,8 +142,13 @@ function inicioProcesamiento(fecha: Date): Date {
   return siguienteDiaLaborable(inicio)
 }
 function sumarDiasLaborables(base: Date, dias: number): Date {
-  let fecha = new Date(base)
-  let contados = 0
+  // El día hábil de inicio de procesamiento cuenta como el día 1.
+  // Antes se empezaba a contar al día siguiente, desplazando todas las
+  // estimaciones un día (p. ej., un pedido del sábado aparecía desde martes).
+  let fecha = siguienteDiaLaborable(new Date(base))
+  if (dias <= 1) return fecha
+
+  let contados = 1
   while (contados < dias) {
     fecha = sumarCalendario(fecha, 1)
     if (!esDiaNoLaborable(fecha)) contados++
