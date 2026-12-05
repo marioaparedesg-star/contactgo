@@ -211,7 +211,7 @@ export default function InventarioPage() {
     if (mostrarArchivados && !p.archivado) return false
     if (tipoFiltro!=='todos'&&p.tipo!==tipoFiltro) return false
     if (busqueda&&!p.nombre.toLowerCase().includes(busqueda.toLowerCase())&&
-        !p.marca.toLowerCase().includes(busqueda.toLowerCase())) return false
+        !(p.marca ?? '').toLowerCase().includes(busqueda.toLowerCase())) return false
     if (soloProblemas) {
       const its = inventario[p.id]??[]
       if (its.length>0) return its.some(i=>(editando[`${p.id}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`]??i.stock)<=umbral)
