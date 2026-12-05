@@ -54,8 +54,8 @@ export default function Page() {
         <tbody>
           <tr><td>Lentes esféricos</td><td>24–48 h en Santo Domingo · 24–72 h en el interior</td></tr>
           <tr><td>Lentes de color disponibles</td><td>Siguiente día laborable</td></tr>
-          <tr><td>Lentes multifocales</td><td>1 a 5 días</td></tr>
-          <tr><td>Lentes tóricos bajo pedido</td><td>25 a 45 días</td></tr>
+          <tr><td>Lentes multifocales</td><td>1 a 5 días laborables</td></tr>
+          <tr><td>Lentes tóricos bajo pedido</td><td>25 a 45 días calendario</td></tr>
         </tbody>
       </table>
       <p>La empresa de envío suele coordinar contigo directamente por teléfono antes de la entrega, así que ten tu número accesible los días siguientes a tu pedido.</p>
