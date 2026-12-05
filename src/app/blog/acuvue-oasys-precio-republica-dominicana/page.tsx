@@ -3,7 +3,7 @@ export const revalidate = 86400
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
-import { getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
+import { CONTACTGO_INFO, getShippingPolicyText, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -288,7 +288,7 @@ export default function Page() {
               {[
                 { paso: '1', desc: 'Selecciona tu modelo ACUVUE y la graduación de tu receta (SPH, y CYL/AXIS si tienes astigmatismo)' },
                 { paso: '2', desc: 'Paga de forma segura con tu tarjeta VISA o Mastercard a través de AZUL/Banco Popular' },
-                { paso: '3', desc: 'Esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país. Otros tipos de lente tienen plazos propios.' },
+                { paso: '3', desc: getDeliveryPolicyText() },
               ].map(({ paso, desc }) => (
                 <div key={paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl text-sm">
                   <span className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center font-black text-xs shrink-0">{paso}</span>
@@ -364,7 +364,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Entrega de esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Entrega de esféricos: {CONTACTGO_INFO.delivery.spherical}</h3>
           <p className="text-sm text-gray-500 mb-4">Canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
