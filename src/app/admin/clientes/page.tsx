@@ -93,8 +93,7 @@ export default function ClientesPage() {
           setStatsMap(map)
         }
         setLoading(false)
-      })
-      .catch((error:any) => {
+      }, (error:any) => {
         console.error('[admin/clientes] Error inesperado:', error)
         setLoadError('Ocurrió un error al cargar los clientes.')
         setLoading(false)
