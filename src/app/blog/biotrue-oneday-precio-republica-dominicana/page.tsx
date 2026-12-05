@@ -4,9 +4,9 @@ import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 export const metadata: Metadata = {
-  title: 'Biotrue ONEday precio en República Dominicana 2026 — ContactGo', description: 'Precio de Biotrue ONEday de Bausch+Lomb en República Dominicana: RD$3,500 la caja de 30. Lentes diarios con tecnología HyperGel. Entrega 24-72h en toda la República Dominicana.',
+  title: 'Biotrue ONEday: disponibilidad y alternativas en ContactGo', description: 'Biotrue ONEday ya no forma parte del catálogo activo de ContactGo. Consulta las alternativas diarias disponibles y sus precios vigentes.',
   alternates: { canonical: 'https://www.contactgo.net/blog/biotrue-oneday-precio-republica-dominicana' },
-  openGraph: { type: 'article', title: 'Biotrue® ONEday precio en República Dominicana 2026', description: 'Precio de Biotrue ONEday de Bausch+Lomb en República Dominicana: RD$3,500 la caja de 30. Lentes diarios con tecnología HyperGel. Entrega 24-72h en toda la República Dominicana.', url: 'https://www.contactgo.net/blog/biotrue-oneday-precio-republica-dominicana', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/biotrue-oneday-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Biotrue® ONEday precio en República Dominicana 2026' }] },
+  openGraph: { type: 'article', title: 'Biotrue® ONEday: disponibilidad y alternativas', description: 'Biotrue ONEday ya no forma parte del catálogo activo de ContactGo. Consulta las alternativas diarias disponibles y sus precios vigentes.', url: 'https://www.contactgo.net/blog/biotrue-oneday-precio-republica-dominicana', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/biotrue-oneday-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Biotrue® ONEday: disponibilidad y alternativas' }] },
 }
 export default function Page() {
   return (<><Navbar /><main className="max-w-2xl mx-auto px-4 py-12 pb-24">
