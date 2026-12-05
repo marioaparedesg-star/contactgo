@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
+import { ENVIO_GRATIS_DESDE, ENVIO_INTERIOR, ENVIO_SANTO_DOMINGO } from '@/lib/shipping'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
 export const revalidate = 300
@@ -225,7 +226,7 @@ export default async function ProductoPage(
       "shippingDetails": [
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
+          "shippingRate": { "@type": "MonetaryAmount", "value": ENVIO_SANTO_DOMINGO, "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
           "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
@@ -236,7 +237,7 @@ export default async function ProductoPage(
         },
         {
           "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
+          "shippingRate": { "@type": "MonetaryAmount", "value": ENVIO_INTERIOR, "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
           "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
@@ -246,7 +247,7 @@ export default async function ProductoPage(
           }
         }
       ],
-      "description": `Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazo estimado para este producto: ${entregaInfo.etiqueta}. El tiempo depende de la ubicación, disponibilidad y tipo de lente. Consulta https://www.contactgo.net/envios-y-entregas.`
+      "description": `Envío: RD$${ENVIO_SANTO_DOMINGO.toLocaleString('es-DO')} en Gran Santo Domingo y RD$${ENVIO_INTERIOR.toLocaleString('es-DO')} en el interior. Gratis desde RD$${ENVIO_GRATIS_DESDE.toLocaleString('es-DO')}. Plazo estimado para este producto: ${entregaInfo.etiqueta}. El tiempo depende de la ubicación, disponibilidad y tipo de lente. Consulta https://www.contactgo.net/envios-y-entregas.`
     }
   }
 
