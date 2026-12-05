@@ -28,13 +28,13 @@ const MARCA_INFO: Record<string, {
   },
   alcon: {
     nombre: 'ALCON®',
-    descripcion: 'Alcon es líder mundial en cuidado ocular con más de 75 años de experiencia. Sus lentes Air Optix® y FreshLook® son reconocidos por su comodidad superior y tecnología SmartShield® que protege la superficie del lente.',
+    descripcion: 'Alcon es líder mundial en cuidado ocular con más de 75 años de experiencia. Sus lentes AIR OPTIX® y PRECISION1® están disponibles en nuestro catálogo por su comodidad superior y tecnología SmartShield® que protege la superficie del lente.',
     tecnologia: ['Tecnología SmartShield® contra depósitos', 'HydraGlyde® Moisture Matrix para hidratación duradera', 'Material Lotrafilcon B de alta permeabilidad', 'Diseño para uso extendido hasta 6 noches'],
     indicaciones: ['Miopía e hipermetropía mensuales', 'Lentes de color cosméticos', 'Ojos secos o sensibles', 'Uso mensual y uso extendido'],
     color: 'bg-teal-600',
     faqs: [
       { q: '¿Air Optix se puede dormir con ellos puestos?', a: 'Air Optix Night & Day está aprobado para uso extendido hasta 30 días. El Air Optix Plus es para uso diario.' },
-      { q: '¿FreshLook necesita graduación?', a: 'Sí, los FreshLook Colorblends están disponibles con y sin graduación (plano).' },
+      { q: '¿AIR OPTIX Colors necesita graduación?', a: 'Sí, AIR OPTIX Colors está disponible en versión plana y graduada.' },
       { q: '¿Cuánto duran los Air Optix?', a: 'Son de reemplazo mensual — se cambian cada 30 días.' },
     ],
   },
