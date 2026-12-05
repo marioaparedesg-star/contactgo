@@ -81,10 +81,10 @@ export default function Page() {
       <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (mensual) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo gotas lubricantes adecuadas para tu caso, indicadas por tu profesional durante el día.</p>
 
       <h3>Si haces deporte o actividades físicas intensas</h3>
-      <p>Prioriza estabilización. <strong>1-DAY ACUVUE Moist</strong> es imbatible. Si tienes astigmatismo, ve directo por <strong>ACUVUE Oasys for Astigmatism</strong>. Para astigmatismo, ACUVUE Oasys for Astigmatism incorpora tecnología de estabilización; 1-DAY ACUVUE Moist es una opción diaria distinta.</p>
+      <p>Si tienes astigmatismo, necesitas un lente tórico indicado para tu receta, como <strong>ACUVUE Oasys for Astigmatism</strong> o Biofinity Toric. 1-DAY ACUVUE Moist es esférico y no sustituye un lente tórico.</p>
 
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
-      <p><strong>Bausch+Lomb Ultra</strong> con MoistureSeal, o <strong>1-DAY ACUVUE Moist</strong> si prefieres diarios. Ambos mantienen humedad significativamente más tiempo que la competencia.</p>
+      <p><strong>Bausch+Lomb ULTRA</strong> es una opción mensual y <strong>1-DAY ACUVUE Moist</strong> una opción diaria. Son regímenes distintos; la elección depende de la receta y de la recomendación profesional.</p>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
       <p><strong>Avaira Vitality</strong> (CooperVision) — mismo fabricante de Biofinity pero en un tier más económico. Caja de 6 desde <strong>RD$3,350</strong>. Calidad muy buena para su precio.</p>
