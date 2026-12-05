@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const VALORES = [
   { icon: Eye, title: 'Especialización', desc: 'Nuestro catálogo se concentra en lentes de contacto, soluciones y gotas. Esto nos permite organizar la información por marca, diseño y tipo de receta.' },
   { icon: PackageCheck, title: 'Productos sellados', desc: 'Los productos se entregan en su empaque original y sellado. Trabajamos a través de canales de distribución autorizados.' },
-  { icon: Truck, title: 'Entrega según el producto', desc: 'Esféricos y colores: 24 a 72 horas; multifocales: 1 a 5 días; tóricos bajo pedido: 25 a 45 días.' },
+  { icon: Truck, title: 'Entrega según el producto', desc: '{getDeliveryPolicyText()}' },
   { icon: Headset, title: 'Atención directa', desc: 'Puedes comunicarte con nuestro equipo para consultar disponibilidad, compartir tu receta y aclarar dudas antes de realizar tu pedido.' },
 ]
 
@@ -30,8 +30,8 @@ const MARCAS = [
 
 const STATS = [
   { valor: '100%',   label: 'Especializados en lentes de contacto' },
-  { valor: '6',      label: 'Categorías de productos' },
-  { valor: '4',      label: 'Marcas de nivel mundial' },
+  { valor: 'Catálogo especializado', label: 'Categorías de productos' },
+  { valor: 'Marcas internacionales', label: 'Canales de distribución autorizados' },
   { valor: 'Según producto', label: 'Plazo de entrega' },
 ]
 
@@ -50,14 +50,14 @@ export default function SobreNosotrosPage() {
         "foundingDate": "2026",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Av. Winston Churchill No. 95, Torre Empresarial Blue Mall, Piso 23",
+          "streetAddress": CONTACTGO_INFO.contact.addressShort,
           "addressLocality": "Santo Domingo",
           "addressRegion": "Distrito Nacional",
           "addressCountry": "DO"
         },
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "+1-809-694-2268",
+          "telephone": CONTACTGO_INFO.contact.whatsappDisplay,
           "contactType": "customer service",
           "areaServed": "DO",
           "availableLanguage": "Spanish"
@@ -147,7 +147,7 @@ export default function SobreNosotrosPage() {
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-xs font-bold tracking-wide text-[#002455]">{m.pais}</span>
                   <div>
                     <p className="font-bold text-gray-900 text-sm">{m.nombre}</p>
-                    <p className="text-xs text-[#008F95] font-semibold mb-1">{m.fabricante} · Productos Originales</p>
+                    <p className="text-xs text-[#008F95] font-semibold mb-1">{m.fabricante} · Canales autorizados</p>
                     <p className="text-xs text-gray-500">{m.descripcion}</p>
                   </div>
                 </div>
