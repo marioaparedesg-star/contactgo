@@ -70,7 +70,7 @@ export default function Page() {
       <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
 
       <h3>🥇 Mejor lente de color: AIR OPTIX COLORS</h3>
-      <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Disponible en versión plano (sin graduación, <strong>RD$2,100</strong>) o graduado (<strong>RD$2,500</strong>). Mensual.</p>
+      <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Disponible en versión plano (sin graduación, <strong>RD$2,100</strong>) o graduado (<strong>RD$1,990</strong>). Mensual.</p>
 
       <h2>Ranking según tu tipo de usuario</h2>
 
