@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>En ContactGo trabajamos con cuatro fabricantes globales de lentes de contacto: <strong>ACUVUE (Johnson &amp; Johnson Vision)</strong>, <strong>Air Optix (Alcon)</strong>, <strong>Bausch+Lomb</strong> y <strong>CooperVision</strong> (Biofinity, Avaira, Proclear, clariti). Todas certificadas, todas adquiridas directo del fabricante o su distribuidor autorizado en el país — nada de importaciones paralelas. Esta guía te explica qué distingue a cada una y a cuál de nuestras comparativas ir según lo que estés decidiendo.</p>
+      <p>En ContactGo trabajamos con cuatro fabricantes globales de lentes de contacto: <strong>ACUVUE (Johnson &amp; Johnson Vision)</strong>, <strong>Air Optix (Alcon)</strong>, <strong>Bausch+Lomb</strong> y <strong>CooperVision</strong> (Biofinity, Avaira, Proclear, clariti). Todas certificadas, todas adquiridas a través de distribuidores autorizados en el país — nada de importaciones paralelas. Esta guía te explica qué distingue a cada una y a cuál de nuestras comparativas ir según lo que estés decidiendo.</p>
 
       <h2>Las cuatro marcas, en una tabla</h2>
 
@@ -51,10 +51,10 @@ export default function Page() {
           <tr><th>Fabricante</th><th>Línea insignia</th><th>Punto fuerte</th><th>Desde</th></tr>
         </thead>
         <tbody>
-          <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Marca #1 más vendida a nivel mundial</td><td>RD$3,350</td></tr>
-          <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield, anti-depósitos</td><td>RD$2,000</td></tr>
+          <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Líneas de uso diario y quincenal</td><td>RD$3,875</td></tr>
+          <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield, anti-depósitos</td><td>RD$3,700</td></tr>
           <tr><td>Bausch+Lomb</td><td>ULTRA</td><td>MoistureSeal, retención de humedad</td><td>RD$3,750</td></tr>
-          <tr><td>CooperVision</td><td>Biofinity / Proclear / clariti / Avaira</td><td>Mayor variedad de líneas y tecnologías</td><td>RD$3,000</td></tr>
+          <tr><td>CooperVision</td><td>Biofinity / clariti / Avaira</td><td>Mayor variedad de líneas y tecnologías</td><td>RD$3,255</td></tr>
         </tbody>
       </table>
 
