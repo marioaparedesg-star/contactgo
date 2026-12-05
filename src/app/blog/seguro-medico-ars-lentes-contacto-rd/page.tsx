@@ -96,7 +96,7 @@ export default function Page() {
 
           <section id="como-comprar-sin-cobertura">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Comprar sin depender del seguro</h2>
-            <p>Como la gran mayoría de compradores de lentes de contacto en RD terminan pagando de su bolsillo (total o parcialmente), en ContactGo trabajamos para que el precio directo del fabricante sea lo más competitivo posible, sin intermediarios de óptica física. Puedes solicitar tu factura/recibo de compra para intentar un reembolso con tu ARS si tu plan lo permite — muchas ARS aceptan facturas de compras online siempre que incluyan RNC y detalle del producto.</p>
+            <p>Como la gran mayoría de compradores de lentes de contacto en RD terminan pagando de su bolsillo (total o parcialmente), en ContactGo trabajamos para que el precio a través de canales de distribución autorizados sea lo más competitivo posible, sin intermediarios de óptica física. Puedes solicitar tu factura/recibo de compra para intentar un reembolso con tu ARS si tu plan lo permite — muchas ARS aceptan facturas de compras online siempre que incluyan RNC y detalle del producto.</p>
           </section>
 
           <section id="faq">
@@ -121,7 +121,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana en 24-48h</h3>
-          <p className="text-sm text-gray-500 mb-4">Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
+          <p className="text-sm text-gray-500 mb-4">a través de canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
