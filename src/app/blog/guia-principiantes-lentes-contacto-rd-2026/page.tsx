@@ -19,7 +19,7 @@ const meta: BlogMeta = {
     { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
       a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. Cuesta RD$800-1,500 la consulta.' },
     { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$1,850 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$4,025 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) RD$750-1,200 y un estuche de lentes RD$150.' },
+      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$3,350 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$3,650 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) RD$650–1,200 y un estuche de lentes RD$150.' },
   ],
   relatedSlugs: [
     'primeros-pasos-lentes-contacto-rd',
@@ -102,7 +102,7 @@ export default function Page() {
       <h3>Con astigmatismo (necesitas tóricos)</h3>
       <ul>
         <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$2,400)</li>
-        <li><strong>Mensual:</strong> Biofinity Toric (RD$5,750)</li>
+        <li><strong>Mensual:</strong> Biofinity Toric (RD$4,800)</li>
       </ul>
 
       <h3>Con presbicia (+40 años)</h3>
