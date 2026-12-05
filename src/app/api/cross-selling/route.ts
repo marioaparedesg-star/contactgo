@@ -19,6 +19,7 @@ export async function GET(req: NextRequest) {
     .select('id, nombre, slug, precio, imagen_url, tipo')
     .in('tipo', tipos)
     .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
     .gt('stock', 0)
     .order('nombre')
     .limit(10)
