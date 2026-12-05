@@ -80,7 +80,7 @@ const POSTS = [
   // ── SALUD OCULAR ───────────────────────────────────────────────────────────
   { slug: 'dormir-con-lentes-de-contacto-riesgos', titulo: '¿Qué pasa si duermes con lentes de contacto? Riesgos reales', desc: 'Los peligros médicos de dormir con lentes puestos y qué hacer si se te olvidó quitártelos.', emoji: '⚠️', cat: 'Salud ocular', mins: 9, fecha: '2026-06-01' },
   { slug: 'dormir-con-lentes-contacto', titulo: '¿Puedo dormir con lentes de contacto? La verdad médica', desc: 'Todo sobre los riesgos de dormir con lentes y qué hacer si te quedaste dormido con ellos puestos.', emoji: '😴', cat: 'Salud ocular', mins: 5, fecha: '2026-01-10' },
-  { slug: 'ojos-secos-lentes-contacto', titulo: 'Ojos secos y lentes de contacto — Soluciones reales', desc: '¿Sientes sequedad con tus lentes? Los mejores lentes y gotas para ojos secos disponibles en RD.', emoji: '💧', cat: 'Salud ocular', mins: 5, fecha: '2026-03-15' },
+  { slug: 'ojos-secos-lentes-contacto', titulo: 'Ojos secos y lentes de contacto — Soluciones reales', desc: '¿Sientes sequedad con tus lentes? Compara modelos para ojos secos y consulta con tu especialista qué gotas son compatibles.', emoji: '💧', cat: 'Salud ocular', mins: 5, fecha: '2026-03-15' },
   { slug: 'cuanto-duran-lentes-contacto', titulo: '¿Cuánto duran los lentes de contacto? Guía completa', desc: 'Diarios, quincenales y mensuales: cuándo cambiarlos y cómo sacarles el máximo provecho.', emoji: '📅', cat: 'Cuidado', mins: 5, fecha: '2026-03-05' },
 
   // ── CATEGORÍAS ESPECÍFICAS ─────────────────────────────────────────────────
@@ -91,7 +91,7 @@ const POSTS = [
   { slug: 'lentes-contacto-ninos-adolescentes-rd', titulo: 'Lentes de contacto para niños y adolescentes en RD', desc: 'Guía para padres: edad recomendada, tipos de lentes para jóvenes y reglas de uso seguro.', emoji: '👶', cat: 'Guías', mins: 7, fecha: '2026-04-15' },
 
   // ── CUIDADO Y MANTENIMIENTO ────────────────────────────────────────────────
-  { slug: 'solucion-limpieza-lentes-contacto', titulo: 'Cómo elegir la mejor solución para lentes de contacto', desc: 'Opti-Free, Dream Eye, Prolub — cuál usar según tu tipo de lente y cómo limpiarlos correctamente.', emoji: '🧴', cat: 'Cuidado', mins: 4, fecha: '2026-04-10' },
+  { slug: 'solucion-limpieza-lentes-contacto', titulo: 'Cómo elegir la mejor solución para lentes de contacto', desc: 'Opti-Free, Dream Eye, Prolub y Sprainer — cuál usar según tu tipo de lente y cómo limpiarlos correctamente.', emoji: '🧴', cat: 'Cuidado', mins: 4, fecha: '2026-04-10' },
 
 
   // ── SPRINT 3 — 15 ARTÍCULOS DE INTENCIÓN DE BÚSQUEDA ─────────────────────
