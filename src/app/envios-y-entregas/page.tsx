@@ -34,27 +34,27 @@ export default function EnviosPage() {
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
                 <p className="font-bold text-green-800 text-lg mb-1">🚀 1 a 3 días laborables</p>
                 <p className="text-green-700 text-sm font-semibold mb-2">Lentes esféricos</p>
-                <p className="text-gray-600 text-sm">Entrega de 1 a 3 días laborables para esféricos; los demás plazos dependen del tipo de lente.</p>
+                <p className="text-gray-600 text-sm">Entrega el siguiente día laborable.</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
                 <p className="font-bold text-amber-800 text-lg mb-1">📦 1 a 5 días</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes multifocales</p>
-                <p className="text-gray-600 text-sm">Presbicia / vista cansada. Entrega de 1 a 5 días.</p>
+                <p className="text-gray-600 text-sm">Presbicia / vista cansada. Entrega de 1 a 5 días laborables.</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
                 <p className="font-bold text-amber-800 text-lg mb-1">⏱️ 25 a 45 días</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes tóricos</p>
-                <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de 25 a 45 días.</p>
+                <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de 25 a 45 días calendario.</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
-                <p className="font-bold text-pink-800 text-lg mb-1">🚀 1 a 3 días laborables</p>
+                <p className="font-bold text-pink-800 text-lg mb-1">🚀 Siguiente día laborable</p>
                 <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
-                <p className="text-gray-600 text-sm">Entrega de 1 a 3 días laborables para esféricos; los demás plazos dependen del tipo de lente.</p>
+                <p className="text-gray-600 text-sm">Entrega el siguiente día laborable.</p>
               </div>
               <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
-                <p className="font-bold text-teal-800 text-lg mb-1">🚀 24 horas</p>
+                <p className="font-bold text-teal-800 text-lg mb-1">🚀 1 día laborable</p>
                 <p className="text-teal-700 text-sm font-semibold mb-2">Soluciones y gotas</p>
-                <p className="text-gray-600 text-sm">Soluciones y gotas: entrega de 24 horas.</p>
+                <p className="text-gray-600 text-sm">Soluciones y gotas: entrega de 1 día laborable.</p>
               </div>
             </div>
           </div>
