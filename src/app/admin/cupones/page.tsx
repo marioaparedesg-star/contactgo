@@ -27,7 +27,15 @@ export default function CuponesPage() {
 
   useEffect(() => {
     sb.from('coupons').select('*').order('created_at', { ascending: false })
-      .then(({ data }) => { setCupones(data ?? []); setLoading(false) })
+      .then(({ data, error }) => {
+        if (error) {
+          toast.error('No se pudieron cargar los cupones')
+          console.error('[admin/cupones] Error cargando cupones:', error.message)
+        } else {
+          setCupones(data ?? [])
+        }
+        setLoading(false)
+      })
   }, [])
 
   const generarCodigo = () => {
@@ -56,14 +64,24 @@ export default function CuponesPage() {
   }
 
   const toggleActivo = async (id: string, activo: boolean) => {
-    await sb.from('coupons').update({ activo: !activo }).eq('id', id)
+    const { error } = await sb.from('coupons').update({ activo: !activo }).eq('id', id)
+    if (error) {
+      console.error('[admin/cupones] Error cambiando estado:', error.message)
+      toast.error('No se pudo actualizar el cupón')
+      return
+    }
     setCupones(c => c.map(x => x.id === id ? { ...x, activo: !activo } : x))
     toast.success(!activo ? 'Cupón activado' : 'Cupón desactivado')
   }
 
   const eliminar = async (id: string) => {
     if (!confirm('¿Eliminar este cupón?')) return
-    await sb.from('coupons').delete().eq('id', id)
+    const { error } = await sb.from('coupons').delete().eq('id', id)
+    if (error) {
+      console.error('[admin/cupones] Error eliminando cupón:', error.message)
+      toast.error('No se pudo eliminar el cupón')
+      return
+    }
     setCupones(c => c.filter(x => x.id !== id))
     toast.success('Cupón eliminado')
   }
