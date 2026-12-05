@@ -50,7 +50,7 @@ export default function Page() {
       <p>Private ophthalmology and optometry clinics exist in Santo Domingo, Santiago, and major tourist areas, and can perform a full eye exam if needed. This takes more time and costs more than simply retrieving an existing prescription, so it’s worth exhausting Step 1 first — but it’s a real, available option if nothing else works.</p>
 
       <h2>Once you have your prescription (recovered or new)</h2>
-      <p>You can order contact lenses online with delivery to your hotel — typically 24 hours in Santo Domingo, 24-48 hours in Santiago, and 2-3 days in Punta Cana/Bávaro/La Romana. No need to track down a specific optical retailer in person.</p>
+      <p>You can order contact lenses online with delivery to your hotel — typically 24 hours in Santo Domingo, 24-72 hours in Santiago, and 2-3 days in Punta Cana/Bávaro/La Romana. No need to track down a specific optical retailer in person.</p>
 
       <h2>If you have old, possibly outdated lenses with you</h2>
       <p>If you happened to find an old pair while searching your bags, and they’re still sealed and undamaged, they can work as a temporary bridge until new ones arrive — but if your vision has changed significantly since that prescription, or the lenses were stored improperly, it’s safer to wait for a correct, fresh pair rather than risk discomfort or blurry vision for the rest of your trip.</p>
