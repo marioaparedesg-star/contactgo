@@ -7,16 +7,13 @@
 export const PRECIOS_BLOG = {
   // ── ESFÉRICOS ─────────────────────────────────────────────────
   "ACUVUE_OASYS":        3875,
-  "ACUVUE_2":            3600,
   "1DAY_MOIST":          3875,
   "AIR_OPTIX_HG":        3700,
   "AVAIRA_VITALITY":     3350,
   "BL_ULTRA":            3750,
   "BIOFINITY":           3650,
   "BIOFINITY_XR":        4200,
-  "BIOTRUE_ONEDAY":      3500,
   "CLARITI_1DAY":        3255,
-  "PROCLEAR_SPHERE":     3400,
   // ── TÓRICOS ───────────────────────────────────────────────────
   "ACUVUE_OASYS_ASTIG":  6250,
   "1DAY_MOIST_ASTIG":    5800,
@@ -31,7 +28,6 @@ export const PRECIOS_BLOG = {
   "BL_ULTRA_PRESBY":     4750,
   "BIOFINITY_MULTI":     5900,
   "CLARITI_1DAY_MULTI":  4450,
-  "PROCLEAR_MULTI":      7250,
   "PROCLEAR_MULTI_XR":   12550,
   "PROCLEAR_MULTI_TOR":  12000,
   // ── COLOR ─────────────────────────────────────────────────────
