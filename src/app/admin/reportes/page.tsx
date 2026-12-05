@@ -15,25 +15,38 @@ export default function ReportesPage() {
 
   const cargar = async () => {
     setLoading(true)
-    const [k, r, items] = await Promise.all([
+    setLoadError('')
+    const [k, recentOrders] = await Promise.all([
       sb.from('admin_kpis').select('*').single(),
       sb.from('orders').select('id,numero_orden,cliente_nombre,total,estado,metodo_pago,created_at')
         .not('pago_estado','eq','declinado').eq('es_prueba', false)
         .order('created_at',{ascending:false}).limit(10),
-      // BUG CORREGIDO (2026-08-05): sin filtro de fecha, de estado de pago NI
-      // de pedidos de prueba — "Top productos" contaba pedidos pendientes/
-      // cancelados y las 3 compras de prueba de Mario (RD$16,118) como si
-      // fueran ventas reales, para siempre.
-      sb.from('order_items').select('nombre,cantidad,precio,order_id,orders!inner(pago_estado,es_prueba)').eq('orders.pago_estado','pagado').eq('orders.es_prueba', false).limit(500),
     ])
+
+    const allItems: any[] = []
+    let itemsError: any = null
+    for (let from = 0; from < 100000; from += 1000) {
+      const { data, error } = await sb.from('order_items')
+        .select('id,nombre,cantidad,precio,order_id,orders!inner(pago_estado,es_prueba)')
+        .eq('orders.pago_estado','pagado').eq('orders.es_prueba', false)
+        .order('id').range(from, from + 999)
+      if (error) { itemsError = error; break }
+      allItems.push(...(data ?? []))
+      if ((data ?? []).length < 1000) break
+    }
+
+    if (k.error || recentOrders.error || itemsError) {
+      console.error('[admin/reportes] Error cargando datos:', k.error || recentOrders.error || itemsError)
+      setLoadError('Algunos datos del reporte no pudieron cargarse. Actualiza nuevamente para reintentar.')
+    }
     if (k.data) setKpis(k.data)
-    if (r.data) setRecent(r.data)
-    // Agrupar top productos
+    if (recentOrders.data) setRecent(recentOrders.data)
+
     const agg: Record<string,{nombre:string,unidades:number,revenue:number}> = {}
-    ;(items.data??[]).forEach((i:any)=>{
-      if(!agg[i.nombre]) agg[i.nombre]={nombre:i.nombre,unidades:0,revenue:0}
-      agg[i.nombre].unidades += Number(i.cantidad??1)
-      agg[i.nombre].revenue  += Number(i.precio??0)*Number(i.cantidad??1)
+    allItems.forEach((item:any)=>{
+      if(!agg[item.nombre]) agg[item.nombre]={nombre:item.nombre,unidades:0,revenue:0}
+      agg[item.nombre].unidades += Number(item.cantidad??1)
+      agg[item.nombre].revenue  += Number(item.precio??0)*Number(item.cantidad??1)
     })
     setTop(Object.values(agg).sort((a,b)=>b.revenue-a.revenue).slice(0,5))
     setUpdated(new Date())
@@ -61,6 +74,8 @@ export default function ReportesPage() {
           <RefreshCw className={`w-3.5 h-3.5 ${loading?'animate-spin':''}`}/> Actualizar
         </button>
       </div>
+
+      {loadError && <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">{loadError}</div>}
 
       {/* KPIs */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
