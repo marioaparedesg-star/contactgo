@@ -47,7 +47,7 @@ export async function GET(req: NextRequest) {
       .or(q ? `nombre.ilike.%${q}%,email.ilike.%${q}%,telefono.ilike.%${q}%` : 'id.eq.00000000-0000-0000-0000-000000000000')
       .order('nombre').limit(1000),
     sb.from('products').select('id,nombre,marca,tipo,precio,variantes,activo')
-      .eq('activo',true).order('nombre').limit(500),
+      .eq('activo',true).or('archivado.is.null,archivado.eq.false').order('nombre').limit(500),
     sb.from('orders').select('id,cliente_nombre,cliente_email,cliente_telefono,direccion_texto,ciudad,created_at')
       .is('user_id',null)
       .or(q ? `cliente_nombre.ilike.%${q}%,cliente_email.ilike.%${q}%,cliente_telefono.ilike.%${q}%` : 'id.eq.00000000-0000-0000-0000-000000000000')
@@ -99,12 +99,12 @@ export async function POST(req: NextRequest) {
 
     const ids = [...new Set(items.map((i:any)=>String(i.product_id ?? '')))].filter(Boolean)
     const {data:products,error:productErr} = await sb.from('products')
-      .select('id,nombre,precio,tipo,activo').in('id',ids)
+      .select('id,nombre,precio,tipo,activo,archivado').in('id',ids).eq('activo',true).or('archivado.is.null,archivado.eq.false')
     if (productErr) throw productErr
     const productMap = new Map((products ?? []).map((p:any)=>[p.id,p]))
     const finalItems = items.map((i:any)=>{
       const p:any = productMap.get(String(i.product_id))
-      if (!p || !p.activo) throw new Error('Uno de los productos ya no está disponible.')
+      if (!p || !p.activo || p.archivado) throw new Error('Uno de los productos ya no está disponible.')
       const qty = Math.max(1,Math.min(100,Math.floor(Number(i.cantidad)||1)))
       const price = Number(i.precio)
       if (!Number.isFinite(price) || price < 0 || price > 10000000) throw new Error('Precio inválido.')
