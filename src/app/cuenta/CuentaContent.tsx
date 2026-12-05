@@ -1687,7 +1687,7 @@ export default function CuentaPage() {
                 })()}
               </div>
             )}
-            <a href={"https://wa.me/18096942268?text=Hola%2C%20tengo%20una%20consulta%20sobre%20mi%20pedido%20%23"+selectedPedido.id.slice(-6).toUpperCase()}
+            <a href={"/whatsapp?text=Hola%2C%20tengo%20una%20consulta%20sobre%20mi%20pedido%20%23"+selectedPedido.id.slice(-6).toUpperCase()}
               target="_blank"
               className="flex items-center justify-center gap-2 w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-2xl font-semibold text-sm transition-colors">
               <WhatsAppIcon className="w-4 h-4" />
