@@ -5,15 +5,15 @@ import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'lentes-contacto-piantini-naco-bella-vista-santo-domingo',
-  title: 'Lentes de Contacto en Piantini, Naco y Bella Vista — Entrega 24h',
+  title: 'Lentes de Contacto en Piantini, Naco y Bella Vista — Entrega 24-72h',
   h1: 'Lentes de contacto en Piantini, Naco y Bella Vista, Santo Domingo',
-  description: 'Entrega de lentes de contacto en 24 horas en Piantini, Naco, Bella Vista, Evaristo Morales y Los Cacicazgos. Pide por WhatsApp o en línea, recíbelos en tu puerta.',
+  description: 'Entrega estimada de lentes de contacto en 24 a 72 horas en Piantini, Naco, Bella Vista, Evaristo Morales y Los Cacicazgos, según disponibilidad y ruta. Pide por WhatsApp o en línea.',
   publishedAt: '2026-08-27',
   readMinutes: 5,
   category: 'Entrega',
   faq: [
-    { q: '¿Hacen entregas en Piantini el mismo día?',
-      a: 'Sí — pedidos confirmados antes de las 3pm en zonas como Piantini, Naco y Bella Vista suelen salir el mismo día o llegar al siguiente, dependiendo del horario de corte del transportista.' },
+    { q: '¿Cuánto tarda la entrega en Piantini?',
+      a: 'El plazo estándar estimado es de 24 a 72 horas, según disponibilidad y ruta. No se garantiza entrega el mismo día; escríbenos para confirmar el plazo de tu pedido.' },
     { q: '¿Necesito estar en casa para recibir el pedido?',
       a: 'Recomendamos que sí, o que alguien pueda recibirlo por ti — coordinamos contigo por WhatsApp la hora aproximada de entrega para que no se te complique.' },
     { q: '¿Cubren también las torres de oficinas en esta zona?',
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Si vives o trabajas en <strong>Piantini, Naco, Bella Vista, Evaristo Morales o Los Cacicazgos</strong>, estás en una de las zonas donde entregamos más rápido en todo Santo Domingo — son sectores céntricos, bien conectados, y parte de nuestra ruta diaria de entregas.</p>
+      <p>Si vives o trabajas en <strong>Piantini, Naco, Bella Vista, Evaristo Morales o Los Cacicazgos</strong>, estás dentro de nuestra zona de cobertura en el Gran Santo Domingo. La entrega estándar estimada es de 24 a 72 horas, según disponibilidad y ruta.</p>
 
-      <h2>¿Por qué esta zona es tan rápida para entregas?</h2>
+      <h2>¿Cómo coordinamos la entrega en esta zona?</h2>
 
       <p>Piantini y sus alrededores concentran una alta densidad de torres residenciales y de oficinas en un área relativamente compacta — eso significa rutas de entrega eficientes, sin los tiempos largos de traslado que sí aplican a zonas más alejadas del Gran Santo Domingo.</p>
 
-      <h2>Zonas específicas que cubrimos en esta entrega rápida</h2>
+      <h2>Zonas específicas que cubrimos</h2>
       <ul>
         <li><strong>Piantini</strong> — torres residenciales y corporativas</li>
         <li><strong>Naco</strong> — zona comercial y residencial</li>
@@ -71,7 +71,7 @@ export default function Page() {
 
       <p>No tienes que salir de tu torre ni pedir el día libre para ir a una óptica. Pides desde tu teléfono, en tu horario, y te llega directo a la puerta — con las mismas marcas certificadas (ACUVUE, AIR OPTIX, Biofinity) que encontrarías en cualquier óptica física de la zona, generalmente a mejor precio por no tener el costo de un local físico.</p>
 
-      <p>¿Tienes tu receta a mano? Usa nuestra <Link href="/receta">calculadora gratuita</Link> para ver qué lente corresponde a tu graduación, o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y coordinamos tu entrega hoy mismo.</p>
+      <p>¿Tienes tu receta a mano? Usa nuestra <Link href="/receta">calculadora gratuita</Link> para ver qué lente corresponde a tu graduación, o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y confirmamos disponibilidad y el plazo estimado de entrega.</p>
     </BlogArticle>
   )
 }
