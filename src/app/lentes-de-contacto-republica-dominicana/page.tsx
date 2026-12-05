@@ -147,7 +147,7 @@ return [
         name: '¿Qué marcas de lentes de contacto se venden en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Las marcas líderes disponibles en RD son: Acuvue (Johnson & Johnson) con líneas Oasys, Moist y Oasys for Astigmatism; Biofinity (CooperVision) esférico, tórico y multifocal; Air Optix (Alcon) HydraGlyde, Colors, Multifocal; Bausch+Lomb Ultra; Precision1 y Dailies Total1. En ContactGo trabajamos directamente con los distribuidores autorizados de estas marcas.',
+          text: 'Las marcas y líneas disponibles en el catálogo activo incluyen ACUVUE Oasys y Moist, Biofinity, Air Optix HydraGlyde y Colors, Bausch+Lomb ULTRA, Avaira Vitality, clariti, Precision1 y Proclear Multifocal Toric. La disponibilidad de cada graduación depende del producto y del fabricante.',
         },
       },
       {
@@ -289,7 +289,7 @@ export default async function LentesRDPage() {
               <div className="p-5 rounded-2xl border border-gray-100">
                 <Award className="w-6 h-6 text-primary-600 mb-3" />
                 <h3 className="font-bold text-gray-900 text-base mb-1">Marcas originales certificadas</h3>
-                <p className="text-sm text-gray-500">Acuvue, Biofinity, Air Optix, Ultra, Precision1, Dailies. Todos directos del distribuidor autorizado en RD.</p>
+                <p className="text-sm text-gray-500">ACUVUE, Biofinity, Air Optix, Bausch+Lomb ULTRA, Avaira Vitality, clariti, Precision1 y Proclear. Consulta el catálogo activo para ver productos y graduaciones disponibles.</p>
               </div>
               <div className="p-5 rounded-2xl border border-gray-100">
                 <Truck className="w-6 h-6 text-primary-600 mb-3" />
