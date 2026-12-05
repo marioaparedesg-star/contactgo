@@ -48,7 +48,7 @@ function emailEducativoHtml(contenido: string): string {
     '<tr><td style="padding:25px 30px;background:#002455"><div style="font-size:25px;font-weight:800;color:#fff">Contact<span style="color:#01B2B7">Go</span></div><div style="margin-top:7px;font-size:11px;letter-spacing:1.3px;color:#d6e4f3">GUÍA DE CUIDADO · LENTES DE CONTACTO</div></td></tr>' +
     '<tr><td style="padding:30px;font-size:14px;line-height:1.8;color:#40536a">' + contenido +
     '<div style="margin-top:24px;padding:15px 17px;background:#f2f8fa;border-left:3px solid #01B2B7;border-radius:6px;font-size:12px;line-height:1.7;color:#536579">Esta información es educativa y no sustituye las instrucciones del fabricante ni la orientación de tu profesional de salud visual. Si presentas dolor, enrojecimiento, sensibilidad a la luz, secreción o visión borrosa repentina, retira los lentes y busca atención profesional.</div>' +
-    '<p style="margin:22px 0 0;text-align:center;font-size:12px;color:#718096">¿Tienes dudas? <a href="https://wa.me/18096942268" style="color:#007f84;font-weight:700;text-decoration:none">Escríbenos por WhatsApp</a></p></td></tr>' +
+    '<p style="margin:22px 0 0;text-align:center;font-size:12px;color:#718096">¿Tienes dudas? <a href="https://contactgo.net/whatsapp" style="color:#007f84;font-weight:700;text-decoration:none">Escríbenos por WhatsApp</a></p></td></tr>' +
     '<tr><td style="padding:18px 30px;background:#f7f9fc;text-align:center;font-size:11px;color:#8291a2">ContactGo · contactgo.net · República Dominicana</td></tr></table></td></tr></table></body></html>'
 }
 export async function GET(req: NextRequest) {
