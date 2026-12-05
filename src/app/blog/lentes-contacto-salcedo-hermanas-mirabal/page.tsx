@@ -44,7 +44,7 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) en 24 a 72 horas para lentes esféricos. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío se calcula al momento del checkout según tu dirección exacta. Consulta el costo exacto al agregar tu dirección de entrega." } },
-              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
+              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Los pedidos se procesan según disponibilidad y horario; la entrega estándar es de 24 a 72 horas." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Salcedo?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Salcedo?', a: 'Sí. ContactGo entrega lentes de contacto en Salcedo y toda la provincia Hermanas Mirabal (Tenares y Villa Tapia) en 24 a 72 horas para lentes esféricos.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
+                { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Los pedidos se procesan según disponibilidad y horario; la entrega estándar es de 24 a 72 horas.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
