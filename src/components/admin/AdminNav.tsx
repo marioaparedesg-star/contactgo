@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import {
   LayoutDashboard, ShoppingBag, Package, Users, BarChart2, Plus,
   Repeat, ShoppingCart, TrendingUp, Tag, Gift, Settings, ChevronLeft,
-  ChevronRight, LogOut, Menu, X, Bell, ExternalLink, FileText, Scan, AlertTriangle, CheckCircle, DollarSign
+  ChevronRight, LogOut, Menu, X, Bell, ExternalLink, FileText, Scan, AlertTriangle, CheckCircle, DollarSign, Calculator, Mail
 } from 'lucide-react'
 import WhatsAppIcon from '@/components/ui/WhatsAppIcon'
 import { createClient } from '@/lib/supabase'
@@ -39,6 +39,7 @@ const NAV_SECTIONS = [
       { href: '/M1Alexander/clientes',      icon: Users,           label: 'Clientes',       badge: null },
       { href: '/M1Alexander/referidos',     icon: Gift,            label: 'Referidos',      badge: null },
       { href: '/M1Alexander/leads',         icon: TrendingUp,      label: '🎯 Leads Calculadora', badge: null },
+      { href: '/M1Alexander/calculadora',   icon: Calculator,      label: 'Calculadora',    badge: null },
       { href: '/M1Alexander/registrados',   icon: Users,           label: '👥 Registrados',  badge: null },
       { href: '/M1Alexander/abandonados',   icon: ShoppingCart,    label: 'Abandonados',    badge: null },
       { href: '/M1Alexander/whatsapp',      icon: WhatsAppIcon,    label: '💬 WhatsApp',     badge: 'whatsapp' },
@@ -52,11 +53,13 @@ const NAV_SECTIONS = [
       { href: '/M1Alexander/compras',        icon: ShoppingBag, label: '🛒 Compras',         badge: null },
       { href: '/M1Alexander/caja',           icon: DollarSign,  label: '💵 Caja',            badge: null },
       { href: '/M1Alexander/dgii',          icon: FileText,        label: 'DGII / 607',     badge: null },
+      { href: '/M1Alexander/reportes',      icon: BarChart2,       label: 'Reportes',       badge: null },
     ]
   },
   {
     label: 'Sistema',
     items: [
+      { href: '/M1Alexander/correos',       icon: Mail,            label: 'Correos',        badge: null },
       { href: '/M1Alexander/configuracion', icon: Settings,        label: 'Configuración',  badge: null },
     ]
   },
