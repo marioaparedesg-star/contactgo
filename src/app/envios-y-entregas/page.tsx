@@ -5,6 +5,7 @@ import Footer from '@/components/ui/Footer'
 import AzulLogo from '@/components/ui/AzulLogo'
 import { ShieldCheck } from 'lucide-react'
 import Link from 'next/link'
+import { ENVIO_GRATIS_DESDE, ENVIO_INTERIOR, ENVIO_SANTO_DOMINGO } from '@/lib/shipping'
 import type { Metadata } from 'next'
 
 // canonical agregado
@@ -65,12 +66,12 @@ export default function EnviosPage() {
             <p className="text-gray-500 text-sm mb-4">El costo se calcula por zona. El plazo depende del tipo de producto y se aplica en todo el país. Los pedidos recibidos en fines de semana o feriados comienzan a procesarse el próximo día laborable.</p>
             <div className="bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-sm">
               {[
-                { zona: 'Santo Domingo y Gran Santo Domingo', costo: 'RD$250' },
-                { zona: 'Santiago de los Caballeros', costo: 'RD$350' },
-                { zona: 'La Romana / San Pedro de Macorís', costo: 'RD$350' },
-                { zona: 'Punta Cana / Bávaro', costo: 'RD$350' },
-                { zona: 'Puerto Plata', costo: 'RD$350' },
-                { zona: 'Otras provincias', costo: 'RD$350' },
+                { zona: 'Santo Domingo y Gran Santo Domingo', costo: `RD$${ENVIO_SANTO_DOMINGO.toLocaleString('es-DO')}` },
+                { zona: 'Santiago de los Caballeros', costo: `RD$${ENVIO_INTERIOR.toLocaleString('es-DO')}` },
+                { zona: 'La Romana / San Pedro de Macorís', costo: `RD$${ENVIO_INTERIOR.toLocaleString('es-DO')}` },
+                { zona: 'Punta Cana / Bávaro', costo: `RD$${ENVIO_INTERIOR.toLocaleString('es-DO')}` },
+                { zona: 'Puerto Plata', costo: `RD$${ENVIO_INTERIOR.toLocaleString('es-DO')}` },
+                { zona: 'Otras provincias', costo: `RD$${ENVIO_INTERIOR.toLocaleString('es-DO')}` },
               ].map((z, i) => (
                 <div key={i} className={`flex items-center justify-between px-5 py-4 ${i % 2 === 0 ? 'bg-gray-50' : 'bg-white'}`}>
                   <p className="font-semibold text-gray-900 text-sm">{z.zona}</p>
@@ -78,7 +79,7 @@ export default function EnviosPage() {
                 </div>
               ))}
             </div>
-            <p className="text-xs text-gray-400 mt-2">En compras desde RD$8,000, el envío es GRATIS en todo el país.</p>
+            <p className="text-xs text-gray-400 mt-2">En compras desde RD${ENVIO_GRATIS_DESDE.toLocaleString('es-DO')}, el envío es GRATIS en todo el país.</p>
           </div>
 
           {/* Proceso */}
