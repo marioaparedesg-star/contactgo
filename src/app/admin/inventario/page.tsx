@@ -33,6 +33,7 @@ export default function InventarioPage() {
   const [busqueda,   setBusqueda]   = useState('')
   const [tipoFiltro, setTipoFiltro] = useState('todos')
   const [loading,    setLoading]    = useState(true)
+  const [loadError,  setLoadError]  = useState('')
   const [guardando,  setGuardando]  = useState<string|null>(null)
   const [soloProblemas, setSoloProblemas] = useState(false)
   const [mostrarArchivados, setMostrarArchivados] = useState(false)
@@ -44,12 +45,26 @@ export default function InventarioPage() {
   useEffect(()=>{
     sb.from('products').select('id,nombre,tipo,marca,stock,activo,archivado,precio,stock_minimo')
       .order('tipo').order('nombre')
-      .then(({data})=>{ setProductos(data??[]); setLoading(false) })
+      .then(({data,error})=>{
+        if (error) {
+          console.error('[admin/inventario] Error cargando productos:', error.message)
+          setLoadError('No se pudo cargar el catálogo de inventario.')
+        } else {
+          setProductos(data??[])
+        }
+        setLoading(false)
+      })
   },[])
 
   const cargarInventario = async (pid:string) => {
     if (inventario[pid]) return
-    const {data} = await sb.from('product_inventory').select('*').eq('product_id',pid).order('sph')
+    const {data,error} = await sb.from('product_inventory').select('*').eq('product_id',pid).order('sph')
+    if (error) {
+      console.error('[admin/inventario] Error cargando variantes:', error.message)
+      setLoadError('No se pudieron cargar las variantes de este producto.')
+      toast.error('No se pudo cargar el detalle de inventario')
+      return
+    }
     setInventario(prev=>({...prev,[pid]:data??[]}))
   }
 
@@ -64,12 +79,22 @@ export default function InventarioPage() {
     const key = `${item.product_id}-${item.sph}${item.cyl!=null?`-${item.cyl}`:''}`
     const val = editando[key]
     if (val===undefined||val===item.stock) return
+    if (!Number.isSafeInteger(val) || val < 0 || val > 100000) {
+      toast.error('El stock debe ser un entero entre 0 y 100,000')
+      return
+    }
     setGuardando(key)
-    await sb.from('product_inventory').update({stock:val,updated_at:new Date().toISOString()}).eq('id',item.id)
+    const { error } = await sb.rpc('update_inventory_variant_stocks', { p_updates: [{ id: item.id, stock: val }] })
+    if (error) {
+      console.error('[admin/inventario] Error guardando variante:', error.message)
+      toast.error('No se pudo actualizar el stock de la variante')
+      setGuardando(null)
+      return
+    }
     setInventario(prev=>{
       const newInv = (prev[item.product_id]??[]).map(i=>i.id===item.id?{...i,stock:val}:i)
-      const nuevoTotal = newInv.reduce((s,i)=>s+i.stock,0)
-      setProductos(ps=>ps.map(p=>p.id===item.product_id?{...p,stock:nuevoTotal}:p))
+      const stockMaximo = newInv.reduce((max,i)=>Math.max(max,i.stock),0)
+      setProductos(ps=>ps.map(p=>p.id===item.product_id?{...p,stock:stockMaximo}:p))
       return {...prev,[item.product_id]:newInv}
     })
     setEditando(prev=>{const n={...prev};delete n[key];return n})
@@ -84,23 +109,33 @@ export default function InventarioPage() {
       return editando[key]!==undefined
     })
     if (!its.length) return
-    setGuardando(pid)
-    for (const item of its) {
+    const updates = its.map(item => {
       const key=`${pid}-${item.sph}${item.cyl!=null?`-${item.cyl}`:''}`
-      const val=editando[key]
-      if (val!==undefined) await sb.from('product_inventory').update({stock:val,updated_at:new Date().toISOString()}).eq('id',item.id)
+      return { id: item.id, stock: editando[key] }
+    })
+    if (updates.some(item => !Number.isSafeInteger(item.stock) || item.stock < 0 || item.stock > 100000)) {
+      toast.error('Todos los stocks deben ser enteros entre 0 y 100,000')
+      return
+    }
+    setGuardando(pid)
+    const { error } = await sb.rpc('update_inventory_variant_stocks', { p_updates: updates })
+    if (error) {
+      console.error('[admin/inventario] Error guardando variantes:', error.message)
+      toast.error('No se pudieron guardar todas las variantes')
+      setGuardando(null)
+      return
     }
     setInventario(prev=>{
       const newInvAll = (prev[pid]??[]).map(i=>{
         const key=`${pid}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`
         const v=editando[key]; return v!==undefined?{...i,stock:v}:i
       })
-      const totalAll = newInvAll.reduce((s,i)=>s+i.stock,0)
-      setProductos(ps=>ps.map(p=>p.id===pid?{...p,stock:totalAll}:p))
+      const stockMaximo = newInvAll.reduce((max,i)=>Math.max(max,i.stock),0)
+      setProductos(ps=>ps.map(p=>p.id===pid?{...p,stock:stockMaximo}:p))
       return {...prev,[pid]:newInvAll}
     })
     setEditando(prev=>{const n={...prev};its.forEach(i=>{const k=`${pid}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`; delete n[k]});return n})
-    toast.success(`${its.length} dioptrías guardadas ✓`)
+    toast.success(`${its.length} variantes guardadas ✓`)
     setGuardando(null)
   }
 
@@ -108,8 +143,15 @@ export default function InventarioPage() {
   const guardarStockDirecto = async (pid:string) => {
     const val = stockEdit[pid]
     if (val===undefined) return
+    if (!Number.isSafeInteger(val) || val < 0 || val > 100000) { toast.error('Indica un stock entero válido'); return }
     setGuardando(pid)
-    await sb.from('products').update({stock:val}).eq('id',pid)
+    const { error } = await sb.from('products').update({stock:val}).eq('id',pid)
+    if (error) {
+      console.error('[admin/inventario] Error actualizando stock:', error.message)
+      toast.error('No se pudo actualizar el stock')
+      setGuardando(null)
+      return
+    }
     setProductos(ps=>ps.map(p=>p.id===pid?{...p,stock:val}:p))
     setStockEdit(prev=>{const n={...prev};delete n[pid];return n})
     toast.success(`Stock actualizado → ${val}u ✓`)
@@ -130,13 +172,19 @@ export default function InventarioPage() {
       update.archivado_en = null
       update.archivado_razon = null
     }
-    await sb.from('products').update(update).eq('id',p.id)
+    const { error } = await sb.from('products').update(update).eq('id',p.id)
+    if (error) {
+      console.error('[admin/inventario] Error archivando producto:', error.message)
+      toast.error('No se pudo actualizar el producto')
+      return
+    }
     setProductos(ps=>ps.map(pr=>pr.id===p.id?{...pr,...update}:pr))
     toast.success(nuevoEstado ? `${p.nombre} archivado` : `${p.nombre} restaurado`)
   }
 
   const verHistorial = async () => {
-    const {data} = await sb.from('inventory_log').select('*').order('created_at',{ascending:false}).limit(60)
+    const {data,error} = await sb.from('inventory_log').select('*').order('created_at',{ascending:false}).limit(60)
+    if (error) { console.error('[admin/inventario] Error cargando historial:', error.message); toast.error('No se pudo cargar el historial'); return }
     setHistorial(data??[])
     setShowHistorial(true)
   }
@@ -151,7 +199,8 @@ export default function InventarioPage() {
         its.forEach(i=>filas.push({producto:p.nombre,marca:p.marca,tipo:p.tipo,sph:i.sph,cyl:i.cyl??'',stock:i.stock}))
       }
     })
-    const csv = ['Producto,Marca,Tipo,SPH,CYL,Stock',...filas.map(r=>Object.values(r).join(','))].join('\n')
+    const escapeCsv = (value: unknown) => '"' + String(value ?? '').replace(/"/g, '""') + '"'
+    const csv = ['Producto,Marca,Tipo,SPH,CYL,Stock',...filas.map(r=>Object.values(r).map(escapeCsv).join(','))].join('\r\n')
     const a = document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}))
     a.download=`inventario_${new Date().toISOString().slice(0,10)}.csv`; a.click()
   }
@@ -192,6 +241,8 @@ export default function InventarioPage() {
 
   return (
     <div className="space-y-5 pb-10">
+
+      {loadError && <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{loadError}</div>}
 
       {/* Header */}
       <div className="flex items-start justify-between gap-4 flex-wrap">
@@ -283,7 +334,7 @@ export default function InventarioPage() {
             return s>0&&s<=umbral
           }).length
           const stockActual = tieneDioptrias
-            ? its.reduce((s,i)=>s+(editando[`${p.id}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`]??i.stock),0)
+            ? its.reduce((max,i)=>Math.max(max,editando[`${p.id}-${i.sph}${i.cyl!=null?`-${i.cyl}`:''}`]??i.stock),0)
             : (stockEdit[p.id]??p.stock)
 
           return (
@@ -300,7 +351,7 @@ export default function InventarioPage() {
                   </div>
                   {abierto&&tieneDioptrias&&its.length>0&&(
                     <div className="flex items-center gap-3 mt-0.5">
-                      <span className="text-[11px] text-gray-400">{its.length} dioptrías · {stockActual}u total</span>
+                      <span className="text-[11px] text-gray-400">{its.length} variantes · {stockActual}u máx. por variante</span>
                       {agotadas>0&&<span className="text-[11px] font-semibold text-red-500">{agotadas} agotadas</span>}
                       {bajas>0&&<span className="text-[11px] font-semibold text-amber-500">{bajas} bajas</span>}
                     </div>
