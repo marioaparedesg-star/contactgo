@@ -214,7 +214,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta empezar con lentes de contacto en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La primera caja de lentes mensuales básicos (por ejemplo ACUVUE Oasys, 6 lentes) cuesta RD$3,875. Añade solución multipropósito (RD$750) para el primer mes: inversión inicial de aproximadamente RD$4,625.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La primera caja de lentes mensuales básicos (por ejemplo ACUVUE Oasys, 6 lentes) cuesta RD$3,500. Añade solución multipropósito (RD$650) para el primer mes: inversión inicial de aproximadamente RD$4,150.</p>
           </details>
           </div>
         </section>
