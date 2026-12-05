@@ -35,7 +35,7 @@ export default function Page() {
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-01",
-            "dateModified": "2026-06-27",
+            "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/lentes-diarios-vs-mensuales",
             "inLanguage": "es-DO"
           },
@@ -179,7 +179,7 @@ export default function Page() {
                 { nombre: 'Biofinity 6u (CooperVision)', precio: 3650, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
                 { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: 3700, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
                 { nombre: 'Bausch+Lomb ULTRA 6u', precio: 3750, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Avaira Vitality 6u (CooperVision)', precio: 3350, meses: 6, link: '/producto/avaira-vitality-lentes-contacto-mensuales-dominicana' },
+                { nombre: 'Avaira Vitality 6u (CooperVision)', precio: 3350, meses: 6, link: '/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana' },
               ].map(({ nombre, precio, meses, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-purple-100 bg-purple-50 rounded-xl hover:border-purple-300 transition-all">
                   <div>
@@ -274,8 +274,8 @@ export default function Page() {
               </ul>
               <div className="mt-4 grid gap-2">
                 {[
-                  { nombre: 'Biofinity (mensual)', precio: 4750, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
-                  { nombre: 'Air Optix HydraGlyde (mensual)', precio: 4375, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+                  { nombre: 'Biofinity (mensual)', precio: 3650, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
+                  { nombre: 'Air Optix HydraGlyde (mensual)', precio: 3700, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
                 ].map(({ nombre, precio, link }) => (
                   <Link key={link} href={link} className="flex items-center justify-between p-2 bg-white rounded-xl border border-purple-200">
                     <span className="text-sm font-semibold text-gray-900">{nombre}</span>
@@ -293,7 +293,7 @@ export default function Page() {
             <ul className="mt-3 space-y-1.5 text-sm">
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más higiénicos que los mensuales (menor acumulación de depósitos)</li>
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más económicos que los diarios</li>
-              <li className="flex items-start gap-2"><span className="text-blue-500">+</span> El ACUVUE Oasys quincenal es el lente más prescrito mundialmente</li>
+              <li className="flex items-start gap-2"><span className="text-blue-500">+</span> ACUVUE Oasys es una línea quincenal ampliamente utilizada</li>
               <li className="flex items-start gap-2"><span className="text-amber-500">-</span> Requieren limpieza como los mensuales</li>
               <li className="flex items-start gap-2"><span className="text-amber-500">-</span> Algunos usuarios olvidan cuándo cambiarlos</li>
             </ul>
@@ -307,7 +307,7 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Veredicto según tu perfil</h2>
             <div className="space-y-3 text-sm">
               {[
-                { perfil: 'Uso todos los días, quiero ahorrar al máximo', ganador: 'Mensual', razon: 'Hasta 3x más económico. Biofinity o Air Optix HydraGlyde.', color: 'bg-purple-50 border-purple-200' },
+                { perfil: 'Uso todos los días, quiero ahorrar al máximo', ganador: 'Mensual', razon: 'Menor gasto anual en cajas; considera también el costo de solución y estuches. Biofinity o Air Optix HydraGlyde.', color: 'bg-purple-50 border-purple-200' },
                 { perfil: 'Uso 3-4 días a la semana (trabajo, salidas)', ganador: 'Diario', razon: 'El coste real es similar o menor al mensual, con más comodidad.', color: 'bg-green-50 border-green-200' },
                 { perfil: 'Tengo alergias oculares', ganador: 'Diario', razon: 'Lente fresco cada día = mínima acumulación de alérgenos.', color: 'bg-green-50 border-green-200' },
                 { perfil: 'Quiero comodidad + precio + calidad de silicona', ganador: 'Quincenal', razon: 'ACUVUE Oasys HydraGlyde — el equilibrio perfecto.', color: 'bg-blue-50 border-blue-200' },
@@ -333,7 +333,7 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Son mejores los lentes diarios o mensuales?', a: 'Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (sin mantenimiento), mientras que los mensuales tienen un coste anual mucho menor. Si usas lentes todos los días, los mensuales son más económicos. Si los usas ocasionalmente, los diarios pueden ser más rentables.' },
-                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'El coste anual de los diarios puede ser 2-3 veces mayor que los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~RD$93,000/año para 2 ojos; mensuales (Biofinity) cuestan RD$14,600/año para 2 ojos (sin contar solución).' },
+                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'En uso diario durante todo el año, el gasto en cajas de lentes diarios suele ser varias veces mayor que el de los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~RD$93,000/año para 2 ojos; mensuales (Biofinity) cuestan RD$14,600/año para 2 ojos (sin contar solución).' },
                 { q: '¿Puedo cambiar de diarios a mensuales?', a: 'Sí, pero necesitas que tu prescripción sea compatible con el modelo mensual que quieres. Algunos parámetros (BC, DIA) pueden variar entre marcas. Consulta con tu especialista si tienes dudas.' },
                 { q: '¿Los lentes mensuales son peligrosos si no los limpio bien?', a: 'No son peligrosos si se limpian correctamente. El riesgo aumenta cuando no se sigue el protocolo de limpieza, se reutiliza la solución, o se usan más tiempo del indicado. Siguiendo las instrucciones, son completamente seguros.' },
                 { q: '¿Qué necesito comprar además de los lentes mensuales?', a: 'Para lentes mensuales necesitas solución multipropósito (como Opti-Free Puremoist o Dream Eye, disponibles en ContactGo desde RD$650) y un estuche para almacenarlos cada noche. Los diarios no necesitan nada adicional.' },
