@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
+import Script from 'next/script'
 import BlogRelatedProducts from '@/components/blog/BlogRelatedProducts'
 
 export const revalidate = 600
@@ -50,5 +51,5 @@ async function getBlogProducts(): Promise<BlogProduct[]> {
 
 export default async function BlogLayout({ children }: { children: React.ReactNode }) {
   const products = await getBlogProducts()
-  return <>{children}<BlogRelatedProducts products={products} /></>
+  return <><Script id="contactgo-adsense" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9458553818654665" crossOrigin="anonymous" strategy="afterInteractive" />{children}<BlogRelatedProducts products={products} /></>
 }
