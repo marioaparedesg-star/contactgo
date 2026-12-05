@@ -101,7 +101,7 @@ export default function Page() {
 
       <h3>Con astigmatismo (necesitas tóricos)</h3>
       <ul>
-        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$2,400)</li>
+        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$5,800)</li>
         <li><strong>Mensual:</strong> Biofinity Toric (RD$4,800)</li>
       </ul>
 
