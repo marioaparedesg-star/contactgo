@@ -40,13 +40,13 @@ export default function Page() {
       <h2>El supuesto de este cálculo</h2>
       <p>Todos los números asumen la <strong>misma graduación en ambos ojos</strong> (el caso más común), uso diario continuo, y un producto de gama media de cada modalidad. Si tu caso es distinto (graduación diferente por ojo, uso ocasional), el número real puede variar.</p>
 
-      <h2>Diario — PRECISION1 (RD$3,000 por caja de 30)</h2>
+      <h2>Diario — PRECISION1 (RD$3,390 por caja de 30)</h2>
       <p>Con la misma graduación en ambos ojos, una caja de 30 lentes se reparte entre los dos ojos y dura 15 días. Necesitas aproximadamente 24 cajas al año.</p>
-      <p><strong>Costo anual: ~RD$73,000</strong> — sin necesidad de solución ni estuche.</p>
+      <p><strong>Costo anual: ~RD$81,360</strong> — sin necesidad de solución ni estuche.</p>
 
-      <h2>Quincenal — ACUVUE Oasys (RD$3,350 por caja de 6)</h2>
-      <p>Una caja de 6 lentes, repartida entre ambos ojos con la misma graduación, dura 6 semanas (1.5 meses). Necesitas aproximadamente 8 cajas al año.</p>
-      <p><strong>Costo anual: ~RD$26,800</strong> + solución multipropósito (~RD$7,800/año en 12 botellas) = <strong>~RD$34,600 total</strong></p>
+      <h2>Quincenal — ACUVUE Oasys (RD$3,875 por caja de 6)</h2>
+      <p>Una caja de 6 lentes, repartida entre ambos ojos con la misma graduación, dura 6 semanas (1.5 meses). Necesitas aproximadamente 9 cajas al año.</p>
+      <p><strong>Costo anual: ~RD$34,875</strong> + solución multipropósito (~RD$7,800/año en 12 botellas) = <strong>~RD$42,675 total</strong></p>
 
       <h2>Mensual — Biofinity (RD$3,650 por caja de 6)</h2>
       <p>Una caja de 6 lentes, repartida entre ambos ojos con la misma graduación, dura 3 meses. Necesitas aproximadamente 4 cajas al año.</p>
@@ -56,8 +56,8 @@ export default function Page() {
       <table>
         <thead><tr><th>Modalidad</th><th>Costo anual (lente + solución)</th></tr></thead>
         <tbody>
-          <tr><td>Diario</td><td>~RD$73,000</td></tr>
-          <tr><td>Quincenal</td><td>~RD$34,600</td></tr>
+          <tr><td>Diario</td><td>~RD$81,360</td></tr>
+          <tr><td>Quincenal</td><td>~RD$42,675</td></tr>
           <tr><td>Mensual</td><td>~RD$22,400</td></tr>
         </tbody>
       </table>
