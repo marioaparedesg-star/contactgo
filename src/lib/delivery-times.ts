@@ -1,13 +1,5 @@
-/**
- * FUENTE ÚNICA DE VERDAD — Tiempos de entrega por categoría
- *
- * REGLAS DE NEGOCIO (definidas por Mario — aplican a todo el país):
- *  - Color → 24-72 horas
- *  - Esférico → 24-72 horas
- *  - Multifocal → 1-5 días
- *  - Tórico → bajo pedido, 25-45 días
- *  - Solución / Gota → 24 horas
- */
+/** Estimaciones de entrega derivadas de la política comercial única de ContactGo. */
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 export interface EntregaInfo {
   etiqueta: string
@@ -34,20 +26,32 @@ const T_24_72H: EntregaInfo = {
   icono:    '📦',
 }
 
-const T_ESFERICO: EntregaInfo = T_24_72H
-const T_COLOR: EntregaInfo = T_24_72H
+const T_ESFERICO: EntregaInfo = {
+  etiqueta: CONTACTGO_INFO.delivery.spherical,
+  detalle: CONTACTGO_INFO.delivery.spherical,
+  dias_min: 1, dias_max: 3,
+  especial: false,
+  icono: '📦',
+}
+const T_COLOR: EntregaInfo = {
+  etiqueta: CONTACTGO_INFO.delivery.color,
+  detalle: CONTACTGO_INFO.delivery.color,
+  dias_min: 1, dias_max: 1,
+  especial: false,
+  icono: '🎨',
+}
 
 const T_MULTIFOCAL: EntregaInfo = {
-  etiqueta: 'Entrega de 1 a 5 días',
-  detalle:  'Entrega de 1 a 5 días.',
+  etiqueta: CONTACTGO_INFO.delivery.multifocal,
+  detalle:  CONTACTGO_INFO.delivery.multifocal,
   dias_min: 1, dias_max: 5,
   especial: true,
   icono:    '📦',
 }
 
 const T_TORICO: EntregaInfo = {
-  etiqueta: 'Bajo pedido · 25 a 45 días',
-  detalle:  'Bajo pedido · 25 a 45 días.',
+  etiqueta: CONTACTGO_INFO.delivery.toric,
+  detalle:  CONTACTGO_INFO.delivery.toric,
   dias_min: 25, dias_max: 45,
   especial: true,
   icono:    '⏱️',
@@ -180,7 +184,7 @@ export function getFechaEntregaISODesdeFecha(fechaCreacion: string | Date, tipo:
   const fecha = fechaCreacion instanceof Date ? fechaCreacion : new Date(fechaCreacion)
   if (Number.isNaN(fecha.getTime())) return getFechaEntregaISO(tipo, nombre, sph)
   if (esEntregaPorHoras(tipo)) {
-    const horasMax = (tipo === 'esferico' || tipo === 'color') ? 72 : 24
+    const horasMax = tipo === 'esferico' ? 72 : 24
     return isoFecha(sumarHorasHastaDiaLaborable(fecha, horasMax))
   }
   const local = partesFechaDR(fecha)
