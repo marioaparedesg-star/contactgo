@@ -201,7 +201,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Biofinity y ACUVUE Oasys en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Ambos están disponibles en ContactGo con entrega de 24 a 72 horas para lentes esféricos y de colores en toda República Dominicana. Biofinity desde RD$3,650 y ACUVUE Oasys desde RD$3,350, directo del fabricante.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Ambos están disponibles en ContactGo con entrega según el tipo de lente y su disponibilidad para lentes esféricos y de colores en toda República Dominicana. Biofinity desde RD$3,650 y ACUVUE Oasys desde RD$3,350, directo del fabricante.</p>
           </details>
           </div>
         </section>
