@@ -43,9 +43,9 @@ export default function Page() {
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD. Los esféricos tienen entrega de 24 a 72 horas; los demás productos tienen plazos según su categoría y disponibilidad." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a República Dominicana se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
+              { "@type": "Question", "name": "¿Cuánto cuesta el envío a República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a República Dominicana se calcula al momento del checkout. Los pedidos superiores a el envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Cuánto tarda La entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Los lentes esféricos tienen entrega de 24 a 72 horas en todo el país. Los plazos de los demás productos dependen de su categoría y disponibilidad." } },
-              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, disponibles a través de canales de distribución autorizados." } }
+              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, disponibles a través de canales de distribución autorizados." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -73,7 +73,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>ContactGo entrega lentes de contacto en toda la República Dominicana — desde la capital hasta los municipios más remotos. No importa dónde estés, recibe tus lentes ACUVUE, Biofinity, Air Optix y más marcas certificados directamente en tu puerta.</p>
+          <p>ContactGo entrega lentes de contacto en toda la República Dominicana — desde la capital hasta los municipios más remotos. No importa dónde estés, recibe tus lentes ACUVUE, Biofinity, Air Optix y más marcas de marcas reconocidas, entregadas en tu dirección.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en República Dominicana</h2>
@@ -85,7 +85,7 @@ export default function Page() {
                 </a>
               ))}
             </div>
-            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (30+ productos) →</Link>
+            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (28 productos activos) →</Link>
           </section>
 
           <section>
