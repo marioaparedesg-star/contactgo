@@ -17,11 +17,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto en República Dominicana — Marcas Originales · ContactGo',
-  description: 'Compra lentes de contacto originales en toda República Dominicana: Acuvue, Biofinity, Air Optix, Ultra, Precision1, Dailies. Entrega según el tipo de lente. Pago seguro con AZUL. Especialistas exclusivos en lentes de contacto.',
+  description: 'Compra lentes de contacto originales en toda República Dominicana: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Avaira Vitality, clariti y Precision1. Entrega estimada según tipo de lente y destino. Pago seguro con AZUL. Especialistas exclusivos en lentes de contacto.',
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana' },
   openGraph: {
     title: 'Lentes de Contacto en República Dominicana — ContactGo®',
-    description: 'La primera tienda especializada exclusivamente en lentes de contacto en RD. Marcas originales, entrega a domicilio, pago seguro.',
+    description: 'Tienda especializada exclusivamente en lentes de contacto en RD. Catálogo de marcas originales, entrega a domicilio y pago seguro.',
     url: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana',
     type: 'website',
     locale: 'es_DO',
@@ -90,10 +90,9 @@ return [
         { '@type': 'OfferCatalog', name: 'Lentes Multifocales (Presbicia)', url: 'https://www.contactgo.net/multifocales' },
         { '@type': 'OfferCatalog', name: 'Lentes de Color', url: 'https://www.contactgo.net/color' },
         { '@type': 'OfferCatalog', name: 'Soluciones Multipropósito', url: 'https://www.contactgo.net/soluciones' },
-        { '@type': 'OfferCatalog', name: 'Gotas Lubricantes', url: 'https://www.contactgo.net/gotas' },
-      ],
+              ],
     },
-    priceRange: 'RD$600 - RD$18,500',
+    priceRange: 'RD$650 - RD$12,000',
     paymentAccepted: 'Credit Card, Debit Card',
     currenciesAccepted: 'DOP',
   },
@@ -116,7 +115,7 @@ return [
         name: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'En ContactGo puedes comprar lentes de contacto 100% originales de las marcas líderes mundiales: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y Dailies. Somos la primera tienda de República Dominicana dedicada exclusivamente a lentes de contacto, con entrega a domicilio en todo el país y pago con tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+          text: 'En ContactGo puedes comprar lentes de contacto 100% originales de las marcas líderes mundiales: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Avaira Vitality, clariti y Precision1. Somos una tienda de República Dominicana dedicada exclusivamente a lentes de contacto, con entrega a domicilio en todo el país y pago con tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
         },
       },
       {
@@ -181,12 +180,14 @@ return [
 }
 
 const marcasData = [
-  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3900 },
-  { nombre: 'Biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 4025 },
-  { nombre: 'Air Optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 3200 },
-  { nombre: 'Bausch+Lomb Ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3500 },
-  { nombre: 'Avaira Vitality', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3600 },
-  { nombre: 'Precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 4400 },
+  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3875 },
+  { nombre: 'Biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 3650 },
+  { nombre: 'Air Optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 1990 },
+  { nombre: 'Bausch+Lomb Ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3750 },
+  { nombre: 'Avaira Vitality', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3350 },
+  { nombre: 'Precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 3390 },
+  { nombre: 'clariti', fabricante: 'CooperVision', linea: '1 day, 1 day toric y 1 day multifocal', desde: 3255 },
+  { nombre: 'Proclear', fabricante: 'CooperVision', linea: 'Multifocal Toric', desde: 12000 },
 ]
 
 // La tabla de ciudades informa cobertura geográfica, no plazos distintos por destino.
@@ -315,11 +316,10 @@ export default async function LentesRDPage() {
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { titulo: 'Lentes esféricos', desc: 'Para miopía e hipermetropía — la categoría más pedida. Disponibles en versión diaria, quincenal y mensual.', desde: 3255, href: '/esfericos', ejemplos: '10+ modelos · Acuvue, Biofinity, Ultra' },
-                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4000, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
+                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4250, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
                 { titulo: 'Lentes multifocales', desc: 'Para presbicia. Zonas de graduación cerca/media/lejos en un solo lente. Ideal para +40 años.', desde: 4450, href: '/multifocales', ejemplos: '8 modelos · Biofinity Multifocal, Air Optix Multifocal' },
-                { titulo: 'Lentes de color', desc: 'Cambia el color de ojos con o sin graduación. AIR OPTIX COLORS en 12 tonos.', desde: 2500, href: '/color', ejemplos: 'AIR OPTIX Colors · 12 colores' },
-                { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: 750, href: '/soluciones', ejemplos: 'Opti-Free, Renu, Biotrue · 90ml y 300ml' },
-                { titulo: 'Gotas lubricantes', desc: 'Para ojos secos y confort durante el uso de lentes de contacto.', desde: 600, href: '/gotas', ejemplos: 'Systane, Refresh, Sophia' },
+                { titulo: 'Lentes de color', desc: 'Cambia el color de ojos con o sin graduación. AIR OPTIX COLORS en 12 tonos.', desde: 1990, href: '/color', ejemplos: 'AIR OPTIX Colors · 12 colores' },
+                { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: 650, href: '/soluciones', ejemplos: 'Opti-Free, Dream Eye, Prolub y Sprainer' },
               ].map((t) => (
                 <Link key={t.titulo} href={t.href}
                   className="block bg-white rounded-2xl border border-gray-100 p-5 hover:border-primary-200 hover:shadow-sm transition-all">
@@ -425,7 +425,7 @@ export default async function LentesRDPage() {
               {[
                 {
                   q: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
-                  a: 'En ContactGo. Somos la primera tienda especializada exclusivamente en lentes de contacto en RD, con marcas originales de Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y Dailies. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+                  a: 'En ContactGo. Somos la primera tienda especializada exclusivamente en lentes de contacto en RD, con marcas originales de Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Avaira Vitality, clariti y Precision1. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
                 },
                 {
                   q: '¿Cuánto cuestan los lentes de contacto en República Dominicana?',
