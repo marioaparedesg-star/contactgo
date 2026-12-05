@@ -71,7 +71,7 @@ export default function Page() {
           <div className="bg-green-50 border border-green-200 rounded-2xl p-5 my-8 text-center">
             <p className="font-bold text-gray-900 mb-1">¿Preguntas sobre tus lentes?</p>
             <p className="text-sm text-gray-600 mb-4">Nuestro equipo te ayuda personalmente</p>
-            <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-colors">
+            <a href="/whatsapp" target="_blank" rel="noopener noreferrer" className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-colors">
               💬 Escríbenos por WhatsApp
             </a>
           </div>
