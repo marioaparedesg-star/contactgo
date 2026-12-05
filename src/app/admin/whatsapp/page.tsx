@@ -134,13 +134,14 @@ export default function WhatsAppInbox() {
       .from('whatsapp_messages')
       .select('*')
       .eq('phone', phone)
-      .order('created_at', { ascending: true })
+      .order('created_at', { ascending: false })
+      .limit(300)
     if (error) {
       console.error('[admin/whatsapp] Error cargando mensajes:', error.message)
       setLoadError('No se pudieron cargar los mensajes de esta conversación.')
       return
     }
-    if (data) setMessages(data)
+    if (data) { setMessages([...data].reverse()); setLoadError('') }
 
     // Mark as read
     const { error: readError } = await sb
