@@ -144,7 +144,7 @@ export default function ComprasPage() {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-2xl font-black text-gray-900">🛒 Compras y Costos</h1>
-            <p className="text-gray-500 text-sm">Órdenes de compra · Costo promedio ponderado · Margen real</p>
+            <p className="text-gray-500 text-sm">Órdenes de compra · costo ponderado en productos simples, último costo en variantes · margen estimado</p>
           </div>
           <button onClick={()=>setTab('nueva')}
             className="flex items-center gap-2 bg-teal-500 text-white px-4 py-2.5 rounded-xl font-bold text-sm hover:bg-teal-600">
