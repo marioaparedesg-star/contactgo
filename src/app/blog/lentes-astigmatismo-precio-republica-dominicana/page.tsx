@@ -110,7 +110,7 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">ACUVUE® OASYS® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">⭐ Más recomendado</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$5,800</td>
+                <td className="py-3 text-right font-black text-gray-900">RD$6,250</td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">1-DAY ACUVUE® MOIST® for Astigmatism 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Diario J&J</span></td>
