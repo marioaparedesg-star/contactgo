@@ -46,12 +46,12 @@ export default function ConfiguracionPage() {
   return <div className="w-full max-w-5xl mx-auto">
     <div className="flex items-center justify-between gap-4 mb-6">
       <div><h1 className="text-2xl font-black text-gray-900">Configuración</h1><p className="text-gray-500 text-sm mt-1">Administradores y control de acceso</p></div>
-      <button onClick={() => setShowForm(true)} className="flex items-center gap-2 bg-gray-900 hover:bg-gray-800 text-white px-4 py-2.5 rounded-xl text-sm font-semibold"><Plus className="w-4 h-4" /> Nuevo administrador</button>
+      <span className="text-xs font-semibold text-gray-500">Cuenta principal única</span>
     </div>
     <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mb-5">
       <div className="flex items-start gap-3"><Shield className="w-5 h-5 text-blue-700 mt-0.5" /><div>
         <p className="font-semibold text-blue-900 text-sm">Acceso administrativo protegido</p>
-        <p className="text-blue-800 text-xs mt-1">El panel solo admite la cuenta principal autorizada. Las demás cuentas con rol Administrador no pueden entrar por la ruta privada, las API ni la base de datos. Los roles de Operaciones, Ventas y Soporte se habilitarán cuando existan permisos específicos.</p>
+        <p className="text-blue-800 text-xs mt-1">El acceso está limitado a la cuenta principal autorizada. La creación de administradores adicionales está deshabilitada; los roles operativos se habilitarán cuando existan permisos específicos.</p>
       </div></div>
     </div>
     <div className="bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
