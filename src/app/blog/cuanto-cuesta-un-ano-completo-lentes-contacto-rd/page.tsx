@@ -8,16 +8,16 @@ const meta: BlogMeta = {
   title: 'Cuánto Cuesta un Año Completo de Lentes de Contacto en RD',
   h1: 'Cuánto cuesta usar lentes de contacto todo el año en República Dominicana',
   description: 'Presupuesto real anual de lentes de contacto en RD: diarios, mensuales, tóricos y multifocales. Incluye solución, gotas y estuche. Con precios reales 2026.',
-  publishedAt: '2026-07-31',
+  publishedAt: '2026-12-04',
   readMinutes: 7,
   category: 'Guías',
   faq: [
     { q: '¿Cuánto gasto al año usando lentes de contacto en RD?',
-      a: 'Depende del tipo: lentes diarios cuestan entre RD$40,000-50,000 anuales, mensuales entre RD$25,000-35,000 (incluyendo solución), y tóricos o multifocales entre RD$35,000-60,000 según la marca y complejidad de tu graduación.' },
+      a: 'Depende del tipo: lentes diarios pueden representar RD$81,360–RD$93,000 al año en cajas; mensuales esféricos, RD$13,400–RD$16,800; tóricos mensuales, desde RD$17,000; multifocales mensuales, desde RD$19,000. A los reutilizables debes sumar solución y estuches según consumo.' },
     { q: '¿Es más barato usar lentes de contacto o gafas al año?',
       a: 'A corto plazo, gafas son más baratas (una compra dura 1-3 años). A largo plazo son similares si consideras que renuevas gafas cada 2-3 años. Muchos usuarios combinan ambas: lentes de contacto para el día a día, gafas de respaldo.' },
     { q: '¿Qué gastos extra aparte del lente debo considerar?',
-      a: 'Si usas mensuales o quincenales: solución multipropósito (RD$750-1,200 cada 300ml, dura ~1 mes) y estuche (RD$150, cambiar cada 3 meses). Si usas diarios, no necesitas ninguno de los dos. Considera también gotas humectantes ocasionales (RD$600-900).' },
+      a: 'Si usas mensuales o quincenales: solución multipropósito (Opti-Free 90 ml desde RD$650) y un estuche en buen estado. El costo anual depende del tamaño del frasco y del consumo. Los diarios no necesitan solución ni estuche.' },
   ],
   relatedSlugs: ['cuanto-cuestan-lentes-contacto-rd', 'lentes-diarios-vs-mensuales', 'lentes-contacto-vs-gafas-cual-es-mejor'],
 }
@@ -40,43 +40,43 @@ export default function Page() {
       <h2>Presupuesto anual: lentes diarios</h2>
       <p>Con lentes diarios usas uno nuevo cada día — no necesitas solución ni estuche.</p>
       <ul>
-        <li>Caja de 30 lentes (1-DAY ACUVUE Moist) ≈ RD$3,350 = 15 días de uso (un par por ojo cada día)</li>
-        <li>Al mes necesitas 2 cajas ≈ <strong>RD$3,700/mes</strong></li>
-        <li><strong>Total anual: ≈ RD$44,400</strong></li>
+        <li>Caja de 30 lentes (1-DAY ACUVUE Moist) ≈ RD$3,875 = 30 días de uso para un ojo; para ambos ojos se usan 2 cajas al mes</li>
+        <li>Al mes necesitas 2 cajas ≈ <strong>RD$7,750/mes</strong></li>
+        <li><strong>Total anual: ≈ RD$93,000</strong></li>
       </ul>
-      <p>Con Precision1 (más premium): RD$2,200 por caja → <strong>≈ RD$52,800 anuales</strong>.</p>
+      <p>Con Precision1: RD$3,390 por caja → <strong>≈ RD$81,360 anuales</strong>.</p>
 
       <h2>Presupuesto anual: lentes mensuales</h2>
       <p>Con mensuales, un lente dura 30 días pero necesitas limpieza diaria con solución.</p>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity) ≈ RD$3,650</li>
-        <li>Solución multipropósito: 1 frasco de 300ml dura ~1 mes ≈ RD$1,000/mes = RD$12,000/año</li>
-        <li>Estuche nuevo cada 3 meses: RD$150 × 4 = RD$600/año</li>
-        <li><strong>Total anual: ≈ RD$28,700</strong></li>
+        <li>4 cajas de 6 lentes al año (Biofinity) ≈ RD$14,600</li>
+        <li>Solución multipropósito: añade el costo según el tamaño del frasco y tu consumo. Opti-Free 90 ml figura desde RD$650.</li>
+        <li>Estuche: reemplázalo según las recomendaciones de higiene del fabricante.</li>
+        <li><strong>Total anual en lentes: ≈ RD$14,600, más solución y estuches</strong></li>
       </ul>
 
       <h2>Presupuesto anual: lentes tóricos (astigmatismo)</h2>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity Toric) ≈ RD$23,000</li>
-        <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$35,600</strong></li>
+        <li>4 cajas de 6 lentes al año (Biofinity Toric) ≈ RD$19,200</li>
+        <li>Solución + estuche: se calcula según consumo</li>
+        <li><strong>Total anual en lentes: ≈ RD$19,200, más solución y estuches</strong></li>
       </ul>
 
       <h2>Presupuesto anual: lentes multifocales (presbicia)</h2>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity Multifocal) ≈ RD$35,600</li>
+        <li>4 cajas de 6 lentes al año (Biofinity Multifocal) ≈ RD$23,600</li>
         <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$48,200</strong></li>
+        <li><strong>Total anual en lentes: ≈ RD$23,600, más solución y estuches</strong></li>
       </ul>
-      <p>Con Bausch+Lomb Ultra for Presbyopia (más económico): ≈ <strong>RD$34,200 anuales</strong>.</p>
+      <p>Con Bausch+Lomb ULTRA for Presbyopia: 4 cajas al año representan aproximadamente <strong>RD$19,000 en lentes</strong>, más solución y estuches.</p>
 
       <h2>Tabla resumen comparativa</h2>
       <ul>
-        <li><strong>Diarios estándar:</strong> RD$44,400/año</li>
-        <li><strong>Diarios premium:</strong> RD$52,800/año</li>
-        <li><strong>Mensuales esféricos:</strong> RD$28,700/año</li>
-        <li><strong>Mensuales tóricos:</strong> RD$35,600/año</li>
-        <li><strong>Mensuales multifocales:</strong> RD$34,200 – 48,200/año</li>
+        <li><strong>Diarios estándar:</strong> RD$93,000/año (1-DAY ACUVUE Moist)</li>
+        <li><strong>Diarios premium:</strong> RD$81,360/año (Precision1)</li>
+        <li><strong>Mensuales esféricos:</strong> RD$13,400–RD$16,800/año en lentes</li>
+        <li><strong>Mensuales tóricos:</strong> desde RD$17,000/año en lentes</li>
+        <li><strong>Mensuales multifocales:</strong> desde RD$19,000/año en lentes</li>
       </ul>
 
       <h2>¿Lentes de contacto o gafas — qué sale más barato?</h2>
@@ -87,7 +87,7 @@ export default function Page() {
       <h2>Cómo reducir tu gasto anual sin sacrificar calidad</h2>
       <ul>
         <li><strong>Compra por caja, no por unidad.</strong> El precio por lente baja significativamente en presentaciones más grandes.</li>
-        <li><strong>Considera Avaira Vitality</strong> en vez de Biofinity — mismo fabricante (CooperVision), calidad similar, ~15% más económico.</li>
+        <li><strong>Considera Avaira Vitality</strong> frente a Biofinity: RD$3,350 vs RD$3,650 por caja, una diferencia aproximada de 8%. La adaptación debe confirmarla tu especialista.</li>
         <li><strong>Activa la <Link href="/blog/suscripcion-mensual-lentes-contacto-como-funciona-rd">reposición automática</Link></strong> para no perder tiempo ni olvidar comprar a tiempo (evita compras de emergencia a precio completo en farmacia).</li>
         <li><strong>Cuida bien tus lentes mensuales</strong> — usarlos correctamente los 30 días completos maximiza tu inversión.</li>
       </ul>
