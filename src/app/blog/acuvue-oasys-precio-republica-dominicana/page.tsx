@@ -158,7 +158,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Consultados el 24 de noviembre de 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">*Precios de producto; envío aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Consultados el 4 de diciembre de 2026.</p>
           </section>
 
           {/* Por qué ACUVUE Oasys */}
@@ -203,7 +203,7 @@ export default function Page() {
                 {
                   pregunta: 'Tengo astigmatismo (valor CYL en mi receta)',
                   respuesta: 'ACUVUE Oasys for Astigmatism (6u)',
-                  precio: 'RD$5,800',
+                  precio: 'RD$6,250',
                   link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
                   color: 'border-purple-200 bg-purple-50',
                 },
@@ -309,11 +309,11 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes sobre ACUVUE Oasys en RD</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Cuánto cuesta ACUVUE Oasys en República Dominicana?', a: 'En ContactGo, ACUVUE Oasys (6 lentes quincenales) cuesta RD$3,875. El modelo para astigmatismo está en RD$5,800 y el multifocal en RD$5,900. Consulta el precio vigente en la ficha de cada producto. El envío depende del destino.' },
+                { q: '¿Cuánto cuesta ACUVUE Oasys en República Dominicana?', a: 'En ContactGo, ACUVUE Oasys (6 lentes quincenales) cuesta RD$3,875. El modelo para astigmatismo está en RD$6,250 y el multifocal en RD$5,900. Consulta el precio vigente en la ficha de cada producto. El envío depende del destino.' },
                 { q: '¿Dónde comprar ACUVUE Oasys certificados en RD?', a: 'En ContactGo encontrarás ACUVUE Oasys a través de canales de distribución autorizados. transporte: 24 a 72 horas en todo el país para lentes esféricos; el plazo total depende del tipo de lente. Son los mismos lentes de Johnson & Johnson que encuentras en clínicas físicas.' },
                 { q: '¿Cuánto duran los ACUVUE Oasys?', a: 'Son lentes quincenales — se usan durante 14 días consecutivos y luego se descartan. Una caja de 6 lentes equivale a aproximadamente 3 meses de uso para ambos ojos.' },
                 { q: '¿Cuál es la diferencia entre ACUVUE Oasys y ACUVUE 2?', a: 'ACUVUE Oasys usa silicona hidrogel con HYDRACLEAR Plus. ACUVUE 2 no figura actualmente en el catálogo activo de ContactGo; consulta el catálogo para ver los modelos disponibles y sus precios vigentes.' },
-                { q: '¿ACUVUE Oasys sirve para astigmatismo?', a: 'Sí, pero necesitas el modelo específico: ACUVUE Oasys for Astigmatism. Este tiene un diseño tórico que estabiliza el lente para corregir el astigmatismo con precisión. Cuesta RD$5,800 en ContactGo.' },
+                { q: '¿ACUVUE Oasys sirve para astigmatismo?', a: 'Sí, pero necesitas el modelo específico: ACUVUE Oasys for Astigmatism. Este tiene un diseño tórico que estabiliza el lente para corregir el astigmatismo con precisión. Cuesta RD$6,250 en ContactGo.' },
                 { q: '¿Hay que tener receta para comprar ACUVUE Oasys en RD?', a: 'Sí, necesitas una prescripción médica actualizada con los valores SPH (y CYL/AXIS si tienes astigmatismo) emitida por tu optometrista u oftalmólogo.' },
               ].map(({ q, a }, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
