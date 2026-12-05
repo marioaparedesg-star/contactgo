@@ -17,7 +17,7 @@ const meta: BlogMeta = {
     { q: '¿Es más barato usar lentes de contacto o gafas al año?',
       a: 'A corto plazo, gafas son más baratas (una compra dura 1-3 años). A largo plazo son similares si consideras que renuevas gafas cada 2-3 años. Muchos usuarios combinan ambas: lentes de contacto para el día a día, gafas de respaldo.' },
     { q: '¿Qué gastos extra aparte del lente debo considerar?',
-      a: 'Si usas mensuales o quincenales: solución multipropósito (RD$750-1,200 cada 300ml, dura ~1 mes) y estuche (RD$150, cambiar cada 3 meses). Si usas diarios, no necesitas ninguno de los dos. Considera también gotas humectantes ocasionales (RD$600-900).' },
+      a: 'Si usas mensuales o quincenales: solución multipropósito (RD$650–1,200 cada 300ml, dura ~1 mes) y estuche (RD$150, cambiar cada 3 meses). Si usas diarios, no necesitas ninguno de los dos. Considera también gotas humectantes ocasionales (RD$600-900).' },
   ],
   relatedSlugs: ['cuanto-cuestan-lentes-contacto-rd', 'lentes-diarios-vs-mensuales', 'lentes-contacto-vs-gafas-cual-es-mejor'],
 }
