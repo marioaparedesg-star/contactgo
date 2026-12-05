@@ -45,7 +45,7 @@ export default function Page() {
         </div>
         <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4">
           <p className="font-bold text-green-800 text-sm mb-2">Fastest option: WhatsApp</p>
-          <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-[#20ba58] transition-colors">Order on WhatsApp →</a>
+          <a href="/whatsapp" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-[#20ba58] transition-colors">Order on WhatsApp →</a>
         </div>
       </section>
       <section id="faq">
@@ -76,7 +76,7 @@ export default function Page() {
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">View catalog →</Link>
         <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calculate my prescription</Link>
-        <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Order on WhatsApp</a>
+        <a href="/whatsapp" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Order on WhatsApp</a>
       </div>
     </div>
   </main><Footer /></>)
