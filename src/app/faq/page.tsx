@@ -22,7 +22,7 @@ const FAQS = [
   {
     categoria: '🚚 Envíos',
     preguntas: [
-      { q: '¿Cuánto tarda el envío?', a: 'Los plazos se aplican de forma uniforme en todo el país: lentes esféricos, 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días; soluciones y gotas disponibles, 24 horas. ' },
+      { q: '¿Cuánto tarda el envío?', a: 'Como estimado, los productos esféricos y de color disponibles suelen entregarse en 24 a 72 horas; los multifocales, en 1 a 5 días; los tóricos bajo pedido, en 25 a 45 días; y las soluciones y gotas disponibles, normalmente en 24 a 72 horas. El plazo puede variar según ciudad, disponibilidad y coordinación logística. ' },
       { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Envío gratis en compras desde RD$8,000.' },
       { q: '¿Envían a todo el país?', a: 'Sí, hacemos envíos a todas las provincias de República Dominicana.' },
       { q: '¿Puedo rastrear mi pedido?', a: 'Sí. Una vez confirmado tu pedido, te notificamos por WhatsApp cuando esté en camino con los datos del mensajero.' },
