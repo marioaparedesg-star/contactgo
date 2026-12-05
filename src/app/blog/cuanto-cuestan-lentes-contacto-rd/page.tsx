@@ -98,7 +98,7 @@ export default async function Page() {
                   { nombre: 'clariti 1 day (30u)', slug: 'clariti-1-day-lentes-contacto-diarios-dominicana' },
                   { nombre: 'Bausch+Lomb ULTRA (6u)', slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
                   { nombre: 'Proclear Multifocal Toric', slug: 'proclear-multifocal-toric-lentes-contacto-dominicana' },
-                ]                ].map(r => (
+                ] .map(r => (
                   <tr key={r.nombre} className="border-b border-green-100">
                     <td className="py-2 pr-4 text-gray-700">{r.nombre}</td>
                     <td className="py-2 text-right font-bold text-green-700">{formatPrecio(precios[r.slug])}</td>
