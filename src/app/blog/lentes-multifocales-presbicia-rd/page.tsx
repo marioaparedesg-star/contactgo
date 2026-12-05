@@ -73,11 +73,11 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Lentes multifocales disponibles en ContactGo</h2>
             {[
-              { nombre: 'ACUVUE® OASYS® Multifocal', reemplazo: 'Quincenal', precio: 'RD$7,500', add: 'Low / Mid / High', desc: 'Diseño PUPIL OPTIMIZED — se adapta automáticamente al tamaño de tu pupila. Excelente para trabajo con pantallas.', href: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana' },
-              { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal', reemplazo: 'Mensual', precio: 'RD$6,960', add: 'LOW / MID / HIGH', desc: 'De Alcon. Silicona hidrogel con capa HydraGlyde. Buena opción mensual con alta transmisión de oxígeno.', href: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
-              { nombre: 'Biofinity® Multifocal', reemplazo: 'Mensual', precio: 'RD$3,650', add: '+1.00 a +2.50', desc: 'Diseño Balanced Progressive — zonas suaves de transición. Adaptación muy natural, especialmente para presbicia inicial.', href: '/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana' },
-              { nombre: 'Proclear® Multifocal XR', reemplazo: 'Mensual', precio: 'RD$16,800', add: '+1.00 a +4.00', desc: 'Para presbicia avanzada con ADD alto. Disponible hasta +4.00 de adición — la mayor disponibilidad del mercado.', href: '/producto/proclear-multifocal-xr-lentes-presbicia-alta-graduacion-dominicana' },
-              { nombre: 'clariti® 1 day multifocal', reemplazo: 'Diario', precio: 'RD$5,760', add: 'LOW / MED / HIGH', desc: 'El único multifocal diario disponible en RD. Sin mantenimiento, máxima comodidad para presbicia leve a moderada.', href: '/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana' },
+              { nombre: 'ACUVUE® OASYS® Multifocal', reemplazo: 'Quincenal', precio: 'RD$5,900', add: 'Low / Mid / High', desc: 'Diseño PUPIL OPTIMIZED — se adapta automáticamente al tamaño de tu pupila. Excelente para trabajo con pantallas.', href: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana' },
+              { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal', reemplazo: 'Mensual', precio: 'RD$6,500', add: 'LOW / MID / HIGH', desc: 'De Alcon. Silicona hidrogel con capa HydraGlyde. Buena opción mensual con alta transmisión de oxígeno.', href: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
+              { nombre: 'Biofinity® Multifocal', reemplazo: 'Mensual', precio: 'RD$5,900', add: '+1.00 a +2.50', desc: 'Diseño Balanced Progressive — zonas suaves de transición. Adaptación muy natural, especialmente para presbicia inicial.', href: '/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana' },
+              { nombre: 'Bausch+Lomb® ULTRA for Presbyopia', reemplazo: 'Mensual', precio: 'RD$4,750', add: '+1.00 a +4.00', desc: 'Para presbicia avanzada con ADD alto. Disponible hasta +4.00 de adición — la mayor disponibilidad del mercado.', href: '/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana' },
+              { nombre: 'clariti® 1 day multifocal', reemplazo: 'Diario', precio: 'RD$4,450', add: 'LOW / MED / HIGH', desc: 'El único multifocal diario disponible en RD. Sin mantenimiento, máxima comodidad para presbicia leve a moderada.', href: '/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana' },
             ].map(p => (
               <div key={p.nombre} className="bg-white border border-gray-100 rounded-2xl p-4 mb-3">
                 <div className="flex justify-between items-start gap-2 mb-1">
@@ -158,7 +158,7 @@ export default function Page() {
           </div>
       
         <div className="mt-10 bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <p className="text-sm text-gray-600 mb-3">ACUVUE, Air Optix y Proclear para presbicia</p>
+          <p className="text-sm text-gray-600 mb-3">ACUVUE, Air Optix, Biofinity, clariti y Bausch+Lomb para presbicia</p>
           <Link href="/multifocales" className="inline-flex items-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
             Ver lentes multifocales →
           </Link>
@@ -181,7 +181,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes multifocales en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo desde RD$4,100 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$9,500 (Biofinity Multifocal). También disponibles Air Optix Multifocal a RD$7,250 y ACUVUE Oasys Multifocal a RD$8,200.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los multifocales activos van desde RD$4,450 (clariti 1 day multifocal) hasta RD$12,000 (Proclear Multifocal Toric). Biofinity y ACUVUE Oasys Multifocal cuestan RD$5,900; Air Optix Multifocal, RD$6,500; Bausch+Lomb ULTRA for Presbyopia, RD$4,750.</p>
           </details>
           </div>
         </section>
