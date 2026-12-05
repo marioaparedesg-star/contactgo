@@ -133,8 +133,8 @@ export default function Page() {
       <ul>
         <li><strong>Gafas de lectura simples:</strong> RD$1,500/año (compras 2-3 pares baratos)</li>
         <li><strong>Gafas progresivas premium:</strong> RD$25,000 dividido en 2 años = RD$12,500/año</li>
-        <li><strong>Lentes de contacto multifocales Biofinity:</strong> RD$23,600/año (4 cajas × RD$5,900) + solución estimada RD$12,000 = <strong>RD$35,600/año</strong></li>
-        <li><strong>Lentes multifocales Bausch+Lomb Ultra:</strong> RD$19,000/año (4 cajas × RD$4,750) + solución estimada RD$12,000 = <strong>RD$31,000/año</strong></li>
+        <li><strong>Lentes de contacto multifocales Biofinity:</strong> RD$23,600/año en lentes (4 cajas × RD$5,900), más solución según consumo.</li>
+        <li><strong>Lentes multifocales Bausch+Lomb Ultra:</strong> RD$19,000/año en lentes (4 cajas × RD$4,750), más solución según consumo.</li>
       </ul>
 
       <h2>Nuestra recomendación según tu perfil</h2>
