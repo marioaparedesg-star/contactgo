@@ -54,14 +54,14 @@ export default function Page() {
           <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,875</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año</td><td>4</td><td>8</td></tr>
-          <tr><td>Costo aproximado anual (lentes)</td><td>~RD$13,400 (4 cajas)</td><td>~RD$33,600 (8–9 cajas)</td></tr>
+          <tr><td>Costo aproximado anual (lentes)</td><td>~RD$13,400 (4 cajas)</td><td>~RD$31,000 (8 cajas)</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology</td><td>HYDRACLEAR® Plus</td></tr>
         </tbody>
       </table>
 
       <h2>La diferencia real: no es solo la marca, es el ritmo de reemplazo</h2>
 
-      <p>Aquí está el dato que más sorprende a los clientes: <strong>la diferencia de costo anual entre ambas supera RD$20,000, porque Avaira se reemplaza mensualmente y Oasys cada dos semanas</strong>, porque Avaira Vitality se reemplaza una vez al mes y ACUVUE Oasys cada dos semanas. Si solo miras el precio de la caja, Avaira Vitality parece “casi igual” de precio; si miras el costo anual real, la diferencia es enorme.</p>
+      <p>Aquí está el dato que más sorprende a los clientes: <strong>la diferencia de costo anual entre ambas es de aproximadamente RD$17,600, porque Avaira se reemplaza mensualmente y Oasys cada dos semanas</strong>, porque Avaira Vitality se reemplaza una vez al mes y ACUVUE Oasys cada dos semanas. Si solo miras el precio de la caja, Avaira Vitality parece “casi igual” de precio; si miras el costo anual real, la diferencia es enorme.</p>
 
       <p>Eso no significa que Oasys sea una mala opción — el reemplazo más frecuente tiene una ventaja real: menos acumulación de depósitos, sensación más “fresca” durante toda la vida útil del lente. La pregunta es si esa ventaja justifica más del doble de costo anual para tu caso particular.</p>
 
