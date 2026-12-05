@@ -30,7 +30,7 @@ export default function Page() {
   const FAQS = [
     { q: '¿Cuánto cuestan los Biofinity en República Dominicana?', a: 'En ContactGo los Biofinity esféricos cuestan RD$3,650 la caja de 6 lentes. La línea Biofinity incluye también Toric desde RD$4,800, XR desde RD$4,200, XR Toric desde RD$9,400 y Multifocal desde RD$5,900.' },
     { q: '¿Son los Biofinity buenos lentes de contacto?', a: 'Sí, Biofinity es una de las marcas más reconocidas de CooperVision. Son lentes mensuales de silicona hidrogel con tecnología Aquaform® que proporciona un Dk/t de 160, uno de los más altos del mercado, lo que significa excelente transmisión de oxígeno.' },
-    { q: '¿Cuánto duran los lentes Biofinity?', a: 'Los Biofinity son lentes de reemplazo mensual — se usan hasta 30 días consecutivos y luego se descartan. Una caja de 6 lentes es suficiente para 3 meses de uso por un ojo (6 meses si es para un solo ojo).' },
+    { q: '¿Cuánto duran los lentes Biofinity?', a: 'Los Biofinity son lentes de reemplazo mensual — se usan hasta 30 días consecutivos y luego se descartan. Una caja de 6 lentes cubre aproximadamente 3 meses para ambos ojos; si solo un ojo usa lente, puede durar 6 meses.' },
     { q: '¿Biofinity sirve para astigmatismo?', a: 'No el Biofinity estándar, pero sí el Biofinity Toric, diseñado específicamente para corregir el astigmatismo. Disponible en ContactGo desde RD$4,800 la caja de 6 lentes, con plazo de 25 a 45 días para la versión tórica.' },
     { q: '¿Dónde comprar Biofinity certificados en RD?', a: 'En ContactGo trabajamos con canales de distribución autorizados y entregamos los productos sellados. El plazo estimado es de 25 a 45 días para Biofinity Toric y de 1 a 5 días para Biofinity Multifocal; los esféricos dependen del destino. Pago seguro mediante AZUL/Banco Popular.' },
     { q: '¿Biofinity o ACUVUE Oasys — cuál es mejor?', a: 'Depende del uso. Biofinity es mensual con mayor Dk/t (160 vs 147) y menor costo por día de uso. ACUVUE Oasys es quincenal, con tecnología HYDRACLEAR Plus ideal para pantallas. Para uso intensivo diario, Biofinity suele ser más económico. Para renovación frecuente, ACUVUE Oasys.' },
@@ -46,7 +46,7 @@ export default function Page() {
             "description": "Precio actualizado de toda la línea Biofinity (Esférico, Toric, XR, Multifocal) en República Dominicana.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-06-15", "dateModified": "2026-11-24",
+            "datePublished": "2026-06-15", "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/biofinity-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "ItemList",
             "name": "Precios Biofinity en República Dominicana",
@@ -81,7 +81,7 @@ export default function Page() {
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios consultados el 24 de noviembre de 2026 · Toda la línea Biofinity</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios consultados el 4 de diciembre de 2026 · Toda la línea Biofinity</p></div>
         </div>
 
         {/* Grid de precios de toda la línea */}
@@ -179,7 +179,7 @@ export default function Page() {
             <p>La tecnología <strong>Aquaform®</strong> de CooperVision es la razón por la que Biofinity puede tener un contenido de agua del 48% (relativamente alto para silicona hidrogel) y al mismo tiempo un Dk/t de 160 (muy alto). Normalmente más agua significa menos silicona y por lo tanto menos oxígeno — Aquaform resuelve ese compromiso.</p>
             <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
               <p className="font-bold text-blue-900 mb-1">¿Qué significa Dk/t = 160 para ti?</p>
-              <p className="text-blue-800">Un Dk/t de 160 significa que la córnea recibe prácticamente el mismo oxígeno que si no llevaras ningún lente. El mínimo recomendado por la FDA para uso diario es 24 Dk/t. Biofinity está muy por encima — lo que se traduce en ojos más sanos a largo plazo.</p>
+              <p className="text-blue-800">El Dk/t es una medida de transmisión de oxígeno del material; la idoneidad para cada persona depende de la receta, el ajuste y la evaluación profesional.</p>
             </div>
           </section>
 
@@ -201,8 +201,8 @@ export default function Page() {
                     ['Material', 'Comfilcon A', 'Senofilcon A'],
                     ['Dk/t (oxígeno)', '160 ⭐', '147'],
                     ['Agua', '48%', '38%'],
-                    ['Precio en RD (6u)', 'RD$3,650', 'RD$3,500'],
-                    ['Precio por día', '~RD$41 ⭐', '~RD$83'],
+                    ['Precio en RD (6u)', 'RD$3,650', 'RD$3,875'],
+                    ['Precio por día', '~RD$41 ⭐', '~RD$92'],
                     ['Disponible tórico', '✅ Biofinity Toric', '✅ Oasys Astig'],
                     ['Disponible multifocal', '✅ Biofinity Multi', '✅ Oasys Multi'],
                   ].map(([c, bio, acu], i) => (
