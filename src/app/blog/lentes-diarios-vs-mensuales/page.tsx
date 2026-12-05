@@ -131,7 +131,7 @@ export default function Page() {
                     ['Necesita solución', '❌ No', '✅ Sí (RD$650+/mes)'],
                     ['Necesita estuche', '❌ No', '✅ Sí'],
                     ['Higiene', '⭐⭐⭐⭐⭐ Máxima', '⭐⭐⭐⭐ Muy buena'],
-                    ['Coste/caja', 'RD$3,255-3,390 (30u)', 'RD$3,350-3,750 (6u esféricos)'],
+                    ['Coste/caja', 'RD$3,255-3,390 (30u)', 'RD$3,650-4,200 (6u esféricos)'],
                     ['Coste anual estimado', 'RD$78,120-81,360', 'RD$14,600-18,000'],
                     ['Ideal para alergias', '✅ Muy recomendado', '⚠️ Aceptable'],
                     ['Para ojos secos', '✅ Buena opción', '✅ Silicona hidrogel buena'],
