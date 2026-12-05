@@ -92,7 +92,7 @@ export default function Page() {
 
           <section id="evitar-quedarte-sin">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Cómo evitar quedarte sin lentes viviendo en RD</h2>
-            <p>El problema más común de los residentes extranjeros es depender de familiares o viajes ocasionales a su país para reabastecerse — lo cual genera meses sin lentes o usar los mismos más tiempo del recomendado. En ContactGo puedes comprar directamente online con entrega en 24-48h en cualquier parte del país, sin necesidad de vuelos ni de una óptica física cerca de tu zona.</p>
+            <p>El problema más común de los residentes extranjeros es depender de familiares o viajes ocasionales a su país para reabastecerse — lo cual genera meses sin lentes o usar los mismos más tiempo del recomendado. En ContactGo puedes comprar directamente online con entrega en 24 a 72 horas en cualquier parte del país, sin necesidad de vuelos ni de una óptica física cerca de tu zona.</p>
           </section>
 
           <section id="precio-vs-pais-origen">
@@ -126,7 +126,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana en 24-48h</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en toda República Dominicana en 24 a 72 horas</h3>
           <p className="text-sm text-gray-500 mb-4">Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo →</a>
