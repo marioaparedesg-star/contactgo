@@ -49,7 +49,7 @@ export default function Page() {
         <li><strong>Tonos llamativos:</strong> Amethyst, Turquoise, Brilliant Blue, Gemstone Green — para un efecto más dramático, ideal para fiestas temáticas o fotografía artística.</li>
         <li><strong>Para ojos oscuros:</strong> las fórmulas &quot;para ojos oscuros&quot; tienen mayor pigmentación y cubren mejor sobre iris café oscuro (muy común en RD).</li>
       </ul>
-      <p>Disponibles con graduación (<strong>RD$2,500</strong>) o sin graduación/plano (<strong>RD$2,100</strong>). Duración mensual — puedes usarlos varias veces mientras cuides la higiene correctamente.</p>
+      <p>Disponibles con o sin graduación desde <strong>RD$1,990</strong>. El envío cuesta RD$250 en Santo Domingo y RD$350 en el interior; gratis desde RD$8,000. Duración mensual — puedes usarlos varias veces mientras cuides la higiene correctamente.</p>
 
       <h2>Planificación según tipo de evento</h2>
 
