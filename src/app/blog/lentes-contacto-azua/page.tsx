@@ -42,9 +42,9 @@ export default function Page() {
             "about": { "@type": "Place", "name": "Azua", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Azua?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Azua de Compostela y el sur occidental en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
+              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Azua?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Azua de Compostela y el sur occidental según el tipo de lente y su disponibilidad. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Azua?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Azua se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
-              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Azua?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Azua es en 24-72 horas hábiles para la mayoría de los pedidos. El plazo de transporte estimado para el interior es de 24 a 72 horas." } },
+              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Azua?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Azua es según el tipo de lente y su disponibilidad para la mayoría de los pedidos. El plazo de transporte estimado para el interior depende del tipo de lente y su disponibilidad." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Azua?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -73,7 +73,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Azua nunca fue tan fácil. ContactGo entrega directamente en Azua de Compostela y el sur occidental en 24-72 horas — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, directo del fabricante.</p>
+          <p>Comprar lentes de contacto en Azua nunca fue tan fácil. ContactGo entrega directamente en Azua de Compostela y el sur occidental según el tipo de lente y su disponibilidad — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, directo del fabricante.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Azua</h2>
@@ -109,7 +109,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Preguntas frecuentes — Entrega en Azua</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Hacen entrega en Azua?', a: 'Sí. ContactGo entrega lentes de contacto en Azua de Compostela y el sur occidental en 24-72 horas hábiles.' },
+                { q: '¿Hacen entrega en Azua?', a: 'Sí. ContactGo entrega lentes de contacto en Azua de Compostela y el sur occidental según el tipo de lente y su disponibilidad.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
                 { q: '¿Cuánto tarda la entrega en Azua?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
