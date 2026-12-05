@@ -58,7 +58,7 @@ export default function Page() {
               { "@type": "Question", "name": "¿Qué son los lentes de contacto para astigmatismo?", "acceptedAnswer": { "@type": "Answer", "text": "Son lentes tóricos, un tipo especial de lentes de contacto diseñados para corregir el astigmatismo. Tienen una forma diferente a los lentes esféricos y un sistema de estabilización que los mantiene en la orientación correcta sobre el ojo." } },
               { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde RD$4,200 (Avaira Vitality Toric) hasta RD$12,000 (Proclear Multifocal Toric). ACUVUE OASYS for Astigmatism cuesta RD$6,250 y Biofinity Toric RD$4,800." } },
               { "@type": "Question", "name": "¿Cómo sé si tengo astigmatismo en mi receta?", "acceptedAnswer": { "@type": "Answer", "text": "Mira tu receta: si tiene un valor CYL (cilindro) diferente de 0 y un valor AXIS (eje), tienes astigmatismo y necesitas lentes tóricos. Si solo tienes SPH, tus lentes son esféricos normales." } },
-              { "@type": "Question", "name": "¿Los lentes para astigmatismo son más caros?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes, porque su diseño y fabricación es más compleja. Pero en ContactGo los precios son competitivos con plazo estimado de 25 a 45 días laborables; el envío se calcula por separado." } }
+              { "@type": "Question", "name": "¿Los lentes para astigmatismo son más caros?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes, porque su diseño y fabricación es más compleja. Pero en ContactGo los precios son competitivos con plazo estimado de 25 a 45 días calendario; el envío se calcula por separado." } }
             ]
           },
           {
@@ -116,7 +116,7 @@ export default function Page() {
         {/* Quick answer */}
         <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-5 mb-8">
           <p className="text-xs font-bold text-purple-700 uppercase tracking-wide mb-2">Respuesta directa</p>
-          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">RD$4,200 hasta RD$12,000</strong> según la marca y el tipo. Los más populares son ACUVUE OASYS for Astigmatism (RD$6,250), Biofinity Toric (RD$4,800) y BL Ultra Astigmatismo (RD$4,500). Todos disponibles con entrega estimada de 25 a 45 días calendario.</p>
+          <p className="text-sm text-gray-700">Los lentes de contacto para astigmatismo en República Dominicana van desde <strong className="text-purple-700">RD$4,200 hasta RD$12,000</strong> según la marca y el tipo. Los más populares son ACUVUE OASYS for Astigmatism (RD$6,250), Biofinity Toric (RD$4,800) y Avaira Vitality Toric (RD$4,200). Todos disponibles con entrega estimada de 25 a 45 días calendario.</p>
           <Link href="/toricos" className="mt-3 inline-flex items-center gap-2 bg-purple-600 text-white font-bold px-5 py-2.5 rounded-xl hover:bg-purple-700 transition-colors text-sm">
             Ver todos los tóricos disponibles →
           </Link>
@@ -194,7 +194,7 @@ export default function Page() {
                 {
                   perfil: 'Quiero el más cómodo (uso intensivo/pantallas)',
                   recomendacion: 'ACUVUE Oasys for Astigmatism',
-                  precio: 'RD$5,800',
+                  precio: 'RD$6,250',
                   razon: 'HYDRACLEAR Plus + estabilización BLINK STABILIZED. El más prescrito por especialistas.',
                   link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana',
                   color: 'border-red-200 bg-red-50',
@@ -210,7 +210,7 @@ export default function Page() {
                 {
                   perfil: 'Prefiero lentes diarios (sin estuche ni solución)',
                   recomendacion: 'clariti 1 day toric o 1-DAY ACUVUE Moist Astig',
-                  precio: 'RD$4,800 – 5,800',
+                  precio: 'RD$4,250 – 5,800',
                   razon: 'Máxima higiene. Cada día estrenas lentes. Ideal para personas con alergias.',
                   link: '/toricos',
                   color: 'border-green-200 bg-green-50',
