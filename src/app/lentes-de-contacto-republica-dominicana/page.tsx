@@ -148,7 +148,7 @@ return [
         name: '¿Qué marcas de lentes de contacto se venden en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Las marcas líderes disponibles en RD son: Acuvue (Johnson & Johnson) con líneas Oasys, Moist y Oasys for Astigmatism; Biofinity (CooperVision) esférico, tórico y multifocal; Air Optix (Alcon) HydraGlyde, Colors, Multifocal; Bausch+Lomb Ultra; Precision1 y Dailies Total1. En ContactGo trabajamos directamente con los distribuidores autorizados de estas marcas.',
+          text: 'Las marcas líderes disponibles en RD son: Acuvue (Johnson & Johnson) con líneas Oasys, Moist y Oasys for Astigmatism; Biofinity (CooperVision) esférico, tórico y multifocal; Air Optix (Alcon) HydraGlyde, Colors, Multifocal; Bausch+Lomb Ultra; Precision1 y Dailies Total1. En ContactGo trabajamos directamente con los canales de distribución autorizados de estas marcas.',
         },
       },
       {
@@ -341,7 +341,7 @@ export default async function LentesRDPage() {
             <h2 className="font-display text-2xl md:text-3xl font-bold text-gray-900 mb-2">
               Marcas de lentes de contacto que trabajamos
             </h2>
-            <p className="text-gray-500 text-sm mb-8">Distribuidores autorizados en RD de las marcas líderes mundiales.</p>
+            <p className="text-gray-500 text-sm mb-8">canales de distribución autorizados en RD de las marcas líderes mundiales.</p>
 
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
@@ -453,7 +453,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Los lentes son originales del fabricante?',
-                  a: 'Sí. Trabajamos exclusivamente con distribuidores autorizados en República Dominicana. Cada producto viene con su empaque original sellado y garantía del fabricante.',
+                  a: 'Sí. Trabajamos exclusivamente con canales de distribución autorizados en República Dominicana. Cada producto viene con su empaque original sellado y garantía del fabricante.',
                 },
               ].map((f, i) => (
                 <details key={i} className="group bg-white rounded-2xl border border-gray-100 overflow-hidden">
