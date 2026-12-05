@@ -43,9 +43,9 @@ export default function Page() {
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto certificados en Santiago de los Caballeros y el Cibao en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Santiago se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
+              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Santiago se calcula al momento del checkout. Los pedidos superiores a el envío cuesta RD$250 en Gran Santo Domingo y RD$350 en el interior; es gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Santiago es en 24-72 horas hábiles para la mayoría de los pedidos. El transporte estimado para el interior es de 24 a 72 horas." } },
-              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
+              { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a 28 productos activos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y a través de distribuidores autorizados." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
@@ -68,12 +68,12 @@ export default function Page() {
           <span className="text-2xl">🚀</span>
           <div>
             <p className="text-sm font-bold text-green-800">Entrega 24-72h en Santiago y Santiago de los Caballeros y el Cibao</p>
-            <p className="text-xs text-green-600">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
+            <p className="text-xs text-green-600">a través de distribuidores autorizados · Pago seguro con AZUL/Banco Popular</p>
           </div>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Santiago nunca fue tan fácil. ContactGo entrega directamente en Santiago de los Caballeros y el Cibao en 24-72 horas — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, directo del fabricante.</p>
+          <p>Comprar lentes de contacto en Santiago nunca fue tan fácil. ContactGo entrega directamente en Santiago de los Caballeros y el Cibao en 24-72 horas — sin necesidad de visitar ninguna tienda. Más de 30 productos de las marcas más reconocidas del mundo, a través de distribuidores autorizados.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Santiago</h2>
@@ -85,7 +85,7 @@ export default function Page() {
                 </a>
               ))}
             </div>
-            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (30+ productos) →</Link>
+            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo (28 productos activos) →</Link>
           </section>
 
           <section>
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Santiago?', a: 'Sí. ContactGo entrega lentes de contacto certificados en Santiago de los Caballeros y el Cibao en 24-72 horas hábiles.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Santiago?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
+                { q: '¿Cuánto tarda la entrega en Santiago?', a: 'Entre 24 a 72 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
@@ -132,7 +132,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Santiago en 24-72h</h3>
-          <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
+          <p className="text-sm text-gray-500 mb-4">a través de distribuidores autorizados · Directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>
             <a href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</a>
