@@ -3,7 +3,6 @@ export const revalidate = 86400
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
-import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 
 // canonical
 export const metadata = {
