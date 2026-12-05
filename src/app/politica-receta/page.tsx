@@ -131,7 +131,7 @@ export default function PoliticaRecetaPage() {
               <p className="mt-4 text-xs text-gray-500">
                 Los lentes tóricos y multifocales de fabricación especial son producidos bajo pedido
                 directamente por el fabricante. Los tiempos de entrega adicionales
-                (5-30 días) reflejan el proceso de fabricación a medida.
+                (25 a 45 días calendario para lentes tóricos) reflejan el proceso de fabricación a medida.
               </p>
             </section>
 
