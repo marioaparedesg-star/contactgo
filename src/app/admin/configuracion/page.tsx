@@ -1,24 +1,19 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { createClient } from '@/lib/supabase'
-import { Users, Plus, Shield, Eye, EyeOff, Check, X, Mail, Phone, Building2, Crown } from 'lucide-react'
+import { Users, Shield, Check, X, Mail, Phone, Building2, Crown } from 'lucide-react'
 import toast from 'react-hot-toast'
 
 const PRIMARY_ADMIN_ID = '0ae25176-4cb9-45da-bd19-5b1b5806c4ef'
-const DEPARTAMENTOS = ['Administración', 'Operaciones', 'Ventas', 'Soporte', 'Contabilidad', 'Marketing']
 
 export default function ConfiguracionPage() {
   const sb = createClient()
   const [usuarios, setUsuarios] = useState<any[]>([])
   const [loading, setLoading] = useState(true)
-  const [showForm, setShowForm] = useState(false)
-  const [saving, setSaving] = useState(false)
-  const [showPass, setShowPass] = useState(false)
   const [currentUser, setCurrentUser] = useState<any>(null)
-  const [form, setForm] = useState({ nombre: '', email: '', password: '', telefono: '', departamento: 'Administración' })
 
   useEffect(() => {
-    sb.auth.getUser().then(({ data }) => setCurrentUser(data.user))
+    sb.auth.getUser().then(({ data, error }) => { if (error) toast.error('No se pudo validar la sesión'); else setCurrentUser(data.user) })
     cargarUsuarios()
   }, [])
 
@@ -32,28 +27,6 @@ export default function ConfiguracionPage() {
     setLoading(false)
   }
 
-  const crearUsuario = async () => {
-    if (!form.nombre.trim() || !form.email.trim() || !form.password) {
-      toast.error('Nombre, email y contraseña son requeridos')
-      return
-    }
-    setSaving(true)
-    try {
-      const res = await fetch('/api/admin/create-user', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form),
-      })
-      const result = await res.json()
-      if (!res.ok) { toast.error(result.error ?? 'Error creando administrador'); return }
-      toast.success('Administrador creado correctamente')
-      setShowForm(false)
-      setForm({ nombre: '', email: '', password: '', telefono: '', departamento: 'Administración' })
-      await cargarUsuarios()
-    } catch {
-      toast.error('Error de conexión al crear administrador')
-    } finally {
-      setSaving(false)
-    }
-  }
 
   const toggleActivo = async (id: string, activo: boolean) => {
     try {
@@ -103,15 +76,6 @@ export default function ConfiguracionPage() {
         {usuarios.length === 0 && <div className="py-12 text-center text-gray-400"><Users className="w-8 h-8 mx-auto mb-2 opacity-40" />No hay administradores registrados.</div>}
       </div>}
     </div>
-    {showForm && <div className="fixed inset-0 z-50 bg-black/40 flex items-end sm:items-center justify-center p-4"><div className="bg-white rounded-2xl w-full max-w-md shadow-xl">
-      <div className="px-5 py-4 border-b border-gray-100 flex items-center justify-between"><p className="font-bold text-gray-900">Nuevo administrador</p><button onClick={() => setShowForm(false)} className="p-2 hover:bg-gray-100 rounded-xl"><X className="w-4 h-4 text-gray-500" /></button></div>
-      <div className="p-5 space-y-3">
-        <label className="block text-xs font-semibold text-gray-500">Nombre completo<input value={form.nombre} onChange={e => setForm(f => ({ ...f, nombre: e.target.value }))} className="mt-1 w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm" placeholder="Nombre completo" /></label>
-        <label className="block text-xs font-semibold text-gray-500">Email<input type="email" value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className="mt-1 w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm" placeholder="usuario@contactgo.net" /></label>
-        <label className="block text-xs font-semibold text-gray-500">Contraseña temporal<div className="relative mt-1"><input type={showPass ? 'text' : 'password'} value={form.password} onChange={e => setForm(f => ({ ...f, password: e.target.value }))} className="w-full border border-gray-200 rounded-xl px-4 py-2.5 pr-10 text-sm" placeholder="Mínimo 8 caracteres" /><button type="button" onClick={() => setShowPass(!showPass)} className="absolute right-3 top-3 text-gray-400">{showPass ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}</button></div></label>
-        <label className="block text-xs font-semibold text-gray-500">Departamento<select value={form.departamento} onChange={e => setForm(f => ({ ...f, departamento: e.target.value }))} className="mt-1 w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm bg-white">{DEPARTAMENTOS.map(d => <option key={d} value={d}>{d}</option>)}</select></label>
-      </div>
-      <div className="px-5 pb-5 flex gap-3"><button onClick={() => setShowForm(false)} className="flex-1 bg-gray-100 text-gray-700 font-semibold py-3 rounded-xl text-sm">Cancelar</button><button onClick={crearUsuario} disabled={saving} className="flex-1 bg-gray-900 text-white font-semibold py-3 rounded-xl text-sm disabled:opacity-60">{saving ? 'Creando...' : 'Crear administrador'}</button></div>
-    </div></div>}
+
   </div>
 }
