@@ -74,13 +74,6 @@ export default async function Page() {
               </td>
               <td className="py-3 text-right font-black text-gray-900">{formatPrecio(precio)}</td>
             </tr>
-            <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-              <td className="py-3 pr-3">
-                <Link href="/producto/lunare-tri-kolor-lentes-contacto-color-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Air Optix COLORS Tri-Kolor 2u</Link>
-                <span className="ml-2 text-[10px] bg-teal-50 text-primary-600 px-1.5 py-0.5 rounded-full font-bold">Accesible · Mensual</span>
-              </td>
-              <td className="py-3 text-right font-black text-gray-900">RD$1,990</td>
-            </tr>
 
             </tbody>
           </table>
@@ -164,7 +157,7 @@ export default async function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto de colores en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los Air Optix COLORS cuestan RD$1,990 la caja de 2 lentes (uso mensual) y los Lunare Tri-Kolor RD$2,250. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los Air Optix COLORS cuestan RD$1,990 la caja de 2 lentes (uso mensual) y los Air Optix COLORS RD$1,990. Son los lentes de color más accesibles disponibles en RD con entrega a domicilio.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de contacto de colores necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -172,19 +165,19 @@ export default async function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de color dañan los ojos?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los lentes de color certificados, usados correctamente, son seguros. El riesgo surge con lentes falsificados o de venta informal sin control de calidad. En ContactGo todos los lentes son directo del fabricante y certificados.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los lentes de color certificados, usados correctamente, son seguros. El riesgo surge con lentes falsificados o de venta informal sin control de calidad. En ContactGo trabajamos a través de canales de distribución autorizados y entregamos los productos sellados en su empaque original.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto duran los lentes de contacto de colores?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los Air Optix COLORS y Lunare Tri-Kolor son de uso mensual — duran 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los Air Optix COLORS son de uso mensual — duran 30 días desde que abres la caja. Deben retirarse al dormir y almacenarse en solución multipropósito.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo comprar lentes de color en República Dominicana con envío a domicilio?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. ContactGo entrega Air Optix COLORS y Lunare Tri-Kolor en toda la República Dominicana en 24 a 72 horas. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. ContactGo entrega Air Optix COLORS en toda la República Dominicana en al siguiente día laborable. El proceso de compra es 100% online y el pago con tarjeta a través de AZUL/Banco Popular.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
-            <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Air Optix Colors o Lunare — cuál elegir?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Air Optix COLORS de Alcon ofrece 12 colores y silicona hidrogel de alta calidad (Dk/t 138), ideal para uso diario hasta 16 horas. Lunare Tri-Kolor es la opción más accesible para uso ocasional. Si usas lentes frecuentemente, Air Optix COLORS es la mejor inversión.</p>
+            <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué tonos de Air Optix COLORS están disponibles?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Air Optix COLORS de Alcon está disponible en 12 tonos. Consulta la ficha del producto para confirmar los colores y la disponibilidad actual.</p>
           </details>
 
             </div>
@@ -203,7 +196,7 @@ export default async function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-purple-50 to-teal-50 border border-purple-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">¿Listo para comprar? Entrega al siguiente día laborable</h3>
-          <p className="text-sm text-gray-600 mb-4">Directo del fabricante · Directo del fabricante · Pago seguro con AZUL · Entrega en toda República Dominicana</p>
+          <p className="text-sm text-gray-600 mb-4">Canales de distribución autorizados · Canales de distribución autorizados · Pago seguro con AZUL · Entrega en toda República Dominicana</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/color" className="inline-flex items-center justify-center gap-2 bg-purple-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-purple-700 transition-colors text-sm">
               Ver lentes de color →
@@ -219,7 +212,7 @@ export default async function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Entrega al siguiente día laborable, según disponibilidad</h3>
-          <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
+          <p className="text-sm text-gray-500 mb-4">a través de canales de distribución autorizados · Canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
             <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta gratis</Link>
