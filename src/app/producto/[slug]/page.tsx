@@ -246,7 +246,6 @@ export default async function ProductoPage(
           "@type": "OfferShippingDetails",
           "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Distrito Nacional" },
-          "shippingLabel": "DO-standard",
           "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
@@ -258,7 +257,6 @@ export default async function ProductoPage(
           "@type": "OfferShippingDetails",
           "shippingRate": { "@type": "MonetaryAmount", "value": "250", "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO", "addressRegion": "Santo Domingo" },
-          "shippingLabel": "DO-standard",
           "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
@@ -270,7 +268,6 @@ export default async function ProductoPage(
           "@type": "OfferShippingDetails",
           "shippingRate": { "@type": "MonetaryAmount", "value": "350", "currency": "DOP" },
           "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "DO" },
-          "shippingLabel": "DO-standard",
           "shippingSettingsLink": "https://www.contactgo.net/envios-y-entregas",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
