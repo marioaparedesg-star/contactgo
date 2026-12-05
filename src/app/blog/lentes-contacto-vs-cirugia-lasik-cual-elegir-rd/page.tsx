@@ -36,7 +36,7 @@ export default function Page() {
       <p>Has usado gafas o lentes de contacto por años y te preguntas: <strong>¿vale la pena operarme?</strong> Es una decisión grande, así que aquí una comparación honesta — sin presión de venta, porque en ContactGo no ofrecemos cirugía, solo lentes de contacto, así que no tenemos sesgo hacia ningún lado.</p>
 
       <h2>¿Qué es LASIK exactamente?</h2>
-      <p>Es una cirugía refractiva que remodela la córnea con láser para corregir la forma en que la luz se enfoca en tu retina, eliminando (o reduciendo drásticamente) la necesidad de gafas o lentes de contacto. Es un procedimiento ambulatorio de 15-20 minutos por ambos ojos, con recuperación visual notable en 24-48 horas.</p>
+      <p>Es una cirugía refractiva que remodela la córnea con láser para corregir la forma en que la luz se enfoca en tu retina, eliminando (o reduciendo drásticamente) la necesidad de gafas o lentes de contacto. Es un procedimiento ambulatorio de 15-20 minutos por ambos ojos, con recuperación visual notable en 24 a 72 horas.</p>
 
       <h2>Comparación directa</h2>
 
