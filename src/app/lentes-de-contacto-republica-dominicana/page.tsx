@@ -5,7 +5,7 @@
 // "lentes de contacto RD", "comprar lentes de contacto online RD",
 // y ser fuente de referencia citada por ChatGPT/Perplexity/Gemini.
 // ============================================================
-export const revalidate = 86400 // 1 día
+export const revalidate = 300 // precios y catálogo se actualizan desde Supabase
 
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 }
 
 // ─── Schema estructurado (JSON-LD) — clave para Google + IAs ────────────
-function getSchemas() {
+function getSchemas(minPrice = 650, maxPrice = 12000) {
 return [
   // Organización
   {
@@ -75,7 +75,7 @@ return [
     '@type': 'OnlineStore',
     '@id': 'https://www.contactgo.net/#store',
     name: 'ContactGo — Lentes de Contacto',
-    description: 'E-commerce especializado en lentes de contacto graduados, tóricos, multifocales, de color, soluciones y gotas oftálmicas.',
+    description: 'E-commerce especializado en lentes de contacto esféricos, tóricos, multifocales y de color, además de soluciones multipropósito.',
     url: 'https://www.contactgo.net',
     areaServed: {
       '@type': 'Country',
@@ -92,7 +92,7 @@ return [
         { '@type': 'OfferCatalog', name: 'Soluciones Multipropósito', url: 'https://www.contactgo.net/soluciones' },
               ],
     },
-    priceRange: 'RD$650 - RD$12,000',
+    priceRange: `RD$${minPrice.toLocaleString('es-DO')} - RD$${maxPrice.toLocaleString('es-DO')}`, 
     paymentAccepted: 'Credit Card, Debit Card',
     currenciesAccepted: 'DOP',
   },
@@ -180,14 +180,14 @@ return [
 }
 
 const marcasData = [
-  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3875 },
-  { nombre: 'Biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 3650 },
-  { nombre: 'Air Optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 1990 },
-  { nombre: 'Bausch+Lomb Ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3750 },
-  { nombre: 'Avaira Vitality', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3350 },
-  { nombre: 'Precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 3390 },
-  { nombre: 'clariti', fabricante: 'CooperVision', linea: '1 day, 1 day toric y 1 day multifocal', desde: 3255 },
-  { nombre: 'Proclear', fabricante: 'CooperVision', linea: 'Multifocal Toric', desde: 12000 },
+  { nombre: 'Acuvue', match: 'acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3875 },
+  { nombre: 'Biofinity', match: 'biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 3650 },
+  { nombre: 'Air Optix', match: 'air optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 1990 },
+  { nombre: 'Bausch+Lomb Ultra', match: 'ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3750 },
+  { nombre: 'Avaira Vitality', match: 'avaira', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3350 },
+  { nombre: 'Precision1', match: 'precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 3390 },
+  { nombre: 'clariti', match: 'clariti', fabricante: 'CooperVision', linea: '1 day, 1 day toric y 1 day multifocal', desde: 3255 },
+  { nombre: 'Proclear', match: 'proclear multifocal toric', fabricante: 'CooperVision', linea: 'Multifocal Toric', desde: 12000 },
 ]
 
 // La tabla de ciudades informa cobertura geográfica, no plazos distintos por destino.
@@ -208,6 +208,23 @@ const ciudadesData = [
 
 export default async function LentesRDPage() {
   const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!)
+  const { data: catalogProducts } = await sb.from('products')
+    .select('nombre, precio, tipo')
+    .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
+
+  const prices = (catalogProducts ?? []).map((p: any) => Number(p.precio)).filter((p: number) => Number.isFinite(p) && p > 0)
+  const minCatalogPrice = prices.length ? Math.min(...prices) : 650
+  const maxCatalogPrice = prices.length ? Math.max(...prices) : 12000
+  const getMinPriceByType = (tipo: string, fallback: number) => {
+    const values = (catalogProducts ?? []).filter((p: any) => p.tipo === tipo).map((p: any) => Number(p.precio)).filter((p: number) => Number.isFinite(p) && p > 0)
+    return values.length ? Math.min(...values) : fallback
+  }
+  const marcasDataWithPrices = marcasData.map((m: any) => {
+    const values = (catalogProducts ?? []).filter((p: any) => String(p.nombre ?? '').toLowerCase().includes(m.match)).map((p: any) => Number(p.precio)).filter((p: number) => Number.isFinite(p) && p > 0)
+    return { ...m, desde: values.length ? Math.min(...values) : m.desde }
+  })
+
   const { data: reseñasData, count: reseñasCount } = await sb.from('product_reviews')
     .select('rating', { count: 'exact' })
     .eq('approved', true)
@@ -218,7 +235,7 @@ export default async function LentesRDPage() {
   const reseñasAvg = reseñasData?.length
     ? reseñasData.reduce((s, r: any) => s + Number(r.rating), 0) / reseñasData.length
     : 0
-  const schemas = getSchemas()
+  const schemas = getSchemas(minCatalogPrice, maxCatalogPrice)
 
   return (
     <>
@@ -315,11 +332,11 @@ export default async function LentesRDPage() {
 
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { titulo: 'Lentes esféricos', desc: 'Para miopía e hipermetropía — la categoría más pedida. Disponibles en versión diaria, quincenal y mensual.', desde: 3255, href: '/esfericos', ejemplos: '10+ modelos · Acuvue, Biofinity, Ultra' },
-                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4250, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
-                { titulo: 'Lentes multifocales', desc: 'Para presbicia. Zonas de graduación cerca/media/lejos en un solo lente. Ideal para +40 años.', desde: 4450, href: '/multifocales', ejemplos: '8 modelos · Biofinity Multifocal, Air Optix Multifocal' },
-                { titulo: 'Lentes de color', desc: 'Cambia el color de ojos con o sin graduación. AIR OPTIX COLORS en 12 tonos.', desde: 1990, href: '/color', ejemplos: 'AIR OPTIX Colors · 12 colores' },
-                { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: 650, href: '/soluciones', ejemplos: 'Opti-Free, Dream Eye, Prolub y Sprainer' },
+                { titulo: 'Lentes esféricos', desc: 'Para miopía e hipermetropía — la categoría más pedida. Disponibles en versión diaria, quincenal y mensual.', desde: getMinPriceByType('esferico', 3255), href: '/esfericos', ejemplos: '10+ modelos · Acuvue, Biofinity, Ultra' },
+                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: getMinPriceByType('torico', 4250), href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
+                { titulo: 'Lentes multifocales', desc: 'Para presbicia. Zonas de graduación cerca/media/lejos en un solo lente. Ideal para +40 años.', desde: getMinPriceByType('multifocal', 4450), href: '/multifocales', ejemplos: '8 modelos · Biofinity Multifocal, Air Optix Multifocal' },
+                { titulo: 'Lentes de color', desc: 'Cambia el color de ojos con o sin graduación. AIR OPTIX COLORS en 12 tonos.', desde: getMinPriceByType('color', 1990), href: '/color', ejemplos: 'AIR OPTIX Colors · 12 colores' },
+                { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: getMinPriceByType('solucion', 650), href: '/soluciones', ejemplos: 'Opti-Free, Dream Eye, Prolub y Sprainer' },
               ].map((t) => (
                 <Link key={t.titulo} href={t.href}
                   className="block bg-white rounded-2xl border border-gray-100 p-5 hover:border-primary-200 hover:shadow-sm transition-all">
@@ -354,7 +371,7 @@ export default async function LentesRDPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  {marcasData.map((m) => (
+                  {marcasDataWithPrices.map((m) => (
                     <tr key={m.nombre} className="border-b border-gray-100 hover:bg-gray-50">
                       <td className="py-3 px-2 font-bold text-gray-900">{m.nombre}</td>
                       <td className="py-3 px-2 text-gray-600">{m.fabricante}</td>
