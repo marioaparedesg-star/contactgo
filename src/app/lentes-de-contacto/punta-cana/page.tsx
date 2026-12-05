@@ -7,11 +7,11 @@ import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto en Punta Cana RD | Envío a Domicilio — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Punta Cana. ACUVUE, Biofinity y Air Optix de canales de distribución autorizados. Envío RD$350. Entrega según el tipo de lente. Los esféricos se entregan en 24 a 72 horas.',
+  description: 'Compra lentes de contacto con entrega en Punta Cana. ACUVUE, Biofinity y Air Optix de canales de distribución autorizados. Envío RD$350. Entrega según el tipo de lente. Los esféricos se entregan en 1 a 3 días laborables.',
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto/punta-cana' },
   openGraph: {
     title: 'Lentes de Contacto en Punta Cana | ContactGo',
-    description: 'Los lentes esféricos tienen entrega de 24 a 72 horas; los demás productos tienen plazos según su categoría. Directo del fabricante.',
+    description: 'Plazos: esféricos 1 a 3 días laborables; color, siguiente día laborable; multifocales 1 a 5 días laborables; tóricos 25 a 45 días calendario. Directo del fabricante.',
     url: 'https://www.contactgo.net/lentes-de-contacto/punta-cana',
     locale: 'es_DO', siteName: 'ContactGo', type: 'website',
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export const revalidate = 60
 
 const faqs = [
-              { q: '¿Cuánto tarda el envío a Punta Cana?', a: 'La entrega depende del tipo de producto: esféricos, 24 a 72 horas; lentes de colores, 24 a 72 horas; multifocales, 1 a 5 días; tóricos, 25 a 45 días.' },
+              { q: '¿Cuánto tarda el envío a Punta Cana?', a: 'La entrega depende del tipo de producto: esféricos, 1 a 3 días laborables; color, siguiente día laborable; multifocales, 1 a 5 días laborables; tóricos, 25 a 45 días calendario.' },
               { q: '¿Cuánto cuesta el envío a Punta Cana?', a: 'El envío a Punta Cana tiene un costo de RD$350. Es gratuito en compras desde RD$8,000.' },
               { q: '¿Hacen entregas en Bávaro y Cap Cana?', a: 'Sí. Cubrimos todo el corredor turístico: Punta Cana, Bávaro, Cap Cana, El Cortecito, Uvero Alto y zonas aledañas.' },
               { q: '¿Qué métodos de pago aceptan?', a: 'Aceptamos tarjeta de crédito/débito Visa y Mastercard procesado por AZUL — Banco Popular. Pago 100% seguro con tecnología 3D Secure.' },
@@ -72,7 +72,7 @@ export default async function Page() {
           <p>¿Tienes tu receta óptica? Usa nuestra <Link href="/receta" className="text-primary-600 font-semibold">calculadora de receta inteligente</Link> y encontramos el lente exacto en minutos.</p>
 
           <h3 className="font-bold text-gray-900 text-lg mt-6">Marcas más pedidas en Punta Cana</h3>
-          <p>En la zona turística, los lentes de color son muy populares: <strong>AIR OPTIX® COLORS</strong> y <strong>FreshLook® Colorblends</strong>. Para lentes correctivos, <strong>ACUVUE® MOIST®</strong> diarios son los favoritos por su comodidad en climas cálidos y soleados.</p>
+          <p>En la zona turística, los lentes de color son muy populares: <strong>AIR OPTIX® COLORS</strong> y <strong>AIR OPTIX® Colors</strong>. Para lentes correctivos, <strong>ACUVUE® MOIST®</strong> diarios son los favoritos por su comodidad en climas cálidos y soleados.</p>
           
           <h3 className="font-bold text-gray-900 text-lg mt-6">Cobertura en la región Este</h3>
           <p>Hacemos entregas en toda la región: <strong>Bávaro, Punta Cana, Cap Cana, El Cortecito, Cabeza de Toro, Uvero Alto, Higüey, La Romana, San Pedro de Macorís</strong> y zonas hoteleras. </p>
