@@ -101,13 +101,13 @@ export default function Page() {
 
       <h3>Con astigmatismo (necesitas tóricos)</h3>
       <ul>
-        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$2,400)</li>
+        <li><strong>Diario:</strong> 1-DAY ACUVUE Moist for Astigmatism (RD$5,800)</li>
         <li><strong>Mensual:</strong> Biofinity Toric (RD$4,800)</li>
       </ul>
 
       <h3>Con presbicia (+40 años)</h3>
       <ul>
-        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$8,900)</li>
+        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$5,900)</li>
       </ul>
 
       <h2>Paso 4: Aprende a ponerlos correctamente</h2>
