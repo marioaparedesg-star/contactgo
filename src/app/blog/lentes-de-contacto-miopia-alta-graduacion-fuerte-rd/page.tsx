@@ -19,7 +19,7 @@ const meta: BlogMeta = {
     { q: '¿Puedo usar lentes de contacto con -10.00 o -12.00 en RD?',
       a: 'Sí, con Biofinity XR (Extended Range) que cubre hasta -15.00 esférico. Requiere ordenarse (no siempre hay stock inmediato). También hay opciones ACUVUE Oasys en rangos altos. Escríbenos por WhatsApp para verificar disponibilidad de tu graduación exacta.' },
     { q: '¿Son más caros los lentes de contacto para miopía alta?',
-      a: 'Ligeramente. Los XR de Biofinity cuestan alrededor de RD$5,200-5,800 vs RD$4,025 del Biofinity estándar. Para uso diario, un año de lentes mensuales XR ronda los RD$62,000-70,000, aún mucho más económico que gafas nuevas de alta graduación con antireflejante premium.' },
+      a: 'Biofinity XR cuesta RD$4,200 y Biofinity estándar RD$3,650. Biofinity XR Toric cuesta RD$9,400. El costo anual depende del modelo, la graduación y el calendario de reemplazo; calcula también la solución de mantenimiento.' },
   ],
   relatedSlugs: [
     'biofinity-xr-precio-republica-dominicana',
@@ -120,7 +120,7 @@ export default function Page() {
       <p>Comparativa anual (uso diario con lentes mensuales Biofinity XR):</p>
       <ul>
         <li>6 cajas de 6 lentes/año (2 lentes/mes) × RD$5,500 = <strong>RD$66,000 anuales</strong></li>
-        <li>+ solución multipropósito 12 frascos × RD$1,000 = RD$12,000</li>
+        <li>+ solución multipropósito 12 frascos × RD$650-1,200 = RD$7,800-14,400</li>
         <li><strong>Total: RD$78,000 al año</strong></li>
       </ul>
       <p>Comparado con: unas gafas premium de alta graduación con cristales de índice 1.74 + antireflejante Zeiss cuestan RD$18,000-35,000 pero duran 2-3 años. El costo por año es similar (~RD$10-15k anuales en gafas), pero los lentes de contacto ofrecen una experiencia visual y estética muy superior.</p>
