@@ -283,7 +283,7 @@ async function handleReturn(req: NextRequest) {
             try {
               await fetch(`${BASE}/api/suscripciones/auto-crear`, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
                 body: JSON.stringify({ order_id: orderId }),
               })
             } catch (e) {
@@ -306,7 +306,7 @@ async function handleReturn(req: NextRequest) {
             try {
               await fetch(`${BASE}/api/notify`, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: { 'Content-Type': 'application/json', 'x-internal-secret': process.env.CRON_SECRET ?? '' },
                 body: JSON.stringify({ order_id: orderId, evento: 'nuevo_pedido' }),
               })
             } catch (e) {
