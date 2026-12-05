@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: '1-DAY ACUVUE Moist precio en RD 2026 — ContactGo',
-  description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,350 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Entrega según destino: 24–48 h en Santo Domingo y 24–72 h en el interior.',
+  description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,350 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: 25–45 días calendario.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: '1-DAY ACUVUE® MOIST® precio en República Dominicana 2026',
-    description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,350 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Entrega según destino: 24–48 h en Santo Domingo y 24–72 h en el interior.',
+    description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,350 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: 25–45 días calendario.',
     url: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana.webp', width: 1200, height: 630, alt: '1-DAY ACUVUE® MOIST® precio en República Dominicana 2026' }],
@@ -25,7 +25,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "1-DAY ACUVUE® MOIST® precio en República Dominicana 2026",
-            "description": "Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,350 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Entrega según destino: 24–48 h en Santo Domingo y 24–72 h en el interior.",
+            "description": "Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,350 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: 25–45 días calendario.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -77,7 +77,7 @@ export default function Page() {
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,800</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
-          <p className="text-[11px] text-gray-400 text-center">*directo del fabricante · Directo del fabricante · Entrega 24-72h en toda RD · Junio 2026</p>
+          <p className="text-[11px] text-gray-400 text-center">Productos sellados · Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: 25–45 días calendario</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
@@ -101,7 +101,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios incluyen entrega a toda República Dominicana. Actualizados junio 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">*Precio por caja; el costo de envío se calcula por zona. Plazos según el tipo de lente.</p>
           </section>
 
           <section>
@@ -111,7 +111,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Selecciona tu producto', desc: 'Haz clic en cualquier producto de arriba o visita el catálogo completo.' },
                 { paso: '2', titulo: 'Elige tu graduación', desc: 'Ingresa los valores SPH (y CYL/AXIS si aplica) de tu receta óptica.' },
                 { paso: '3', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta VISA o Mastercard a través de AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24-72h', desc: 'Entrega según el tipo de lente y su disponibilidad en todo el país.' },
+                { paso: '4', titulo: 'Entrega según el tipo de lente', desc: 'Entrega según el tipo de lente y su disponibilidad en todo el país.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
