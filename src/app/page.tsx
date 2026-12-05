@@ -2,8 +2,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'ContactGo — Lentes de contacto en República Dominicana',
-  description: 'Compra lentes de contacto ACUVUE, Air Optix, Biofinity y más en ContactGo. Encuentra opciones según tu receta, paga de forma segura y recibe en toda República Dominicana.',
+  title: 'ContactGo | Compra lentes de contacto online en RD',
+  description: 'Compra lentes de contacto en RD de ACUVUE, Air Optix, Biofinity, Bausch+Lomb y CooperVision. Entrega estimada de 24 a 72 horas para productos disponibles; multifocales de 1 a 5 días y tóricos bajo pedido de 25 a 45 días.',
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   alternates: { canonical: 'https://www.contactgo.net' },
 }
