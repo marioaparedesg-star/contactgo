@@ -60,7 +60,7 @@ export default function Page() {
 
       <h2>Si no llegas a tiempo para el mismo día, ¿qué sigue?</h2>
 
-      <p>La gran mayoría de tiendas especializadas en RD ofrecen <strong>entrega en 24-48 horas</strong> como estándar — que sigue siendo rápido para la mayoría de situaciones. Si tu necesidad es realmente urgente (por ejemplo, un viaje al día siguiente), tu mejor opción es escribir directo por WhatsApp explicando tu situación específica — muchas tiendas tienen más flexibilidad para casos puntuales de la que muestra el checkout estándar de la web.</p>
+      <p>La gran mayoría de tiendas especializadas en RD ofrecen <strong>entrega en según el tipo de lente y su disponibilidad</strong> como estándar — que sigue siendo rápido para la mayoría de situaciones. Si tu necesidad es realmente urgente (por ejemplo, un viaje al día siguiente), tu mejor opción es escribir directo por WhatsApp explicando tu situación específica — muchas tiendas tienen más flexibilidad para casos puntuales de la que muestra el checkout estándar de la web.</p>
 
       <h2>Consejo para no llegar a esta situación de nuevo</h2>
 
