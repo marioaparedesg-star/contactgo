@@ -78,7 +78,7 @@ export default function Page() {
       <p>Empieza con <strong>1-DAY ACUVUE Moist</strong>. Los diarios son más higiénicos, no necesitas rutina de limpieza y si algo sale mal simplemente tiras el lente. Cuando ya tengas hábito (2-3 meses), evalúa pasar a mensuales para ahorrar dinero.</p>
 
       <h3>Si trabajas frente a pantallas 8+ horas al día</h3>
-      <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (mensual) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo gotas lubricantes adecuadas para tu caso, indicadas por tu profesional durante el día.</p>
+      <p>Necesitas máxima retención de humedad. Las mejores opciones son <strong>ACUVUE Oasys HydraLuxe</strong> (quincenal) o <strong>Precision1</strong> (diario). Complementa con gotas humectantes tipo gotas lubricantes adecuadas para tu caso, indicadas por tu profesional durante el día.</p>
 
       <h3>Si haces deporte o actividades físicas intensas</h3>
       <p>Si tienes astigmatismo, necesitas un lente tórico indicado para tu receta, como <strong>ACUVUE Oasys for Astigmatism</strong> o Biofinity Toric. 1-DAY ACUVUE Moist es esférico y no sustituye un lente tórico.</p>
