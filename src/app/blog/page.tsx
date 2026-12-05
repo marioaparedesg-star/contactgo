@@ -96,8 +96,6 @@ const POSTS = [
 
   // ── SPRINT 3 — 15 ARTÍCULOS DE INTENCIÓN DE BÚSQUEDA ─────────────────────
   // Gotas oculares
-  { slug: 'refresh-optive-precio-republica-dominicana', titulo: 'Refresh Optive precio en República Dominicana 2026', desc: 'Información sobre Refresh Optive y opciones para ojos secos. Consulta disponibilidad y precio vigentes en el catálogo.', emoji: '💧', cat: 'Precios', mins: 7, fecha: '2026-06-28', hot: true },
-  { slug: 'refresh-tears-precio-republica-dominicana', titulo: 'Refresh Tears precio en República Dominicana 2026', desc: 'Refresh Tears Lubricant Eye Drops en RD: RD$800. Lágrimas artificiales Allergan. Compatible con lentes. Entrega 24h.', emoji: '💧', cat: 'Precios', mins: 6, fecha: '2026-06-28' },
   { slug: 'manzanilla-sophia-precio-republica-dominicana', titulo: 'Manzanilla Sophia precio en República Dominicana 2026', desc: 'Precio de Manzanilla Sophia en RD: RD$600. Para qué sirve y si es compatible con lentes de contacto.', emoji: '🌿', cat: 'Precios', mins: 6, fecha: '2026-06-28' },
   { slug: 'gotas-para-ojos-secos-republica-dominicana', titulo: 'Las mejores gotas para ojos secos en RD 2026', desc: 'Comparativa completa de todas las gotas para ojo seco disponibles en RD. Refresh Optive, Tears, Prolub, Manzanilla Sophia.', emoji: '💧', cat: 'Salud ocular', mins: 9, fecha: '2026-06-28', hot: true },
   // Lentes especializados
