@@ -45,7 +45,7 @@ export default function Page() {
         {['Retírate los lentes inmediatamente al salir del agua.',
           'Descártalos si son lentes diarios. Si son mensuales, límpialos bien con solución multipropósito.',
           'Aplica gotas lubricantes para hidratar los ojos.',
-          'Observa los próximos 24-48 horas: si aparece dolor, enrojecimiento intenso o visión borrosa, ve al médico.',
+          'Observa los próximos según el tipo de lente y su disponibilidad: si aparece dolor, enrojecimiento intenso o visión borrosa, ve al médico.',
           'NO reutilices lentes que estuvieron en contacto con agua de piscina o mar sin limpiarlos correctamente.'].map((p,i) => <li key={i} className="py-1 border-b border-gray-50">{p}</li>)}
       </ol>
     </section>
