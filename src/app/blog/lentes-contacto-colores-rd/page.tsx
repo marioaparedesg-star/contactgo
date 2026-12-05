@@ -69,7 +69,7 @@ export default function Page() {
             {[
               { marca: 'FreshLook® Colorblends', desc: 'La marca #1 en RD para lentes de color. Tecnología tri-capa que mezcla 3 tonos para un efecto 100% natural. Disponibles en 12 colores.', colores: ['Blue', 'Green', 'Honey', 'Gray', 'Brown', 'Amethyst', 'Turquoise', 'Gemstone Green'], href: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
               { marca: 'AIR OPTIX® COLORS', desc: 'De Alcon — silicona hidrogel con color. Cómodos para uso prolongado. El único lente de color de silicona hidrogel del mercado.', colores: ['Blue', 'Brown', 'Gray', 'Green', 'Honey', 'Brilliant Blue', 'True Sapphire', 'Gemstone Green'], href: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
-              { marca: 'Lunare Tri-Kolor', desc: 'Opción local más accesible. Diseño de tres capas de color para un efecto vibrante y llamativo.', colores: ['Varios colores disponibles'], href: '/producto/lunare-tri-kolor-lentes-contacto-color-dominicana' },
+              
             ].map(m => (
               <div key={m.marca} className="bg-white border border-gray-100 rounded-2xl p-5 mb-3">
                 <h3 className="font-bold text-gray-900 mb-1">{m.marca}</h3>
@@ -171,7 +171,7 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar lentes de contacto de colores en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo tienes Air Optix COLORS (Alcon) y Lunare Tri-Kolor con entrega de 24 a 72 horas en toda la República Dominicana. Air Optix COLORS desde RD$1,990 y Lunare desde RD$2,250, ambos directo del fabricante.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo está disponible AIR OPTIX COLORS (Alcon) desde RD$1,990. La entrega estimada es de 24 a 72 horas, según destino y disponibilidad. El envío cuesta RD$250 en Santo Domingo y RD$350 en el interior; es gratis en pedidos desde RD$8,000.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes de color necesitan receta?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
