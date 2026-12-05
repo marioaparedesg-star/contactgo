@@ -257,7 +257,7 @@ export default async function LentesRDPage() {
             </div>
             <div className="flex items-center gap-1.5 bg-green-50 border border-green-200 rounded-full px-3 py-1.5">
               <Truck className="w-4 h-4 text-green-600" />
-              <span className="text-xs font-semibold text-green-700">Entrega de esféricos: 24-72 horas en todo el país</span>
+              <span className="text-xs font-semibold text-green-700">Entrega según tipo de lente y disponibilidad</span>
             </div>
           </div>
 
@@ -315,11 +315,11 @@ export default async function LentesRDPage() {
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { titulo: 'Lentes esféricos', desc: 'Para miopía e hipermetropía — la categoría más pedida. Disponibles en versión diaria, quincenal y mensual.', desde: 3255, href: '/esfericos', ejemplos: '10+ modelos · Acuvue, Biofinity, Ultra' },
-                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4000, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
+                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4200, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
                 { titulo: 'Lentes multifocales', desc: 'Para presbicia. Zonas de graduación cerca/media/lejos en un solo lente. Ideal para +40 años.', desde: 4450, href: '/multifocales', ejemplos: '8 modelos · Biofinity Multifocal, Air Optix Multifocal' },
                 { titulo: 'Lentes de color', desc: 'Cambia el color de ojos con o sin graduación. AIR OPTIX COLORS en 12 tonos.', desde: 1990, href: '/color', ejemplos: 'AIR OPTIX Colors · 12 colores' },
-                { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: 750, href: '/soluciones', ejemplos: 'Opti-Free, Renu, Biotrue · 90ml y 300ml' },
-                { titulo: 'Gotas lubricantes', desc: 'Para ojos secos y confort durante el uso de lentes de contacto.', desde: 600, href: '/gotas', ejemplos: 'Systane, Refresh, Sophia' },
+                { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: 650, href: '/soluciones', ejemplos: 'Opti-Free, Renu, Biotrue · 90ml y 300ml' },
+                { titulo: 'Gotas lubricantes', desc: 'Para ojos secos y confort durante el uso de lentes de contacto.', desde: 650, href: '/gotas', ejemplos: 'Systane, Refresh, Sophia' },
               ].map((t) => (
                 <Link key={t.titulo} href={t.href}
                   className="block bg-white rounded-2xl border border-gray-100 p-5 hover:border-primary-200 hover:shadow-sm transition-all">
@@ -433,7 +433,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Cuánto tarda la entrega en toda República Dominicana?',
-                  a: 'El tiempo depende del tipo de lente, no de la ciudad: esféricos: 1 a 3 días laborables; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario; soluciones y gotas: 1 día laborable. Los pedidos de fin de semana o fuera del horario operativo comienzan a procesarse el 24 a 72 horas. Todos los pedidos incluyen seguimiento.',
+                  a: 'El tiempo depende del tipo de lente, no de la ciudad: esféricos: 1 a 3 días laborables; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario; soluciones y gotas: 1 día laborable. Los pedidos recibidos fuera del horario operativo comienzan a procesarse el siguiente día laborable. Todos los pedidos incluyen seguimiento.',
                 },
                 {
                   q: '¿Necesito receta médica para comprar lentes de contacto en RD?',
