@@ -31,7 +31,7 @@ const BRAND_MAP: Record<string, { marca: string; tipo_default: string }> = {
 // ── Detectar tipo por campos clínicos ─────────────────────────────────────
 function detectTipo(parsed: ParsedScan): string {
   const raw = parsed.raw.toUpperCase()
-  if (parsed.color !== null || /\\b(FRESHLOOK|AIR OPTIX COLORS|COLOR(?:ED)? LENSES?)\\b/.test(raw)) return 'color'
+  if (parsed.color !== null || /\b(FRESHLOOK|AIR OPTIX COLORS|COLOR(?:ED)? LENSES?)\b/.test(raw)) return 'color'
   if (parsed.cyl !== null || parsed.axis !== null) return 'torico'
   if (parsed.add_power !== null)                   return 'multifocal'
   if (parsed.sph !== null)                         return 'esferico'
@@ -213,7 +213,7 @@ export async function POST(req: NextRequest) {
     if (Boolean(lot) !== Boolean(expiry)) {
       return NextResponse.json({ error: 'Lote y fecha de vencimiento deben enviarse juntos' }, { status: 400 })
     }
-    if (expiry && (!/^\\d{4}-\\d{2}-\\d{2}$/.test(String(expiry)) || Number.isNaN(Date.parse(String(expiry))))) {
+    if (expiry && (!/^\d{4}-\d{2}-\d{2}$/.test(String(expiry)) || Number.isNaN(Date.parse(String(expiry))))) {
       return NextResponse.json({ error: 'Fecha de vencimiento inválida' }, { status: 400 })
     }
     if (!product_id && (!create_product || !String(create_product.nombre ?? '').trim())) {
