@@ -5,19 +5,19 @@ import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'proclear-vs-biofinity-comparacion-rd',
-  title: 'Proclear vs Biofinity — Comparación Completa RD 2026',
-  h1: 'Proclear vs Biofinity: ambos de CooperVision, ¿cuál elegir?',
-  description: 'Dos líneas de CooperVision pensadas para necesidades distintas — una para ojo seco, otra como línea insignia. Precio, tecnología y para quién es cada una. Precios reales RD 2026.',
+  title: 'Proclear Sphere vs Biofinity: disponibilidad y alternativas en RD',
+  h1: 'Proclear Sphere vs Biofinity: qué está disponible actualmente',
+  description: 'Proclear Sphere está archivado y no forma parte del catálogo activo. Biofinity está disponible en ContactGo a RD$3,650. Revisa alternativas CooperVision vigentes.',
   publishedAt: '2026-09-03',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
     { q: '¿Proclear y Biofinity son de la misma marca?',
-      a: 'Sí, ambas son fabricadas por CooperVision — pero usan tecnologías distintas: Proclear usa PC Technology (enfocada en hidratación tipo membrana celular) y Biofinity usa Aquaform Technology.' },
+      a: 'Sí, ambas son fabricadas por CooperVision — pero usan tecnologías distintas: Proclear Sphere utilizaba PC Technology y Biofinity usa Aquaform Technology. Proclear Sphere está archivado; Biofinity sigue disponible.' },
     { q: '¿Cuál es mejor para ojo seco?',
       a: 'Proclear es la línea que CooperVision diseñó específicamente pensando en comodidad para ojo seco — es, de hecho, la única línea de lentes de contacto con indicación específica de la FDA para "comodidad ocular relacionada con sequedad" en Estados Unidos.' },
     { q: '¿Cuál es más económica?',
-      a: 'Proclear Sphere es más económica: RD$3,400 la caja de 6, frente a RD$3,650 de Biofinity.' },
+      a: 'Proclear Sphere está archivado y no tiene precio vigente. Biofinity sí está disponible en el catálogo activo a RD$3,650.' },
   ],
   relatedSlugs: [
     'proclear-sphere-precio-republica-dominicana',
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Proclear® Sphere</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,400</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>No disponible: producto archivado</td><td>RD$3,650</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>Aquaform Technology</td></tr>
           <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Comodidad general + oxígeno</td></tr>
@@ -65,7 +65,7 @@ export default function Page() {
 
       <p><strong>Aquaform Technology</strong>, la de Biofinity, apunta más a un balance general entre hidratación, transmisión de oxígeno y comodidad todo el día — es la razón por la que Biofinity es una de las líneas más recetadas del mundo para uso general, no específicamente para sequedad.</p>
 
-      <h2>¿Cuándo elegir Proclear?</h2>
+      <h2>Estado actual de Proclear Sphere</h2>
       <ul>
         <li>✅ Sientes los ojos resecos hacia el final del día, especialmente con A/C o pantallas</li>
         <li>✅ Ya probaste otras marcas mensuales y no te resultaron cómodas por sequedad</li>
@@ -80,10 +80,10 @@ export default function Page() {
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>
-      <p>Biofinity tiene toda la gama (Toric, XR, XR Toric, Multifocal). Proclear también ofrece <strong>Proclear Multifocal</strong>, <strong>Proclear Multifocal Toric</strong> y <strong>Proclear Multifocal XR</strong> — con el mismo enfoque en comodidad para ojo seco, ahora combinado con corrección de presbicia.</p>
+      <p>Biofinity cuenta con versiones esférica, tórica, XR y multifocal en el catálogo activo. De la familia Proclear, actualmente solo aparece Proclear Multifocal Toric; Proclear Sphere, Multifocal estándar y XR están archivados.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si tu problema principal es sequedad ocular, <strong>Proclear es la opción diseñada específicamente para eso</strong> — no lo pienses dos veces. Si tus ojos son “normales” y solo buscas la opción más recetada y con más variantes disponibles, <strong>Biofinity</strong> es la apuesta más segura.</p>
+      <p>Proclear Sphere no está disponible para nuevos pedidos. Si buscas una opción CooperVision mensual activa, consulta Biofinity a RD$3,650; si necesitas una versión tórica, revisa la ficha específica y confirma compatibilidad con tu receta.</p>
 
       <p>¿Quieres ver ambas opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>
