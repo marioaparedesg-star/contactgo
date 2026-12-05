@@ -6,6 +6,7 @@ import Link from 'next/link'
 import MailLink from '@/components/ui/MailLink'
 import { Eye, PackageCheck, Truck, Headset } from 'lucide-react'
 import type { Metadata } from 'next'
+import { CONTACTGO_INFO, getDeliveryPolicyText } from '@/lib/contactgo-policy'
 
 // canonical agregado
 export const metadata: Metadata = {
