@@ -56,7 +56,7 @@ const POSTS = [
   { slug: 'lentes-contacto-colores-precio-republica-dominicana', titulo: 'AIR OPTIX COLORS precio en RD 2026', desc: 'AIR OPTIX COLORS con y sin graduación. Precio vigente en el catálogo y 12 colores disponibles.', emoji: '🎨', cat: 'Precios', mins: 6, fecha: '2026-12-04', hot: true },
   { slug: 'bausch-lomb-ultra-precio-republica-dominicana', titulo: 'Bausch+Lomb ULTRA precio en RD 2026', desc: 'BL ULTRA esférico RD$3,750 · Astigmatism RD$4,500 · Presbyopia RD$4,750.', emoji: '💰', cat: 'Precios', mins: 6, fecha: '2026-06-20' },
   { slug: 'clariti-1-day-precio-republica-dominicana', titulo: 'clariti 1 day precio en República Dominicana 2026', desc: 'clariti 1 day esférico RD$3,255 · tórico RD$4,250 · multifocal RD$4,450. CooperVision. Entrega según tipo de lente y destino.', emoji: '💰', cat: 'Precios', mins: 5, fecha: '2026-06-20' },
-  { slug: 'acuvue-moist-1-day-precio-republica-dominicana', titulo: '1-DAY ACUVUE Moist precio en RD 2026', desc: '1-DAY ACUVUE Moist 30u RD$3,350. Moist for Astigmatism RD$5,800. J&J certificados. Entrega en 24h.', emoji: '💰', cat: 'Precios', mins: 5, fecha: '2026-06-20' },
+  { slug: 'acuvue-moist-1-day-precio-republica-dominicana', titulo: '1-DAY ACUVUE Moist precio en RD 2026', desc: '1-DAY ACUVUE Moist 30u RD$3,875. Moist for Astigmatism RD$5,800. Entrega estimada de 24 a 72 horas, según destino.', emoji: '💰', cat: 'Precios', mins: 5, fecha: '2026-06-20' },
   { slug: 'opti-free-puremoist-precio-republica-dominicana', titulo: 'Opti-Free Puremoist precio en RD 2026', desc: 'Opti-Free Puremoist RD$650. Solución multipropósito de Alcon. Transporte según destino.', emoji: '🧴', cat: 'Soluciones', mins: 5, fecha: '2026-06-20' },
   { slug: 'cuanto-cuestan-lentes-contacto-rd', titulo: '¿Cuánto cuestan los lentes de contacto en RD? Guía 2026', desc: 'Guía completa de precios de todas las marcas en República Dominicana. ACUVUE, Biofinity, Air Optix y más.', emoji: '📊', cat: 'Precios', mins: 6, fecha: '2026-01-15' },
 
@@ -87,7 +87,7 @@ const POSTS = [
   { slug: 'lentes-contacto-para-astigmatismo', titulo: 'Lentes para astigmatismo en RD — Precios y marcas 2026', desc: 'Guía completa de lentes tóricos en RD. ACUVUE, Biofinity Toric, clariti y más con precios actualizados.', emoji: '🎯', cat: 'Astigmatismo', mins: 8, fecha: '2026-05-01' },
   { slug: 'lentes-de-contacto-para-astigmatismo-rd', titulo: 'Lentes de contacto para astigmatismo en República Dominicana', desc: 'Guía de lentes tóricos en RD: cómo funcionan, marcas disponibles y por qué son diferentes a los normales.', emoji: '🎯', cat: 'Astigmatismo', mins: 6, fecha: '2026-02-20' },
   { slug: 'lentes-multifocales-presbicia-rd', titulo: 'Lentes multifocales para presbicia en RD — Guía 2026', desc: 'Todo sobre lentes de contacto multifocales en RD. Biofinity Multi, ACUVUE Multi, Proclear y más.', emoji: '🔭', cat: 'Presbicia', mins: 6, fecha: '2026-03-20' },
-  { slug: 'lentes-contacto-colores-rd', titulo: 'Lentes de contacto de colores en República Dominicana', desc: 'Air Optix Colors y Lunare — con y sin graduación. Los colores más populares y cómo elegirlos.', emoji: '🎨', cat: 'Color', mins: 4, fecha: '2026-04-01' },
+  { slug: 'lentes-contacto-colores-rd', titulo: 'Lentes de contacto de colores en República Dominicana', desc: 'AIR OPTIX COLORS de Alcon: colores disponibles, precio vigente y cómo elegirlos.', emoji: '🎨', cat: 'Color', mins: 4, fecha: '2026-04-01' },
   { slug: 'lentes-contacto-ninos-adolescentes-rd', titulo: 'Lentes de contacto para niños y adolescentes en RD', desc: 'Guía para padres: edad recomendada, tipos de lentes para jóvenes y reglas de uso seguro.', emoji: '👶', cat: 'Guías', mins: 7, fecha: '2026-04-15' },
 
   // ── CUIDADO Y MANTENIMIENTO ────────────────────────────────────────────────
@@ -96,7 +96,6 @@ const POSTS = [
 
   // ── SPRINT 3 — 15 ARTÍCULOS DE INTENCIÓN DE BÚSQUEDA ─────────────────────
   // Gotas oculares
-  { slug: 'manzanilla-sophia-precio-republica-dominicana', titulo: 'Manzanilla Sophia precio en República Dominicana 2026', desc: 'Precio de Manzanilla Sophia en RD: RD$600. Para qué sirve y si es compatible con lentes de contacto.', emoji: '🌿', cat: 'Precios', mins: 6, fecha: '2026-06-28' },
   // Lentes especializados
   { slug: 'avaira-vitality-precio-republica-dominicana', titulo: 'Avaira Vitality precio en República Dominicana 2026', desc: 'Avaira Vitality esférico y tórico: precios vigentes del catálogo de CooperVision en RD.', emoji: '💰', cat: 'Precios', mins: 6, fecha: '2026-12-04' },
   { slug: 'lentes-contacto-ojos-secos-republica-dominicana', titulo: 'Los mejores lentes de contacto para ojos secos en RD 2026', desc: 'Air Optix HydraGlyde, ACUVUE Oasys, Biofinity, BL ULTRA — los 5 mejores para sequedad ocular con ranking y precios.', emoji: '💧', cat: 'Salud ocular', mins: 9, fecha: '2026-06-28', hot: true },
