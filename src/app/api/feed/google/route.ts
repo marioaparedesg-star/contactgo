@@ -5,6 +5,15 @@ import { createClient } from '@supabase/supabase-js'
 function getSb() { return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!) }
 const BASE = 'https://www.contactgo.net'
 
+function getValidGtin(value: unknown): string {
+  const raw = String(value ?? '').replace(/[^0-9]/g, '')
+  if (![8, 12, 13, 14].includes(raw.length)) return ''
+  const digits = raw.split('').map(Number)
+  const check = digits.pop()!
+  const sum = digits.reverse().reduce((total, digit, index) => total + digit * (index % 2 === 0 ? 3 : 1), 0)
+  return check === (10 - (sum % 10)) % 10 ? raw : ''
+}
+
 export async function GET() {
   const { data: products } = await getSb()
     .from('products').select('*').eq('activo', true).or('archivado.is.null,archivado.eq.false').gt('stock', 0).order('nombre')
@@ -23,8 +32,7 @@ export async function GET() {
     const desc = (p.descripcion ?? `${tipo} ${p.marca} en República Dominicana.`).slice(0, 500)
     const esTorico = p.tipo === 'torico' || p.tipo === 'multifocal_torico' ||
       (p.tipo === 'multifocal' && /toric|tórico|torico/i.test(String(p.nombre ?? '')))
-    const gtinRaw = String(p.gtin ?? p.ean ?? p.upc ?? '').replace(/[^0-9]/g, '')
-    const gtin = [8, 12, 13, 14].includes(gtinRaw.length) ? gtinRaw : ''
+    const gtin = getValidGtin(p.gtin ?? p.ean ?? p.upc)
     const mpn = p.codigo_fabricante ? String(p.codigo_fabricante) : ''
     const identifiers = [
       ...(gtin ? [`<g:gtin>${gtin}</g:gtin>`] : []),
