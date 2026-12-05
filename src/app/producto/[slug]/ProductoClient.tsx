@@ -20,6 +20,7 @@ import SuscripcionSelector from '@/components/shop/SuscripcionSelector'
 import EntregaBadge from '@/components/shop/EntregaBadge'
 import InlineCrossSell from '@/components/shop/InlineCrossSell'
 import { getEntrega, getFechaEntrega } from '@/lib/delivery-times'
+import { CONTACTGO_INFO } from '@/lib/contactgo-policy'
 import EntregaHoy from '@/components/shop/EntregaHoy'
 import { buildSPHOptions } from '@/components/shop/SPHPicker'
 import EyeFlowSelector, { type EyeFlowState, initialEyeFlow } from '@/components/shop/EyeFlowSelector'
@@ -1065,7 +1066,7 @@ export default function ProductoClient({ product, variants }: Props) {
               <div className="grid grid-cols-2 gap-2 mt-3">
                 <div className="flex items-center gap-1.5 bg-white border border-gray-200 rounded-lg px-2.5 py-2">
                   
-                  <span className="text-[10px] text-gray-600 font-medium leading-tight">Directo del fabricante</span>
+                  <span className="text-[10px] text-gray-600 font-medium leading-tight">{CONTACTGO_INFO.brand.distribution}</span>
                 </div>
                 <div className="flex items-center gap-1.5 bg-gray-50 border border-gray-100 rounded-xl px-2.5 py-2">
                   
@@ -1277,7 +1278,7 @@ export default function ProductoClient({ product, variants }: Props) {
           <div className="hidden lg:block px-6 xl:px-8 pb-8 mt-6 space-y-6">
             <div className="grid grid-cols-4 gap-3 bg-gray-50 rounded-2xl p-4 border border-gray-100">
               {([
-                {icon:'',t:'Envío gratis',d:'Desde RD$2,500', azul:false},
+                {icon:'',t:'Envío gratis',d:`Desde RD${CONTACTGO_INFO.shipping.freeFrom.toLocaleString('es-DO')}`, azul:false},
                 {icon:null,t:'Pago AZUL',d:'100% protegido', azul:true},
                 {icon:'↩️',t:'7 días dev.',d:'Sin preguntas', azul:false},
                 {icon:'✅',t:'Originales',d:'Dist. oficial', azul:false},
