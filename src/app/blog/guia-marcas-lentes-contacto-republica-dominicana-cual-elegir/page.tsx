@@ -52,9 +52,9 @@ export default function Page() {
         </thead>
         <tbody>
           <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Marca #1 más vendida a nivel mundial</td><td>RD$3,350</td></tr>
-          <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield, anti-depósitos</td><td>RD$2,000</td></tr>
+          <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield, anti-depósitos</td><td>RD$3,700</td></tr>
           <tr><td>Bausch+Lomb</td><td>ULTRA</td><td>MoistureSeal, retención de humedad</td><td>RD$3,750</td></tr>
-          <tr><td>CooperVision</td><td>Biofinity / Proclear / clariti / Avaira</td><td>Mayor variedad de líneas y tecnologías</td><td>RD$3,000</td></tr>
+          <tr><td>CooperVision</td><td>Biofinity / Proclear / clariti / Avaira</td><td>Mayor variedad de líneas y tecnologías</td><td>RD$3,255</td></tr>
         </tbody>
       </table>
 
