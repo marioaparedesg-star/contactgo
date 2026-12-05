@@ -42,7 +42,7 @@ export default function Page() {
             "about": { "@type": "Place", "name": "Santiago Rodríguez", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
+              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en Santiago Rodríguez (Sabaneta y alrededores) según el tipo de lente y su disponibilidad. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío se calcula al momento del checkout según tu dirección exacta. Consulta el costo exacto al agregar tu dirección de entrega." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santiago Rodríguez?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
@@ -73,7 +73,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Comprar lentes de contacto en Santiago Rodríguez nunca fue tan fácil. ContactGo entrega directamente en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas — sin necesidad de visitar ninguna óptica física. Una de las provincias con menos opciones de ópticas físicas — por eso la entrega a domicilio tiene más sentido aquí. Más de 30 productos de las marcas más reconocidas del mundo, directo del fabricante, con pago 100% seguro.</p>
+          <p>Comprar lentes de contacto en Santiago Rodríguez nunca fue tan fácil. ContactGo entrega directamente en Santiago Rodríguez (Sabaneta y alrededores) según el tipo de lente y su disponibilidad — sin necesidad de visitar ninguna óptica física. Una de las provincias con menos opciones de ópticas físicas — por eso la entrega a domicilio tiene más sentido aquí. Más de 30 productos de las marcas más reconocidas del mundo, directo del fabricante, con pago 100% seguro.</p>
 
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Productos más vendidos disponibles en Santiago Rodríguez</h2>
@@ -109,7 +109,7 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Preguntas frecuentes — Entrega en Santiago Rodríguez</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Hacen entrega en Santiago Rodríguez?', a: 'Sí. ContactGo entrega lentes de contacto en Santiago Rodríguez (Sabaneta y alrededores) en 24-72 horas hábiles.' },
+                { q: '¿Hacen entrega en Santiago Rodríguez?', a: 'Sí. ContactGo entrega lentes de contacto en Santiago Rodríguez (Sabaneta y alrededores) según el tipo de lente y su disponibilidad.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
                 { q: '¿Cuánto tarda la entrega?', a: 'Entre 24 y 48 horas hábiles para la mayoría de los pedidos. Pedidos antes de las 3pm suelen salir el mismo día.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
