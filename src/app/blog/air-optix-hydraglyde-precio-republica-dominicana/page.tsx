@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const PRECIOS = [
-    { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: 4375, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
-    { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: 7250, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
+    { nombre: 'AIR OPTIX® plus HydraGlyde® Esférico 6u', precio: 3700, tipo: 'Mensual', link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+    { nombre: 'AIR OPTIX® plus HydraGlyde® Multifocal 6u', precio: 6500, tipo: 'Mensual', link: '/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana' },
     { nombre: 'AIR OPTIX® COLORS 2u', precio: 1990, tipo: 'Mensual', link: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
   ]
 
@@ -44,7 +44,7 @@ export default function Page() {
             "description": "Precio actual, disponibilidad y guía completa de Air Optix Plus HydraGlyde en RD.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
-            "datePublished": "2026-06-15", "dateModified": "2026-11-24",
+            "datePublished": "2026-06-15", "dateModified": "2026-12-04",
             "url": "https://www.contactgo.net/blog/air-optix-hydraglyde-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "Product",
             "name": "AIR OPTIX® plus HydraGlyde®",
@@ -80,7 +80,7 @@ export default function Page() {
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Precios consultados el 24 de noviembre de 2026 · Entrega según tipo de lente y destino</p>
+            <p className="text-xs text-gray-500">Precios consultados el 4 de diciembre de 2026 · Entrega según tipo de lente y destino</p>
           </div>
         </div>
 
@@ -91,7 +91,7 @@ export default function Page() {
             <span className="text-4xl font-black text-gray-900">RD$3,700</span>
             <span className="text-gray-500 text-sm">caja de 6 lentes</span>
           </div>
-          <p className="text-xs text-gray-500 mt-1">≈ RD$729 por lente · Lente mensual por ojo</p>
+          <p className="text-xs text-gray-500 mt-1">≈ RD$617 por lente · Lente mensual por ojo</p>
           <div className="flex flex-col sm:flex-row gap-2 mt-4">
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana"
               className="flex-1 bg-teal-600 text-white font-bold px-5 py-3 rounded-xl text-sm text-center hover:bg-teal-700 transition-colors">
@@ -229,8 +229,8 @@ export default function Page() {
                     ['Material', 'Lotrafilcon B', 'Senofilcon A'],
                     ['Dk/t (oxígeno)', '138', '147'],
                     ['Tecnología', 'HydraGlyde + SmartShield', 'HYDRACLEAR Plus'],
-                    ['Precio en RD', 'RD$3,700 (6u)', 'RD$3,350 (6u)'],
-                    ['Precio por día de uso', '~RD$73', '~RD$92'],
+                    ['Precio en RD', 'RD$3,700 (6u)', 'RD$3,875 (6u)'],
+                    ['Precio por día de uso', '~RD$41', '~RD$92'],
                     ['Mejor para', 'Uso diario extendido, pantallas', 'Sensibilidad, cambio frecuente'],
                   ].map(([c, ao, ac], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -318,8 +318,8 @@ export default function Page() {
         </div>
 
         <div className="mt-8 bg-gradient-to-br from-teal-50 to-blue-50 border border-teal-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Air Optix HydraGlyde — en tu puerta en 24h</h3>
-          <p className="text-sm text-gray-600 mb-4">directo del fabricante de Alcon · Directo del fabricante · Entrega en toda República Dominicana</p>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Air Optix HydraGlyde — entrega estimada de 24 a 72 horas</h3>
+          <p className="text-sm text-gray-600 mb-4">producto sellado de Alcon · Entrega estimada según destino y disponibilidad</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana"
               className="inline-flex items-center justify-center gap-2 bg-teal-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-700 transition-colors text-sm">
