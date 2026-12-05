@@ -29,7 +29,7 @@ export default function EnviosPage() {
           {/* Tiempos */}
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">⏱️ Tiempos de entrega por tipo de lente</h2>
-            <p className="text-gray-500 text-sm mb-4">Los plazos se aplican de forma uniforme en todo el país y dependen del tipo de lente.</p>
+            <p className="text-gray-500 text-sm mb-4">Los plazos son estimados y pueden variar según la ciudad, la disponibilidad del producto y la coordinación logística.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
                 <p className="font-bold text-green-800 text-lg mb-1">🚀 24 a 72 horas</p>
@@ -62,7 +62,7 @@ export default function EnviosPage() {
           {/* Zonas */}
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">📍 Costo de envío por zona</h2>
-            <p className="text-gray-500 text-sm mb-4">El costo se calcula por zona. El plazo depende del tipo de producto y se aplica en todo el país. Los pedidos recibidos en fines de semana o feriados comienzan a procesarse el próximo día laborable.</p>
+            <p className="text-gray-500 text-sm mb-4">El costo se calcula por zona. El plazo depende del tipo de producto, la ciudad y la disponibilidad. Los pedidos recibidos en fines de semana o feriados comienzan a procesarse el próximo día laborable.</p>
             <div className="bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-sm">
               {[
                 { zona: 'Santo Domingo y Gran Santo Domingo', costo: 'RD$250' },
