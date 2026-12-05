@@ -44,7 +44,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Son mejores los lentes diarios o mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (no necesitan limpieza), ideales para uso 4-5 días por semana o personas con alergias. Los mensuales tienen menor coste diario y son ideales para uso diario intensivo." } },
-              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,255-3,390 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. El coste anual de los diarios suele ser 4-5 veces mayor que los mensuales." } },
+              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,255-3,390 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. Los diarios suelen requerir más cajas; los mensuales requieren solución y cuidados adecuados." } },
               { "@type": "Question", "name": "¿Los lentes diarios son más saludables?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en general. Al usar un lente nuevo cada día, eliminamos la acumulación de depósitos de proteínas y bacterias. Son especialmente recomendados para personas con alergias, ojos secos o tendencia a infecciones." } }
             ]
           },
@@ -286,7 +286,7 @@ export default function Page() {
           {/* Quincenales */}
           <section id="quincenales">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Y los quincenales? La opción intermedia</h2>
-            <p>Los lentes quincenales como ACUVUE OASYS (RD$3,500) y Avaira Vitality (RD$3,350) se cambian cada 14 días. Ofrecen un equilibrio entre los diarios y los mensuales:</p>
+            <p>Los lentes quincenales disponibles incluyen ACUVUE OASYS (RD$3,500) y Avaira Vitality (RD$3,350); ambos se reemplazan cada 14 días. Ofrecen un equilibrio entre los diarios y los mensuales:</p>
             <ul className="mt-3 space-y-1.5 text-sm">
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más higiénicos que los mensuales (menor acumulación de depósitos)</li>
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más económicos que los diarios</li>
