@@ -26,8 +26,8 @@ export default function Page() {
     { nombre: 'ACUVUE® 2 (6u)', tipo: 'Quincenal esférico', precio: 3600, link: '/producto/acuvue-2-lentes-contacto-quincenales-dominicana', disponible: false },
     { nombre: '1-DAY ACUVUE® Moist® (30u)', tipo: 'Diario esférico', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana', disponible: true },
     { nombre: 'ACUVUE® Oasys® Astigmatismo (6u)', tipo: 'Quincenal tórico', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', disponible: true },
-    { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: 6250, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
-    { nombre: 'ACUVUE® Oasys® Multifocal (6u)', tipo: 'Quincenal multifocal', precio: 8200, link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana', disponible: true },
+    { nombre: '1-DAY MOIST® Astigmatismo (30u)', tipo: 'Diario tórico', precio: 5800, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', disponible: true },
+    { nombre: 'ACUVUE® Oasys® Multifocal (6u)', tipo: 'Quincenal multifocal', precio: 5900, link: '/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana', disponible: true },
   ]
 
   return (
