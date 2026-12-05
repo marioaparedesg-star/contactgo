@@ -6,8 +6,13 @@ function getSb() { return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, pr
 
 export async function POST(req: NextRequest) {
   // Seguridad: origin + rate limit
-  const guardErr = guardRequest(req, { limitPerMin: 10 })
+  const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: false })
   if (guardErr) return guardErr
+  const expectedSecret = process.env.CRON_SECRET
+  const providedSecret = req.headers.get('x-internal-secret')
+  if (!expectedSecret || !providedSecret || providedSecret !== expectedSecret) {
+    return NextResponse.json({ error: 'No autorizado' }, { status: 401 })
+  }
   const ip = getIP(req)
 
 
@@ -16,10 +21,13 @@ export async function POST(req: NextRequest) {
     if (!order_id) return NextResponse.json({ error: 'order_id requerido' }, { status: 400 })
 
     const { data: order } = await getSb().from('orders')
-      .select('id, user_id, cliente_email, cliente_nombre, cliente_telefono, fecha')
+      .select('id, user_id, cliente_email, cliente_nombre, cliente_telefono, fecha, pagado_en, pago_estado, estado, es_prueba')
       .eq('id', order_id).single()
 
     if (!order) return NextResponse.json({ error: 'Pedido no encontrado' }, { status: 404 })
+    if (order.pago_estado !== 'pagado' || order.es_prueba === true || order.estado === 'cancelado') {
+      return NextResponse.json({ ok: true, registros: 0, skipped: 'pedido_no_pagado_o_prueba' })
+    }
 
     // ── Idempotencia: si ya se registraron recordatorios de recompra para
     // este pedido (por ejemplo, ya se llamó desde /confirmacion y ahora se
@@ -53,7 +61,7 @@ export async function POST(req: NextRequest) {
 
     if (!items?.length) return NextResponse.json({ ok: true, registros: 0 })
 
-    const fechaCompra = new Date(order.fecha || new Date())
+    const fechaCompra = new Date(order.pagado_en || order.fecha || new Date())
     const registros = []
 
     for (const item of items) {
