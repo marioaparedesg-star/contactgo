@@ -15,9 +15,9 @@ const meta: BlogMeta = {
     { q: '¿Cuál es la mejor marca de lentes de contacto en RD?',
       a: 'No existe una "mejor" marca universal — depende de tu graduación, sensibilidad ocular y presupuesto. ACUVUE y AIR OPTIX son las más reconocidas mundialmente; CooperVision (Biofinity, clariti) ofrece muy buena relación calidad-precio; Bausch+Lomb es sólida para ojo seco. Lo ideal es probar y ver cuál se adapta mejor a ti.' },
     { q: '¿Cuánto cuestan los lentes de contacto en RD en 2026?',
-      a: 'Varía mucho según el tipo: esféricos simples desde RD$3,000, tóricos (astigmatismo) desde RD$3,900, multifocales (presbicia) desde RD$4,450, y de color desde RD$2,000. El precio depende de la marca, si es diario/quincenal/mensual, y si necesitas corrección especial.' },
+      a: 'Varía mucho según el tipo: esféricos desde RD$3,255, tóricos (astigmatismo) desde RD$4,250, multifocales (presbicia) desde RD$4,450, y de color desde RD$1,990. El precio depende de la marca, si es diario/quincenal/mensual, y si necesitas corrección especial.' },
     { q: '¿Es mejor comprar lentes de contacto en óptica física o en línea en RD?',
-      a: 'Ambas opciones son válidas. Una óptica física ofrece examen visual presencial; una tienda online especializada suele tener mejores precios (menos costos fijos de local) y comodidad de entrega a domicilio. Lo importante es que ambas trabajen con distribuidores autorizados de marcas originales.' },
+      a: 'Ambas opciones son válidas. Una óptica física ofrece examen visual presencial; una tienda online especializada puede ser más conveniente si ya tienes una receta vigente y comparas precio, disponibilidad y entrega y comodidad de entrega a domicilio. Lo importante es que ambas trabajen con distribuidores autorizados de marcas originales.' },
   ],
   relatedSlugs: [
     'mejores-lentes-de-contacto-republica-dominicana-2026',
@@ -63,10 +63,10 @@ export default function Page() {
       </ul>
 
       <h2>3. ¿Cuánto cuestan los lentes de contacto en RD?</h2>
-      <p>Los precios varían según tipo y marca — desde lentes de color sin graduación por RD$2,000, hasta multifocales especializados que superan los RD$12,000. Revisa nuestra guía detallada de <Link href="/blog/cuanto-cuestan-lentes-contacto-rd">precios de lentes de contacto en RD</Link> para un desglose completo por categoría.</p>
+      <p>Los precios varían según tipo y marca — desde lentes de color por RD$1,990, hasta multifocales especializados que superan los RD$12,000. Revisa nuestra guía detallada de <Link href="/blog/cuanto-cuestan-lentes-contacto-rd">precios de lentes de contacto en RD</Link> para un desglose completo por categoría.</p>
 
       <h2>4. Cómo comprar: óptica física vs. tienda online</h2>
-      <p>Ambas opciones tienen sentido según tu situación. Una óptica física te permite un examen visual presencial completo. Una tienda especializada online, como ContactGo, suele ofrecer mejores precios (sin el costo fijo de un local comercial) y la comodidad de recibir en tu puerta en 24-48h. Puedes comprar directo en la web o <Link href="/blog/lentes-contacto-por-whatsapp-como-comprar-rd">por WhatsApp</Link>, según lo que prefieras.</p>
+      <p>Ambas opciones tienen sentido según tu situación. Una óptica física te permite un examen visual presencial completo. Una tienda especializada online, como ContactGo, permite comparar precios, disponibilidad y entrega sin desplazarte y la comodidad de recibir en tu puerta en 24 a 72 horas. Puedes comprar directo en la web o <Link href="/blog/lentes-contacto-por-whatsapp-como-comprar-rd">por WhatsApp</Link>, según lo que prefieras.</p>
 
       <h2>5. Cómo saber qué necesitas según tu receta</h2>
       <p>Tu receta tiene valores clave: <strong>SPH</strong> (esfera, tu graduación principal), <strong>CYL/EJE</strong> (si tienes astigmatismo), y <strong>ADD</strong> (si tienes presbicia). Si no sabes interpretarla, revisa nuestra guía de <Link href="/blog/como-leer-receta-optica-rd">cómo leer tu receta óptica</Link>, o usa nuestra <Link href="/receta">calculadora gratuita</Link> que te recomienda el producto exacto según tus valores.</p>
