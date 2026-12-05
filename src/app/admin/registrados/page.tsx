@@ -90,8 +90,7 @@ export default function RegistradosPage() {
           }
         }))
         setLoading(false)
-      })
-      .catch((error:any) => {
+      }, (error:any) => {
         console.error('[admin/registrados] Error inesperado:', error)
         setLoadError('Ocurrió un error al cargar los clientes registrados.')
         setLoading(false)
