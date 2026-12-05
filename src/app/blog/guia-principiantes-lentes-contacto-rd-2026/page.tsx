@@ -17,9 +17,9 @@ const meta: BlogMeta = {
     { q: '¿Duele ponerse los lentes de contacto por primera vez?',
       a: 'No duele — pero es raro al principio. Sientes el lente como una pestaña extraña por unos segundos hasta que el ojo se acostumbra. Con práctica de 3-4 días, no lo sientes en absoluto. Si sientes dolor real (no molestia), retira el lente inmediatamente: puede estar al revés o tener una impureza.' },
     { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
-      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. Cuesta RD$800-1,500 la consulta.' },
+      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. El costo de la evaluación depende del centro y del profesional.' },
     { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$3,875 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$3,650 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) desde RD$650 y un estuche de lentes RD$150.' },
+      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$3,875 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$3,650 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) desde RD$650 y un estuche de lentes, si lo necesitas.' },
   ],
   relatedSlugs: [
     'primeros-pasos-lentes-contacto-rd',
@@ -57,7 +57,7 @@ export default function Page() {
         <li><strong>Diámetro (DIA):</strong> tamaño del lente. Suele ser 14.0 a 14.5.</li>
       </ul>
 
-      <p>Si tienes receta reciente de gafas (menos de 12 meses), puedes usarla temporalmente asumiendo curvatura estándar. Pero lo ideal es visitar un óptico para una &quot;adaptación&quot; formal de lentes de contacto — cuesta RD$800-1,500 en RD y toma 30 minutos.</p>
+      <p>Si tienes receta reciente de gafas (menos de 12 meses), puedes usarla temporalmente asumiendo curvatura estándar. Pero lo ideal es visitar un óptico para una &quot;adaptación&quot; formal de lentes de contacto — el costo y la duración dependen del centro y del profesional.</p>
 
       <p>Si ya tienes tu receta de gafas y quieres saber qué lentes de contacto corresponden, usa nuestra <Link href="/receta">calculadora gratuita</Link>: ingresas tu graduación y te dice los productos compatibles con precios reales.</p>
 
@@ -85,7 +85,7 @@ export default function Page() {
         <li>❌ Necesitas comprar solución multipropósito</li>
         <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
       </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,217. Un año ~ RD$14,600 + solución RD$12,000 = <strong>RD$22,400 anuales (estimado, según consumo de solución)</strong>.</p>
+      <p><strong>Costo:</strong> caja de 6 lentes = 3 meses. Un mes ~ RD$1,217. Un año ~ RD$14,600 en lentes. Añade la solución según consumo; una botella de RD$650 al mes representaría unos RD$7,800 al año.</p>
 
       <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
 
