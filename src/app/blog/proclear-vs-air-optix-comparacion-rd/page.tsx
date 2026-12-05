@@ -5,15 +5,15 @@ import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 
 const meta: BlogMeta = {
   slug: 'proclear-vs-air-optix-comparacion-rd',
-  title: 'Proclear vs Air Optix HydraGlyde — Comparación Completa RD 2026',
-  h1: 'Proclear vs Air Optix: ojo seco vs anti-depósitos',
-  description: 'CooperVision vs Alcon — dos enfoques distintos para dos problemas distintos. Comparamos precio y tecnología para que elijas según tu necesidad real. Precios reales RD 2026.',
+  title: 'Proclear Sphere vs Air Optix HydraGlyde: disponibilidad actual en RD',
+  h1: 'Proclear Sphere vs Air Optix: diferencias y disponibilidad actual',
+  description: 'Proclear Sphere está archivado y no aparece en el catálogo activo. Conoce sus características y consulta Air Optix HydraGlyde, disponible en ContactGo a RD$3,700.',
   publishedAt: '2026-09-04',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Proclear o Air Optix?',
-      a: 'Proclear Sphere es más económico: RD$3,400 la caja de 6, frente a RD$3,700 de Air Optix plus HydraGlyde.' },
+      a: 'Proclear Sphere está archivado y no tiene precio vigente. Air Optix plus HydraGlyde sí aparece en el catálogo activo a RD$3,700.' },
     { q: '¿Proclear sirve si no tengo ojo seco?',
       a: 'Sí — Proclear funciona bien para cualquier usuario, simplemente está optimizada específicamente para comodidad en sequedad ocular. Si no tienes ese problema, sigue siendo una opción sólida y económica.' },
     { q: '¿Air Optix es mejor si tengo alergias estacionales?',
@@ -44,7 +44,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Proclear® Sphere</th><th>Air Optix® plus HydraGlyde®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,400</td><td>RD$3,700</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>No disponible: producto archivado</td><td>RD$3,700</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>SmartShield® + HydraGlyde®</td></tr>
           <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Repeler depósitos</td></tr>
@@ -55,7 +55,7 @@ export default function Page() {
       <h2>Dos soluciones a problemas distintos</h2>
       <p>PC Technology™ imita la estructura de la membrana celular natural del ojo, atrayendo y reteniendo humedad de forma biomimética — es la razón por la que Proclear tiene indicación específica para comodidad en sequedad ocular. SmartShield, en cambio, crea una capa que repele activamente grasa, proteína y maquillaje de la superficie del lente durante todo el mes de uso.</p>
 
-      <h2>¿Cuándo elegir Proclear?</h2>
+      <h2>Estado actual de Proclear Sphere</h2>
       <ul>
         <li>✅ Sientes resequedad hacia el final del día</li>
         <li>✅ Buscas el precio más bajo entre las dos opciones</li>
@@ -70,7 +70,7 @@ export default function Page() {
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si tu problema principal es sequedad, <strong>Proclear</strong> fue diseñada exactamente para eso — y además es la más económica de las dos. Si tu prioridad es mantener el lente “limpio” todo el mes en un ambiente con polvo o maquillaje, <strong>Air Optix</strong> tiene la ventaja técnica.</p>
+      <p>Proclear Sphere no está disponible para nuevos pedidos en ContactGo. Si buscas una opción mensual activa, puedes consultar Air Optix plus HydraGlyde a RD$3,700 o Biofinity a RD$3,650. La elección debe basarse en tu receta y adaptación profesional.</p>
       <p>¿Quieres ver ambas con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
     </BlogArticle>
   )
