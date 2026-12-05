@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Devoluciones y Garantías | ContactGo RD',
-  description: 'Política de devoluciones y garantías de ContactGo. Directo del fabricante con respaldo de marca.',
+  description: 'Política de devoluciones y garantías de ContactGo. a través de canales de distribución autorizados con respaldo de marca.',
   alternates: { canonical: 'https://www.contactgo.net/ayuda/devoluciones' },
   openGraph: {
     title: 'Devoluciones y Garantías | ContactGo RD',
-    description: 'Política de devoluciones y garantías de ContactGo. Directo del fabricante con respaldo de marca.',
+    description: 'Política de devoluciones y garantías de ContactGo. a través de canales de distribución autorizados con respaldo de marca.',
     url: 'https://www.contactgo.net/ayuda/devoluciones',
     locale: 'es_DO',
     siteName: 'ContactGo',
