@@ -80,7 +80,7 @@ export default function Page() {
                   { nombre: 'Acuvue Moist (30u)', tienda_fisica: 'RD$4,166', online: 'RD$3,350' },
                   { nombre: 'Acuvue Oasys (6u)', tienda_fisica: 'RD$4,166', online: 'RD$3,500' },
                   { nombre: 'Air Optix HydraGlyde', tienda_fisica: 'RD$4,704', online: 'RD$3,700' },
-                  { nombre: 'Biofinity mensual', tienda_fisica: 'RD$5,107', online: 'RD$4,750' },
+                  { nombre: 'Biofinity mensual', tienda_fisica: 'RD$5,107', online: 'RD$3,650' },
                   { nombre: 'Air Optix Colors', tienda_fisica: 'RD$2,822', online: 'RD$1,990' },
                 ].map(r => (
                   <tr key={r.nombre} className="border-b border-green-100">
@@ -173,11 +173,11 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los precios van desde RD$2,250 (Lunare color) hasta RD$20,000 (Proclear Multifocal Toric). Los más populares: ACUVUE Oasys RD$3,500, Biofinity RD$3,650, Air Optix HydraGlyde RD$3,700.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En el catálogo activo: AIR OPTIX COLORS RD$1,990, ACUVUE OASYS RD$3,500, Biofinity RD$3,650, Air Optix HydraGlyde RD$3,700 y Proclear Multifocal Toric RD$12,000. Los precios se muestran en las fichas vigentes.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué lentes de contacto son más baratos en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Los más accesibles en ContactGo son Lunare Tri-Kolor a RD$2,250, ACUVUE 2 a RD$3,600, Avaira Vitality esférico a RD$3,350 y 1-DAY ACUVUE Moist a RD$3,350. Los plazos dependen del producto y destino: esféricos 24–48 h en Santo Domingo y 24–72 h en el interior; colores al siguiente día laborable.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Entre las opciones activas de menor precio están AIR OPTIX COLORS a RD$1,990, Avaira Vitality esférico a RD$3,350, 1-DAY ACUVUE Moist a RD$3,350 y ACUVUE OASYS a RD$3,500. Lunare Tri-Kolor y ACUVUE 2 están archivados y no forman parte del catálogo activo. Los plazos dependen del producto y destino: esféricos 24–48 h en Santo Domingo y 24–72 h en el interior; colores al siguiente día laborable.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Por qué hay tanta diferencia de precios entre marcas?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
