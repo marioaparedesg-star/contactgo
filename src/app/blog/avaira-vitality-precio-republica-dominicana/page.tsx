@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Avaira Vitality® precio en República Dominicana 2026',
-    description: 'Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,875. Lentes mensuales CooperVision certificados. Esféricos: 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país · Tóricos: 25–45 días en toda República Dominicana.',
+    description: 'Precios de Avaira Vitality en el catálogo ContactGo. Consulta la ficha de cada presentación para ver el precio y plazo vigentes.',
     url: 'https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Avaira Vitality® precio en República Dominicana 2026' }],
@@ -155,7 +155,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Avaira Vitality certificados en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo tienes Avaira Vitality y Avaira Vitality Toric a través de canales de distribución autorizados de CooperVision con entrega en 24–48 horas en Santo Domingo y Santiago; 24–72 horas en el resto del país para Avaira Vitality esférico; 25 a 45 días para Avaira Vitality Toric. Pago seguro con AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo tienes Avaira Vitality y Avaira Vitality Toric a través de canales de distribución autorizados de CooperVision. {getDeliveryPolicyText()} Pago seguro con AZUL/Banco Popular.</p>
           </details>
             </div>
           </section>
