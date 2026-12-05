@@ -135,7 +135,7 @@ export default function DormirConLentesPage() {
 
           <section className="mt-10 bg-gradient-to-br from-teal-500 to-teal-600 rounded-2xl p-6 text-white text-center">
             <h3 className="font-black text-xl mb-2">¿Buscas lentes más seguros para tu rutina?</h3>
-            <p className="text-white/80 text-sm mb-5">Lentes diarios de silicona hidrogel con entrega en 24–48h en toda la República Dominicana.</p>
+            <p className="text-white/80 text-sm mb-5">Lentes diarios de silicona hidrogel con entrega en 24 a 72 horas en toda la República Dominicana.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/catalogo?tipo=esferico" className="inline-block bg-white text-primary-700 font-black px-6 py-3 rounded-xl text-sm hover:bg-gray-50 transition-colors">Ver lentes diarios →</Link>
               <Link href="/receta" className="inline-block border border-white/40 text-white font-semibold px-6 py-3 rounded-xl text-sm hover:bg-white/10 transition-colors">Subir mi receta</Link>
@@ -160,9 +160,9 @@ export default function DormirConLentesPage() {
         <div className="mt-6 p-4 bg-gray-50 rounded-2xl">
           <p className="text-sm font-bold text-gray-900 mb-3">Productos recomendados en ContactGo</p>
           <div className="grid gap-2">
-            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,350</Link>
+            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,875</Link>
             <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual alto oxígeno desde RD$3,650</Link>
-            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$4,375</Link>
+            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$3,700</Link>
           </div>
         </div>
       </main>
