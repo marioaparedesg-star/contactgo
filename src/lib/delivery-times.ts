@@ -3,7 +3,8 @@
  * Zona comercial: República Dominicana. Corte: 15:00 (America/Santo_Domingo).
  *
  * Reglas:
- * - Esféricos/color: 1–3 días laborables desde el inicio de procesamiento.
+ * - Color: siguiente día laborable desde el inicio de procesamiento.
+ * - Esféricos: 1–3 días laborables desde el inicio de procesamiento.
  * - Multifocales: 1–5 días laborables desde el inicio de procesamiento.
  * - Tóricos: 25–45 días calendario desde el inicio de procesamiento.
  * - Soluciones/gotas: 1 día laborable.
@@ -23,6 +24,11 @@ export interface EntregaInfo {
 const T_24H: EntregaInfo = {
   etiqueta: 'Entrega de 24 horas',
   detalle: 'Entrega estimada de 1 día laborable.',
+  dias_min: 1, dias_max: 1, especial: false, icono: '📦',
+}
+const T_COLOR: EntregaInfo = {
+  etiqueta: 'Entrega al siguiente día hábil',
+  detalle: 'Entrega estimada para el siguiente día laborable.',
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
@@ -46,7 +52,8 @@ export function getEntrega(tipo: string, nombre = '', _sph?: string | number | n
   if (tipo === 'multifocal' && /toric|tórico|torico/i.test(nombre)) return T_TORICO
   if (tipo === 'torico') return T_TORICO
   if (tipo === 'multifocal') return T_MULTIFOCAL
-  if (tipo === 'esferico' || tipo === 'color') return T_24_72H
+  if (tipo === 'color') return T_COLOR
+  if (tipo === 'esferico') return T_24_72H
   if (tipo === 'solucion' || tipo === 'gota') return T_24H
   return {
     etiqueta: 'Consultar disponibilidad',
