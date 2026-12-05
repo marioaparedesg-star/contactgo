@@ -68,7 +68,7 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
-    const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: false })
+    const guardErr = guardRequest(req, { limitPerMin: 30, requireOrigin: true })
     if (guardErr) return guardErr
 
     const auth = await requireAdmin()
@@ -149,6 +149,28 @@ export async function POST(req: NextRequest) {
     if (accion === 'agregar_item') {
       const { product_id, cantidad = 1, precio: precioOverride } = body
       if (!product_id) return NextResponse.json({ error: 'product_id requerido' }, { status: 400 })
+      const cantidadFinal = Number(cantidad)
+      if (!Number.isSafeInteger(cantidadFinal) || cantidadFinal < 1 || cantidadFinal > 100) {
+        return NextResponse.json({ error: 'La cantidad debe ser un entero entre 1 y 100' }, { status: 400 })
+      }
+      if (precioOverride != null && (!Number.isFinite(Number(precioOverride)) || Number(precioOverride) < 0)) {
+        return NextResponse.json({ error: 'El precio indicado no es válido' }, { status: 400 })
+      }
+
+      // Caso 1: la orden ya existe. El RPC actualiza artículo, subtotal y total en una transacción.
+      if (order_id) {
+        const { data: result, error: rpcError } = await sb.rpc('admin_add_order_item', {
+          p_order_id: order_id,
+          p_product_id: product_id,
+          p_cantidad: cantidadFinal,
+          p_precio: precioOverride == null ? null : Number(precioOverride),
+        })
+        if (rpcError) {
+          const status = rpcError.code === 'P0002' ? 404 : rpcError.code === '22023' ? 400 : rpcError.code === '55000' ? 409 : 500
+          return NextResponse.json({ error: rpcError.message }, { status })
+        }
+        return NextResponse.json({ ok: true, tipo: 'orden', ...result })
+      }
 
       const { data: producto, error: prodErr } = await sb
         .from('products')
@@ -156,46 +178,7 @@ export async function POST(req: NextRequest) {
         .eq('id', product_id)
         .single()
       if (prodErr || !producto) return NextResponse.json({ error: 'Producto no encontrado' }, { status: 404 })
-
-      const precioFinal = precioOverride != null && Number(precioOverride) > 0 ? Number(precioOverride) : Number(producto.precio)
-      const cantidadFinal = Math.max(1, Number(cantidad))
-
-      // Caso 1: la orden ya existe (el cliente ya llenó sus datos)
-      if (order_id) {
-        const { data: order, error: orderErr } = await sb
-          .from('orders')
-          .select('id, numero_orden, subtotal, envio, total, pago_estado, cliente_telefono, cliente_nombre')
-          .eq('id', order_id)
-          .single()
-        if (orderErr || !order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
-        if (order.pago_estado === 'pagado') {
-          return NextResponse.json({ error: 'Esta orden ya está pagada — no se puede modificar. Crea un pedido nuevo para productos adicionales.' }, { status: 409 })
-        }
-
-        const { error: itemErr } = await sb.from('order_items').insert({
-          order_id: order.id,
-          product_id: producto.id,
-          nombre: producto.nombre,
-          precio: precioFinal,
-          precio_original: Number(producto.precio),
-          descuento_pct: 0,
-          cantidad: cantidadFinal,
-        })
-        if (itemErr) return NextResponse.json({ error: itemErr.message }, { status: 500 })
-
-        // Recalcular subtotal/total desde order_items (fuente de verdad)
-        const { data: allItems } = await sb.from('order_items').select('precio, cantidad').eq('order_id', order.id)
-        const nuevoSubtotal = (allItems ?? []).reduce((s, i) => s + Number(i.precio) * Number(i.cantidad), 0)
-        const nuevoTotal = nuevoSubtotal + Number(order.envio ?? 0)
-
-        const { error: updErr } = await sb.from('orders').update({ subtotal: nuevoSubtotal, total: nuevoTotal }).eq('id', order.id)
-        if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
-
-        return NextResponse.json({
-          ok: true, tipo: 'orden', numero_orden: order.numero_orden,
-          total: nuevoTotal, cliente_telefono: order.cliente_telefono, cliente_nombre: order.cliente_nombre,
-        })
-      }
+      const precioFinal = precioOverride != null ? Number(precioOverride) : Number(producto.precio)
 
       // Caso 2: el link todavía está pendiente (el cliente aún no llenó el formulario)
       if (link_id) {
@@ -238,30 +221,15 @@ export async function POST(req: NextRequest) {
 
       if (order_id) {
         if (!item_id) return NextResponse.json({ error: 'item_id requerido' }, { status: 400 })
-
-        const { data: order, error: orderErr } = await sb
-          .from('orders').select('id, envio, pago_estado').eq('id', order_id).single()
-        if (orderErr || !order) return NextResponse.json({ error: 'Orden no encontrada' }, { status: 404 })
-        if (order.pago_estado === 'pagado') {
-          return NextResponse.json({ error: 'Esta orden ya está pagada — no se puede modificar.' }, { status: 409 })
+        const { data: result, error: rpcError } = await sb.rpc('admin_remove_order_item', {
+          p_order_id: order_id,
+          p_item_id: item_id,
+        })
+        if (rpcError) {
+          const status = rpcError.code === 'P0002' ? 404 : rpcError.code === '22023' ? 400 : rpcError.code === '55000' ? 409 : 500
+          return NextResponse.json({ error: rpcError.message }, { status })
         }
-
-        const { data: allItems } = await sb.from('order_items').select('id, precio, cantidad').eq('order_id', order_id)
-        if ((allItems ?? []).length <= 1) {
-          return NextResponse.json({ error: 'No puedes quitar el único producto del pedido. Cancela el pedido en su lugar.' }, { status: 400 })
-        }
-
-        const { error: delErr } = await sb.from('order_items').delete().eq('id', item_id).eq('order_id', order_id)
-        if (delErr) return NextResponse.json({ error: delErr.message }, { status: 500 })
-
-        const restantes = (allItems ?? []).filter(i => i.id !== item_id)
-        const nuevoSubtotal = restantes.reduce((s, i) => s + Number(i.precio) * Number(i.cantidad), 0)
-        const nuevoTotal = nuevoSubtotal + Number(order.envio ?? 0)
-
-        const { error: updErr } = await sb.from('orders').update({ subtotal: nuevoSubtotal, total: nuevoTotal }).eq('id', order_id)
-        if (updErr) return NextResponse.json({ error: updErr.message }, { status: 500 })
-
-        return NextResponse.json({ ok: true, total: nuevoTotal })
+        return NextResponse.json({ ok: true, ...result })
       }
 
       if (link_id) {
