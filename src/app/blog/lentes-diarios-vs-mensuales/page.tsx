@@ -35,7 +35,7 @@ export default function Page() {
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net/autor/equipo-contactgo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-01",
-            "dateModified": "2026-06-27",
+            "dateModified": "2026-12-05",
             "url": "https://www.contactgo.net/blog/lentes-diarios-vs-mensuales",
             "inLanguage": "es-DO"
           },
@@ -44,7 +44,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Son mejores los lentes diarios o mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (no necesitan limpieza), ideales para uso 4-5 días por semana o personas con alergias. Los mensuales tienen menor coste diario y son ideales para uso diario intensivo." } },
-              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,000-3,390 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. El coste anual de los diarios suele ser 4-5 veces mayor que los mensuales." } },
+              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,255-3,390 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. El coste anual de los diarios suele ser 4-5 veces mayor que los mensuales." } },
               { "@type": "Question", "name": "¿Los lentes diarios son más saludables?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en general. Al usar un lente nuevo cada día, eliminamos la acumulación de depósitos de proteínas y bacterias. Son especialmente recomendados para personas con alergias, ojos secos o tendencia a infecciones." } }
             ]
           },
@@ -131,8 +131,8 @@ export default function Page() {
                     ['Necesita solución', '❌ No', '✅ Sí (RD$650+/mes)'],
                     ['Necesita estuche', '❌ No', '✅ Sí'],
                     ['Higiene', '⭐⭐⭐⭐⭐ Máxima', '⭐⭐⭐⭐ Muy buena'],
-                    ['Coste/caja', 'RD$3,000-3,390 (30u)', 'RD$3,350-4,200 (6u)'],
-                    ['Coste anual estimado', 'RD$73,200-80,400', 'RD$14,600-18,000'],
+                    ['Coste/caja', 'RD$3,255-3,390 (30u)', 'RD$3,350-3,750 (6u esféricos)'],
+                    ['Coste anual estimado', 'RD$78,120-81,360', 'RD$14,600-18,000'],
                     ['Ideal para alergias', '✅ Muy recomendado', '⚠️ Aceptable'],
                     ['Para ojos secos', '✅ Buena opción', '✅ Silicona hidrogel buena'],
                     ['Para uso ocasional', '⭐⭐⭐⭐⭐ Perfecto', '⚠️ Sale más caro por uso'],
@@ -151,14 +151,13 @@ export default function Page() {
           {/* Precios reales RD */}
           <section id="precios">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precios reales y coste anual en República Dominicana</h2>
-            <p>Esta es la parte más importante para tu decisión. Aquí los números reales con precios de ContactGo junio 2026:</p>
+            <p>Esta es la parte más importante para tu decisión. Aquí los números reales con precios del catálogo de ContactGo · diciembre 2026:</p>
 
             <h3 className="font-bold text-gray-900 mt-5 mb-3">Lentes diarios disponibles en ContactGo:</h3>
             <div className="space-y-2">
               {[
                 { nombre: '1-DAY ACUVUE Moist 30u', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
                 { nombre: 'clariti 1 day 30u (CooperVision)', precio: 3255, link: '/producto/clariti-1-day-lentes-contacto-diarios-dominicana' },
-                { nombre: 'DAILIES AquaComfort Plus 30u (Alcon)', precio: 3000, link: '/producto/dailies-aquacomfort-plus-lentes-contacto-diarios-dominicana' },
               ].map(({ nombre, precio, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-green-100 bg-green-50 rounded-xl hover:border-green-300 transition-all">
                   <div>
