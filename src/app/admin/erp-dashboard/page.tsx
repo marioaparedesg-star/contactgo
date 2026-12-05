@@ -306,7 +306,7 @@ export default function ERPDashboard() {
             {/* Costos por producto con margen real */}
             <div className={`${cardClass} overflow-hidden p-0`}>
               <div className="px-5 py-4 border-b border-gray-100">
-                <h2 className="font-black text-gray-900">Margen real por producto</h2>
+                <h2 className="font-black text-gray-900">Margen estimado por producto</h2>
                 <p className="text-xs text-gray-500">Basado en costo promedio ponderado actualizado</p>
               </div>
               <table className="w-full text-sm">
