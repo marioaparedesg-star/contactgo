@@ -28,7 +28,7 @@ const SECCIONES = [
     id: 'envios', emoji: '🚚', titulo: 'Envíos y Entregas',
     color: 'bg-blue-50 border-blue-100', badge: 'bg-blue-100 text-blue-700',
     items: [
-      { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Lentes esféricos: 24 a 72 horas en todo el país; lentes de color disponibles: 24 a 72 horas; multifocales: 1 a 5 días; tóricos: 25 a 45 días; soluciones y gotas: 24 horas.' },
+      { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Lentes esféricos: 24 a 72 horas en todo el país; lentes de color disponibles: 24 a 72 horas; multifocales: 1 a 5 días; tóricos: 25 a 45 días; soluciones y gotas: 24 a 72 horas.' },
       { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos (para astigmatismo) se elaboran según la graduación exacta de cada paciente. Su entrega es de 25 a 45 días. Te notificaremos por WhatsApp sobre el estado de tu pedido.' },
       { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Pedidos desde RD$8,000: envío GRATIS.' },
       { q: '¿Cómo sé dónde está mi pedido?', a: 'Recibirás un mensaje de WhatsApp con tu número de seguimiento. También puedes ver el estado en Mi cuenta → Pedidos.' },
