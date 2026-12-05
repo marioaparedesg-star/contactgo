@@ -44,17 +44,17 @@ export default function Page() {
     <BlogArticle meta={meta}>
       <p>Se te acabó la caja, se te rompió el último lente, o simplemente lo olvidaste en casa antes de un viaje — sea cual sea la razón, si necesitas lentes de contacto urgente en Santo Domingo, aquí te explicamos qué esperar realmente, sin promesas exageradas.</p>
 
-      <h2>¿Es real la entrega el mismo día?</h2>
+      <h2>¿Qué plazo real de entrega puedes esperar?</h2>
 
-      <p>Sí, es posible en muchas tiendas especializadas — pero con condiciones reales que vale la pena conocer antes de asumir que siempre va a pasar:</p>
+      <p>ContactGo no garantiza entregas el mismo día. Para productos disponibles, el plazo estándar estimado es de <strong>24 a 72 horas</strong>, según la ubicación y la disponibilidad. Si necesitas una entrega más rápida, podemos revisar si existe una ruta anterior, pero debe confirmarse directamente.</p>
 
       <ul>
-        <li><strong>El horario de tu pedido importa</strong> — pedidos confirmados y pagados en la mañana o primeras horas de la tarde tienen mucha mejor probabilidad que uno hecho a las 8pm</li>
+        <li><strong>El horario de tu pedido importa</strong> — influye en el procesamiento, pero no garantiza entrega ese mismo día</li>
         <li><strong>El producto debe estar en stock regular</strong> — no todos los productos están siempre disponibles de inmediato</li>
-        <li><strong>Tu zona debe estar dentro de la ruta de entrega rápida</strong> — zonas céntricas de Santo Domingo suelen tener mejor tiempo de respuesta que zonas más alejadas</li>
+        <li><strong>Tu zona influye en el plazo</strong> — la ruta y la ubicación pueden modificar la estimación de 24 a 72 horas</li>
       </ul>
 
-      <h2>¿Qué productos NO califican para entrega urgente?</h2>
+      <h2>¿Qué productos requieren más tiempo?</h2>
 
       <p>Los <strong>pedidos especiales</strong> — como graduaciones muy altas fuera del rango estándar, o versiones XR (rango extendido) que algunas marcas requieren pedir directamente al proveedor — no están disponibles de inmediato, sin importar qué tan rápido quiera procesarse el pedido. Esto puede tomar semanas adicionales, y ninguna tienda seria puede prometerte lo contrario.</p>
 
