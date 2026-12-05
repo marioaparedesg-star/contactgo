@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana' },
   openGraph: {
     title: 'Lentes de Contacto en República Dominicana — ContactGo®',
-    description: 'La primera tienda especializada exclusivamente en lentes de contacto en RD. Marcas originales, entrega a domicilio, pago seguro.',
+    description: 'Tienda online especializada en lentes de contacto en República Dominicana. Marcas originales, entrega a domicilio, pago seguro.',
     url: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana',
     type: 'website',
     locale: 'es_DO',
@@ -116,7 +116,7 @@ return [
         name: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'En ContactGo puedes comprar lentes de contacto 100% originales de las marcas líderes mundiales: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y Dailies. Somos la primera tienda de República Dominicana dedicada exclusivamente a lentes de contacto, con entrega a domicilio en todo el país y pago con tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+          text: 'En ContactGo puedes comprar lentes de contacto 100% originales de las marcas líderes mundiales: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y clariti 1 day. Somos una tienda online especializada en lentes de contacto en República Dominicana, con entrega a domicilio en todo el país y pago con tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
         },
       },
       {
@@ -148,7 +148,7 @@ return [
         name: '¿Qué marcas de lentes de contacto se venden en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Las marcas líderes disponibles en RD son: Acuvue (Johnson & Johnson) con líneas Oasys, Moist y Oasys for Astigmatism; Biofinity (CooperVision) esférico, tórico y multifocal; Air Optix (Alcon) HydraGlyde, Colors, Multifocal; Bausch+Lomb Ultra; Precision1 y Dailies Total1. En ContactGo trabajamos directamente con los distribuidores autorizados de estas marcas.',
+          text: 'Las marcas líderes disponibles en RD son: Acuvue (Johnson & Johnson) con líneas Oasys, Moist y Oasys for Astigmatism; Biofinity (CooperVision) esférico, tórico y multifocal; Air Optix (Alcon) HydraGlyde, Colors, Multifocal; Bausch+Lomb Ultra; Precision1 y clariti 1 day. En ContactGo trabajamos directamente con los distribuidores autorizados de estas marcas.',
         },
       },
       {
@@ -181,12 +181,12 @@ return [
 }
 
 const marcasData = [
-  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3900 },
-  { nombre: 'Biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 4025 },
-  { nombre: 'Air Optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 3200 },
-  { nombre: 'Bausch+Lomb Ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3500 },
-  { nombre: 'Avaira Vitality', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3600 },
-  { nombre: 'Precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 4400 },
+  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3875 },
+  { nombre: 'Biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 3650 },
+  { nombre: 'Air Optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 1990 },
+  { nombre: 'Bausch+Lomb Ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3750 },
+  { nombre: 'Avaira Vitality', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3350 },
+  { nombre: 'Precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 3390 },
 ]
 
 // La tabla de ciudades informa cobertura geográfica, no plazos distintos por destino.
@@ -288,7 +288,7 @@ export default async function LentesRDPage() {
               <div className="p-5 rounded-2xl border border-gray-100">
                 <Award className="w-6 h-6 text-primary-600 mb-3" />
                 <h3 className="font-bold text-gray-900 text-base mb-1">Marcas originales certificadas</h3>
-                <p className="text-sm text-gray-500">Acuvue, Biofinity, Air Optix, Ultra, Precision1, Dailies. Todos directos del distribuidor autorizado en RD.</p>
+                <p className="text-sm text-gray-500">Acuvue, Biofinity, Air Optix, Ultra, Precision1 y clariti 1 day. Todos directos del distribuidor autorizado en RD.</p>
               </div>
               <div className="p-5 rounded-2xl border border-gray-100">
                 <Truck className="w-6 h-6 text-primary-600 mb-3" />
@@ -425,7 +425,7 @@ export default async function LentesRDPage() {
               {[
                 {
                   q: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
-                  a: 'En ContactGo. Somos la primera tienda especializada exclusivamente en lentes de contacto en RD, con marcas originales de Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y Dailies. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+                  a: 'En ContactGo. Somos la primera tienda especializada exclusivamente en lentes de contacto en RD, con marcas originales de Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y clariti 1 day. Entregamos a domicilio en todo el país y aceptamos tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
                 },
                 {
                   q: '¿Cuánto cuestan los lentes de contacto en República Dominicana?',
