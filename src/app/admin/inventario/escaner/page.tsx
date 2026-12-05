@@ -142,6 +142,9 @@ export default function EscanerPage() {
       }
       setHistory(h => [entry, ...h.slice(0, 49)])
       toast.success(data.es_nuevo ? '✨ Nueva dioptría creada' : `✅ Stock: ${data.stock_anterior} → ${data.stock_nuevo}`, { duration: 2500 })
+      if (Array.isArray(data.warnings)) {
+        data.warnings.forEach((warning: string) => toast.error(warning, { duration: 6000 }))
+      }
 
       // Reset para siguiente escaneo
       setResult(null); setInput(''); setCantidad(1); setShowNew(false); setNewProd({ nombre:'', precio:'', slug:'' })
