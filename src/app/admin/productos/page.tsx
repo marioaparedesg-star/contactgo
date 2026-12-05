@@ -143,7 +143,7 @@ export default function AdminProductos() {
     const headers = ['nombre','marca','tipo','subcategoria','sku','precio','costo','stock','stock_minimo','descripcion','activo']
     const escapeCsv = (value: unknown) => '"' + String(value ?? '').replace(/"/g, '""') + '"'
     const rows = products.map(product => headers.map(key => escapeCsv((product as any)[key])).join(','))
-    const csv = [headers.join(','), ...rows].join('\\r\\n')
+    const csv = [headers.join(','), ...rows].join('\r\n')
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' })
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a'); a.href = url; a.download = 'productos_contactgo.csv'; a.click()
@@ -271,7 +271,7 @@ export default function AdminProductos() {
                 </thead>
                 <tbody className="divide-y divide-gray-50">
                   {filtered.map((p: any) => {
-                    const margen = p.costo > 0 ? Math.round(((p.precio - p.costo) / p.precio) * 100) : 0
+                    const margen = p.costo > 0 && p.precio > 0 ? Math.round(((p.precio - p.costo) / p.precio) * 100) : 0
                     const stockMin = p.stock_minimo ?? 5
                     const variantManaged = VARIANT_TYPES.includes(p.tipo as any)
                     const ss = p.stock === 0 ? 'sin' : (variantManaged && p.stock >= 900) ? 'ok' : p.stock <= stockMin ? 'bajo' : 'ok'
@@ -289,7 +289,7 @@ export default function AdminProductos() {
                         <td className="px-4 py-3 text-xs text-gray-500">{p.subcategoria??'—'}</td>
                         <td className="px-4 py-3 font-semibold text-sm">RD${p.precio?.toLocaleString()}</td>
                         <td className="px-4 py-3 text-gray-500 text-sm">{p.costo>0?'RD$'+p.costo?.toLocaleString():'—'}</td>
-                        <td className="px-4 py-3"><span className={"text-sm font-bold "+(margen>=40?'text-green-600':margen>=20?'text-yellow-600':'text-red-500')}>{p.costo>0?margen+'%':'—'}</span></td>
+                        <td className="px-4 py-3"><span className={"text-sm font-bold "+(margen>=40?'text-green-600':margen>=20?'text-yellow-600':'text-red-500')}>{p.costo>0&&p.precio>0?margen+'%':'—'}</span></td>
                         <td className="px-4 py-3">
                           <span className={"font-bold "+(ss==='sin'?'text-red-500':ss==='bajo'?'text-yellow-500':'text-green-600')}>{stockLabel}</span>
                           {ss!=='ok' && <AlertTriangle className="w-3 h-3 inline ml-1 text-amber-400" />}
