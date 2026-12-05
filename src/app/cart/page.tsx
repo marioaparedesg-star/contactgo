@@ -192,7 +192,7 @@ export default function CartPage() {
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-slate-200 pt-5 text-[11px] font-medium text-slate-500">
             <span className="inline-flex items-center gap-1.5"><Shield className="h-3.5 w-3.5 text-[#008F98]" />Pago seguro AZUL</span>
-            <span className="inline-flex items-center gap-1.5"><Truck className="h-3.5 w-3.5 text-[#008F98]" />Entrega en Santo Domingo desde 24 h</span>
+            <span className="inline-flex items-center gap-1.5"><Truck className="h-3.5 w-3.5 text-[#008F98]" />Entrega estimada de 24 a 72 horas, según destino</span>
           </div>
         </div>
       </main>
