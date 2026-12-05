@@ -24,8 +24,8 @@ const VALORES = [
 const MARCAS = [
   { nombre: 'ACUVUE®', fabricante: 'Johnson & Johnson Vision', pais: 'AC', descripcion: 'Lentes de reemplazo diario, quincenal y multifocal.' },
   { nombre: 'AIR OPTIX®', fabricante: 'Alcon', pais: 'AL', descripcion: 'Lentes esféricos, tóricos, multifocales y de color.' },
-  { nombre: 'Biofinity® / Proclear®', fabricante: 'CooperVision', pais: 'CV', descripcion: 'Opciones de reemplazo mensual y diseños especiales.' },
-  { nombre: 'ULTRA® / ReNu®', fabricante: 'Bausch+Lomb', pais: 'BL', descripcion: 'Lentes de contacto y productos para su cuidado.' },
+  { nombre: 'Biofinity® / Proclear®', fabricante: 'CooperVision', pais: 'CV', descripcion: 'Opciones mensuales; Proclear Multifocal Toric es el modelo Proclear listado actualmente.' },
+  { nombre: 'ULTRA®', fabricante: 'Bausch+Lomb', pais: 'BL', descripcion: 'Lentes de contacto esféricos, tóricos y multifocales.' },
 ]
 
 const STATS = [
