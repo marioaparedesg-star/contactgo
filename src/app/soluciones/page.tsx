@@ -22,8 +22,8 @@ export const revalidate = 60
 
 export default async function Page() {
   const sb = await createServerSupabaseClient()
-  const { data: soluciones } = await sb.from('products').select('*').eq('activo', true).eq('tipo', 'solucion').order('nombre')
-  const { data: gotas } = await sb.from('products').select('*').eq('activo', true).eq('tipo', 'gota').order('nombre')
+  const { data: soluciones } = await sb.from('products').select('*').eq('activo', true).or('archivado.is.null,archivado.eq.false').eq('tipo', 'solucion').order('nombre')
+  const { data: gotas } = await sb.from('products').select('*').eq('activo', true).or('archivado.is.null,archivado.eq.false').eq('tipo', 'gota').order('nombre')
   // Mantenemos listas separadas para mostrarlas en secciones distintas
   const productosCuidado = [...(soluciones ?? []), ...(gotas ?? [])]
 
