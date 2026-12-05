@@ -23,6 +23,7 @@ export default async function ComparadorPage() {
     .from('products')
     .select(campos)
     .eq('activo', true)
+    .or('archivado.is.null,archivado.eq.false')
     .not('tipo', 'in', '(solucion,gota)')
     .order('tipo')
     .order('precio')
