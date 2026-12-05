@@ -4,6 +4,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { createClient } from '@/lib/supabase'
 import { useCartStore } from '@/lib/cart-store'
+import { ENVIO_GRATIS_DESDE } from '@/lib/shipping'
 import { ShoppingCart, Plus } from 'lucide-react'
 import toast from 'react-hot-toast'
 
@@ -71,7 +72,7 @@ export default function FrequentlyBoughtTogether({ productId, tipo, precio }: Pr
           <div>
             <p className="text-xs text-gray-500">Precio del paquete</p>
             <p className="font-black text-lg text-gray-900">RD${totalBundle.toLocaleString()}</p>
-            <p className="text-[10px] text-green-600 font-semibold">Envío gratis en pedidos +RD$3,000</p>
+            <p className="text-[10px] text-green-600 font-semibold">Envío gratis desde RD${ENVIO_GRATIS_DESDE.toLocaleString('es-DO')}</p>
           </div>
           <button
             onClick={() => {
