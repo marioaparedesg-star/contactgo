@@ -44,7 +44,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Son mejores los lentes diarios o mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (no necesitan limpieza), ideales para uso 4-5 días por semana o personas con alergias. Los mensuales tienen menor coste diario y son ideales para uso diario intensivo." } },
-              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,050-3,350 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. El coste anual de los diarios suele ser 4-5 veces mayor que los mensuales." } },
+              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,000-3,390 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. El coste anual de los diarios suele ser 4-5 veces mayor que los mensuales." } },
               { "@type": "Question", "name": "¿Los lentes diarios son más saludables?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en general. Al usar un lente nuevo cada día, eliminamos la acumulación de depósitos de proteínas y bacterias. Son especialmente recomendados para personas con alergias, ojos secos o tendencia a infecciones." } }
             ]
           },
@@ -79,12 +79,12 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Precios actualizados junio 2026</p>
+            <p className="text-xs text-gray-500">Especialistas en salud visual · Precios actualizados diciembre 2026</p>
           </div>
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 Actualizado: junio 2026</span>
+          <span>📅 Actualizado: diciembre 2026</span>
           <span>·</span>
           <span>⏱ 7 min lectura</span>
         </div>
@@ -131,7 +131,7 @@ export default function Page() {
                     ['Necesita solución', '❌ No', '✅ Sí (RD$650+/mes)'],
                     ['Necesita estuche', '❌ No', '✅ Sí'],
                     ['Higiene', '⭐⭐⭐⭐⭐ Máxima', '⭐⭐⭐⭐ Muy buena'],
-                    ['Coste/caja', 'RD$3,050-3,350 (30u)', 'RD$3,000-3,750 (6u)'],
+                    ['Coste/caja', 'RD$3,000-3,390 (30u)', 'RD$3,350-4,200 (6u)'],
                     ['Coste anual estimado', 'RD$73,200-80,400', 'RD$14,600-18,000'],
                     ['Ideal para alergias', '✅ Muy recomendado', '⚠️ Aceptable'],
                     ['Para ojos secos', '✅ Buena opción', '✅ Silicona hidrogel buena'],
@@ -156,9 +156,9 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mt-5 mb-3">Lentes diarios disponibles en ContactGo:</h3>
             <div className="space-y-2">
               {[
-                { nombre: '1-DAY ACUVUE Moist 30u', precio: 3875, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
-                { nombre: 'clariti 1 day 30u (CooperVision)', precio: 4375, link: '/producto/clariti-1-day-lentes-contacto-diarios-dominicana' },
-                { nombre: 'Biotrue ONEday 30u (Bausch+Lomb)', precio: 3500, link: '/producto/biotrue-oneday-lentes-contacto-diarios-dominicana' },
+                { nombre: '1-DAY ACUVUE Moist 30u', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
+                { nombre: 'clariti 1 day 30u (CooperVision)', precio: 3255, link: '/producto/clariti-1-day-lentes-contacto-diarios-dominicana' },
+                { nombre: 'DAILIES AquaComfort Plus 30u (Alcon)', precio: 3000, link: '/producto/dailies-aquacomfort-plus-lentes-contacto-diarios-dominicana' },
               ].map(({ nombre, precio, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-green-100 bg-green-50 rounded-xl hover:border-green-300 transition-all">
                   <div>
@@ -176,10 +176,10 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mt-5 mb-3">Lentes mensuales disponibles en ContactGo:</h3>
             <div className="space-y-2">
               {[
-                { nombre: 'Biofinity 6u (CooperVision)', precio: 4750, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
-                { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: 4375, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Bausch+Lomb ULTRA 6u', precio: 4500, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
-                { nombre: 'Proclear Sphere 6u (CooperVision)', precio: 3200, meses: 6, link: '/producto/proclear-sphere-lentes-contacto-mensuales-dominicana' },
+                { nombre: 'Biofinity 6u (CooperVision)', precio: 3650, meses: 6, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
+                { nombre: 'Air Optix HydraGlyde 6u (Alcon)', precio: 3700, meses: 6, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+                { nombre: 'Bausch+Lomb ULTRA 6u', precio: 3750, meses: 6, link: '/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana' },
+                { nombre: 'Avaira Vitality 6u (CooperVision)', precio: 3350, meses: 6, link: '/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana' },
               ].map(({ nombre, precio, meses, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-purple-100 bg-purple-50 rounded-xl hover:border-purple-300 transition-all">
                   <div>
@@ -244,8 +244,8 @@ export default function Page() {
               </ul>
               <div className="mt-4 grid gap-2">
                 {[
-                  { nombre: '1-DAY ACUVUE Moist', precio: 3875, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
-                  { nombre: 'Biotrue ONEday', precio: 3500, link: '/producto/biotrue-oneday-lentes-contacto-diarios-dominicana' },
+                  { nombre: '1-DAY ACUVUE Moist', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
+                  { nombre: 'DAILIES AquaComfort Plus', precio: 3000, link: '/producto/dailies-aquacomfort-plus-lentes-contacto-diarios-dominicana' },
                 ].map(({ nombre, precio, link }) => (
                   <Link key={link} href={link} className="flex items-center justify-between p-2 bg-white rounded-xl border border-green-200">
                     <span className="text-sm font-semibold text-gray-900">{nombre}</span>
@@ -274,8 +274,8 @@ export default function Page() {
               </ul>
               <div className="mt-4 grid gap-2">
                 {[
-                  { nombre: 'Biofinity (mensual)', precio: 4750, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
-                  { nombre: 'Air Optix HydraGlyde (mensual)', precio: 4375, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
+                  { nombre: 'Biofinity (mensual)', precio: 3650, link: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana' },
+                  { nombre: 'Air Optix HydraGlyde (mensual)', precio: 3700, link: '/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana' },
                 ].map(({ nombre, precio, link }) => (
                   <Link key={link} href={link} className="flex items-center justify-between p-2 bg-white rounded-xl border border-purple-200">
                     <span className="text-sm font-semibold text-gray-900">{nombre}</span>
@@ -369,7 +369,7 @@ export default function Page() {
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">¿Ya sabes cuál quieres? Pídelos hoy.</h3>
-          <p className="text-sm text-gray-600 mb-1">Diarios, quincenales y mensuales — todos disponibles con entrega 24-48h en toda la RD.</p>
+          <p className="text-sm text-gray-600 mb-1">Diarios, quincenales y mensuales — con plazos de entrega que varían según el tipo de lente y destino.</p>
           <p className="text-xs text-gray-400 mb-4">directo del fabricante · Pago seguro AZUL · Sin complicaciones</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/esfericos" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
