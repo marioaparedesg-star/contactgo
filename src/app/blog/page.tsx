@@ -97,7 +97,6 @@ const POSTS = [
   // ── SPRINT 3 — 15 ARTÍCULOS DE INTENCIÓN DE BÚSQUEDA ─────────────────────
   // Gotas oculares
   { slug: 'manzanilla-sophia-precio-republica-dominicana', titulo: 'Manzanilla Sophia precio en República Dominicana 2026', desc: 'Precio de Manzanilla Sophia en RD: RD$600. Para qué sirve y si es compatible con lentes de contacto.', emoji: '🌿', cat: 'Precios', mins: 6, fecha: '2026-06-28' },
-  { slug: 'gotas-para-ojos-secos-republica-dominicana', titulo: 'Las mejores gotas para ojos secos en RD 2026', desc: 'Comparativa completa de todas las gotas para ojo seco disponibles en RD. Refresh Optive, Tears, Prolub, Manzanilla Sophia.', emoji: '💧', cat: 'Salud ocular', mins: 9, fecha: '2026-06-28', hot: true },
   // Lentes especializados
   { slug: 'avaira-vitality-precio-republica-dominicana', titulo: 'Avaira Vitality precio en República Dominicana 2026', desc: 'Avaira Vitality esférico y tórico: precios vigentes del catálogo de CooperVision en RD.', emoji: '💰', cat: 'Precios', mins: 6, fecha: '2026-12-04' },
   { slug: 'lentes-contacto-ojos-secos-republica-dominicana', titulo: 'Los mejores lentes de contacto para ojos secos en RD 2026', desc: 'Air Optix HydraGlyde, ACUVUE Oasys, Biofinity, BL ULTRA — los 5 mejores para sequedad ocular con ranking y precios.', emoji: '💧', cat: 'Salud ocular', mins: 9, fecha: '2026-06-28', hot: true },
