@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Moca?', a: 'Sí. ContactGo entrega lentes de contacto en Moca y toda la provincia de Espaillat según el tipo de lente y su disponibilidad.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Moca?', a: 'Los lentes esféricos se entregan en 24 a 72 horas en el interior. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
+                { q: '¿Cuánto tarda la entrega en Moca?', a: 'Esféricos: 24 a 72 horas en el interior. Lentes de color: siguiente día laborable. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
