@@ -15,7 +15,7 @@ const meta: BlogMeta = {
     { q: '¿Avaira Vitality y Biofinity son de la misma marca?',
       a: 'Sí, ambos son fabricados por CooperVision — pero son líneas de producto distintas, con materiales y tecnologías diferentes, pensadas para necesidades y presupuestos distintos.' },
     { q: '¿Cuál es más económico, Avaira Vitality o Biofinity?',
-      a: 'Avaira Vitality es más económico — cuesta RD$3,100 la caja de 6 lentes, comparado con RD$3,650 de Biofinity. La diferencia es de RD$550 por caja (3 meses de uso).' },
+      a: 'Avaira Vitality es más económico — cuesta RD$3,350 la caja de 6 lentes, comparado con RD$3,650 de Biofinity. La diferencia es de RD$550 por caja (3 meses de uso).' },
     { q: '¿Puedo cambiar de Biofinity a Avaira Vitality sin problema?',
       a: 'En muchos casos sí, si tu graduación está disponible en ambas líneas — pero cualquier cambio de marca de lentes de contacto debería confirmarse con tu receta actual, ya que la curva base y otros parámetros pueden variar ligeramente entre marcas.' },
   ],
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,100</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,650</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (enfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Posicionamiento</td><td>Línea económica de CooperVision</td><td>Línea insignia de CooperVision</td></tr>
