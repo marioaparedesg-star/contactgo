@@ -28,7 +28,7 @@ const SECCIONES = [
     id: 'envios', emoji: '🚚', titulo: 'Envíos y Entregas',
     color: 'bg-blue-50 border-blue-100', badge: 'bg-blue-100 text-blue-700',
     items: [
-      { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Lentes esféricos: 24 a 72 horas en todo el país; lentes de color disponibles: 24 a 72 horas; multifocales: 1 a 5 días; tóricos: 25 a 45 días; soluciones y gotas: 24 horas.' },
+      { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Lentes esféricos: 24 a 72 horas en todo el país; lentes de color disponibles: 24 a 72 horas; multifocales: 1 a 5 días; tóricos: 25 a 45 días; soluciones y gotas: 24 a 72 horas, según disponibilidad y destino.' },
       { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos (para astigmatismo) se elaboran según la graduación exacta de cada paciente. Su entrega es de 25 a 45 días. Te notificaremos por WhatsApp sobre el estado de tu pedido.' },
       { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Pedidos desde RD$8,000: envío GRATIS.' },
       { q: '¿Cómo sé dónde está mi pedido?', a: 'Recibirás un mensaje de WhatsApp con tu número de seguimiento. También puedes ver el estado en Mi cuenta → Pedidos.' },
@@ -52,7 +52,7 @@ const SECCIONES = [
     color: 'bg-teal-50 border-teal-100', badge: 'bg-teal-100 text-teal-700',
     items: [
       { q: '¿Cuánto tiempo toma adaptarse a los lentes de contacto?', a: 'La mayoría de personas se adaptan en 1-2 semanas. Los primeros días es normal sentir leve sensación de cuerpo extraño. Comienza usando los lentes pocas horas e increméntalo gradualmente. Si el malestar persiste más de 2 semanas, consulta a tu optometrista.' },
-      { q: '¿Cuántas horas puedo usar mis lentes al día?', a: 'En general, 10-12 horas máximo. Los lentes de silicona hidrogel permiten uso más prolongado. Nunca duermas con lentes a menos que sean específicamente aprobados para uso nocturno.' },
+      { q: '¿Cuántas horas puedo usar mis lentes al día?', a: 'En general, 10-12 horas máximo. El tiempo de uso depende del producto y de las indicaciones del fabricante y del profesional. Nunca duermas con lentes a menos que sean específicamente aprobados para uso nocturno.' },
       { q: '¿Puedo usar lentes de contacto por primera vez sin experiencia?', a: 'Sí, pero te recomendamos que un optometrista te enseñe a ponértelos y quitártelos. La técnica correcta evita infecciones y daños al ojo.' },
       { q: '¿Qué hago si se me dobla el lente dentro del ojo?', a: 'No entres en pánico. Cierra el ojo y muévelo suavemente en círculos. El lente se reposicionará solo. Si no, aplica unas gotas y espera unos minutos antes de intentar de nuevo.' },
       { q: '¿Puedo nadar o ducharme con lentes de contacto?', a: 'No es recomendable. El agua puede contener microbios que causan infecciones graves. Retírate los lentes antes de nadar, ducharte o bañarte en el mar.' },
@@ -62,10 +62,10 @@ const SECCIONES = [
     id: 'ojos-secos', emoji: '💧', titulo: 'Lentes Secos y Comodidad',
     color: 'bg-cyan-50 border-cyan-100', badge: 'bg-cyan-100 text-cyan-700',
     items: [
-      { q: '¿Por qué siento los lentes secos?', a: 'Las causas más comunes: uso prolongado (más de 10h), aire acondicionado intenso, pantallas sin pausas, deshidratación o lentes de bajo contenido de agua. Los lentes de silicona hidrogel reducen este problema significativamente.' },
-      { q: '¿Qué gotas puedo usar con lentes de contacto?', a: 'Solo gotas específicas para lentes de contacto como Blink Contacts, Refresh Contacts o Systane Ultra sin conservantes. Nunca uses gotas para ojos rojos (vasoconstrictoras) con lentes puestos.' },
-      { q: '¿Cuándo debo cambiar mi tipo de lente por ojo seco?', a: 'Si el ojo seco persiste más de 2 semanas con las gotas, considera cambiar a un lente de mayor contenido de agua o silicona hidrogel como ACUVUE Oasys o Biofinity. Consulta a tu optometrista.' },
-      { q: '¿Los lentes diarios son mejores para ojos secos?', a: 'En general sí. Los lentes diarios siempre son frescos y no acumulan depósitos de proteínas que irritan el ojo. ACUVUE Moist y Clariti 1-Day son excelentes para ojos sensibles.' },
+      { q: '¿Por qué siento los lentes secos?', a: 'Las causas más comunes: uso prolongado (más de 10h), aire acondicionado intenso, pantallas sin pausas, deshidratación o lentes de bajo contenido de agua. Algunos materiales pueden resultar más cómodos para ciertos usuarios; la elección debe individualizarse.' },
+      { q: '¿Qué gotas puedo usar con lentes de contacto?', a: 'Usa únicamente gotas que indiquen expresamente compatibilidad con lentes de contacto y sigue las instrucciones del fabricante. Nunca uses gotas para ojos rojos (vasoconstrictoras) con lentes puestos.' },
+      { q: '¿Cuándo debo cambiar mi tipo de lente por ojo seco?', a: 'Si el ojo seco persiste, no cambies de lente por tu cuenta: consulta a tu optometrista para evaluar el material, el ajuste y la causa de la molestia.' },
+      { q: '¿Los lentes diarios son mejores para ojos secos?', a: 'Los lentes diarios evitan la limpieza y reutilización del lente, pero no son automáticamente mejores para todas las personas. La opción adecuada depende de tu receta y de la evaluación profesional.' },
       { q: '¿Cómo evitar la sequedad ocular con lentes?', a: 'Sigue la regla 20-20-20: cada 20 minutos frente a pantallas, mira a 20 pies de distancia por 20 segundos. Hidrátate bien, usa humidificador si hay AC, y no sobrepases las horas recomendadas.' },
     ],
   },
@@ -95,7 +95,7 @@ const SECCIONES = [
     id: 'materiales', emoji: '🔬', titulo: 'Diferencias entre Materiales',
     color: 'bg-purple-50 border-purple-100', badge: 'bg-purple-100 text-purple-700',
     items: [
-      { q: '¿Cuál es la diferencia entre silicona hidrogel e hidrogel tradicional?', a: 'La silicona hidrogel transmite hasta 6 veces más oxígeno al ojo, permitiendo uso más prolongado y menor riesgo de hipoxia corneal. El hidrogel tradicional es más económico y suficiente para uso ocasional (pocas horas/día). Para uso diario intensivo, la silicona hidrogel es superior.' },
+      { q: '¿Cuál es la diferencia entre silicona hidrogel e hidrogel tradicional?', a: 'La silicona hidrogel suele ofrecer mayor transmisibilidad de oxígeno que el hidrogel tradicional. La elección depende del material, el diseño del lente, tu receta y la evaluación de tu profesional visual.' },
       { q: '¿Qué lentes tienen más contenido de agua?', a: 'Los hidrogeles tradicionales suelen tener 38-75% de agua. Más agua no siempre es mejor — los lentes muy húmedos evaporan más rápido y pueden resecar el ojo. La silicona hidrogel logra alta transmisión de oxígeno con menos agua.' },
       { q: '¿Qué significa la curva base (BC) de un lente?', a: 'La curva base mide la curvatura del lente (en mm). Debe coincidir con la curvatura de tu córnea. La mayoría de personas usan 8.3-8.7mm. Un lente con BC incorrecta puede moverse demasiado o apretar el ojo.' },
       { q: '¿Qué es el diámetro del lente y por qué importa?', a: 'El diámetro (13.8-14.5mm típicamente) determina la cobertura de la córnea. Los lentes de color suelen ser más grandes. Un diámetro incorrecto puede causar incomodidad o visión reducida.' },
@@ -107,7 +107,7 @@ const SECCIONES = [
     color: 'bg-green-50 border-green-100', badge: 'bg-green-100 text-green-700',
     items: [
       { q: '¿Son certificados los productos?', a: 'Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque original, con garantía de autenticidad.' },
-      { q: '¿Los lentes están dentro de su fecha de vencimiento?', a: 'Sí, todos los productos tienen al menos 18 meses de vida útil desde la fecha de compra.' },
+      { q: '¿Los lentes están dentro de su fecha de vencimiento?', a: 'La fecha de vencimiento y el número de lote aparecen en el empaque de cada producto. Verifica esos datos al recibir tu pedido.' },
       { q: '¿Qué garantía tienen los lentes de contacto?', a: 'Si detectas algún defecto de fabricación (rotura, deformación), lo reemplazamos sin costo.' },
     ],
   },
