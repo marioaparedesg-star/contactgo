@@ -51,7 +51,7 @@ export default function Page() {
               { brand: 'ACUVUE®', mfr: 'Johnson & Johnson', products: 'Oasys, 1-DAY Moist, Astigmatism, Multifocal', link: '/marca/acuvue' },
               { brand: 'AIR OPTIX®', mfr: 'Alcon', products: 'HydraGlyde, Colors, Multifocal', link: '/marca/alcon' },
               { brand: 'Biofinity®', mfr: 'CooperVision', products: 'Sphere, Toric, Multifocal, XR', link: '/marca/coopervision' },
-              { brand: 'Bausch+Lomb', mfr: 'Bausch+Lomb', products: 'ULTRA, ULTRA Astig, Biotrue ONEday', link: '/marca/bausch-lomb' },
+              { brand: 'Bausch+Lomb', mfr: 'Bausch+Lomb', products: 'ULTRA esférico, ULTRA for Astigmatism, ULTRA for Presbyopia', link: '/marca/bausch-lomb' },
             ].map(b => (
               <a key={b.brand} href={b.link} className="border border-gray-100 rounded-xl p-3 hover:border-indigo-200 hover:shadow-sm transition-all">
                 <p className="font-bold text-gray-900 text-sm">{b.brand}</p>
