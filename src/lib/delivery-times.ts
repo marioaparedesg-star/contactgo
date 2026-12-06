@@ -5,8 +5,8 @@
  * Reglas:
  * - Color: entrega de 24 a 48 horas.
  * - Esféricos: entrega de 24 a 72 horas.
- * - Multifocales: 1 a 5 días desde el inicio de procesamiento.
- * - Tóricos: fabricación bajo pedido: 25 a 45 días desde el inicio de procesamiento.
+ * - Multifocales: entrega de 1 a 5 días.
+ * - Tóricos: fabricación bajo pedido de 25 a 45 días.
  * - Soluciones y gotas: entrega de 24 a 48 horas.
  *
  * Los sábados, domingos y feriados dominicanos no cuentan como días de reparto.
@@ -42,8 +42,8 @@ const T_MULTIFOCAL: EntregaInfo = {
   dias_min: 1, dias_max: 5, especial: true, icono: '📦',
 }
 const T_TORICO: EntregaInfo = {
-  etiqueta: 'Entrega bajo pedido: fabricación bajo pedido: 25 a 45 días',
-  detalle: 'Entrega bajo pedido en un plazo de fabricación bajo pedido: 25 a 45 días.'
+  etiqueta: 'Fabricación bajo pedido: 25 a 45 días',
+  detalle: 'Fabricación bajo pedido en un plazo de 25 a 45 días.',
   dias_min: 25, dias_max: 45, especial: true, icono: '⏱️',
 }
 
