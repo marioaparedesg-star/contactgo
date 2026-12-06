@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana' },
   openGraph: {
     title: 'Lentes de Contacto en República Dominicana — ContactGo®',
-    description: 'La primera tienda especializada exclusivamente en lentes de contacto en RD. Marcas originales, entrega a domicilio, pago seguro.',
+    description: 'Tienda online especializada exclusivamente en lentes de contacto en RD. Marcas originales, entrega a domicilio, pago seguro.',
     url: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana',
     type: 'website',
     locale: 'es_DO',
@@ -93,7 +93,7 @@ return [
         { '@type': 'OfferCatalog', name: 'Gotas Lubricantes', url: 'https://www.contactgo.net/gotas' },
       ],
     },
-    priceRange: 'RD$650 - RD$12,000',
+    priceRange: 'RD$650 - RD$12,213',
     paymentAccepted: 'Credit Card, Debit Card',
     currenciesAccepted: 'DOP',
   },
@@ -116,7 +116,7 @@ return [
         name: '¿Dónde puedo comprar lentes de contacto originales en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'En ContactGo puedes comprar lentes de contacto 100% originales de las marcas líderes mundiales: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1 y clariti. Somos la primera tienda de República Dominicana dedicada exclusivamente a lentes de contacto, con entrega a domicilio en todo el país y pago con tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
+          text: 'En ContactGo puedes comprar lentes de contacto 100% originales de las marcas líderes mundiales: Acuvue, Biofinity, Air Optix, Bausch+Lomb Ultra, Precision1, clariti y Proclear. ContactGo es una tienda online de República Dominicana especializada exclusivamente en lentes de contacto, con entrega a domicilio en todo el país y pago con tarjetas de crédito y débito Visa y Mastercard, procesadas por AZUL.',
         },
       },
       {
@@ -132,7 +132,7 @@ return [
         name: '¿Cuánto tarda la entrega de lentes de contacto en República Dominicana?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Los lentes de color disponibles: 24 a 48 horas; los esféricos: 24 a 72 horas en todo el país; los multifocales: 1 a 5 días laborables; los tóricos: elaboración de 25 a 45 días; soluciones y gotas: 24 a 48 horas.',
+          text: 'Los lentes de color disponibles: 24 a 48 horas; los esféricos: 24 a 72 horas en todo el país; los multifocales: 1 a 5 días; los tóricos: elaboración de 25 a 45 días; soluciones y gotas: 24 a 48 horas.',
         },
       },
       {
@@ -181,12 +181,14 @@ return [
 }
 
 const marcasData = [
-  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3350 },
+  { nombre: 'Acuvue', fabricante: 'Johnson & Johnson', linea: 'Oasys, Moist, Oasys for Astigmatism, Oasys Multifocal', desde: 3500 },
   { nombre: 'Biofinity', fabricante: 'CooperVision', linea: 'Esférico, Toric, Multifocal, XR', desde: 3650 },
   { nombre: 'Air Optix', fabricante: 'Alcon', linea: 'HydraGlyde, Colors, Multifocal', desde: 1990 },
   { nombre: 'Bausch+Lomb Ultra', fabricante: 'Bausch+Lomb', linea: 'Esférico, Toric, Presbyopia', desde: 3750 },
   { nombre: 'Avaira Vitality', fabricante: 'CooperVision', linea: 'Esférico, Toric', desde: 3350 },
   { nombre: 'Precision1', fabricante: 'Alcon', linea: 'Diarios esféricos', desde: 3390 },
+  { nombre: 'clariti', fabricante: 'CooperVision', linea: '1 day, 1 day toric, 1 day multifocal', desde: 3418 },
+  { nombre: 'Proclear', fabricante: 'CooperVision', linea: 'Multifocal Toric', desde: 12213 },
 ]
 
 // La tabla de ciudades informa cobertura geográfica, no plazos distintos por destino.
@@ -320,12 +322,12 @@ export default async function LentesRDPage() {
 
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { titulo: 'Lentes esféricos', desc: 'Para miopía e hipermetropía — la categoría más pedida. Disponibles en versión diaria, quincenal y mensual.', desde: 3255, href: '/esfericos', ejemplos: '10+ modelos · Acuvue, Biofinity, Ultra' },
-                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4200, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
+                { titulo: 'Lentes esféricos', desc: 'Para miopía e hipermetropía — la categoría más pedida. Disponibles en versión diaria, quincenal y mensual.', desde: 3350, href: '/esfericos', ejemplos: '10+ modelos · Acuvue, Biofinity, Ultra' },
+                { titulo: 'Lentes tóricos', desc: 'Para astigmatismo. Corrigen esfera, cilindro y eje. Requieren graduación exacta del OD y OI.', desde: 4250, href: '/toricos', ejemplos: '7 modelos · Acuvue Oasys Astigmatism, Biofinity Toric, Ultra' },
                 { titulo: 'Lentes multifocales', desc: 'Para presbicia. Zonas de graduación cerca/media/lejos en un solo lente. Ideal para +40 años.', desde: 4450, href: '/multifocales', ejemplos: '8 modelos · Biofinity Multifocal, Air Optix Multifocal' },
                 { titulo: 'Lentes de color', desc: 'Cambia el color de ojos con o sin graduación. AIR OPTIX COLORS en 12 tonos.', desde: 1990, href: '/color', ejemplos: 'AIR OPTIX Colors · 12 colores' },
                 { titulo: 'Soluciones multipropósito', desc: 'Para limpieza, desinfección y almacenamiento de lentes quincenales y mensuales.', desde: 650, href: '/soluciones', ejemplos: 'Opti-Free, Renu, Biotrue · 90ml y 300ml' },
-                { titulo: 'Gotas lubricantes', desc: 'Para ojos secos y confort durante el uso de lentes de contacto.', desde: 650, href: '/gotas', ejemplos: 'Systane, Refresh, Sophia' },
+                { titulo: 'Gotas lubricantes', desc: 'Consulta disponibilidad de gotas lubricantes; no hay productos activos publicados en el catálogo en este momento.', desde: null, href: '/gotas', ejemplos: 'Consultar disponibilidad' },
               ].map((t) => (
                 <Link key={t.titulo} href={t.href}
                   className="block bg-white rounded-2xl border border-gray-100 p-5 hover:border-primary-200 hover:shadow-sm transition-all">
@@ -333,7 +335,7 @@ export default async function LentesRDPage() {
                   <p className="text-sm text-gray-500 mb-3 leading-relaxed">{t.desc}</p>
                   <div className="flex items-center justify-between pt-3 border-t border-gray-100">
                     <span className="text-xs text-gray-500">{t.ejemplos}</span>
-                    <span className="text-sm font-bold text-primary-600">Desde RD${t.desde.toLocaleString()}</span>
+                    <span className="text-sm font-bold text-primary-600">{typeof t.desde === 'number' ? `Desde RD${t.desde.toLocaleString()}` : 'Consultar disponibilidad'}</span>
                   </div>
                 </Link>
               ))}

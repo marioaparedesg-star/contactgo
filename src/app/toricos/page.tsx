@@ -23,7 +23,7 @@ export const revalidate = 60
 const faqs = [
   { q: '¿Qué son los lentes tóricos?', a: 'Los lentes tóricos están diseñados específicamente para corregir el astigmatismo. A diferencia de los lentes esféricos, tienen una curvatura diferente en cada eje para compensar la forma irregular de la córnea.' },
   { q: '¿Cómo sé si necesito lentes tóricos?', a: 'Si tu receta tiene valores de CYL (cilindro) y AXIS (eje), tienes astigmatismo y necesitas lentes tóricos. El valor de AXIS indica la orientación del astigmatismo (0°–180°).' },
-  { q: '¿Por qué tardan más en llegar los lentes tóricos?', a: 'Los lentes tóricos requieren una configuración específica según tu graduación (Esfera, Cilindro y Eje). Están su elaboración toma de 25 a 45 días.' },
+  { q: '¿Por qué tardan más en llegar los lentes tóricos?', a: 'Los lentes tóricos requieren una configuración específica según tu graduación (Esfera, Cilindro y Eje). Su elaboración toma de 25 a 45 días.' },
   { q: '¿Son más caros los lentes tóricos?', a: 'Sí, generalmente cuestan un poco más que los esféricos del mismo material por su disponibilidad y configuración específica. Sin embargo, son indispensables para corregir el astigmatismo correctamente.' },
 ]
 
