@@ -119,7 +119,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Selecciona tu producto', desc: 'Haz clic en cualquier producto de arriba o visita el catálogo completo.' },
                 { paso: '2', titulo: 'Elige tu graduación', desc: 'Ingresa los valores SPH (y CYL/AXIS si aplica) de tu receta óptica.' },
                 { paso: '3', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta VISA o Mastercard a través de AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe según el tipo de lente', desc: 'Esféricos: 24 a 72 horas en Santo Domingo y 24–72 h en el interior; tóricos: 25–45 días calendario; multifocales: 1–5 días laborables.' },
+                { paso: '4', titulo: 'Recibe según el tipo de lente', desc: 'Esféricos: 24 a 72 horas en todo el país; tóricos: elaboración de 25 a 45 días; multifocales: 1 a 5 días.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
