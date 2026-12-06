@@ -266,13 +266,10 @@ export default function AdminDashboard() {
     const idsConItems = new Set((items.data ?? []).map((i:any) => i.order_id).filter(Boolean))
     const pedidosSinItems = ords.filter((o:any) => !idsConItems.has(o.id)).length
 
-    // Se cruza cada artículo con el costo promedio vigente de Compras
-    // (product_costs.costo_promedio), con respaldo en products.costo si falta la fila.
-    // No se guarda un "snapshot" histórico del costo al
-    // momento de la venta — usa el costo vigente ahora. Es una aproximación
-    // razonable mientras los costos no cambien todos los días, pero vale
-    // la pena saberlo: una venta de hace 2 meses con un costo que ya
-    // actualizamos, se recalcula con el costo de HOY, no el de ese momento.
+    // Fuente principal de rentabilidad: costo editable de la ficha del producto
+    // (products.costo), administrado desde Productos/Inventario y Ajuste de precios.
+    // product_costs.costo_promedio queda como respaldo si products.costo no está informado.
+    // Se usa el costo vigente, no un snapshot histórico.
     const productIds = Array.from(new Set((items.data ?? []).map((i:any) => i.product_id).filter(Boolean)))
     const [{ data: costosPromedio, error: costosPromedioError }, { data: costosProductos, error: costosError }] = productIds.length > 0
       ? await Promise.all([
@@ -287,13 +284,14 @@ export default function AdminDashboard() {
       return
     }
     const costoPorId: Record<string, number> = {}
-    ;(costosPromedio ?? []).forEach((p:any) => {
-      if (p.costo_promedio !== null && p.costo_promedio !== undefined) costoPorId[p.product_id] = Number(p.costo_promedio)
-    })
-    // Mismo criterio que Compras y el cierre diario: costo promedio de product_costs;
-    // si el producto aún no tiene fila de costo promedio, se usa products.costo.
+    // El costo editable de la ficha del producto tiene prioridad sobre el promedio de compras.
     ;(costosProductos ?? []).forEach((p:any) => {
-      if (costoPorId[p.id] === undefined && p.costo !== null && p.costo !== undefined) costoPorId[p.id] = Number(p.costo)
+      if (p.costo !== null && p.costo !== undefined && Number(p.costo) > 0) costoPorId[p.id] = Number(p.costo)
+    })
+    ;(costosPromedio ?? []).forEach((p:any) => {
+      if (costoPorId[p.product_id] === undefined && p.costo_promedio !== null && p.costo_promedio !== undefined) {
+        costoPorId[p.product_id] = Number(p.costo_promedio)
+      }
     })
 
     const itemsSinCosto = (items.data ?? []).filter((i:any) => !i.product_id || costoPorId[i.product_id] == null || costoPorId[i.product_id] <= 0)
