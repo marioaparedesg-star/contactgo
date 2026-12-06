@@ -11,11 +11,11 @@ type Product = {
 }
 type PricingSettings = {
   product_id: string; costo_suplidor: number; costo_transportacion: number
-  costo_transferencia: number; tasa_dgii: number; margen_ganancia: number; tasa_azul: number
+  costo_transferencia: number; margen_ganancia: number; tasa_azul: number
 }
 const DEFAULTS = (p: Product): PricingSettings => ({
   product_id: p.id, costo_suplidor: Number(p.costo || 0), costo_transportacion: 0,
-  costo_transferencia: 0, tasa_dgii: 18, margen_ganancia: 0, tasa_azul: 7,
+  costo_transferencia: 0, margen_ganancia: 0, tasa_azul: 7,
 })
 const money = (n: number) => 'RD$' + Math.round(n || 0).toLocaleString('es-DO', { maximumFractionDigits: 0 })
 const numberValue = (v: string) => v === '' ? 0 : Math.max(0, Number(v) || 0)
@@ -66,12 +66,17 @@ export default function AdminAjustePrecios() {
   const calc = useMemo(() => {
     if (!form) return null
     const base = form.costo_suplidor + form.costo_transportacion + form.costo_transferencia
-    const dgii = base * form.tasa_dgii / 100
-    const totalCost = base + dgii
+    // El costo registrado ya incluye ITBIS: no agregar DGII/ITBIS nuevamente.
+    const totalCost = base
     const profit = totalCost * form.margen_ganancia / 100
     const beforeAzul = totalCost + profit
-    const azul = beforeAzul * form.tasa_azul / 100
-    return { base, dgii, totalCost, profit, beforeAzul, azul, final: beforeAzul + azul }
+    // AZUL se calcula sobre el precio final cobrado para que la ganancia objetivo
+    // se conserve después de descontar la comisión del procesador.
+    const azulRate = Math.min(Math.max(form.tasa_azul, 0), 99.99) / 100
+    const final = beforeAzul / (1 - azulRate)
+    const azul = final * azulRate
+    const netProfit = final - azul - totalCost
+    return { base, totalCost, profit, beforeAzul, azul, final, netProfit }
   }, [form])
 
   const saveSettings = async (): Promise<boolean> => {
@@ -180,14 +185,6 @@ export default function AdminAjustePrecios() {
                   </div>
                 </label>
                 <label className="block">
-                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">DGII</span>
-                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
-                    <input type="text" inputMode="decimal" autoComplete="off" value={form.tasa_dgii === 0 ? '' : String(form.tasa_dgii)} onChange={e => update('tasa_dgii', e.target.value.replace(',', '.'))}
-                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
-                    <span className="pr-3 text-xs font-semibold text-slate-400">%</span>
-                  </div>
-                </label>
-                <label className="block">
                   <span className="mb-1.5 block text-xs font-semibold text-slate-600">Margen de ganancia</span>
                   <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
                     <input type="text" inputMode="decimal" autoComplete="off" value={form.margen_ganancia === 0 ? '' : String(form.margen_ganancia)} onChange={e => update('margen_ganancia', e.target.value.replace(',', '.'))}
@@ -209,16 +206,16 @@ export default function AdminAjustePrecios() {
                 <div className="mb-3 flex items-center justify-between"><h3 className="text-sm font-bold text-slate-800">Desglose del cálculo</h3><span className="text-[10px] text-slate-400">Montos en RD$</span></div>
                 <div className="space-y-2 text-sm">
                   <div className="flex justify-between gap-3"><span className="text-slate-500">Subtotal de costos directos</span><strong>{money(calc.base)}</strong></div>
-                  <div className="flex justify-between gap-3"><span className="text-slate-500">DGII ({form.tasa_dgii}%)</span><strong>{money(calc.dgii)}</strong></div>
-                  <div className="flex justify-between gap-3 border-t border-slate-200 pt-2"><span className="font-bold text-slate-700">Costo total</span><strong className="text-slate-900">{money(calc.totalCost)}</strong></div>
-                  <div className="flex justify-between gap-3"><span className="text-slate-500">Ganancia ({form.margen_ganancia}%)</span><strong className="text-emerald-700">+{money(calc.profit)}</strong></div>
-                  <div className="flex justify-between gap-3"><span className="text-slate-500">Precio antes de AZUL</span><strong>{money(calc.beforeAzul)}</strong></div>
-                  <div className="flex justify-between gap-3"><span className="text-slate-500">AZUL ({form.tasa_azul}%)</span><strong>+{money(calc.azul)}</strong></div>
+                  <div className="flex justify-between gap-3 border-t border-slate-200 pt-2"><span className="font-bold text-slate-700">Costo total (ITBIS incluido)</span><strong className="text-slate-900">{money(calc.totalCost)}</strong></div>
+                  <div className="flex justify-between gap-3"><span className="text-slate-500">Ganancia objetivo ({form.margen_ganancia}%)</span><strong className="text-emerald-700">+{money(calc.profit)}</strong></div>
+                  <div className="flex justify-between gap-3"><span className="text-slate-500">Subtotal antes de AZUL</span><strong>{money(calc.beforeAzul)}</strong></div>
+                  <div className="flex justify-between gap-3"><span className="text-slate-500">Comisión AZUL ({form.tasa_azul}%)</span><strong>{money(calc.azul)}</strong></div>
+                  <div className="flex items-center justify-between gap-3 rounded-lg bg-emerald-50 px-3 py-2"><span className="font-bold text-emerald-800">Ganancia neta después de AZUL</span><strong className="text-lg font-black text-emerald-700">{money(calc.netProfit)}</strong></div>
                   <div className="mt-2 flex items-center justify-between gap-3 border-t-2 border-[#002455] pt-3"><span className="font-bold text-[#002455]">Precio de venta final</span><strong className="text-xl font-black text-[#002455]">{money(calc.final)}</strong></div>
                 </div>
               </div>
 
-              <div className="mt-4 flex items-start gap-2 rounded-xl bg-amber-50 px-3 py-2.5 text-xs leading-relaxed text-amber-900"><AlertCircle className="mt-0.5 h-4 w-4 shrink-0" /><p>El DGII se calcula sobre los costos directos. La ganancia se calcula sobre el costo total y AZUL se suma al precio con ganancia. Puedes guardar estos datos sin modificar el precio actual.</p></div>
+              <div className="mt-4 flex items-start gap-2 rounded-xl bg-sky-50 px-3 py-2.5 text-xs leading-relaxed text-sky-900"><AlertCircle className="mt-0.5 h-4 w-4 shrink-0" /><p>El costo del suplidor ya incluye ITBIS, por eso no se agrega DGII nuevamente. El cálculo incorpora transporte y transferencia, y ajusta el precio para cubrir la comisión de AZUL sin reducir la ganancia objetivo. La ganancia neta estimada se muestra en el desglose. Guardar costos no modifica el precio actual.</p></div>
             </div>
             <footer className="flex flex-col-reverse gap-2 border-t border-slate-100 bg-white p-4 sm:flex-row sm:justify-between">
               <button onClick={() => { setSelected(null); setForm(null) }} className="rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600">Cerrar</button>
