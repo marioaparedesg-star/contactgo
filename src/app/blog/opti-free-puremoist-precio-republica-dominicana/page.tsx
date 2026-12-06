@@ -80,7 +80,7 @@ export default function Page() {
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$900</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
-          <p className="text-[11px] text-gray-400 text-center">*directo del fabricante · Entrega de 24 a 48 horas en toda RD · Junio 2026</p>
+          <p className="text-[11px] text-gray-400 text-center">Entrega de 24 a 48 horas · Precio del catálogo vigente en diciembre de 2026</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
@@ -108,7 +108,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-400 mt-2">*Precios incluyen entrega a toda República Dominicana. Actualizados junio 2026.</p>
+            <p className="text-xs text-gray-400 mt-2">Precios del catálogo activo. El costo de envío se calcula según la dirección y se muestra antes de pagar.</p>
           </section>
 
           <section>
@@ -118,7 +118,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Selecciona tu producto', desc: 'Haz clic en cualquier producto de arriba o visita el catálogo completo.' },
                 { paso: '2', titulo: 'Elige tu graduación', desc: 'Ingresa los valores SPH (y CYL/AXIS si aplica) de tu receta óptica.' },
                 { paso: '3', titulo: 'Paga con AZUL', desc: 'Pago seguro con tarjeta VISA o Mastercard a través de AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24 a 48 horas', desc: 'Entrega en 24 a 48 horas en todo el país.' },
+                { paso: '4', titulo: 'Recibe en 24 a 48 horas', desc: 'Entrega de 24 a 48 horas en todo el país.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
