@@ -233,8 +233,8 @@ export default async function ProductoPage(
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": entregaInfo.dias_min, "maxValue": entregaInfo.dias_max, "unitCode": "DAY" }
           }
         },
         {
@@ -244,8 +244,8 @@ export default async function ProductoPage(
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": entregaInfo.dias_min, "maxValue": entregaInfo.dias_max, "unitCode": "DAY" }
           }
         }
       ],
