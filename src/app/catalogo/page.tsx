@@ -12,7 +12,7 @@ import Link from 'next/link'
 // El filtrado lo hace CatalogoGrid (client) via useSearchParams
 export const metadata: Metadata = {
   title: 'Catálogo de Lentes de Contacto | ContactGo República Dominicana',
-  description: 'Catálogo completo de lentes de contacto en RD. Esféricos, tóricos, multifocales y de colores. Acuvue, Air Optix, Biofinity. Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color: 24 a 48 horas; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario.',
+  description: 'Catálogo completo de lentes de contacto en RD. Esféricos, tóricos, multifocales y de colores. Acuvue, Air Optix, Biofinity. Esféricos: 24 a 72 horas; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: fabricación bajo pedido: 25 a 45 días.',
   robots: 'index,follow',
   alternates: { canonical: 'https://www.contactgo.net/catalogo' },
 }

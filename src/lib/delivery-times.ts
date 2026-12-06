@@ -3,11 +3,11 @@
  * Zona comercial: República Dominicana. Corte: 15:00 (America/Santo_Domingo).
  *
  * Reglas:
- * - Color: 24 a 48 horas desde el inicio de procesamiento.
+ * - Color: entrega de 24 a 48 horas.
  * - Esféricos: entrega de 24 a 72 horas.
- * - Multifocales: 1–5 días laborables desde el inicio de procesamiento.
- * - Tóricos: 25–45 días calendario desde el inicio de procesamiento.
- * - Soluciones/gotas: 1 día laborable.
+ * - Multifocales: 1 a 5 días desde el inicio de procesamiento.
+ * - Tóricos: fabricación bajo pedido: 25 a 45 días desde el inicio de procesamiento.
+ * - Soluciones y gotas: entrega de 24 a 48 horas.
  *
  * Los sábados, domingos y feriados dominicanos no cuentan como días de reparto.
  */
@@ -22,8 +22,8 @@ export interface EntregaInfo {
 }
 
 const T_24H: EntregaInfo = {
-  etiqueta: 'Entrega en 1 día laborable',
-  detalle: 'Entrega estimada en 1 día laborable.',
+  etiqueta: 'Entrega de 24 a 48 horas',
+  detalle: 'Entrega estimada de 24 a 48 horas.',
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_COLOR: EntregaInfo = {
@@ -32,18 +32,18 @@ const T_COLOR: EntregaInfo = {
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
-  etiqueta: 'Entrega: 24 a 72 horas',
+  etiqueta: 'Entrega de 24 a 72 horas',
   detalle: 'Entrega estimada de 24 a 72 horas. El plazo comienza según el horario de corte y los días laborables.',
   dias_min: 1, dias_max: 3, especial: false, icono: '📦',
 }
 const T_MULTIFOCAL: EntregaInfo = {
-  etiqueta: 'Entrega de 1 a 5 días laborables',
-  detalle: 'Entrega estimada de 1 a 5 días laborables.',
+  etiqueta: 'Entrega de 1 a 5 días',
+  detalle: 'Entrega estimada de 1 a 5 días.',
   dias_min: 1, dias_max: 5, especial: true, icono: '📦',
 }
 const T_TORICO: EntregaInfo = {
-  etiqueta: 'Entrega bajo pedido: 25 a 45 días calendario',
-  detalle: 'Entrega bajo pedido en un plazo de 25 a 45 días calendario.'
+  etiqueta: 'Entrega bajo pedido: fabricación bajo pedido: 25 a 45 días',
+  detalle: 'Entrega bajo pedido en un plazo de fabricación bajo pedido: 25 a 45 días.'
   dias_min: 25, dias_max: 45, especial: true, icono: '⏱️',
 }
 
