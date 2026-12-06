@@ -11,7 +11,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/envios-y-entregas' },
   title: 'Envíos y Entregas | ContactGo — Lentes de Contacto RD',
-  description: 'Información sobre envíos y entregas en República Dominicana. Esféricos: 24–48 horas en Santo Domingo y 24–72 horas en el interior. Color: siguiente día laborable. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.',
+  description: 'Información sobre envíos y entregas en República Dominicana. Esféricos: 24–48 horas en Santo Domingo y 24–72 horas en el interior. Color: 24 a 48 horas. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.',
 }
 
 export default function EnviosPage() {

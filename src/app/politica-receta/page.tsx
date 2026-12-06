@@ -41,9 +41,7 @@ export default function PoliticaRecetaPage() {
               </p>
               <p>
                 ContactGo opera en cumplimiento con la{' '}
-                <strong>Ley 6-06 sobre Medicamentos</strong> y las normativas sanitarias vigentes que clasifican
-                los lentes de contacto correctivos como productos sanitarios de clase II que requieren
-                prescripción profesional.
+                <strong>Ley General de Salud núm. 42-01</strong> y las disposiciones sanitarias aplicables emitidas por las autoridades competentes, incluida DIGEMAPS. Los requisitos específicos de registro, comercialización, prescripción y adaptación deben verificarse según la clasificación y características de cada producto; por ello, ContactGo no atribuye aquí una clase regulatoria única a todos los lentes de contacto.
               </p>
             </section>
 
