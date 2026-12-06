@@ -93,7 +93,7 @@ export default function ProductCard({ product }: Props) {
 
       <div className="flex min-w-0 flex-col gap-1.5 px-3 pb-3 pt-2">
         <Link href={href} className="block min-h-[40px] min-w-0 text-[14px] font-bold leading-[18px] tracking-normal text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px] sm:leading-[19px]">
-          <h3 className="line-clamp-2 break-words">{formatProductName(product.nombre)}</h3>
+          <h3 className="whitespace-normal break-words">{formatProductName(product.nombre)}</h3>
         </Link>
 
         <div className="min-h-[30px] text-[10px] font-semibold leading-[14px] text-[#007f83] sm:text-[11px] sm:leading-[15px]">
