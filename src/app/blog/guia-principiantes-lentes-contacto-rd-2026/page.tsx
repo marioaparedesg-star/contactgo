@@ -1,188 +1,108 @@
 export const revalidate = 86400
+import Navbar from '@/components/ui/Navbar'
+import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
-
-const meta: BlogMeta = {
-  slug: 'guia-principiantes-lentes-contacto-rd-2026',
-  title: 'Guía para Principiantes de Lentes de Contacto RD 2026',
-  h1: 'Guía completa para principiantes de lentes de contacto en República Dominicana',
-  description: 'Todo lo que necesitas saber antes de usar lentes de contacto por primera vez: qué necesitas, cómo elegir, cómo ponerlos, cuidados esenciales y errores comunes. Guía 2026.',
-  publishedAt: '2026-07-30',
-  readMinutes: 10,
-  category: 'Guías',
-  faq: [
-    { q: '¿Cuánto tiempo tarda uno en acostumbrarse a los lentes de contacto?',
-      a: 'La mayoría se adapta en 3-7 días. Empieza usándolos 2-3 horas el primer día e incrementa 1-2 horas diarias. En una semana ya deberías poder usarlos 8+ horas sin molestia significativa. Si después de 2 semanas sigues muy incómodo, consulta con un óptico — puede ser que necesites otra marca o graduación.' },
-    { q: '¿Duele ponerse los lentes de contacto por primera vez?',
-      a: 'No duele — pero es raro al principio. Sientes el lente como una pestaña extraña por unos segundos hasta que el ojo se acostumbra. Con práctica de 3-4 días, no lo sientes en absoluto. Si sientes dolor real (no molestia), retira el lente inmediatamente: puede estar al revés o tener una impureza.' },
-    { q: '¿Necesito receta para comprar mis primeros lentes de contacto?',
-      a: 'Sí, siempre. Los lentes de contacto son dispositivos médicos regulados. Necesitas una receta óptica vigente (no mayor de 12 meses) con tu graduación exacta. Si nunca has ido, visita primero un óptico u oftalmólogo. Cuesta RD$800-1,500 la consulta.' },
-    { q: '¿Cuánto cuestan los primeros lentes de contacto en RD?',
-      a: 'Para empezar recomendamos 1-DAY ACUVUE Moist (diarios) por RD$3,500 la caja de 30 lentes = 15 días de uso. O Biofinity mensual por RD$3,650 la caja de 6 = 3 meses de uso. Considera también solución (si vas mensual) RD$650–1,200 y un estuche de lentes RD$150.' },
-  ],
-  relatedSlugs: [
-    'primeros-pasos-lentes-contacto-rd',
-    'como-poner-lentes-de-contacto',
-    'lentes-diarios-vs-mensuales',
-    'cuanto-cuestan-lentes-contacto-rd',
-  ],
-}
-
 export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: `https://www.contactgo.net/blog/${meta.slug}` },
-  openGraph: {
-    title: meta.h1, description: meta.description,
-    url: `https://www.contactgo.net/blog/${meta.slug}`,
-    type: 'article', locale: 'es_DO', siteName: 'ContactGo',
-  },
-  keywords: 'guia principiantes lentes contacto, primera vez lentes contacto RD, como empezar a usar lentes de contacto, todo lo que debo saber lentes contacto',
+  title: '¿Qué necesito para usar lentes de contacto por primera vez? — Guía 2026', description: 'Todo lo que necesitas para empezar con lentes de contacto en RD: receta, marca, solución, técnica y primeros pasos. Guía completa para principiantes 2026.',
+  alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-primera-vez-que-necesito' },
+  openGraph: { type: 'article', title: '¿Qué necesito para usar lentes de contacto por primera vez? Guía completa', description: 'Todo lo que necesitas para empezar con lentes de contacto en RD: receta, marca, solución, técnica y primeros pasos. Guía completa para principiantes 2026.', url: 'https://www.contactgo.net/blog/lentes-contacto-primera-vez-que-necesito', siteName: 'ContactGo', locale: 'es_DO', images: [{ url: 'https://www.contactgo.net/blog/lentes-contacto-primera-vez-que-necesito.webp', width: 1200, height: 630, alt: '¿Qué necesito para usar lentes de contacto por primera vez? Guía completa' }] },
 }
-
 export default function Page() {
-  return (
-    <BlogArticle meta={meta}>
-      <p>Estás pensando en pasarte a los lentes de contacto. Buena decisión: campo visual completo, sin monturas pesadas, mejor para deportes, cambio estético. Pero seguro tienes preguntas: ¿duele? ¿son difíciles de poner? ¿qué marca? ¿cuánto invertir al inicio?</p>
-
-      <p>Esta guía te lleva paso a paso desde antes de comprar hasta convertirte en usuario experto — con la realidad del mercado dominicano (marcas, precios, disponibilidad).</p>
-
-      <h2>Paso 1: Consigue tu receta óptica</h2>
-
-      <p>Antes de nada. Los lentes de contacto son <strong>dispositivos médicos</strong> y necesitas una receta óptica vigente. La receta de gafas <em>casi</em> sirve — pero para lentes de contacto necesitas dos parámetros extra que la receta de gafas no siempre trae:</p>
-
-      <ul>
-        <li><strong>Curvatura base (BC):</strong> qué tan curvo es tu ojo. Suele ser 8.4, 8.6 o 8.8.</li>
-        <li><strong>Diámetro (DIA):</strong> tamaño del lente. Suele ser 14.0 a 14.5.</li>
+  return (<><Navbar /><main className="max-w-2xl mx-auto px-4 py-12 pb-24">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
+      {"@context":"https://schema.org","@type":"Article","headline":"¿Qué necesito para usar lentes de contacto por primera vez? Guía completa","description":"Todo lo que necesitas para empezar con lentes de contacto en RD: receta, marca, solución, técnica y primeros pasos. Guía completa para principiantes 2026.","author":{"@type":"Organization","name":"Equipo ContactGo"},"publisher":{"@type":"Organization","name":"ContactGo","url":"https://www.contactgo.net","logo":{"@type":"ImageObject","url":"https://www.contactgo.net/logo.png"}},"datePublished":"2026-07-02","dateModified":"2026-07-02","url":"https://www.contactgo.net/blog/lentes-contacto-primera-vez-que-necesito","inLanguage":"es-DO"},
+      {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":'¿Cuánto cuesta empezar con lentes de contacto en RD?',"acceptedAnswer":{"@type":"Answer","text":'La inversión inicial es: una caja de lentes (RD$3,350–4,261) + solución multipropósito si son mensuales/quincenales (RD$650–1,200) = aproximadamente RD$4,000–5,461 para el primer mes. Los meses siguientes solo la caja de lentes y la solución.'}},{"@type":"Question","name":'¿Es difícil aprender a ponerse los lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Al principio puede tomar 10-15 minutos, pero la mayoría domina la técnica en 3-7 días. El truco está en mantener el ojo muy abierto, mirar hacia arriba y no tener miedo de tocar el ojo. Con práctica se hace en segundos.'}},{"@type":"Question","name":'¿Cuántas horas puedo usar los lentes el primer día?',"acceptedAnswer":{"@type":"Answer","text":'El primer día, entre 2-4 horas máximo. Aumenta 1-2 horas cada día hasta llegar al máximo recomendado para tu lente (12-14h para silicona hidrogel). El período de adaptación toma entre 1-2 semanas.'}},{"@type":"Question","name":'¿Qué solución necesito para mis primeros lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Para lentes diarios no necesitas ninguna solución — se descartan cada día. Para lentes quincenales o mensuales, necesitas Opti-Free Puremoist (RD$650) o Dream Eye (RD$650). Ambas disponibles en ContactGo con tu primer pedido.'}}]},
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"¿Qué necesito para usar lentes de contacto por pri","item":"https://www.contactgo.net/blog/lentes-contacto-primera-vez-que-necesito"}]}
+    ]) }} />
+    <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">¿Qué necesito para usar lentes de contac</span></div>
+    <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full">🌟 Principiantes · Guía</span>
+    <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Qué necesito para usar lentes de contacto por primera vez? Guía completa</h1>
+    <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
+      <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 9 min · Julio 2026</p></div>
+    </div>
+    <div className="space-y-8 text-gray-700 leading-relaxed">
+      <p>Empezar con lentes de contacto por primera vez puede generar muchas dudas. Esta guía responde exactamente qué necesitas, cómo elegir tu primer lente y qué esperar en las primeras semanas — pensada para usuarios en República Dominicana.</p>
+    <section id="lista">
+      <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Lista de lo que necesitas</h2>
+      <div className="space-y-3">
+        {[
+          { num: '1', item: 'Tu receta óptica actualizada', desc: 'Visita un optometrista para obtener tu prescripción con SPH, y CYL/AXIS si tienes astigmatismo. Idealmente que incluya BC y DIA para lentes de contacto específicamente.' },
+          { num: '2', item: 'Elegir el tipo de lente correcto', desc: 'Diarios para mayor comodidad y sin mantenimiento. Quincenales o mensuales para menor costo por día. Si tienes astigmatismo, necesitas lentes tóricos.' },
+          { num: '3', item: 'Solución multipropósito (si no eliges diarios)', desc: 'Opti-Free Puremoist o Dream Eye para limpiar, desinfectar y conservar tus lentes si son quincenales o mensuales.' },
+          { num: '4', item: 'Aprender la técnica básica', desc: 'Ponerse y quitarse los lentes toma práctica — generalmente una semana. No te frustres los primeros días.' },
+          { num: '5', item: 'Empezar con pocas horas', desc: 'Los primeros días usa los lentes 4-6 horas, aumentando gradualmente hasta el máximo recomendado (12-14h). El ojo necesita adaptarse.' },
+        ].map(s => (
+          <div key={s.num} className="flex items-start gap-3 p-4 border border-gray-100 rounded-2xl">
+            <div className="w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-black shrink-0">{s.num}</div>
+            <div><p className="font-bold text-gray-900 text-sm">{s.item}</p><p className="text-xs text-gray-600 mt-0.5">{s.desc}</p></div>
+          </div>
+        ))}
+      </div>
+    </section>
+    <section id="primer-lente">
+      <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Qué lente elegir para empezar?</h2>
+      <div className="overflow-x-auto"><table className="w-full text-sm border-collapse">
+        <thead><tr className="bg-teal-50"><th className="p-3 text-left border border-gray-100">Perfil</th><th className="p-3 text-left border border-gray-100">Lente recomendado</th><th className="p-3 text-right border border-gray-100">Precio RD$</th></tr></thead>
+        <tbody>
+          {[
+            ['Solo vista (SPH)', 'ACUVUE Oasys® — quincenal, muy cómodo para principiantes', 'RD$3,500'],
+            ['Vista + pantallas 8h+', 'Air Optix® HydraGlyde® — hidratación 16h', 'RD$3,818'],
+            ['Astigmatismo (CYL)', 'Biofinity® Toric — mensual, estabilización probada', 'RD$4,871'],
+            ['Presbicia (ADD)', 'Biofinity® Multifocal — ver cerca y lejos', 'RD$6,125'],
+            ['Quiere diarios (sin solución)', '1-DAY ACUVUE® MOIST® — abres y tiras cada día', 'RD$3,500'],
+          ].map(([p,l,r], i) => (
+            <tr key={i} className={i%2===0 ? 'bg-white' : 'bg-gray-50'}>
+              <td className="p-3 border border-gray-100 font-medium">{p}</td>
+              <td className="p-3 border border-gray-100">{l}</td>
+              <td className="p-3 border border-gray-100 text-right font-bold">{r}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+    </section>
+    <section id="errores">
+      <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Los 5 errores más comunes del principiante</h2>
+      <ul className="space-y-2 text-sm">
+        {[
+          ['No lavarse las manos antes', 'Las bacterias en las manos son la causa principal de infecciones oculares con lentes.'],
+          ['Usar agua del grifo en lugar de solución', 'El agua puede contener microorganismos peligrosos. Solo solución multipropósito certificada.'],
+          ['Usar los lentes más días de los indicados', 'Un lente mensual NO puede usarse el mes 2. El material se deteriora aunque se vea bien.'],
+          ['Dormir con los lentes puestos', 'Reduce el oxígeno a la córnea drásticamente. Quítatelos siempre antes de dormir.'],
+          ['No llevar gafas de respaldo', 'Siempre ten unas gafas disponibles por si necesitas descansar los ojos un día.'],
+        ].map(([err, sol], i) => (
+          <li key={i} className="p-3 bg-red-50 rounded-xl">
+            <p className="font-bold text-red-800 text-sm">❌ {err}</p>
+            <p className="text-xs text-red-700 mt-0.5">→ {sol}</p>
+          </li>
+        ))}
       </ul>
-
-      <p>Si tienes receta reciente de gafas (menos de 12 meses), puedes usarla temporalmente asumiendo curvatura estándar. Pero lo ideal es visitar un óptico para una &quot;adaptación&quot; formal de lentes de contacto — cuesta RD$800-1,500 en RD y toma 30 minutos.</p>
-
-      <p>Si ya tienes tu receta de gafas y quieres saber qué lentes de contacto corresponden, usa nuestra <Link href="/receta">calculadora gratuita</Link>: ingresas tu graduación y te dice los productos compatibles con precios reales.</p>
-
-      <h2>Paso 2: Decide diarios o mensuales</h2>
-
-      <p>Es la primera gran decisión. Cada uno tiene ventajas:</p>
-
-      <h3>Lentes diarios (recomendado para empezar)</h3>
-      <ul>
-        <li>✅ Máxima higiene — cada mañana un lente nuevo</li>
-        <li>✅ No necesitas rutina de limpieza</li>
-        <li>✅ Ideal para viajes</li>
-        <li>✅ Si algo sale mal, tiras el lente y ya</li>
-        <li>❌ Más caros a largo plazo</li>
-        <li>❌ Más residuo plástico</li>
-      </ul>
-      <p><strong>Costo:</strong> caja de 30 lentes = 15 días para ambos ojos. A RD$3,500 por caja, calcula 2 cajas al mes: aproximadamente RD$7,000 mensuales o RD$84,000 al año.</p>
-
-      <h3>Lentes mensuales</h3>
-      <ul>
-        <li>✅ Más económicos por unidad</li>
-        <li>✅ Menos residuo plástico</li>
-        <li>✅ Materiales más avanzados (silicona hidrogel)</li>
-        <li>❌ Requiere rutina de limpieza nocturna</li>
-        <li>❌ Necesitas comprar solución multipropósito</li>
-        <li>❌ Si contaminas el lente, no puedes tirarlo (ya pagaste el mes)</li>
-      </ul>
-      <p><strong>Costo:</strong> caja de 6 lentes = aproximadamente 3 meses para ambos ojos si comparten graduación. Con Biofinity a RD$3,650, equivale a unos RD$1,217 al mes; la solución se calcula aparte.</p>
-
-      <p><strong>Nuestra recomendación:</strong> empieza con diarios los primeros 2-3 meses. Cuando ya te sientas cómodo poniéndolos y quitándolos, evalúa cambiar a mensuales si buscas ahorro.</p>
-
-      <h2>Paso 3: Elige la marca correcta</h2>
-
-      <p>Para principiantes en RD, estas son las opciones ganadoras según categoría:</p>
-
-      <h3>Sin astigmatismo (esféricos simples)</h3>
-      <ul>
-        <li><strong>Diario:</strong> 1-DAY ACUVUE Moist (RD$3,500)</li>
-        <li><strong>Mensual:</strong> Biofinity (RD$3,650)</li>
-      </ul>
-
-      <h3>Con astigmatismo (necesitas tóricos)</h3>
-      <ul>
-        <li><strong>Diario:</strong> ACUVUE Moist for Astigmatism (RD$5,800)</li>
-        <li><strong>Mensual:</strong> Biofinity Toric (RD$4,800)</li>
-      </ul>
-
-      <h3>Con presbicia (+40 años)</h3>
-      <ul>
-        <li><strong>Mensual multifocal:</strong> Biofinity Multifocal (RD$5,900)</li>
-      </ul>
-
-      <h2>Paso 4: Aprende a ponerlos correctamente</h2>
-
-      <p>Esto es lo que más asusta a los principiantes. La técnica correcta:</p>
-
-      <ol>
-        <li><strong>Lávate las manos con jabón</strong> y sécalas bien con toalla que no suelte pelusa.</li>
-        <li><strong>Verifica que el lente esté &quot;derecho&quot;:</strong> ponlo en la yema de tu dedo índice. Si tiene forma de tacita perfecta, está bien. Si los bordes están volteados hacia afuera (como plato de sopa), está al revés — voltéalo suavemente.</li>
-        <li><strong>Con la mano opuesta,</strong> abre bien tu párpado superior desde arriba (usa los dedos medios).</li>
-        <li><strong>Con la misma mano,</strong> baja tu párpado inferior con el pulgar.</li>
-        <li><strong>Mira hacia arriba y ligeramente hacia el lado opuesto.</strong> Coloca el lente sobre la parte blanca del ojo (esclera) — no directamente sobre la pupila.</li>
-        <li><strong>Cierra suavemente el ojo</strong> y muévelo en círculos para centrar el lente.</li>
-        <li><strong>Parpadea.</strong> Si sientes molestia, es normal las primeras veces. Si duele: quítatelo y verifica que no esté al revés o tenga polvo.</li>
-      </ol>
-
-      <p>La primera semana pueden tomarte 15-20 minutos ponerlos. Después bajas a 2 minutos.</p>
-
-      <h2>Paso 5: Rutina diaria y de limpieza (solo para mensuales)</h2>
-
-      <h3>Al ponerlos (mañana)</h3>
-      <ol>
-        <li>Lavarse las manos con jabón sin fragancia</li>
-        <li>Sacar el lente del estuche</li>
-        <li>Enjuagarlo con solución multipropósito nueva</li>
-        <li>Colocarlo</li>
-        <li>Vaciar la solución vieja del estuche y dejarlo secando al aire</li>
-      </ol>
-
-      <h3>Al quitarlos (noche)</h3>
-      <ol>
-        <li>Lavarse las manos</li>
-        <li>Retirar el lente pellizcándolo suavemente en la parte inferior del ojo (mirando hacia arriba)</li>
-        <li>Ponerlo en la palma de la mano</li>
-        <li>Aplicar 2-3 gotas de solución y frotar suavemente 20 segundos con el dedo</li>
-        <li>Enjuagar con más solución</li>
-        <li>Guardar en estuche limpio con solución nueva (nunca reutilizar la del día anterior)</li>
-      </ol>
-
-      <p>Cambia tu estuche cada 3 meses.</p>
-
-      <h2>Errores comunes de principiantes (evita estos)</h2>
-
-      <ul>
-        <li><strong>Poner los lentes con las manos mojadas</strong> — el agua del grifo contiene microorganismos (Acanthamoeba) que causan queratitis grave.</li>
-        <li><strong>Nadar o bañarse con lentes puestos</strong> — mismo riesgo.</li>
-        <li><strong>Dormir con los lentes puestos</strong> — reduce oxígeno a la córnea drásticamente. Salvo lentes específicamente aprobados para uso nocturno.</li>
-        <li><strong>Excederse en el tiempo</strong> — 8-10 horas máximo al día como principiante. Si excedes, ojos rojos e irritados.</li>
-        <li><strong>&quot;Rellenar&quot; la solución del estuche</strong> — siempre solución nueva cada vez. La vieja está contaminada.</li>
-        <li><strong>Usar los lentes más allá de su vida útil</strong> — un mensual usado por 45 días acumula depósitos y puede infectarte.</li>
-        <li><strong>Compartir lentes</strong> — obvio pero pasa. Nunca.</li>
-      </ul>
-
-      <h2>Señales de alarma: cuándo consultar</h2>
-      <p>Retira los lentes y consulta con un óptico si presentas:</p>
-      <ul>
-        <li>Ojo rojo persistente (más de 24 horas)</li>
-        <li>Dolor real (no molestia)</li>
-        <li>Visión borrosa que no se resuelve al quitarse el lente</li>
-        <li>Sensibilidad extrema a la luz</li>
-        <li>Secreción amarillenta o verdosa</li>
-        <li>Lagrimeo excesivo continuo</li>
-      </ul>
-
-      <h2>Checklist para tu primer par</h2>
-      <ul>
-        <li>☐ Receta óptica vigente (menos de 12 meses)</li>
-        <li>☐ Caja de lentes (marca recomendada según tu caso)</li>
-        <li>☐ Solución multipropósito (si vas mensual)</li>
-        <li>☐ Estuche de lentes (viene incluido con la solución generalmente)</li>
-        <li>☐ Gotas humectantes de respaldo (Systane, Refresh)</li>
-        <li>☐ Toalla limpia sin pelusa para las manos</li>
-      </ul>
-
-      <p>¿Listo para comprar tus primeros lentes? Empieza por nuestra <Link href="/receta">calculadora</Link> — solo necesitas tu receta de gafas. Si tienes dudas específicas, escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te asesoramos.</p>
-    </BlogArticle>
-  )
+    </section>
+      <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega 24-48h en toda RD</h2>
+        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE Oasys 6u</p><p className="text-xs text-gray-500">⭐ Ideal para principiantes — quincenal</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,500</span></Link>
+            <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">1-DAY ACUVUE MOIST 30u</p><p className="text-xs text-gray-500">Diarios — sin solución necesaria</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,500</span></Link>
+            <Link href="/producto/opti-free-puremoist-solucion-multiproposito-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Opti-Free Puremoist</p><p className="text-xs text-gray-500">Solución para mensuales/quincenales</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$650</span></Link></div>
+        <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
+      </section>
+      <section id="faq"><h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2><div className="space-y-3">          <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden"><summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta empezar con lentes de contacto en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/></svg></summary><p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La inversión inicial es: una caja de lentes (RD$3,350–4,261) + solución multipropósito si son mensuales/quincenales (RD$650–1,200) = aproximadamente RD$4,000–5,461 para el primer mes. Los meses siguientes solo la caja de lentes y la solución.</p></details>
+          <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden"><summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Es difícil aprender a ponerse los lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/></svg></summary><p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Al principio puede tomar 10-15 minutos, pero la mayoría domina la técnica en 3-7 días. El truco está en mantener el ojo muy abierto, mirar hacia arriba y no tener miedo de tocar el ojo. Con práctica se hace en segundos.</p></details>
+          <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden"><summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuántas horas puedo usar los lentes el primer día?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/></svg></summary><p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">El primer día, entre 2-4 horas máximo. Aumenta 1-2 horas cada día hasta llegar al máximo recomendado para tu lente (12-14h para silicona hidrogel). El período de adaptación toma entre 1-2 semanas.</p></details>
+          <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden"><summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué solución necesito para mis primeros lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/></svg></summary><p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Para lentes diarios no necesitas ninguna solución — se descartan cada día. Para lentes quincenales o mensuales, necesitas Opti-Free Puremoist (RD$650) o Dream Eye (RD$650). Ambas disponibles en ContactGo con tu primer pedido.</p></details></div></section>
+      <div className="grid gap-2"><h3 className="font-bold text-gray-900 text-lg">Artículos relacionados</h3>            <Link href="/blog/como-poner-lentes-de-contacto" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Cómo ponerse los lentes paso a paso</p><p className="text-xs text-gray-500 mt-0.5">Tutorial completo con técnica correcta</p></Link>
+            <Link href="/blog/cuantas-horas-usar-lentes-contacto" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ ¿Cuántas horas puedo usarlos?</p><p className="text-xs text-gray-500 mt-0.5">Límites y recomendaciones</p></Link>
+            <Link href="/receta" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Calculadora de receta</p><p className="text-xs text-gray-500 mt-0.5">Encuentra tu lente con tu graduación</p></Link></div>
+    </div>
+    <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Verificado por el Equipo ContactGo · Julio 2026</p></div>
+    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>Aviso:</strong> Este artículo es informativo. Ante molestias oculares, consulta a tu especialista.</div>
+    <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
+      <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana en 24-48h</h3>
+      <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
+      <div className="flex flex-col sm:flex-row gap-3 justify-center">
+        <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo →</Link>
+        <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-primary-200 text-primary-600 font-bold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors text-sm">Calcular mi receta</Link>
+        <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#20ba58] transition-colors text-sm">Comprar por WhatsApp</a>
+      </div>
+    </div>
+  </main><Footer /></>)
 }

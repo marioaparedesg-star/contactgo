@@ -64,7 +64,7 @@ export default function Page() {
         <li><strong>Elige tu lente</strong> en <Link href="/catalogo">nuestro catálogo</Link> o dinos tu graduación por WhatsApp</li>
         <li><strong>Confirma tu dirección exacta</strong> — edificio, piso, apartamento u oficina</li>
         <li><strong>Paga seguro</strong> con tarjeta vía AZUL, directo en el checkout</li>
-        <li><strong>Recibe en 24-48h</strong> — te avisamos por WhatsApp cuando esté en camino</li>
+        <li><strong>Recibe según el plazo de tu tipo de lente y destino</strong> — te avisamos por WhatsApp cuando esté en camino</li>
       </ol>
 
       <h2>¿Por qué comprar por aquí en vez de una óptica física?</h2>

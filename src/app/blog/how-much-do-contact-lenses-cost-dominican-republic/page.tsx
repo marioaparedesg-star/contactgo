@@ -37,19 +37,19 @@ export default function Page() {
       <p>If you\u2019re trying to budget for contact lenses while visiting or living in the Dominican Republic, here\u2019s a real pricing breakdown by category, based on current catalog prices — no guessing required.</p>
 
       <h2>Daily disposable lenses</h2>
-      <p>A box of 30 (roughly one month of daily wear per eye) typically runs <strong>RD$3,255\u20133,390</strong>, depending on brand. Popular options in this range include PRECISION1, clariti 1 day, and 1-DAY ACUVUE Moist.</p>
+      <p>A box of 30 (roughly one month of daily wear per eye) typically runs <strong>RD$3,390\u20133,500</strong>, depending on brand. Popular options in this range include PRECISION1, clariti 1 day, and 1-DAY ACUVUE Moist.</p>
 
       <h2>Biweekly lenses</h2>
       <p>A box of 6 (about six weeks of wear for both eyes with biweekly replacement) typically runs <strong>RD$3,500</strong> for standard spherical prescriptions, such as ACUVUE Oasys.</p>
 
       <h2>Monthly lenses</h2>
-      <p>A box of 6 (about 3 months of wear with monthly replacement) ranges from <strong>RD$3,650 to RD$4,200</strong> depending on brand — Biofinity starts at RD$3,650 and Biofinity XR reaches RD$4,200. Avaira Vitality is biweekly, not monthly, at RD$4,200 per box.</p>
+      <p>A box of 6 (about 3 months of wear with monthly replacement) ranges from <strong>RD$3,650 to RD$4,261</strong> depending on brand — Biofinity starts at RD$3,650 and Biofinity XR reaches RD$4,261. Avaira Vitality is biweekly, not monthly, at RD$3,350 per box.</p>
 
       <h2>Astigmatism (toric) lenses</h2>
-      <p>These run higher than standard spherical lenses due to more complex manufacturing — typically <strong>RD$4,200 to RD$9,400</strong> depending on brand, modality, and whether your cylinder/axis combination is a standard stock parameter or requires special-order fabrication.</p>
+      <p>These run higher than standard spherical lenses due to more complex manufacturing — typically <strong>RD$4,250 to RD$9,400</strong> depending on brand, modality, and whether your cylinder/axis combination is a standard stock parameter or requires made-to-order preparation.</p>
 
       <h2>Multifocal lenses (for presbyopia)</h2>
-      <p>Similarly priced above standard spherical, typically <strong>RD$4,450 to RD$12,000</strong> depending on brand and whether it\u2019s combined with astigmatism correction.</p>
+      <p>Similarly priced above standard spherical, typically <strong>RD$4,450 to RD$12,213</strong> depending on brand and whether it\u2019s combined with astigmatism correction.</p>
 
       <h2>Cosmetic color lenses</h2>
       <p>AIR OPTIX Colors, available with or without prescription, typically runs around <strong>RD$1,990</strong> per box.</p>

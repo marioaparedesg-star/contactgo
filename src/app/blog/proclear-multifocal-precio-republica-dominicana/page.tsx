@@ -45,7 +45,7 @@ export default function Page() {
         {
           '@type': 'Question',
           name: '¿Proclear Multifocal Toric sigue disponible?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Proclear Multifocal Toric sí aparece en el catálogo actual. Su precio de referencia es RD$12,000 y, por ser tórico, el plazo es de 25 a 45 días. Confirma precio y disponibilidad en su ficha antes de comprar.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Proclear Multifocal Toric sí aparece en el catálogo actual. Su precio de referencia es RD$12,213 y, por ser tórico, el plazo es de 25 a 45 días. Confirma precio y disponibilidad en su ficha antes de comprar.' },
         },
         {
           '@type': 'Question',
@@ -88,7 +88,7 @@ export default function Page() {
             <div className="space-y-3">
               <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>Biofinity Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$5,900</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,125</p>
               </Link>
               <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>ACUVUE OASYS Multifocal</strong>
@@ -96,7 +96,7 @@ export default function Page() {
               </Link>
               <Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>AIR OPTIX HydraGlyde Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,500</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,882</p>
               </Link>
               <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>clariti 1 day multifocal</strong>
@@ -111,7 +111,7 @@ export default function Page() {
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-3">¿Y Proclear Multifocal Toric?</h2>
-            <p className="mb-3">La versión Proclear Multifocal Toric sí aparece en el catálogo actual. Combina corrección multifocal y tórica para usuarios que necesitan corregir presbicia y astigmatismo. Su precio de referencia es RD$12,000 y el plazo de entrega es de 25 a 45 días.</p>
+            <p className="mb-3">La versión Proclear Multifocal Toric sí aparece en el catálogo actual. Combina corrección multifocal y tórica para usuarios que necesitan corregir presbicia y astigmatismo. Su precio de referencia es RD$12,213 y el plazo de entrega es de 25 a 45 días.</p>
             <Link href="/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" className="inline-flex items-center justify-center bg-primary-700 text-white font-semibold rounded-xl px-5 py-3 text-sm">
               Consultar Proclear Multifocal Toric
             </Link>

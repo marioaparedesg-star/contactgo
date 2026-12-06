@@ -5,12 +5,12 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: '¿Cuánto cuestan los lentes de contacto en República Dominicana? — ContactGo',
-  description: 'Guía de precios de lentes de contacto en RD 2026. Compara Acuvue, Air Optix, Biofinity vs ópticas físicas. Descubre por qué comprar online es hasta 40% más...',
+  description: 'Guía de precios vigentes de lentes de contacto en República Dominicana. Consulta los importes del catálogo activo de ContactGo y los plazos por tipo de producto.',
   alternates: { canonical: 'https://www.contactgo.net/blog/cuanto-cuestan-lentes-contacto-rd' },
   openGraph: {
     images: [{ url: 'https://www.contactgo.net/og-image.jpg', width: 1200, height: 630 }],
     title: '¿Cuánto cuestan los lentes de contacto en RD? Guía de precios 2026',
-    description: 'Compara precios de lentes de contacto en ópticas vs online en República Dominicana.',
+    description: 'Consulta precios del catálogo activo de ContactGo para lentes de contacto en República Dominicana.',
     url: 'https://www.contactgo.net/blog/cuanto-cuestan-lentes-contacto-rd',
     locale: 'es_DO', siteName: 'ContactGo', type: 'article',
   },
@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <div>
             <p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-            <p className="text-xs text-gray-500">Especialistas en salud visual · Revisado por optómetra certificado</p>
+            <p className="text-xs text-gray-500">Equipo editorial de ContactGo</p>
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
@@ -61,62 +61,35 @@ export default function Page() {
           </ol>
         </div>
 
-      <p className="text-gray-500 text-sm mb-8">Actualizado mayo 2026 · 6 min de lectura</p>
+      <p className="text-gray-500 text-sm mb-8">Actualizado diciembre 2026 · 6 min de lectura</p>
 
       <div className="space-y-8 text-gray-700 leading-relaxed">
-        <p>Una de las preguntas más frecuentes que recibimos es: <strong>&quot;¿cuánto me va a costar?&quot;</strong> La respuesta depende de tu receta, la marca y dónde compres. En esta guía desglosamos los precios reales del mercado dominicano en 2026.</p>
+        <p>Una de las preguntas más frecuentes que recibimos es: <strong>&quot;¿cuánto cuesta cada tipo de lente?&quot;</strong> La respuesta depende de tu receta, la marca y dónde compres. En esta guía desglosamos los precios reales del mercado dominicano en 2026.</p>
 
-        <div className="bg-green-50 border border-green-100 rounded-2xl p-5">
-          <h2 className="font-bold text-gray-900 text-lg mb-3">Precio promedio en RD (online vs óptica)</h2>
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead><tr className="border-b border-green-200">
-                <th className="text-left py-2 pr-4 font-bold text-gray-900">Producto</th>
-                <th className="text-right py-2 pr-4 font-bold text-gray-900">Óptica física</th>
-                <th className="text-right py-2 font-bold text-green-700">ContactGo online</th>
-              </tr></thead>
-              <tbody>
-                {[
-                  { nombre: 'Acuvue Moist (30u)', tienda_fisica: 'RD$4,166', online: 'RD$3,500' },
-                  { nombre: 'Acuvue Oasys (6u)', tienda_fisica: 'RD$4,166', online: 'RD$3,500' },
-                  { nombre: 'Air Optix HydraGlyde', tienda_fisica: 'RD$4,704', online: 'RD$3,700' },
-                  { nombre: 'Biofinity mensual', tienda_fisica: 'RD$5,107', online: 'RD$3,650' },
-                  { nombre: 'Air Optix Colors', tienda_fisica: 'RD$2,822', online: 'RD$1,990' },
-                ].map(r => (
-                  <tr key={r.nombre} className="border-b border-green-100">
-                    <td className="py-2 pr-4 text-gray-700">{r.nombre}</td>
-                    <td className="py-2 pr-4 text-right text-gray-500">{r.tienda_fisica}</td>
-                    <td className="py-2 text-right font-bold text-green-700">{r.online}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-gray-500 mt-3">*Precios de referencia del mercado dominicano. Los precios de ContactGo son exactos.</p>
-        </div>
+        <section className="bg-blue-50 border border-blue-100 rounded-2xl p-5">
+          <h2 className="font-bold text-gray-900 text-lg mb-3">Precios oficiales del catálogo ContactGo</h2>
+          <p className="text-sm text-gray-700 mb-3">Estos son ejemplos de precios vigentes tomados del catálogo activo. El importe aplicable a tu compra es el que aparece en la ficha del producto al momento de realizar el pedido.</p>
+          <ul className="grid sm:grid-cols-2 gap-2 text-sm">
+            <li>1-DAY ACUVUE MOIST: <strong>RD$3,500</strong></li>
+            <li>ACUVUE OASYS: <strong>RD$3,500</strong></li>
+            <li>Avaira Vitality: <strong>RD$3,350</strong></li>
+            <li>Biofinity: <strong>RD$3,650</strong></li>
+            <li>AIR OPTIX HydraGlyde: <strong>RD$3,818</strong></li>
+            <li>AIR OPTIX COLORS: <strong>RD$1,990</strong></li>
+            <li>Biofinity Toric: <strong>RD$4,871</strong></li>
+            <li>ACUVUE OASYS for Astigmatism: <strong>RD$6,505</strong></li>
+            <li>Biofinity Multifocal: <strong>RD$6,125</strong></li>
+            <li>Proclear Multifocal Toric: <strong>RD$12,213</strong></li>
+          </ul>
+          <p className="text-xs text-gray-500 mt-3">Los precios de otros comercios varían según marca, presentación y disponibilidad. No publicamos comparaciones externas sin cotizaciones verificables.</p>
+          <Link href="/catalogo" className="inline-block mt-3 text-sm font-semibold text-primary-700 hover:underline">Consultar catálogo completo →</Link>
+        </section>
 
-        <div>
-          <h2 className="font-display text-xl font-bold text-gray-900 mb-3">¿Por qué son más baratos online?</h2>
-          <p>Las tiendas físicas tienen costos fijos enormes: alquiler en centros comerciales, empleados, electricidad, equipos. Todos esos costos se trasladan al precio del producto. Una tienda online como ContactGo opera con muchos menos gastos, y ese ahorro te lo pasamos a ti.</p>
-          <p className="mt-3">Además, somos una óptica especializada que compra en volumen, lo que nos permite precios más competitivos sin sacrificar la autenticidad.</p>
-        </div>
-
-        <div>
-          <h2 className="font-display text-xl font-bold text-gray-900 mb-3">¿Cuánto ahorro al mes comprando online?</h2>
-          <div className="grid grid-cols-2 gap-3">
-            {[
-              { tipo: 'Lentes diarios', tienda_fisica: 'RD$4,166/mes', online: 'RD$6,700/mes', ahorro: 'RD$446' },
-              { tipo: 'Lentes mensuales', tienda_fisica: '~RD$20,520/año', online: '~RD$18,240/año', ahorro: '~RD$2,280' },
-            ].map(c => (
-              <div key={c.tipo} className="bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
-                <p className="font-bold text-gray-900 text-sm mb-2">{c.tipo}</p>
-                <p className="text-xs text-gray-500">Precio referencia: <span className="line-through">{c.tienda_fisica}</span></p>
-                <p className="text-xs text-gray-500">Online: <span className="font-bold text-green-700">{c.online}</span></p>
-                <p className="text-sm font-black text-primary-600 mt-2">Ahorras {c.ahorro}</p>
-              </div>
-            ))}
-          </div>
-        </div>
+        <section>
+          <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Qué determina el precio de un lente de contacto</h2>
+          <p>El importe depende de la marca, el tipo de corrección, la frecuencia de reemplazo y la cantidad de lentes que contiene cada caja. Los lentes tóricos y multifocales tienen diseños específicos y no deben compararse únicamente por el precio de una caja.</p>
+          <p className="mt-3">Antes de comprar, verifica que el producto y sus parámetros coincidan con tu receta. Si tienes dudas sobre la adaptación o el diseño adecuado, consulta con tu profesional de salud visual.</p>
+        </section>
 
         <div className="bg-teal-50 border border-primary-100 rounded-2xl p-5">
           <h2 className="font-bold text-gray-900 mb-2">¿Listo para ahorrar?</h2>
@@ -173,11 +146,11 @@ export default function Page() {
           <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes de contacto en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En el catálogo activo: AIR OPTIX COLORS RD$1,990, ACUVUE OASYS RD$3,500, Biofinity RD$3,650, Air Optix HydraGlyde RD$3,700 y Proclear Multifocal Toric RD$12,000. Los precios se muestran en las fichas vigentes.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En el catálogo activo: AIR OPTIX COLORS RD$1,990, ACUVUE OASYS RD$3,500, Biofinity RD$3,650, Air Optix HydraGlyde RD$3,818 y Proclear Multifocal Toric RD$12,213. Los precios se muestran en las fichas vigentes.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué lentes de contacto son más baratos en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Entre las opciones activas de menor precio están AIR OPTIX COLORS a RD$1,990, Avaira Vitality esférico a RD$3,350, 1-DAY ACUVUE Moist a RD$3,500 y ACUVUE OASYS a RD$3,500. Lunare Tri-Kolor y ACUVUE 2 están archivados y no forman parte del catálogo activo. Los plazos dependen del producto y destino: esféricos 24–48 h en Santo Domingo y 24–72 h en el interior; colores 24 a 48 horas.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Entre las opciones activas de menor precio están AIR OPTIX COLORS a RD$1,990, Avaira Vitality esférico a RD$3,350, 1-DAY ACUVUE Moist a RD$3,500 y ACUVUE OASYS a RD$3,500. Lunare Tri-Kolor y ACUVUE 2 están archivados y no forman parte del catálogo activo. Los plazos dependen del producto y destino: esféricos 24 a 72 horas en todo el país; colores 24 a 48 horas.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Por qué hay tanta diferencia de precios entre marcas?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -195,7 +168,7 @@ export default function Page() {
           <div className="grid gap-2">
             <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="text-sm text-primary-600 hover:underline">→ ACUVUE® Oasys® — Quincenal premium desde RD$3,500</Link>
             <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="text-sm text-primary-600 hover:underline">→ Biofinity® — Mensual alto oxígeno desde RD$3,650</Link>
-            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$3,700</Link>
+            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="text-sm text-primary-600 hover:underline">→ Air Optix® HydraGlyde® — Mensual Alcon desde RD$3,818</Link>
           </div>
         </div>
       </main>

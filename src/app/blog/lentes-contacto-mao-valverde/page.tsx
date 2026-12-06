@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const MARCAS = [
     { nombre: 'ACUVUE® Oasys', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
-    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
+    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,818', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
     { nombre: 'Biofinity®', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
     { nombre: '1-DAY ACUVUE® MOIST®', precio: 'RD$3,500', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
     { nombre: 'Air Optix® COLORS', precio: 'RD$1,990', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Mao?', a: 'Sí. ContactGo entrega lentes de contacto en Mao y la provincia de Valverde en 24-72 horas hábiles.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Mao?', a: 'Esféricos: 24 a 72 horas en el interior. Lentes de color: 24 a 48 horas. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
+                { q: '¿Cuánto tarda la entrega en Mao?', a: 'Esféricos: 24 a 72 horas en todo el país. Lentes de color: 24 a 48 horas. Multifocales: 1 a 5 días. Tóricos: elaboración de 25 a 45 días. Soluciones y gotas: 24 a 48 horas. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">

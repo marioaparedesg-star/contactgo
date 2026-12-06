@@ -5,12 +5,12 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Refresh Optive precio en República Dominicana 2026',
-  description: 'Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. Desde RD$900. Entrega 24 horas en toda República Dominicana.',
+  title: 'Refresh Optive: información y disponibilidad en República Dominicana',
+  description: 'Refresh Optive es una línea de gotas lubricantes. No figura actualmente en el catálogo activo de ContactGo; esta página no publica precios ni ofrece compra directa.',
   alternates: { canonical: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Refresh Optive precio en República Dominicana — Guía 2026',
-    description: 'Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. Desde RD$900. Entrega 24 horas en toda República Dominicana.',
+    description: 'Refresh Optive es una línea de gotas lubricantes. No figura actualmente en el catálogo activo de ContactGo; esta página no publica precios ni ofrece compra directa.',
     url: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Refresh Optive precio en República Dominicana — Guía 2026' }],
@@ -25,14 +25,14 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Refresh Optive precio en República Dominicana — Guía 2026",
-            "description": "Precio de Refresh Optive Lubricant y Refresh Optive Advanced en RD. Gotas lubricantes para ojos secos. Desde RD$900. Entrega 24 horas en toda República Dominicana.",
+            "description": "Refresh Optive es una línea de gotas lubricantes. No figura actualmente en el catálogo activo de ContactGo; esta página no publica precios ni ofrece compra directa.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo", "url": "https://www.contactgo.net" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-28", "dateModified": "2026-06-28",
             "url": "https://www.contactgo.net/blog/refresh-optive-precio-republica-dominicana", "inLanguage": "es-DO",
             "keywords": "refresh optive precio república dominicana" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuesta el Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo el Refresh Optive Lubricant cuesta RD$900 y el Refresh Optive Advanced RD$1,000. Entrega en 24 horas en toda la República Dominicana con pago seguro mediante AZUL/Banco Popular.'}},{"@type":"Question","name":'¿Para qué sirve el Refresh Optive?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive es una solución lubricante ocular de Allergan (AbbVie) indicada para el alivio sintomático del ojo seco. Hidrata y lubrica la superficie ocular, reduciendo la sensación de ardor, irritación y sequedad. Es compatible con lentes de contacto blandos.'}},{"@type":"Question","name":'¿Refresh Optive o Refresh Tears — cuál es mejor?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive Advanced es la formulación más completa: lubrica las tres capas de la película lagrimal (acuosa, mucinosa y lipídica) con mayor duración. Refresh Tears es más simple y económico, ideal para uso ocasional. Para ojos secos moderados o severos, Refresh Optive Advanced es la mejor opción.'}},{"@type":"Question","name":'¿Se puede usar Refresh Optive con lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Sí, Refresh Optive es compatible con lentes de contacto blandos. Puedes aplicar las gotas mientras llevas los lentes puestos para refrescamiento durante el día. Asegúrate de que las gotas estén indicadas como "compatibles con lentes de contacto" en el envase.'}},{"@type":"Question","name":'¿Dónde comprar Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'En ContactGo disponemos de Refresh Optive Lubricant y Refresh Optive Advanced con entrega en 24 horas en toda la República Dominicana. Pago seguro con tarjeta a través de AZUL/Banco Popular.'}}] },
+            "mainEntity": [{"@type":"Question","name":'¿Cuánto cuesta el Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive no figura en el catálogo activo de ContactGo. Consulta el catálogo para conocer los productos disponibles.'}},{"@type":"Question","name":'¿Para qué sirve el Refresh Optive?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive es una línea de gotas lubricantes oftálmicas. Las indicaciones y la compatibilidad dependen de la presentación; revisa el prospecto y consulta con un profesional de salud visual. Este producto no figura en el catálogo activo de ContactGo.'}},{"@type":"Question","name":'¿Refresh Optive o Refresh Tears — cuál es mejor?',"acceptedAnswer":{"@type":"Answer","text":'Las formulaciones pueden variar. Compara los ingredientes y las indicaciones de cada presentación con su prospecto y consulta a un profesional de salud visual para elegir una opción adecuada.'}},{"@type":"Question","name":'¿Se puede usar Refresh Optive con lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'La compatibilidad depende de la presentación. Verifica que el envase indique expresamente que puede usarse con lentes de contacto y sigue las instrucciones del fabricante.'}},{"@type":"Question","name":'¿Dónde comprar Refresh Optive en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'Refresh Optive no figura en el catálogo activo de ContactGo. No tenemos un precio vigente ni disponibilidad para venta en este momento.'}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -77,7 +77,7 @@ export default function Page() {
           <p className="mt-3">Está especialmente recomendada para personas que usan lentes de contacto, trabajan frente a pantallas, viven en ambientes secos o con aire acondicionado, o sufren irritación ocular frecuente.</p>
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
             <p className="font-bold text-blue-800 mb-1">💡 Compatibilidad con lentes de contacto</p>
-            <p className="text-blue-700">Refresh Optive es compatible con lentes de contacto blandos, incluyendo los de silicona hidrogel. Puedes aplicar las gotas directamente con los lentes puestos para refrescamiento instantáneo durante el día.</p>
+            <p className="text-blue-700">La compatibilidad depende de la presentación. Verifica que el envase indique expresamente que puede usarse con lentes de contacto y sigue las instrucciones del fabricante.</p>
           </div>
         </section>
 
@@ -87,9 +87,9 @@ export default function Page() {
             <table className="w-full text-sm border-collapse">
               <thead><tr className="bg-gray-50"><th className="p-3 text-left border border-gray-100 font-bold">Producto</th><th className="p-3 text-center border border-gray-100 font-bold">Fórmula</th><th className="p-3 text-right border border-gray-100 font-bold">Precio RD$</th></tr></thead>
               <tbody>
-                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Optive Lubricant</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Doble acción</td><td className="p-3 border border-gray-100 text-right font-black">RD$900</td></tr>
-                <tr className="bg-gray-50"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Optive Advanced</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Triple acción</td><td className="p-3 border border-gray-100 text-right font-black">RD$1,000</td></tr>
-                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Tears</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Fórmula básica</td><td className="p-3 border border-gray-100 text-right font-black">RD$800</td></tr>
+                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Optive Lubricant</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Doble acción</td><td className="p-3 border border-gray-100 text-right font-black">No listado en catálogo activo</td></tr>
+                <tr className="bg-gray-50"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Optive Advanced</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Triple acción</td><td className="p-3 border border-gray-100 text-right font-black">No listado en catálogo activo</td></tr>
+                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/catalogo" className="text-primary-600 font-medium hover:underline">Refresh Tears</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Fórmula básica</td><td className="p-3 border border-gray-100 text-right font-black">No listado en catálogo activo</td></tr>
               </tbody>
             </table>
           </div>
@@ -138,14 +138,9 @@ export default function Page() {
         </section>
 
           <section>
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Productos disponibles en ContactGo</h2>
-            <div className="space-y-2">
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Lubricant</p><p className="text-xs text-gray-500">Gotas lubricantes doble acción</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$900</span></Link>
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Advanced</p><p className="text-xs text-gray-500">Gotas lubricantes triple acción</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$1,000</span></Link>
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Tears Lubricant</p><p className="text-xs text-gray-500">Lágrimas artificiales básicas</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$800</span></Link>
-            <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Manzanilla Sophia</p><p className="text-xs text-gray-500">Gotas naturales para ojos</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$600</span></Link>
-            </div>
-            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
+            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Disponibilidad en ContactGo</h2>
+            <p>Refresh Optive y sus distintas presentaciones no figuran actualmente en el catálogo activo de ContactGo. No publicamos precios vigentes ni ofrecemos compra directa de estos productos.</p>
+            <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Consultar productos disponibles →</Link>
           </section>
 
           <section id="faq">
@@ -153,11 +148,11 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuesta el Refresh Optive en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo el Refresh Optive Lubricant cuesta RD$900 y el Refresh Optive Advanced RD$1,000. Entrega en 24 horas en toda la República Dominicana con pago seguro mediante AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive no figura en el catálogo activo de ContactGo. Consulta el catálogo para conocer los productos disponibles.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Para qué sirve el Refresh Optive?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive es una solución lubricante ocular de Allergan (AbbVie) indicada para el alivio sintomático del ojo seco. Hidrata y lubrica la superficie ocular, reduciendo la sensación de ardor, irritación y sequedad. Es compatible con lentes de contacto blandos.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive es una línea de gotas lubricantes oftálmicas. Las indicaciones y la compatibilidad dependen de la presentación; revisa el prospecto y consulta con un profesional de salud visual. Este producto no figura en el catálogo activo de ContactGo.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Refresh Optive o Refresh Tears — cuál es mejor?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -165,11 +160,11 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Se puede usar Refresh Optive con lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, Refresh Optive es compatible con lentes de contacto blandos. Puedes aplicar las gotas mientras llevas los lentes puestos para refrescamiento durante el día. Asegúrate de que las gotas estén indicadas como &quot;compatibles con lentes de contacto&quot; en el envase.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La compatibilidad depende de la presentación. Verifica que el envase indique expresamente que puede usarse con lentes de contacto y sigue las instrucciones del fabricante.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Refresh Optive en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo disponemos de Refresh Optive Lubricant y Refresh Optive Advanced con entrega en 24 horas en toda la República Dominicana. Pago seguro con tarjeta a través de AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Refresh Optive no figura en el catálogo activo de ContactGo. Pago seguro con tarjeta a través de AZUL/Banco Popular.</p>
           </details>
             </div>
           </section>
@@ -193,7 +188,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24 horas en toda República Dominicana</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Consulta el catálogo para ver los productos disponibles y sus plazos de entrega.</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>

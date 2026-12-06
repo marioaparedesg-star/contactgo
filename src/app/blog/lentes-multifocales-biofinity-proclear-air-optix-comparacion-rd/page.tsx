@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Presbicia',
   faq: [
     { q: '¿Cuál lente multifocal es el más económico?',
-      a: 'Biofinity Multifocal cuesta RD$5,900 y AIR OPTIX HydraGlyde Multifocal RD$6,500. Proclear Multifocal estándar y XR no están en el catálogo activo; Proclear Multifocal Toric cuesta RD$12,000 y se utiliza cuando coinciden presbicia y astigmatismo.' },
+      a: 'Biofinity Multifocal cuesta RD$6,125 y AIR OPTIX HydraGlyde Multifocal RD$6,882. Proclear Multifocal estándar y XR no están en el catálogo activo; Proclear Multifocal Toric cuesta RD$12,213 y se utiliza cuando coinciden presbicia y astigmatismo.' },
     { q: '¿Los lentes multifocales tardan en adaptarse?',
       a: 'Sí, es normal — el cerebro necesita un período de adaptación (generalmente 1-2 semanas) para acostumbrarse a los distintos anillos de potencia del lente multifocal. Si después de varias semanas sigues sintiendo molestia, consulta con tu optometrista.' },
     { q: '¿Qué pasa si además tengo astigmatismo?',
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Biofinity® Multifocal</th><th>Proclear® Multifocal Toric</th><th>Air Optix® HydraGlyde® Multifocal</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio por caja</td><td>RD$5,900</td><td>RD$12,000</td><td>RD$6,500</td></tr>
+          <tr><td>Precio por caja</td><td>RD$6,125</td><td>RD$12,213</td><td>RD$6,882</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>CooperVision</td><td>Alcon</td></tr>
           <tr><td>Versión tórico-multifocal</td><td>No disponible</td><td>Sí (Proclear Multifocal Toric)</td><td>No disponible</td></tr>
@@ -86,7 +86,7 @@ export default function Page() {
       <p>Si tu presbicia es más avanzada o combinas alta graduación con presbicia, <strong>Proclear XR Multifocal</strong> está disponible para casos de graduación extendida — consulta con nuestro equipo si tu receta indica valores fuera del rango estándar.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Para presbicia sin astigmatismo, compara <strong>Biofinity Multifocal (RD$5,900)</strong> y <strong>AIR OPTIX HydraGlyde Multifocal (RD$6,500)</strong> según tu receta y adaptación. Si además tienes astigmatismo, consulta si <strong>Proclear Multifocal Toric (RD$12,000)</strong> es adecuado para tus parámetros.</p>
+      <p>Para presbicia sin astigmatismo, compara <strong>Biofinity Multifocal (RD$6,125)</strong> y <strong>AIR OPTIX HydraGlyde Multifocal (RD$6,882)</strong> según tu receta y adaptación. Si además tienes astigmatismo, consulta si <strong>Proclear Multifocal Toric (RD$12,213)</strong> es adecuado para tus parámetros.</p>
 
       <p>¿Quieres ver las tres opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>

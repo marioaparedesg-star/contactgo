@@ -13,9 +13,9 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál tiene menor precio por caja, Avaira Vitality o ACUVUE Oasys?',
-      a: 'Avaira Vitality cuesta RD$4,200 la caja de 6 y ACUVUE Oasys RD$3,500. Ambos son quincenales; ACUVUE Oasys cuesta RD$700 menos por caja. Confirma siempre cuál corresponde a tu receta.' },
+      a: 'Avaira Vitality cuesta RD$3,350 la caja de 6 y ACUVUE Oasys RD$3,500. Ambos son quincenales; Avaira Vitality cuesta RD$150 menos por caja. Confirma siempre cuál corresponde a tu receta.' },
     { q: '¿Qué distingue a Avaira Vitality dentro de CooperVision?',
-      a: 'Avaira Vitality es un lente quincenal de CooperVision. Su material y frecuencia de reemplazo son distintos a los de otras líneas de la marca; el precio vigente por caja es RD$4,200. La elección debe basarse en los parámetros y la adaptación indicados por el profesional de salud visual.' },
+      a: 'Avaira Vitality es un lente quincenal de CooperVision. Su material y frecuencia de reemplazo son distintos a los de otras líneas de la marca; el precio vigente por caja es RD$3,350. La elección debe basarse en los parámetros y la adaptación indicados por el profesional de salud visual.' },
     { q: '¿Puedo cambiar de ACUVUE Oasys a Avaira Vitality sin visitar a mi optometrista?',
       a: 'Si tu graduación está disponible en ambas líneas, en muchos casos sí — pero cualquier cambio de marca debería confirmarse con tu receta vigente, ya que la curva base puede variar.' },
   ],
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>ACUVUE® Oasys®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$4,200</td><td>RD$3,500</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,500</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año (aprox.)</td><td>9</td><td>9</td></tr>
           <tr><td>Frecuencia de reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
@@ -83,7 +83,7 @@ export default function Page() {
       <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>ACUVUE Oasys for Astigmatism</strong> — la misma lógica de comparación entre dos modelos quincenales aplica entre ambas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si el presupuesto es un factor importante, <strong>ACUVUE Oasys</strong> tiene el menor precio por caja: RD$3,500 frente a RD$4,200 de Avaira Vitality. Ambos son quincenales; confirma con tu profesional cuál diseño y parámetros corresponden a tu receta.</p>
+      <p>Si el presupuesto es un factor importante, <strong>Avaira Vitality</strong> tiene el menor precio por caja: RD$3,350 frente a RD$3,500 de ACUVUE Oasys. Ambos son quincenales; confirma con tu profesional cuál diseño y parámetros corresponden a tu receta.</p>
 
       <p>¿Quieres ver el costo real anual de ambas opciones según tu graduación? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>

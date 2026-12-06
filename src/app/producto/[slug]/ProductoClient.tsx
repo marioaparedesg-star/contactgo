@@ -466,7 +466,7 @@ export default function ProductoClient({ product, variants }: Props) {
       return sphMatch && cylMatch && axisMatch && addMatch && colorMatch && (v.stock ?? 1) > 0
     })
   }
-  // Tóricos (25-45 días laborables) y multifocales (1-5 días laborables) tienen plazos de entrega especiales
+  // Tóricos: elaboración de 25 a 45 días. Multifocales: 1 a 5 días.
   // → siempre mostramos "Agregar". El cliente gestiona el inventario desde el admin.
   // Esféricos y color: mantienen la validación de stock real.
   // Color: ahora también se valida el stock. Si color+SPH agotado → sinVariante=true → botón 'Agotado'
@@ -899,7 +899,7 @@ export default function ProductoClient({ product, variants }: Props) {
               <div className="flex items-center gap-3 mt-2 flex-wrap">
                 <span className="text-xs font-bold text-slate-600 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#01B2B7]" />
-                  Disponible
+                  {isToric ? "Elaboración bajo pedido" : "Disponible"}
                 </span>
                 {(()=>{
                   const fi = getFechaEntrega(tipo, product.nombre, eyeFlow.sph)
@@ -980,7 +980,7 @@ export default function ProductoClient({ product, variants }: Props) {
               {needsToric && (
                 <label className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-[11px] leading-relaxed text-amber-900">
                   <input type="checkbox" checked={toricPolicyAccepted} onChange={e => setToricPolicyAccepted(e.target.checked)} className="mt-0.5 h-4 w-4 shrink-0 accent-[#002455]" />
-                  <span>Entiendo que este lente tórico es bajo pedido, tarda de 25 a 45 días laborables y puedo cancelar dentro de las primeras 48 horas desde la confirmación.</span>
+                  <span>Entiendo que este lente tórico requiere elaboración de 25 a 45 días y puedo cancelar dentro de las primeras 48 horas desde la confirmación.</span>
                 </label>
               )}
               <EntregaHoy especial={getEntregaInfo.especial} />
@@ -1105,7 +1105,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 {product.contenido && <p className="text-xs text-gray-400 mt-1">{product.contenido}{product.reemplazo?` · ${product.reemplazo}`:''}</p>}
                 <div className="flex items-center gap-3 mt-2 flex-wrap">
                   <span className="text-sm font-bold text-slate-600 flex items-center gap-1.5">
-                    <span className="w-2 h-2 rounded-full bg-green-500" />Disponible
+                    <span className="w-2 h-2 rounded-full bg-green-500" />{isToric ? "Elaboración bajo pedido" : "Disponible"}
                   </span>
                   {(()=>{
                     const fi=getFechaEntrega(tipo,product.nombre); const ei=getEntrega(tipo,product.nombre)
@@ -1281,9 +1281,9 @@ export default function ProductoClient({ product, variants }: Props) {
             <CrossSelling tipo={tipo} currentId={product.id} />
             <div className="grid grid-cols-4 gap-3 bg-gray-50 rounded-2xl p-4 border border-gray-100">
               {([
-                {icon:'',t:'Envío gratis',d:'Desde RD$2,500', azul:false},
+                {icon:'',t:'Envío gratis',d:'Desde RD$8,000', azul:false},
                 {icon:null,t:'Pago AZUL',d:'100% protegido', azul:true},
-                {icon:'↩️',t:'7 días dev.',d:'Sin preguntas', azul:false},
+                {icon:'↩️',t:'7 días',d:'Solo cajas selladas', azul:false},
                 {icon:'✅',t:'Originales',d:'Dist. oficial', azul:false},
               ] as any[]).map(b => (
                 <div key={b.t} className="flex items-center gap-2.5">

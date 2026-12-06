@@ -9,55 +9,38 @@ export async function GET() {
   const { data: products } = await getSb()
     .from('products').select('*').eq('activo', true).gt('stock', 0).order('nombre')
 
-  const items = (products ?? []).map(p => {
+  const items = (products ?? []).filter(p => Boolean(p.imagen_url && p.nombre && p.precio)).map(p => {
     // Sanitizar slug: remover caracteres no-ASCII que causan 404 en Next.js
     const rawSlug = p.slug ?? p.id
     const slug = rawSlug
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '') // quitar diacríticos
       .replace(/[^a-z0-9\-]/gi, '-')                    // no-ASCII → guión
       .replace(/-+/g, '-')                               // guiones dobles → uno
+    const isToric = p.tipo === 'torico' || p.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(p.nombre ?? '')
     const tipo = p.tipo === 'esferico' ? 'Lentes Esféricos' : p.tipo === 'torico' ? 'Lentes Tóricos' :
                  p.tipo === 'multifocal' ? 'Lentes Multifocales' : p.tipo === 'color' ? 'Lentes de Color' :
                  p.tipo === 'solucion' ? 'Solución para Lentes' : 'Lentes de Contacto'
     const desc = (p.descripcion ?? `${tipo} ${p.marca} en República Dominicana.`).slice(0, 500)
-    const esTorico = p.tipo === 'torico' || p.tipo === 'multifocal_torico' ||
-      (p.tipo === 'multifocal' && /toric|tórico|torico/i.test(String(p.nombre ?? '')))
-    // Merchant Center calcula estos rangos en días hábiles. Mantener el
-    // desglose por categoría evita anunciar 1-3 días para multifocales o tóricos.
-    const shippingTime = esTorico
-      ? { minHandling: 24, maxHandling: 43, minTransit: 1, maxTransit: 2 }
-      : p.tipo === 'multifocal'
-        ? { minHandling: 1, maxHandling: 3, minTransit: 0, maxTransit: 2 }
-        : p.tipo === 'solucion' || p.tipo === 'gota'
-          ? { minHandling: 0, maxHandling: 1, minTransit: 0, maxTransit: 0 }
-          : { minHandling: 0, maxHandling: 1, minTransit: 1, maxTransit: 2 }
+    const imageLink = String(p.imagen_url).startsWith('http') ? p.imagen_url : `${BASE}${String(p.imagen_url).startsWith('/') ? '' : '/'}${p.imagen_url}`
+    const imageUrl = /^https?:\/\//i.test(String(p.imagen_url))
+      ? String(p.imagen_url)
+      : `${BASE}${String(p.imagen_url).startsWith('/') ? '' : '/'}${p.imagen_url}`
     const gtin = p.ean ?? p.upc ?? ''
-    const mpn = p.sku ?? `CG-${p.id?.slice(0,8)}`
+    const mpn = p.mpn ?? ''
     return `<item>
       <g:id>${p.id}</g:id>
       <g:title><![CDATA[${p.nombre} — Lentes de Contacto RD]]></g:title>
       <g:description><![CDATA[${desc}]]></g:description>
       <g:link>${BASE}/producto/${slug}</g:link>
-      <g:image_link>${p.imagen_url ?? BASE + '/icon-512.png'}</g:image_link>
+      <g:image_link>${imageUrl}</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>${(p.stock ?? 0) > 0 ? 'in stock' : 'out of stock'}</g:availability>
-      <g:price>${p.precio}.00 DOP</g:price>
+      <g:availability>${isToric ? 'backorder' : (p.stock ?? 0) > 0 ? 'in_stock' : 'out_of_stock'}</g:availability>
+      <g:price>${Number(p.precio).toFixed(2)} DOP</g:price>
       <g:brand><![CDATA[${p.marca}]]></g:brand>
-      <g:mpn>${mpn}</g:mpn>
-      ${gtin ? `<g:gtin>${gtin}</g:gtin>` : '<g:identifier_exists>false</g:identifier_exists>'}
+      ${mpn ? `<g:mpn>${mpn}</g:mpn>` : ''}
+      ${gtin ? `<g:gtin>${gtin}</g:gtin>` : ''}
       <g:google_product_category>2271</g:google_product_category>
       <g:product_type><![CDATA[Salud > Óptica > ${tipo}]]></g:product_type>
-      <g:shipping>
-        <g:country>DO</g:country>
-        <g:service>Envío estándar</g:service>
-        <g:price>200.00 DOP</g:price>
-        <g:min_handling_time>${shippingTime.minHandling}</g:min_handling_time>
-        <g:max_handling_time>${shippingTime.maxHandling}</g:max_handling_time>
-        <g:min_transit_time>${shippingTime.minTransit}</g:min_transit_time>
-        <g:max_transit_time>${shippingTime.maxTransit}</g:max_transit_time>
-        <g:handling_cutoff_time>1500</g:handling_cutoff_time>
-        <g:handling_cutoff_timezone>America/Santo_Domingo</g:handling_cutoff_timezone>
-      </g:shipping>
       <g:return_policy_label>standard-return-policy</g:return_policy_label>
       <g:custom_label_0>${p.tipo ?? 'lente'}</g:custom_label_0>
       <g:custom_label_1>${p.marca}</g:custom_label_1>
@@ -76,7 +59,6 @@ export async function GET() {
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
   <channel>
     <title>ContactGo — Lentes de Contacto RD</title>
-    <g:merchant_id>5786261428</g:merchant_id>
     <link>${BASE}</link>
     <description>Catálogo de lentes de contacto en República Dominicana</description>
     ${items}
