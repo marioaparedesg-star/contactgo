@@ -304,11 +304,27 @@ async function handleReturn(req: NextRequest) {
             // enviar), así que si /confirmacion también lo dispara del lado
             // del cliente, no se manda dos veces.
             try {
-              await fetch(`${BASE}/api/notify`, {
+              const notifyResponse = await fetch(`${BASE}/api/notify`, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: {
+                  'Content-Type': 'application/json',
+                  'x-internal-secret': process.env.CRON_SECRET ?? '',
+                },
                 body: JSON.stringify({ order_id: orderId, evento: 'nuevo_pedido' }),
               })
+              const notifyBody = await notifyResponse.text()
+              if (!notifyResponse.ok) {
+                console.error('[AZUL/retorno] aviso de nuevo pedido al administrador falló:', {
+                  status: notifyResponse.status,
+                  response: notifyBody.slice(0, 500),
+                  orderNumber,
+                })
+              } else {
+                console.log('[AZUL/retorno] aviso de nuevo pedido procesado:', {
+                  orderNumber,
+                  response: notifyBody.slice(0, 500),
+                })
+              }
             } catch (e) {
               console.error('[AZUL/retorno] notify comprobante falló:', e)
             }
