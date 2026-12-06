@@ -47,7 +47,7 @@ export default function EnviosPage() {
                 <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de 25 a 45 días calendario.</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
-                <p className="font-bold text-pink-800 text-lg mb-1">🚀 Siguiente día laborable</p>
+                <p className="font-bold text-pink-800 text-lg mb-1">🚀 24 a 48 horas</p>
                 <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
                 <p className="text-gray-600 text-sm">Entrega estimada en 24 a 48 horas.</p>
               </div>

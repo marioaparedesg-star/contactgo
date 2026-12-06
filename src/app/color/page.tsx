@@ -7,7 +7,7 @@ import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
   title: 'Lentes de Color RD | AIR OPTIX Colors — ContactGo',
-  description: 'Lentes de contacto de color en República Dominicana. AIR OPTIX Colors con y sin graduación. Entrega estimada: siguiente día laborable.',
+  description: 'Lentes de contacto de color en República Dominicana. AIR OPTIX Colors con y sin graduación. Entrega estimada: 24 a 48 horas.',
   alternates: { canonical: 'https://www.contactgo.net/color' },
   openGraph: {
     title: 'Lentes de Color RD | AIR OPTIX Colors',
