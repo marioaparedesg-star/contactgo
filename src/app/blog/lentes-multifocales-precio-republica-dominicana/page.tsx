@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes multifocales precio en RD 2026 — Guía completa',
-  description: 'Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Multifocales estándar: 1 a 5 días laborables; Proclear Multifocal Toric: elaboración de 25 a 45 días.',
+  description: 'Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Multifocales estándar: 1 a 5 días; Proclear Multifocal Toric: elaboración de 25 a 45 días.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto multifocales — Precios en República Dominicana 2026',
-    description: 'Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Multifocales estándar: 1 a 5 días laborables; Proclear Multifocal Toric: elaboración de 25 a 45 días.',
+    description: 'Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Multifocales estándar: 1 a 5 días; Proclear Multifocal Toric: elaboración de 25 a 45 días.',
     url: 'https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Lentes de contacto multifocales — Precios en República Dominicana 2026' }],
@@ -25,13 +25,13 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto multifocales — Precios en República Dominicana 2026",
-            "description": "Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Multifocales estándar: 1 a 5 días laborables; Proclear Multifocal Toric: elaboración de 25 a 45 días.",
+            "description": "Todos los lentes de contacto multifocales con precio en RD 2026. Biofinity Multi, ACUVUE, Air Optix, Proclear. Desde RD$4,450. Multifocales estándar: 1 a 5 días; Proclear Multifocal Toric: elaboración de 25 a 45 días.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-11-24",
             "url": "https://www.contactgo.net/blog/lentes-multifocales-precio-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los lentes multifocales en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo los lentes multifocales van desde RD$4,750 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$12,213 (Proclear Multifocal Toric). Los m\u00e1s populares son Biofinity Multifocal a RD$6,125 y ACUVUE Oasys Multifocal a RD$5,900."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 son los lentes de contacto multifocales?", "acceptedAnswer": {"@type": "Answer", "text": "Son lentes dise\u00f1ados para personas con presbicia (vista cansada), generalmente mayores de 40 a\u00f1os. Permiten ver bien tanto de cerca como de lejos en un solo lente, sin necesidad de alternar entre gafas de lectura y distancia."}}, {"@type": "Question", "name": "\u00bfCu\u00e1l es el mejor lente multifocal en RD?", "acceptedAnswer": {"@type": "Answer", "text": "El Biofinity Multifocal es el m\u00e1s recomendado por especialistas en RD: Dk/t 142, tecnolog\u00eda Aquaform y disponible en ADD de +1.00 a +2.50. El ACUVUE Oasys Multifocal es la opci\u00f3n quincenal premium para quienes prefieren cambio m\u00e1s frecuente."}}, {"@type": "Question", "name": "\u00bfLos lentes multifocales son dif\u00edciles de adaptar?", "acceptedAnswer": {"@type": "Answer", "text": "El per\u00edodo de adaptaci\u00f3n es de 2-4 semanas. El cerebro aprende gradualmente a seleccionar el foco correcto seg\u00fan la distancia. La mayor\u00eda de usuarios se adapta completamente. Es importante seguir las instrucciones de tu optometrista durante la adaptaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfHay lentes multifocales diarios en RD?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. El clariti 1 day multifocal est\u00e1 disponible en ContactGo a RD$4,450 la caja de 30 lentes, con Entrega de 1 a 5 días en toda Rep\u00fablica Dominicana."}}] },
+            "mainEntity": [{"@type": "Question", "name": "\u00bfCu\u00e1nto cuestan los lentes multifocales en Rep\u00fablica Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "En ContactGo los lentes multifocales van desde RD$4,750 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$12,213 (Proclear Multifocal Toric). Los m\u00e1s populares son Biofinity Multifocal a RD$6,125 y ACUVUE Oasys Multifocal a RD$6125."}}, {"@type": "Question", "name": "\u00bfQu\u00e9 son los lentes de contacto multifocales?", "acceptedAnswer": {"@type": "Answer", "text": "Son lentes dise\u00f1ados para personas con presbicia (vista cansada), generalmente mayores de 40 a\u00f1os. Permiten ver bien tanto de cerca como de lejos en un solo lente, sin necesidad de alternar entre gafas de lectura y distancia."}}, {"@type": "Question", "name": "\u00bfCu\u00e1l es el mejor lente multifocal en RD?", "acceptedAnswer": {"@type": "Answer", "text": "El Biofinity Multifocal es el m\u00e1s recomendado por especialistas en RD: Dk/t 142, tecnolog\u00eda Aquaform y disponible en ADD de +1.00 a +2.50. El ACUVUE Oasys Multifocal es la opci\u00f3n quincenal premium para quienes prefieren cambio m\u00e1s frecuente."}}, {"@type": "Question", "name": "\u00bfLos lentes multifocales son dif\u00edciles de adaptar?", "acceptedAnswer": {"@type": "Answer", "text": "El per\u00edodo de adaptaci\u00f3n es de 2-4 semanas. El cerebro aprende gradualmente a seleccionar el foco correcto seg\u00fan la distancia. La mayor\u00eda de usuarios se adapta completamente. Es importante seguir las instrucciones de tu optometrista durante la adaptaci\u00f3n."}}, {"@type": "Question", "name": "\u00bfHay lentes multifocales diarios en RD?", "acceptedAnswer": {"@type": "Answer", "text": "S\u00ed. El clariti 1 day multifocal est\u00e1 disponible en ContactGo a RD$4,450 la caja de 30 lentes, con Entrega de 1 a 5 días en toda Rep\u00fablica Dominicana."}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -69,7 +69,7 @@ export default function Page() {
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Biofinity® Multifocal 6u</p><p className="text-xs text-gray-500">Más vendido</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,900</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$6125</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">ACUVUE® OASYS® Multifocal 6u</p><p className="text-xs text-gray-500">Quincenal J&J</p></div>
@@ -94,7 +94,7 @@ export default function Page() {
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$12,213</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
-          <p className="text-[11px] text-gray-400 text-center">*Multifocales estándar: 1 a 5 días laborables · Proclear Multifocal Toric: elaboración de 25 a 45 días</p>
+          <p className="text-[11px] text-gray-400 text-center">*Multifocales estándar: 1 a 5 días · Proclear Multifocal Toric: elaboración de 25 a 45 días</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
@@ -108,7 +108,7 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Más vendido</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$5,900</td>
+                <td className="py-3 text-right font-black text-gray-900">RD$6125</td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="font-medium text-primary-600 hover:underline text-sm">ACUVUE® OASYS® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Quincenal J&J</span></td>
@@ -161,7 +161,7 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuánto cuestan los lentes multifocales en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los lentes multifocales van desde RD$4,750 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$12,213 (Proclear Multifocal Toric). Los más populares son Biofinity Multifocal a RD$6,125 y ACUVUE Oasys Multifocal a RD$5,900.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo los lentes multifocales van desde RD$4,750 (Bausch+Lomb ULTRA for Presbyopia) hasta RD$12,213 (Proclear Multifocal Toric). Los más populares son Biofinity Multifocal a RD$6,125 y ACUVUE Oasys Multifocal a RD$6125.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué son los lentes de contacto multifocales?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

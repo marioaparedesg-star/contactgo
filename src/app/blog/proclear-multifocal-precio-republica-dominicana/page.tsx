@@ -88,7 +88,7 @@ export default function Page() {
             <div className="space-y-3">
               <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>Biofinity Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$5,900</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,125</p>
               </Link>
               <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>ACUVUE OASYS Multifocal</strong>
