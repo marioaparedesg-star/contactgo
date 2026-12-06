@@ -86,7 +86,7 @@ export default function Page() {
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
-      <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong>RD$4,200</strong>. Calidad muy buena para su precio.</p>
+      <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong>RD$3,350</strong>. Calidad muy buena para su precio.</p>
 
       <h3>Si tienes graduación alta (más de -6.00)</h3>
       <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. El plazo de entrega de la versión esférica se estima en 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; las graduaciones especiales se confirman según disponibilidad.</p>
@@ -109,7 +109,7 @@ export default function Page() {
       <ul>
         <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,500 (caja 30)</li>
         <li><strong>Precision1</strong> — RD$3,390 (caja 30)</li>
-        <li><strong>Avaira Vitality</strong> — RD$4,200 (caja 6)</li>
+        <li><strong>Avaira Vitality esférico</strong> — RD$3,350 (caja 6)</li>
         <li><strong>Biofinity</strong> — RD$3,650 (caja 6)</li>
         <li><strong>ACUVUE Oasys</strong> — RD$3,500 (caja 6)</li>
         <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (caja 6)</li>
