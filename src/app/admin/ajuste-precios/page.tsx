@@ -98,13 +98,14 @@ export default function AdminAjustePrecios() {
     setApplying(true)
     const { error } = await sb.from('products').update({
       precio: Math.round(calc.final),
-      costo: Math.round(calc.totalCost),
+      // Mantener products.costo como costo editable del suplidor; no reemplazarlo por el costo total calculado.
+      costo: Number(form.costo_suplidor || 0),
       updated_at: new Date().toISOString()
     }).eq('id', selected.id)
     setApplying(false)
     if (error) { console.error(error); toast.error('No se pudo actualizar el precio del producto'); return }
-    setProducts(prev => prev.map(p => p.id === selected.id ? { ...p, precio: Math.round(calc.final), costo: Math.round(calc.totalCost) } : p))
-    setSelected(prev => prev ? { ...prev, precio: Math.round(calc.final), costo: Math.round(calc.totalCost) } : prev)
+    setProducts(prev => prev.map(p => p.id === selected.id ? { ...p, precio: Math.round(calc.final), costo: Number(form.costo_suplidor || 0) } : p))
+    setSelected(prev => prev ? { ...prev, precio: Math.round(calc.final), costo: Number(form.costo_suplidor || 0) } : prev)
     toast.success('Precio de venta actualizado en el catálogo')
   }
 
@@ -136,7 +137,7 @@ export default function AdminAjustePrecios() {
         </div>
         {loading ? <div className="p-10 text-center text-sm text-slate-500">Cargando productos...</div> : filtered.map(p => (
           <div key={p.id} className="grid grid-cols-[1fr_auto_auto] items-center gap-3 border-b border-slate-100 px-4 py-3 last:border-0 sm:grid-cols-[1fr_130px_130px_110px]">
-            <div className="min-w-0"><p className="truncate text-sm font-semibold text-slate-900">{p.nombre}</p><p className="mt-0.5 text-xs text-slate-400">{p.marca || '—'} · {p.tipo || 'Sin tipo'}{!p.activo ? ' · Inactivo' : ''}</p></div>
+            <div className="min-w-0"><p className="truncate text-sm font-semibold text-slate-900">{p.nombre}</p><p className="mt-0.5 text-xs text-slate-400">{p.marca || '—'} · {p.tipo || 'Sin tipo'}{!p.activo ? ' · Inactivo' : ''}<span className="sm:hidden"> · Costo: {money(Number(settings[p.id]?.costo_suplidor || p.costo || 0))}</span></p></div>
             <span className="hidden text-sm text-slate-500 sm:block">{money(Number(settings[p.id]?.costo_suplidor || p.costo || 0))}</span>
             <span className="whitespace-nowrap text-sm font-bold text-[#002455]">{money(Number(p.precio || 0))}</span>
             <button onClick={() => openEditor(p)} className="rounded-lg bg-[#002455] px-3 py-2 text-xs font-bold text-white hover:bg-[#00366f]">Editar costos</button>
