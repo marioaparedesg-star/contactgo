@@ -20,17 +20,6 @@ export async function GET() {
                  p.tipo === 'multifocal' ? 'Lentes Multifocales' : p.tipo === 'color' ? 'Lentes de Color' :
                  p.tipo === 'solucion' ? 'Solución para Lentes' : 'Lentes de Contacto'
     const desc = (p.descripcion ?? `${tipo} ${p.marca} en República Dominicana.`).slice(0, 500)
-    const esTorico = p.tipo === 'torico' || p.tipo === 'multifocal_torico' ||
-      (p.tipo === 'multifocal' && /toric|tórico|torico/i.test(String(p.nombre ?? '')))
-    // Merchant Center calcula estos rangos en días hábiles. Mantener el
-    // desglose por categoría evita anunciar 1-3 días para multifocales o tóricos.
-    const shippingTime = esTorico
-      ? { minHandling: 24, maxHandling: 43, minTransit: 1, maxTransit: 2 }
-      : p.tipo === 'multifocal'
-        ? { minHandling: 1, maxHandling: 3, minTransit: 0, maxTransit: 2 }
-        : p.tipo === 'solucion' || p.tipo === 'gota'
-          ? { minHandling: 0, maxHandling: 1, minTransit: 0, maxTransit: 0 }
-          : { minHandling: 0, maxHandling: 1, minTransit: 1, maxTransit: 2 }
     const gtin = p.ean ?? p.upc ?? ''
     const mpn = p.mpn ?? ''
     return `<item>
