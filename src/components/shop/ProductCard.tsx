@@ -66,12 +66,12 @@ export default function ProductCard({ product }: Props) {
   const tipoLabel = TIPO_BADGE[product.tipo || ''] || 'ContactGo'
 
   return (
-    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_2px_8px_rgba(15,35,65,0.06)] transition-shadow duration-200 hover:border-slate-300 hover:shadow-md">
-      <div className="relative aspect-square w-full shrink-0 overflow-hidden border-b border-slate-100 bg-white">
+    <article className="group relative flex min-w-0 flex-col self-stretch overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_3px_12px_rgba(15,35,65,0.06)] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md">
+      <div className="relative aspect-square w-full shrink-0 overflow-hidden bg-white">
         <Link href={href} aria-label={'Ver ' + product.nombre} className="absolute inset-0">
           {product.imagen_url ? (
             <Image src={product.imagen_url} unoptimized alt={product.nombre + (product.marca ? ' — ' + product.marca : '')} fill
-              className="object-contain p-3 sm:p-4 transition-transform duration-300 group-hover:scale-[1.02]"
+              className="object-contain p-0 transition-transform duration-300 group-hover:scale-[1.02]"
               sizes="(max-width: 400px) 50vw, (max-width: 768px) 45vw, (max-width: 1024px) 33vw, 25vw" />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-1 text-slate-300">
@@ -87,26 +87,23 @@ export default function ProductCard({ product }: Props) {
           <Heart className={'h-3.5 w-3.5 ' + (isFav ? 'fill-current' : '')} aria-hidden="true" />
         </button>
         {product.stock === 0 && <div className="absolute inset-0 flex items-center justify-center bg-white/70"><span className="rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">Agotado</span></div>}
-        
+        <span className="absolute bottom-2 right-2 max-w-[calc(100%-1rem)] rounded-full border border-white/80 bg-white/95 px-2.5 py-1 text-[10px] font-bold leading-tight text-[#002455] shadow-sm">{details[0] || (product as any).contenido || "Presentación por caja"}</span>
         {stockCritical && <span className="absolute bottom-2 left-2 rounded-full bg-amber-50 px-2 py-0.5 text-[9px] font-semibold text-amber-800">Últimas unidades</span>}
       </div>
 
-      <div className="flex min-w-0 flex-1 flex-col px-3 pb-3 pt-2.5">
-        <Link href={href} className="block min-h-[60px] min-w-0 text-[15px] font-extrabold leading-[20px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[16px] sm:leading-[21px]">
-          <h3 className="line-clamp-3 whitespace-normal break-words">{formatProductName(product.nombre)}</h3>
+      <div className="flex min-w-0 flex-col gap-1 px-2.5 pb-2.5 pt-1.5">
+        <Link href={href} className="block min-w-0 text-[13px] font-bold leading-[16px] tracking-normal text-[#002455] transition-colors hover:text-[#009da2] sm:text-[14px] sm:leading-[17px]">
+          <h3 className="whitespace-normal break-words">{formatProductName(product.nombre)}</h3>
         </Link>
 
-        <p className="mt-1 min-h-[18px] truncate text-[10px] font-medium leading-[18px] text-slate-500 sm:text-[11px]">{details[0] || (product as any).contenido || "Presentación por caja"}</p>
-
-        <div className="mt-1.5 flex min-h-[32px] items-center gap-1.5 text-[10px] font-semibold leading-[14px] text-[#002455] sm:text-[11px] sm:leading-[15px]">
-          <Truck aria-hidden="true" className="mt-px h-4 w-4 shrink-0 text-[#002455]" strokeWidth={1.8} />
-          <p className="line-clamp-2 whitespace-normal text-[#007f83]">{entrega.etiqueta}</p>
+        <div className="text-[9px] font-semibold leading-[12px] text-[#007f83] sm:text-[10px] sm:leading-[13px]">
+          <p className="line-clamp-2 whitespace-normal">{entrega.etiqueta}</p>
         </div>
 
-        <div className="mt-auto border-t border-slate-100 pt-2">
-          <div className="flex min-w-0 flex-col gap-1">
-            <div className="w-full min-w-0">
-              <p className="whitespace-nowrap text-[clamp(17px,5vw,22px)] font-extrabold leading-7 tracking-tight text-[#002455]">{money(precioActual)}</p>
+        <div className="border-t border-slate-100 pt-1.5">
+          <div className="flex min-w-0 items-end justify-between gap-1">
+            <div className="min-w-0">
+              <p className="whitespace-nowrap text-[clamp(15px,4.2vw,20px)] font-extrabold leading-5 tracking-tight text-[#002455]">{money(precioActual)}</p>
               {tieneDescuento && (
                 <div className="flex items-center gap-1">
                   <span className="text-[9px] text-slate-400 line-through">{money(precioAnterior)}</span>
@@ -115,13 +112,13 @@ export default function ProductCard({ product }: Props) {
               )}
             </div>
             <Link href={'/comparar?p=' + ((product as any).slug || product.id)} aria-label={'Comparar ' + product.nombre}
-              className="flex w-fit shrink-0 items-center gap-1 self-end text-[10px] font-semibold text-slate-500 sm:text-[11px] hover:text-[#002455]">
+              className="mb-1 flex shrink-0 items-center gap-1 whitespace-nowrap text-[9px] font-semibold text-slate-500 sm:text-[11px] hover:text-[#002455]">
               <ArrowLeftRight className="h-3 w-3" aria-hidden="true" /> Comparar
             </Link>
           </div>
           <Link href={href} aria-disabled={stock === 0}
             onClick={e => { if (stock === 0) e.preventDefault() }}
-            className={'mt-2 flex min-h-10 w-full items-center justify-center gap-2 rounded-lg px-2 text-[12px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#002455] focus-visible:ring-offset-2 ' + (stock === 0 ? 'pointer-events-none bg-slate-100 text-slate-400' : 'bg-[#01B2B7] text-white hover:bg-[#009da2]')}>
+            className={'mt-1.5 flex min-h-9 w-full items-center justify-center gap-2 rounded-xl px-2 text-[12px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#002455] focus-visible:ring-offset-2 ' + (stock === 0 ? 'pointer-events-none bg-slate-100 text-slate-400' : 'bg-[#01B2B7] text-white hover:bg-[#009da2]')}>
             <ShoppingCart className="h-3.5 w-3.5" aria-hidden="true" />
             {stock === 0 ? 'Agotado' : actionLabel}
           </Link>
