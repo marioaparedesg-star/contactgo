@@ -6,12 +6,12 @@ import { createServerSupabaseClient } from '@/lib/supabase-server'
 import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
-  title: 'Lentes de Contacto en Santo Domingo RD — ContactGo',
-  description: 'Compra lentes de contacto con entrega a domicilio en Santo Domingo. ACUVUE, Biofinity y Air Optix. Envío RD$250. Entrega según el tipo de lente. Los esféricos se entregan en 24 a 48 horas.',
+  title: 'Lentes de contacto en Santo Domingo | ContactGo',
+  description: 'Compra lentes de contacto con entrega a domicilio en Santo Domingo. ACUVUE, Biofinity y Air Optix. Envío RD$250. Entrega según el tipo de lente. Los esféricos se entregan en 24 a 72 horas.',
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto/santo-domingo' },
   openGraph: {
     title: 'Lentes de Contacto en Santo Domingo | ContactGo',
-    description: 'Entrega según el tipo de lente. Los esféricos se entregan en 24 a 48 horas.',
+    description: 'Entrega según el tipo de lente. Los esféricos se entregan en 24 a 72 horas.',
     url: 'https://www.contactgo.net/lentes-de-contacto/santo-domingo',
     locale: 'es_DO', siteName: 'ContactGo', type: 'website',
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export const revalidate = 60
 
 const faqs = [
-  { q: '¿Cuánto tarda el envío en Santo Domingo?', a: 'La entrega depende del tipo de producto: esféricos, 24 a 48 horas; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos: fabricación bajo pedido de 25 a 45 días.' },
+  { q: '¿Cuánto tarda el envío en Santo Domingo?', a: 'La entrega depende del tipo de producto: esféricos, 24 a 72 horas; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos: fabricación de 25 a 45 días; soluciones y gotas, 24 a 48 horas.' },
   { q: '¿Cuánto cuesta el envío a Santo Domingo?', a: 'El envío a Santo Domingo tiene un costo fijo de RD$250. Es gratuito en compras desde RD$8,000.' },
   { q: '¿Hacen entregas en todos los sectores de Santo Domingo?', a: 'Sí, cubrimos todos los sectores: Piantini, Naco, Evaristo Morales, Los Prados, Bella Vista, Gazcue, Los Cacicazgos, La Esperilla, El Millón, Los Alcarrizos, Herrera, Villa Mella y más.' },
   { q: '¿Qué métodos de pago aceptan en Santo Domingo?', a: 'Aceptamos tarjeta de crédito/débito Visa y Mastercard procesado por AZUL — Banco Popular. Pago 100% seguro con tecnología 3D Secure.' },
@@ -78,7 +78,7 @@ export default async function Page() {
           <h3 className="font-bold text-gray-900 text-lg mt-6">Marcas más pedidas en Santo Domingo</h3>
           <p>Los clientes de la capital prefieren <strong>ACUVUE® OASYS®</strong> para uso diario y laboral, y <strong>AIR OPTIX® Colors</strong> para ocasiones especiales. Los lentes <strong>Biofinity®</strong> mensuales son favoritos en zonas como Piantini y Naco por su comodidad duradera.</p>
 
-          <h3 className="font-bold text-gray-900 text-lg mt-6">Sectores con entrega en 24 horas</h3>
+          <h3 className="font-bold text-gray-900 text-lg mt-6">Cobertura de entrega en Santo Domingo</h3>
           <p>Cubrimos toda la Gran Santo Domingo: <strong>Piantini, Naco, Mirador Sur, Bella Vista, Gazcue, Zona Colonial, Los Cacicazgos, Arroyo Hondo, La Esperilla, Serralles, Los Prados, Evaristo Morales</strong> y también sectores populares como <strong>Los Mina, Villa Mella, Herrera, Cristo Rey, Villas Agrícolas, Alma Rosa y Km 13</strong>. También entregamos en el Distrito Nacional y la provincia Santo Domingo Este, Oeste y Norte.</p>
 
           <h3 className="font-bold text-gray-900 text-lg mt-6">¿Cómo enviar tu receta desde Santo Domingo?</h3>
@@ -112,28 +112,6 @@ export default async function Page() {
           "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
         })}} />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "ContactGo — Lentes de Contacto Santo Domingo",
-        "url": "https://www.contactgo.net/lentes-de-contacto/santo-domingo",
-        "telephone": "+1-809-694-2268",
-        "email": "info@contactgo.net",
-        "areaServed": {
-          "@type": "City",
-          "name": "Santo Domingo",
-          "containedInPlace": {
-            "@type": "AdministrativeArea",
-            "name": "Distrito Nacional",
-            "addressCountry": "DO"
-          }
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Lentes de contacto en Santo Domingo",
-          "url": "https://www.contactgo.net/catalogo"
-        }
-      })}} />
       </main>
       <Footer />
     </>

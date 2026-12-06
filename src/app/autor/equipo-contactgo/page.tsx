@@ -6,43 +6,14 @@ import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Equipo ContactGo — Especialistas en Salud Visual',
-  description: 'Nuestro equipo editorial es revisado por optómetras certificados con experiencia en lentes de contacto en República Dominicana.',
+  title: 'Equipo editorial ContactGo — Información sobre lentes de contacto',
+  description: 'Conoce cómo ContactGo prepara, documenta y actualiza su contenido informativo sobre lentes de contacto.',
   alternates: { canonical: 'https://www.contactgo.net/autor/equipo-contactgo' },
 }
 
 export default function AutorPage() {
-  const personSchema = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Equipo Editorial ContactGo",
-    "url": "https://www.contactgo.net/autor/equipo-contactgo",
-    "description": "Especialistas en salud ocular y lentes de contacto con experiencia en República Dominicana.",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "ContactGo",
-      "url": "https://www.contactgo.net"
-    },
-    "knowsAbout": [
-      "Lentes de contacto",
-      "Salud ocular",
-      "Optometría",
-      "Astigmatismo",
-      "Lentes multifocales",
-      "Prescripción óptica"
-    ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "Especialización en Optometría y Contactología"
-    }
-  }
-
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-      />
       <Navbar />
       <main id="main-content" className="max-w-2xl mx-auto px-4 py-12 pb-24">
         <div className="mb-6">
@@ -54,23 +25,23 @@ export default function AutorPage() {
             <span className="text-white font-black text-2xl">CG</span>
           </div>
           <div>
-            <h1 className="font-display text-2xl font-bold text-gray-900">Equipo ContactGo</h1>
-            <p className="text-gray-500 text-sm mt-1">Especialistas en salud visual · República Dominicana</p>
+            <h1 className="font-display text-2xl font-bold text-gray-900">Equipo editorial ContactGo</h1>
+            <p className="text-gray-500 text-sm mt-1">Contenido informativo sobre lentes de contacto · República Dominicana</p>
           </div>
         </div>
 
         <div className="space-y-4 text-gray-600 leading-relaxed">
-          <p>El contenido editorial de ContactGo es elaborado por nuestro equipo de especialistas en salud visual, con revisión de optómetras certificados con experiencia en el mercado dominicano de lentes de contacto.</p>
+          <p>El contenido informativo de ContactGo es preparado por nuestro equipo editorial para ayudar a los clientes a comprender los tipos de lentes de contacto, sus características y los aspectos que deben conversar con su profesional de salud visual. Esta página identifica a la organización responsable del contenido; no representa a una persona ni atribuye credenciales profesionales a un equipo editorial.</p>
 
-          <p>Nuestros artículos siguen las guías de la <strong>American Academy of Optometry (AAO)</strong>, la <strong>American Optometric Association (AOA)</strong> y las regulaciones de la <strong>Dirección General de Medicamentos, Alimentos y Productos Sanitarios de la República Dominicana (DIGEMAPS)</strong>.</p>
+          <p>Al desarrollar contenidos de salud visual, priorizamos documentación de fabricantes, organismos profesionales y fuentes regulatorias. La información específica de cada artículo debe distinguir entre datos del fabricante, orientación general y valoración clínica.</p>
 
           <div className="bg-teal-50 border border-primary-100 rounded-2xl p-5 mt-6">
             <h2 className="font-bold text-primary-900 mb-3">Proceso editorial</h2>
             <ol className="space-y-2 text-sm text-primary-800 list-decimal list-inside">
               <li>Investigación basada en evidencia científica actualizada</li>
-              <li>Redacción por especialista en salud visual</li>
-              <li>Revisión por optómetra certificado</li>
-              <li>Actualización periódica cada 12 meses o cuando cambian las guías clínicas</li>
+              <li>Redacción y revisión editorial</li>
+              <li>Identificación expresa de un profesional y sus credenciales cuando exista una revisión clínica documentada</li>
+              <li>Actualización cuando cambien los datos de producto o las fuentes de referencia</li>
             </ol>
           </div>
 
@@ -80,7 +51,7 @@ export default function AutorPage() {
         </div>
 
         <div className="mt-10 border-t border-gray-100 pt-8">
-          <h2 className="font-bold text-gray-900 mb-4">Artículos del equipo</h2>
+          <h2 className="font-bold text-gray-900 mb-4">Artículos informativos de ContactGo</h2>
           <div className="grid gap-3">
             {[
               ['Cómo leer tu receta óptica', '/blog/como-leer-receta-optica-rd'],
