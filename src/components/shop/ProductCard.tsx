@@ -94,7 +94,7 @@ export default function ProductCard({ product }: Props) {
         <p className="flex h-4 w-full items-center justify-center overflow-hidden whitespace-nowrap text-[10px] leading-4 text-slate-500">
           {details[0] || (product as any).contenido || "Presentación por caja"}
         </p>
-        <Link href={href} className="mt-0.5 flex h-10 w-full min-w-0 shrink-0 items-center justify-center text-[14px] font-extrabold leading-[18px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px]">
+        <Link href={href} className="mt-0.5 flex h-10 w-full min-w-0 shrink-0 items-center justify-center text-[15px] font-extrabold leading-[18px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[16px]">
           <h3 className="line-clamp-2 max-h-10 w-full overflow-hidden break-words">{formatProductName(product.nombre)}</h3>
         </Link>
 
@@ -104,7 +104,7 @@ export default function ProductCard({ product }: Props) {
         </div>
 
         <div className="mt-2 flex h-[38px] w-full shrink-0 flex-col items-center justify-center">
-          <p className="whitespace-nowrap text-[16px] font-extrabold leading-5 tracking-tight text-[#002455] sm:text-[18px]">{money(precioActual)}</p>
+          <p className="whitespace-nowrap text-[18px] font-extrabold leading-6 tracking-tight text-[#002455] sm:text-[20px]">{money(precioActual)}</p>
           <div className="flex h-[12px] items-center gap-1">
             {tieneDescuento ? (
               <>
