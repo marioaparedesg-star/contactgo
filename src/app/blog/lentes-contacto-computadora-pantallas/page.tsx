@@ -37,7 +37,7 @@ export default function Page() {
           <div className="space-y-3">
             {[
               { pos: 1, nombre: 'ACUVUE® Oasys®', por: 'HYDRACLEAR Plus incorpora un agente humectante que imita las lágrimas. El favorito de quienes trabajan con pantallas 8h+.', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', badge: '⭐ Más recomendado para pantallas' },
-              { pos: 2, nombre: 'Air Optix® plus HydraGlyde®', por: 'HydraGlyde en la superficie mantiene hidratación estable durante 16h de uso. SmartShield evita depósitos.', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', badge: 'Hidratación prolongada' },
+              { pos: 2, nombre: 'Air Optix® plus HydraGlyde®', por: 'HydraGlyde en la superficie mantiene hidratación estable durante 16h de uso. SmartShield evita depósitos.', precio: 'RD$3,818', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', badge: 'Hidratación prolongada' },
               { pos: 3, nombre: 'Bausch+Lomb ULTRA®', por: 'MoistureSeal retiene el 95% de humedad inicial. Especialmente bueno para ambientes secos con AC.', precio: 'RD$3,750', slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana', badge: 'Para AC intenso' },
               { pos: 4, nombre: 'Biofinity®', por: 'Aquaform retiene agua naturalmente. Alto Dk/t (160) para uso prolongado sin fatiga ocular.', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', badge: 'Alto oxígeno' },
             ].map(l => (

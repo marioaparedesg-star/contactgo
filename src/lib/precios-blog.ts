@@ -1,7 +1,6 @@
 // ╔══════════════════════════════════════════════════════════════╗
 // ║ PRECIOS DEL CATÁLOGO ACTIVO — referencia para contenido SEO ║
-// ║ Fuente de verdad: public.products (productos activos).       ║
-// ║ Actualizar estos valores únicamente al cambiar el catálogo.  ║
+// ║ Los precios públicos se validan contra Supabase antes de publicar. ║
 // ╚══════════════════════════════════════════════════════════════╝
 
 export const PRECIOS_BLOG = {

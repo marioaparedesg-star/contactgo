@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto en Distrito Nacional — Entrega a domicilio 2026 — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
+  description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24 a 72 horas para lentes esféricos. Sin salir de casa. Pago con AZUL.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-distrito-nacional' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026',
-    description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
+    description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24 a 72 horas para lentes esféricos. Sin salir de casa. Pago con AZUL.',
     url: 'https://www.contactgo.net/blog/lentes-contacto-distrito-nacional',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/lentes-contacto-entrega-rd.webp', width: 1200, height: 630, alt: 'Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026' }],
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const MARCAS = [
     { nombre: 'ACUVUE® Oasys', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
-    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
+    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,818', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
     { nombre: 'Biofinity®', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
     { nombre: '1-DAY ACUVUE® MOIST®', precio: 'RD$3,500', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
     { nombre: 'Air Optix® COLORS', precio: 'RD$1,990', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
@@ -34,7 +34,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026",
-            "description": "Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.",
+            "description": "Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24 a 72 horas para lentes esféricos. Sin salir de casa. Pago con AZUL.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -67,7 +67,7 @@ export default function Page() {
         <div className="flex items-center gap-3 mb-5 p-4 bg-green-50 border border-green-100 rounded-2xl">
           <span className="text-2xl">🚀</span>
           <div>
-            <p className="text-sm font-bold text-green-800">Entrega 24-48h para lentes esféricos en Distrito Nacional y Ciudad de Santo Domingo y el Distrito Nacional</p>
+            <p className="text-sm font-bold text-green-800">Entrega 24 a 72 horas para lentes esféricos en Distrito Nacional y Ciudad de Santo Domingo y el Distrito Nacional</p>
             <p className="text-xs text-green-600">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
           </div>
         </div>
@@ -95,7 +95,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Distrito Nacional', desc: 'Al hacer checkout, ingresa tu dirección exacta en Ciudad de Santo Domingo y el Distrito Nacional.' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24-48h para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
+                { paso: '4', titulo: 'Recibe en 24 a 72 horas para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Distrito Nacional?', a: 'Sí. ContactGo entrega lentes de contacto en Ciudad de Santo Domingo y el Distrito Nacional según el tipo de lente y su disponibilidad para lentes esféricos.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Distrito Nacional?', a: 'Los lentes esféricos se entregan en 24 a 48 horas en Santo Domingo y Gran Santo Domingo. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
+                { q: '¿Cuánto tarda la entrega en Distrito Nacional?', a: 'Los lentes esféricos se entregan en 24 a 72 horas en Santo Domingo y Gran Santo Domingo. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
@@ -131,7 +131,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Distrito Nacional en 24-48h para lentes esféricos</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Distrito Nacional en 24 a 72 horas para lentes esféricos</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>

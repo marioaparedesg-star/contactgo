@@ -29,7 +29,7 @@ export default function Page() {
           <span className="font-semibold">1-DAY ACUVUE MOIST 30u</span><span className="font-black">RD$3,500</span>
         </Link>
         <Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-4 hover:border-primary-200">
-          <span className="font-semibold">clariti 1 day 30u</span><span className="font-black">RD$3,255</span>
+          <span className="font-semibold">clariti 1 day 30u</span><span className="font-black">RD$3,418</span>
         </Link>
       </div>
       <p className="text-sm text-gray-500 mt-3">La elección del lente debe corresponder a tu prescripción y adaptación profesional. Confirma siempre los parámetros en la ficha del producto.</p>

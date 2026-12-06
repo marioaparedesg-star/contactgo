@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, ULTRA for Astigmatism o Biofinity Toric?',
-      a: 'Bausch+Lomb ULTRA for Astigmatism es más económico: RD$4,500 la caja de 6, frente a RD$4,800 de Biofinity Toric.' },
+      a: 'Bausch+Lomb ULTRA for Astigmatism es más económico: RD$4,500 la caja de 6, frente a RD$4,871 de Biofinity Toric.' },
     { q: '¿Por qué los lentes tóricos son más caros que los esféricos?',
       a: 'Porque requieren un diseño más complejo — además de la potencia esférica, deben corregir el cilindro y mantenerse orientados en el eje correcto sin rotar dentro del ojo. Ese diseño adicional (estabilización) encarece la fabricación.' },
     { q: '¿Cuánto tiempo tengo para pedir un cambio si mi graduación tórica está mal?',
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Bausch+Lomb ULTRA® for Astigmatism</th><th>Biofinity® Toric</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$4,500</td><td>RD$4,800</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$4,500</td><td>RD$4,871</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Diseño de estabilización</td><td>Sistema de eje digital de alta definición</td><td>Diseño Optimized Toric</td></tr>
           <tr><td>Tecnología de hidratación</td><td>MoistureSeal®</td><td>Aquaform Technology</td></tr>

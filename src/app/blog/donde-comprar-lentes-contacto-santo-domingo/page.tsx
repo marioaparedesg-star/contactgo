@@ -45,7 +45,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-48h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
-              { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,500, Biofinity desde RD$3,650 y Air Optix desde RD$3,700, con envío a RD$250 en Santo Domingo, gratis desde RD$8,000." } },
+              { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,500, Biofinity desde RD$3,650 y Air Optix desde RD$3,818, con envío a RD$250 en Santo Domingo, gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega según el tipo de lente y su disponibilidad en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
             ]
           },
@@ -219,9 +219,9 @@ export default function Page() {
                   {[
                     ['ACUVUE Oasys 6u', 'Quincenal', 'RD$3,500'],
                     ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,500'],
-                    ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,700'],
+                    ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,818'],
                     ['Biofinity 6u', 'Mensual', 'RD$3,650'],
-                    ['clariti 1 day 30u', 'Diario', 'RD$3,255'],
+                    ['clariti 1 day 30u', 'Diario', 'RD$3,418'],
                     ['BL ULTRA 6u', 'Mensual', 'RD$4,500'],
                     ['Air Optix Colors 2u', 'Mensual/color', 'RD$1,990'],
                     ['AIR OPTIX Colors 2u', 'Color', 'RD$1,990'],

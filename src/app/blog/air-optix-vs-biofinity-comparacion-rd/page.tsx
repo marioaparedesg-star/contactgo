@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Biofinity?',
-      a: 'Son prácticamente iguales en precio: Biofinity cuesta RD$3,650 la caja de 6 y Air Optix plus HydraGlyde RD$3,700 — una diferencia de solo RD$50.' },
+      a: 'Son prácticamente iguales en precio: Biofinity cuesta RD$3,650 la caja de 6 y Air Optix plus HydraGlyde RD$3,818 — una diferencia de solo RD$50.' },
     { q: '¿Cuál tiene mejor transmisión de oxígeno?',
       a: 'Ambos usan materiales de silicona hidrogel de alta transmisión de oxígeno de última generación — Air Optix usa lotrafilcon B y Biofinity usa comfilcon A. Ambos son aptos para uso prolongado.' },
     { q: '¿Alguno es mejor si uso pantallas todo el día?',
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Air Optix® plus HydraGlyde®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,700</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,818</td><td>RD$3,650</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (lotrafilcon B)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Tecnología destacada</td><td>SmartShield® + HydraGlyde® Moisture Matrix</td><td>Aquaform Technology</td></tr>

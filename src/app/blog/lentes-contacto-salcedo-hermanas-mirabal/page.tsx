@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const MARCAS = [
     { nombre: 'ACUVUE® Oasys', precio: 'RD$3,700', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
-    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
+    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,818', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
     { nombre: 'Biofinity®', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
     { nombre: '1-DAY ACUVUE® MOIST®', precio: 'RD$3,500', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
     { nombre: 'Air Optix® COLORS', precio: 'RD$1,990', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },

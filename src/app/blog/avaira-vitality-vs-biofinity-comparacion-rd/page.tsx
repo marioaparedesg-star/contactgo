@@ -15,7 +15,7 @@ const meta: BlogMeta = {
     { q: '¿Avaira Vitality y Biofinity son de la misma marca?',
       a: 'Sí, ambos son fabricados por CooperVision — pero son líneas de producto distintas, con materiales y tecnologías diferentes, pensadas para necesidades y presupuestos distintos.' },
     { q: '¿Cuál tiene menor precio por caja, Avaira Vitality o Biofinity?',
-      a: 'Avaira Vitality cuesta RD$4,200 por caja y Biofinity RD$3,650. Biofinity cuesta RD$550 menos por caja; Avaira es quincenal y Biofinity mensual, por lo que debes comparar también la frecuencia de reemplazo.' },
+      a: 'Avaira Vitality cuesta RD$3,350 por caja y Biofinity RD$3,650. Avaira Vitality cuesta RD$300 menos por caja; sin embargo, Avaira es quincenal y Biofinity mensual, por lo que el precio por caja no representa el mismo periodo de uso.' },
     { q: '¿Puedo cambiar de Biofinity a Avaira Vitality sin problema?',
       a: 'En muchos casos sí, si tu graduación está disponible en ambas líneas — pero cualquier cambio de marca de lentes de contacto debería confirmarse con tu receta actual, ya que la curva base y otros parámetros pueden variar ligeramente entre marcas.' },
   ],
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$4,200</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,650</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal (14 días)</td><td>Mensual (30 días)</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (enfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Posicionamiento</td><td>Alternativa quincenal de CooperVision</td><td>Línea insignia de CooperVision</td></tr>
@@ -61,7 +61,7 @@ export default function Page() {
 
       <h2>¿Cuál es la diferencia real entre ambos?</h2>
 
-      <p>Aquí está lo más importante que muchos no saben: <strong>Avaira Vitality es una alternativa quincenal de CooperVision; Biofinity es mensual y tiene un precio por caja menor en el catálogo actual</strong>. Ambos usan tecnología Aquaform de CooperVision para mantener hidratación, pero Biofinity es la línea insignia con el material más refinado (comfilcon A), mientras que Avaira Vitality usa una versión más económica de fabricar (enfilcon A) sin sacrificar tanto en comodidad.</p>
+      <p>Aquí está lo más importante que muchos no saben: <strong>Avaira Vitality es una alternativa quincenal de CooperVision; Biofinity es mensual y tiene un precio por caja menor en el catálogo actual</strong>. Ambos usan tecnología Aquaform de CooperVision para mantener hidratación, pero Biofinity es la línea insignia con el material más refinado (comfilcon A), mientras que Avaira Vitality usa enfilcon A. Avaira tiene un precio por caja menor, pero es quincenal y Biofinity mensual; compara el coste por periodo de uso, no solo el precio por caja.</p>
 
       <p>Para la mayoría de usuarios, la diferencia en el día a día es sutil — ambos son cómodos, ambos mantienen buena hidratación durante el día. La diferencia se nota más en casos de sensibilidad ocular particular o uso muy prolongado.</p>
 
@@ -70,7 +70,7 @@ export default function Page() {
         <li>✅ Buscas la mejor relación costo-beneficio dentro de CooperVision</li>
         <li>✅ Tienes ojos &quot;normales&quot;, sin sensibilidad particular</li>
         <li>✅ Es tu primera vez probando lentes de reemplazo y no quieres invertir de más antes de confirmar que te adaptas bien</li>
-        <li>✅ El ahorro de RD$550 por caja (RD$2,200 al año, considerando 4 cajas) es significativo para tu presupuesto</li>
+        <li>✅ El ahorro de RD$300 por caja (RD$2,200 al año, considerando 4 cajas) es significativo para tu presupuesto</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
@@ -85,7 +85,7 @@ export default function Page() {
       <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>Biofinity Toric</strong> — la misma lógica de comparación aplica entre ambas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si nunca has probado ninguna de las dos, <strong>compara la frecuencia indicada en tu receta</strong> — Biofinity tiene un precio por caja menor, mientras Avaira Vitality es quincenal. No cambies de modelo sin validar la adaptación, la curva base y la indicación de tu profesional de la visión.</p>
+      <p>Si nunca has probado ninguna de las dos, <strong>compara la frecuencia indicada en tu receta</strong> — Avaira Vitality tiene un precio por caja menor, mientras Biofinity es mensual; compara el coste por periodo de uso. No cambies de modelo sin validar la adaptación, la curva base y la indicación de tu profesional de la visión.</p>
 
       <p>¿Quieres ver ambas opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>

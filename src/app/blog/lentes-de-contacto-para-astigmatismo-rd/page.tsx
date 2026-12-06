@@ -73,10 +73,10 @@ export default function Page() {
           <div>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Las mejores marcas de lentes tóricos disponibles en RD</h2>
             {[
-              { marca: 'ACUVUE® OASYS® for Astigmatism', tipo: 'Quincenal', material: 'Senofilcon A (Silicona Hidrogel)', ventaja: 'Tecnología BLINK STABILIZED® — se estabiliza en 2-3 parpadeos. La opción más vendida para astigmatismo en RD.', href: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', precio: 'RD$6,250' },
-              { marca: '1-DAY ACUVUE® MOIST® for Astigmatism', tipo: 'Diario', material: 'Etafilcon A', ventaja: 'Ideal si prefieres lentes desechables diarios. Sin mantenimiento, máxima higiene.', href: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', precio: 'RD$5,800' },
-              { marca: 'Biofinity® Toric', tipo: 'Mensual', material: 'Comfilcon A (Silicona Hidrogel)', ventaja: 'Tecnología Aquaform — alta hidratación natural. La más económica por uso diario.', href: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana', precio: 'RD$4,800' },
-              { marca: 'Avaira Vitality® Toric', tipo: 'Quincenal', material: 'Fanfilcon A', ventaja: 'Buena alternativa económica con alto contenido de agua (48%).', href: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana', precio: 'RD$4,200' },
+              { marca: 'ACUVUE® OASYS® for Astigmatism', tipo: 'Quincenal', material: 'Senofilcon A (Silicona Hidrogel)', ventaja: 'Tecnología BLINK STABILIZED® — se estabiliza en 2-3 parpadeos. La opción más vendida para astigmatismo en RD.', href: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', precio: 'RD$6,505' },
+              { marca: '1-DAY ACUVUE® MOIST® for Astigmatism', tipo: 'Diario', material: 'Etafilcon A', ventaja: 'Ideal si prefieres lentes desechables diarios. Sin mantenimiento, máxima higiene.', href: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', precio: 'RD$6,505' },
+              { marca: 'Biofinity® Toric', tipo: 'Mensual', material: 'Comfilcon A (Silicona Hidrogel)', ventaja: 'Tecnología Aquaform — alta hidratación natural. La más económica por uso diario.', href: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana', precio: 'RD$4,871' },
+              { marca: 'Avaira Vitality® Toric', tipo: 'Quincenal', material: 'Fanfilcon A', ventaja: 'Buena alternativa económica con alto contenido de agua (48%).', href: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana', precio: 'RD$4,326' },
             ].map(m => (
               <div key={m.marca} className="bg-white border border-gray-100 rounded-2xl p-5 mb-3">
                 <div className="flex items-start justify-between gap-3 mb-2">
@@ -173,7 +173,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Los lentes tóricos son más caros que los normales?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, generalmente entre un 20-30% más que los equivalentes esféricos. En ContactGo: Biofinity Toric RD$4,800 vs Biofinity esférico RD$3,650. El precio extra se justifica por el diseño especializado de estabilización.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, generalmente entre un 20-30% más que los equivalentes esféricos. En ContactGo: Biofinity Toric RD$4,871 vs Biofinity esférico RD$3,650. El precio extra se justifica por el diseño especializado de estabilización.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Se ven borrosos los lentes tóricos?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

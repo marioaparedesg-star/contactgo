@@ -41,42 +41,42 @@ export default function Page() {
       <p>Con lentes diarios usas uno nuevo cada día — no necesitas solución ni estuche.</p>
       <ul>
         <li>Caja de 30 lentes (1-DAY ACUVUE Moist) ≈ RD$3,500 = 15 días de uso (un par por ojo cada día)</li>
-        <li>Al mes necesitas 2 cajas ≈ <strong>RD$3,700/mes</strong></li>
-        <li><strong>Total anual: ≈ RD$44,400</strong></li>
+        <li>Al mes necesitas 2 cajas ≈ <strong>RD$7,000/mes</strong></li>
+        <li><strong>Total anual: ≈ RD$84,000</strong></li>
       </ul>
-      <p>Con Precision1 (más premium): RD$2,200 por caja → <strong>≈ RD$52,800 anuales</strong>.</p>
+      <p>Con Precision1 (más premium): RD$3,390 por caja → <strong>≈ RD$81,360 anuales</strong>.</p>
 
       <h2>Presupuesto anual: lentes mensuales</h2>
       <p>Con mensuales, un lente dura 30 días pero necesitas limpieza diaria con solución.</p>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity) ≈ RD$3,650</li>
+        <li>4 cajas de 6 lentes al año (Biofinity): 4 × RD$3,650 = RD$14,600</li>
         <li>Solución multipropósito: 1 frasco de 300ml dura ~1 mes ≈ RD$1,000/mes = RD$12,000/año</li>
         <li>Estuche nuevo cada 3 meses: RD$150 × 4 = RD$600/año</li>
-        <li><strong>Total anual: ≈ RD$28,700</strong></li>
+        <li><strong>Total anual: ≈ RD$27,200</strong></li>
       </ul>
 
       <h2>Presupuesto anual: lentes tóricos (astigmatismo)</h2>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity Toric) ≈ RD$23,000</li>
+        <li>4 cajas de 6 lentes al año (Biofinity Toric): 4 × RD$4,871 = RD$19,484</li>
         <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$35,600</strong></li>
+        <li><strong>Total anual: ≈ RD$32,084</strong></li>
       </ul>
 
       <h2>Presupuesto anual: lentes multifocales (presbicia)</h2>
       <ul>
-        <li>4 cajas de 6 lentes al año (Biofinity Multifocal) ≈ RD$35,600</li>
+        <li>4 cajas de 6 lentes al año (Biofinity Multifocal): 4 × RD$6,125 = RD$24,500</li>
         <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$48,200</strong></li>
+        <li><strong>Total anual: ≈ RD$37,100</strong></li>
       </ul>
-      <p>Con Bausch+Lomb Ultra for Presbyopia (más económico): ≈ <strong>RD$34,200 anuales</strong>.</p>
+      <p>Con Bausch+Lomb Ultra for Presbyopia (más económico): ≈ <strong>RD$31,600 anuales</strong>.</p>
 
       <h2>Tabla resumen comparativa</h2>
       <ul>
-        <li><strong>Diarios estándar:</strong> RD$44,400/año</li>
-        <li><strong>Diarios premium:</strong> RD$52,800/año</li>
-        <li><strong>Mensuales esféricos:</strong> RD$28,700/año</li>
-        <li><strong>Mensuales tóricos:</strong> RD$35,600/año</li>
-        <li><strong>Mensuales multifocales:</strong> RD$34,200 – 48,200/año</li>
+        <li><strong>Diarios estándar:</strong> RD$84,000/año</li>
+        <li><strong>Diarios premium:</strong> RD$81,360/año</li>
+        <li><strong>Mensuales esféricos:</strong> RD$27,200/año</li>
+        <li><strong>Mensuales tóricos:</strong> RD$32,084/año</li>
+        <li><strong>Mensuales multifocales:</strong> RD$31,600 – 40,128/año</li>
       </ul>
 
       <h2>¿Lentes de contacto o gafas — qué sale más barato?</h2>
@@ -87,7 +87,7 @@ export default function Page() {
       <h2>Cómo reducir tu gasto anual sin sacrificar calidad</h2>
       <ul>
         <li><strong>Compra por caja, no por unidad.</strong> El precio por lente baja significativamente en presentaciones más grandes.</li>
-        <li><strong>Considera Avaira Vitality</strong> en vez de Biofinity — mismo fabricante (CooperVision), calidad similar, ~15% más económico.</li>
+        <li><strong>Avaira Vitality</strong> tiene un precio por caja menor, pero es quincenal; Biofinity es mensual. Compara el periodo de reemplazo y sigue la indicación de tu profesional.</li>
         <li><strong>Activa la <Link href="/blog/suscripcion-mensual-lentes-contacto-como-funciona-rd">reposición automática</Link></strong> para no perder tiempo ni olvidar comprar a tiempo (evita compras de emergencia a precio completo en farmacia).</li>
         <li><strong>Cuida bien tus lentes mensuales</strong> — usarlos correctamente los 30 días completos maximiza tu inversión.</li>
       </ul>

@@ -42,8 +42,8 @@ const T_MULTIFOCAL: EntregaInfo = {
   dias_min: 1, dias_max: 5, especial: true, icono: '📦',
 }
 const T_TORICO: EntregaInfo = {
-  etiqueta: 'Fabricación bajo pedido: 25 a 45 días',
-  detalle: 'Fabricación bajo pedido en un plazo de 25 a 45 días.',
+  etiqueta: 'Elaboración de 25 a 45 días',
+  detalle: 'Elaboración en un plazo de 25 a 45 días.',
   dias_min: 25, dias_max: 45, especial: true, icono: '⏱️',
 }
 

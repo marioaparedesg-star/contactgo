@@ -11,7 +11,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/envios-y-entregas' },
   title: 'Envíos y Entregas | ContactGo — Lentes de Contacto RD',
-  description: 'Información sobre envíos y entregas en República Dominicana. Esféricos: 24 a 72 horas. Color: 24 a 48 horas. Multifocales: 1 a 5 días. Tóricos: fabricación bajo pedido de 25 a 45 días. Soluciones y gotas: entrega de 24 a 48 horas.',
+  description: 'Información sobre envíos y entregas en República Dominicana. Esféricos: 24 a 72 horas. Color: 24 a 48 horas. Multifocales: 1 a 5 días. Tóricos: elaboración de 25 a 45 días. Soluciones y gotas: entrega de 24 a 48 horas.',
 }
 
 export default function EnviosPage() {
@@ -44,7 +44,7 @@ export default function EnviosPage() {
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
                 <p className="font-bold text-amber-800 text-lg mb-1">⏱️ 25 a 45 días</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes tóricos</p>
-                <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de fabricación bajo pedido de 25 a 45 días.</p>
+                <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de elaboración de 25 a 45 días.</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
                 <p className="font-bold text-pink-800 text-lg mb-1">🚀 24 a 48 horas</p>
@@ -54,7 +54,7 @@ export default function EnviosPage() {
               <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
                 <p className="font-bold text-teal-800 text-lg mb-1">🚀 1 día laborable</p>
                 <p className="text-teal-700 text-sm font-semibold mb-2">Soluciones y gotas</p>
-                <p className="text-gray-600 text-sm">Soluciones y gotas: entrega de 1 día laborable.</p>
+                <p className="text-gray-600 text-sm">soluciones y gotas: 24 a 48 horas.</p>
               </div>
             </div>
           </div>
