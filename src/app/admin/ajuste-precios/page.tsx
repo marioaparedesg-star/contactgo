@@ -14,7 +14,7 @@ type PricingSettings = {
   costo_transferencia: number; tasa_dgii: number; margen_ganancia: number; tasa_azul: number
 }
 const DEFAULTS = (p: Product): PricingSettings => ({
-  product_id: p.id, costo_suplidor: 0, costo_transportacion: 0,
+  product_id: p.id, costo_suplidor: Number(p.costo || 0), costo_transportacion: 0,
   costo_transferencia: 0, tasa_dgii: 18, margen_ganancia: 0, tasa_azul: 7,
 })
 const money = (n: number) => 'RD$' + Math.round(n || 0).toLocaleString('es-DO', { maximumFractionDigits: 0 })
@@ -56,7 +56,7 @@ export default function AdminAjustePrecios() {
 
   const openEditor = (p: Product) => {
     setSelected(p)
-    setForm(settings[p.id] ? { ...settings[p.id] } : DEFAULTS(p))
+    setForm(settings[p.id] ? { ...settings[p.id], costo_suplidor: Number(settings[p.id].costo_suplidor || p.costo || 0) } : DEFAULTS(p))
   }
   const update = (key: Exclude<keyof PricingSettings, 'product_id'>, value: string) => {
     if (!form) return
@@ -81,8 +81,12 @@ export default function AdminAjustePrecios() {
     const { error } = await sb.from('product_pricing_settings').upsert(payload, { onConflict: 'product_id' })
     setSaving(false)
     if (error) { console.error(error); toast.error('No se pudieron guardar los costos'); return false }
+    const { error: productCostError } = await sb.from('products').update({ costo: form.costo_suplidor, updated_at: new Date().toISOString() }).eq('id', selected.id)
+    if (productCostError) { console.error(productCostError); toast.error('Se guardó la configuración, pero no se pudo actualizar el costo de la ficha del producto'); return false }
     setSettings(prev => ({ ...prev, [selected.id]: form }))
-    toast.success('Estructura de costos guardada. El precio público no cambió.')
+    setProducts(prev => prev.map(p => p.id === selected.id ? { ...p, costo: form.costo_suplidor } : p))
+    setSelected(prev => prev ? { ...prev, costo: form.costo_suplidor } : prev)
+    toast.success('Costos guardados y sincronizados con la ficha del producto. El precio público no cambió.')
     return true
   }
 
@@ -133,7 +137,7 @@ export default function AdminAjustePrecios() {
         {loading ? <div className="p-10 text-center text-sm text-slate-500">Cargando productos...</div> : filtered.map(p => (
           <div key={p.id} className="grid grid-cols-[1fr_auto_auto] items-center gap-3 border-b border-slate-100 px-4 py-3 last:border-0 sm:grid-cols-[1fr_130px_130px_110px]">
             <div className="min-w-0"><p className="truncate text-sm font-semibold text-slate-900">{p.nombre}</p><p className="mt-0.5 text-xs text-slate-400">{p.marca || '—'} · {p.tipo || 'Sin tipo'}{!p.activo ? ' · Inactivo' : ''}</p></div>
-            <span className="hidden text-sm text-slate-500 sm:block">{money(Number(p.costo || 0))}</span>
+            <span className="hidden text-sm text-slate-500 sm:block">{money(Number(settings[p.id]?.costo_suplidor || p.costo || 0))}</span>
             <span className="whitespace-nowrap text-sm font-bold text-[#002455]">{money(Number(p.precio || 0))}</span>
             <button onClick={() => openEditor(p)} className="rounded-lg bg-[#002455] px-3 py-2 text-xs font-bold text-white hover:bg-[#00366f]">Editar costos</button>
           </div>
