@@ -172,7 +172,7 @@ export default async function ProductoPage(
   const toAbsoluteImageUrl = (value: unknown) => {
     const raw = String(value ?? '').trim()
     if (!raw) return 'https://www.contactgo.net/icon-512.png'
-    if (/^https?:\\/\\//i.test(raw)) return raw
+    if (raw.startsWith('http://') || raw.startsWith('https://')) return raw
     return `https://www.contactgo.net${raw.startsWith('/') ? '' : '/'}${raw}`
   }
 
