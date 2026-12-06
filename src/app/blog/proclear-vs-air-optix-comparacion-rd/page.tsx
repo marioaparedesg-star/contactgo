@@ -7,13 +7,13 @@ const meta: BlogMeta = {
   slug: 'proclear-vs-air-optix-comparacion-rd',
   title: 'Proclear Sphere vs Air Optix HydraGlyde: disponibilidad actual en RD',
   h1: 'Proclear Sphere vs Air Optix: diferencias y disponibilidad actual',
-  description: 'Proclear Sphere está archivado y no aparece en el catálogo activo. Conoce sus características y consulta Air Optix HydraGlyde, disponible en ContactGo a RD$3,700.',
+  description: 'Proclear Sphere está archivado y no aparece en el catálogo activo. Conoce sus características y consulta Air Optix HydraGlyde, disponible en ContactGo a RD$3,818.',
   publishedAt: '2026-09-04',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Proclear o Air Optix?',
-      a: 'Proclear Sphere está archivado y no tiene precio vigente. Air Optix plus HydraGlyde sí aparece en el catálogo activo a RD$3,700.' },
+      a: 'Proclear Sphere está archivado y no tiene precio vigente. Air Optix plus HydraGlyde sí aparece en el catálogo activo a RD$3,818.' },
     { q: '¿Proclear sirve si no tengo ojo seco?',
       a: 'Sí — Proclear funciona bien para cualquier usuario, simplemente está optimizada específicamente para comodidad en sequedad ocular. Si no tienes ese problema, sigue siendo una opción sólida y económica.' },
     { q: '¿Air Optix es mejor si tengo alergias estacionales?',
@@ -44,7 +44,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Proclear® Sphere</th><th>Air Optix® plus HydraGlyde®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>No disponible: producto archivado</td><td>RD$3,700</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>No disponible: producto archivado</td><td>RD$3,818</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>SmartShield® + HydraGlyde®</td></tr>
           <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Repeler depósitos</td></tr>
@@ -70,7 +70,7 @@ export default function Page() {
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Proclear Sphere no está disponible para nuevos pedidos en ContactGo. Si buscas una opción mensual activa, puedes consultar Air Optix plus HydraGlyde a RD$3,700 o Biofinity a RD$3,650. La elección debe basarse en tu receta y adaptación profesional.</p>
+      <p>Proclear Sphere no está disponible para nuevos pedidos en ContactGo. Si buscas una opción mensual activa, puedes consultar Air Optix plus HydraGlyde a RD$3,818 o Biofinity a RD$3,650. La elección debe basarse en tu receta y adaptación profesional.</p>
       <p>¿Quieres ver ambas con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
     </BlogArticle>
   )

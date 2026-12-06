@@ -7,13 +7,13 @@ const meta: BlogMeta = {
   slug: 'air-optix-vs-bausch-lomb-ultra-comparacion-rd',
   title: 'Air Optix HydraGlyde vs Bausch+Lomb ULTRA — Comparación RD 2026',
   h1: 'Air Optix HydraGlyde vs Bausch+Lomb ULTRA: Alcon vs Bausch+Lomb',
-  description: 'Dos fabricantes históricos, dos mensuales premium casi al mismo precio. Comparamos tecnología, comodidad y para quién es cada uno. Precios reales RD 2026.',
+  description: 'Dos fabricantes históricos, dos mensuales premium con precios cercanos. Comparamos tecnología, comodidad y para quién es cada uno. Precios reales RD 2026.',
   publishedAt: '2026-09-04',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Bausch+Lomb ULTRA?',
-      a: 'Air Optix plus HydraGlyde es ligeramente más económico: RD$3,700 la caja de 6, frente a RD$3,750 de ULTRA — una diferencia de solo RD$50.' },
+      a: 'Bausch+Lomb ULTRA cuesta RD$3,750 la caja de 6 y Air Optix plus HydraGlyde RD$3,818. ULTRA cuesta RD$68 menos por caja.' },
     { q: '¿Alguno es mejor para quienes usan maquillaje?',
       a: 'Air Optix tiene ventaja aquí — su tecnología SmartShield está diseñada específicamente para repeler depósitos de grasa y maquillaje de la superficie del lente.' },
     { q: '¿Cuál retiene mejor la humedad durante el día?',
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Alcon y Bausch+Lomb son dos de los nombres más antiguos y respetados en salud visual a nivel mundial. Sus líneas mensuales insignia compiten casi al mismo precio — así que la decisión real está en qué tecnología se ajusta mejor a tu estilo de vida.</p>
+      <p>Alcon y Bausch+Lomb son dos de los nombres más antiguos y respetados en salud visual a nivel mundial. Sus líneas mensuales insignia tienen precios cercanos — así que la decisión real está en qué tecnología se ajusta mejor a tu estilo de vida.</p>
 
       <h2>La tabla comparativa</h2>
       <table>
         <thead><tr><th>Característica</th><th>Air Optix® plus HydraGlyde®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,700</td><td>RD$3,750</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,818</td><td>RD$3,750</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>SmartShield® + HydraGlyde® Moisture Matrix</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>Alcon</td><td>Bausch+Lomb</td></tr>
@@ -70,7 +70,7 @@ export default function Page() {
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Con precios casi idénticos, esta es una decisión de estilo de vida más que de presupuesto. Si dudas, piensa en tu rutina diaria: ¿maquillaje y polvo, o pantallas y A/C? Esa respuesta suele inclinar la balanza.</p>
+      <p>La diferencia de precio es de RD$68 por caja: Bausch+Lomb ULTRA cuesta menos. La decisión también debe considerar la tecnología, la adaptación y la recomendación de tu profesional de salud visual.</p>
       <p>¿Quieres ver ambas con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
     </BlogArticle>
   )

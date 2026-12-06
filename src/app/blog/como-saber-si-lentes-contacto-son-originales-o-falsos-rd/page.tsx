@@ -40,7 +40,7 @@ export default function Page() {
       <h2>5 señales de que un lente de contacto puede ser falso</h2>
 
       <h3>1. Precio drásticamente por debajo del mercado</h3>
-      <p>Si una caja de ACUVUE Oasys que normalmente cuesta RD$4,000-4,500 aparece por RD$1,500, algo no cuadra. Los distribuidores autorizados tienen costos fijos por su cadena de suministro oficial — no pueden vender tan barato y seguir siendo legítimos.</p>
+      <p>Si una caja de ACUVUE Oasys que cuesta RD$3,500 en el catálogo vigente aparece por RD$1,500, algo no cuadra. Los distribuidores autorizados tienen costos fijos por su cadena de suministro oficial — no pueden vender tan barato y seguir siendo legítimos.</p>
 
       <h3>2. Empaque sin sellos de fábrica intactos</h3>
       <p>Cada lente original viene en un blister individual sellado herméticamente por el fabricante. Si el sello está roto, pegado de forma irregular, o el blister se ve &quot;reempacado&quot;, es señal de alarma.</p>

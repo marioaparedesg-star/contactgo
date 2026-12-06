@@ -6,7 +6,7 @@
  * - Color: entrega de 24 a 48 horas.
  * - Esféricos: entrega de 24 a 72 horas.
  * - Multifocales: entrega de 1 a 5 días.
- * - Tóricos: fabricación bajo pedido de 25 a 45 días.
+ * - Tóricos: elaboración de 25 a 45 días.
  * - Soluciones y gotas: entrega de 24 a 48 horas.
  *
  * Los sábados, domingos y feriados dominicanos no cuentan como días de reparto.
@@ -24,12 +24,12 @@ export interface EntregaInfo {
 const T_24H: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 48 horas',
   detalle: 'Entrega estimada de 24 a 48 horas.',
-  dias_min: 1, dias_max: 1, especial: false, icono: '📦',
+  dias_min: 1, dias_max: 2, especial: false, icono: '📦',
 }
 const T_COLOR: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 48 horas',
   detalle: 'Entrega estimada de 24 a 48 horas.',
-  dias_min: 1, dias_max: 1, especial: false, icono: '📦',
+  dias_min: 1, dias_max: 2, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 72 horas',
@@ -42,8 +42,8 @@ const T_MULTIFOCAL: EntregaInfo = {
   dias_min: 1, dias_max: 5, especial: true, icono: '📦',
 }
 const T_TORICO: EntregaInfo = {
-  etiqueta: 'Fabricación bajo pedido: 25 a 45 días',
-  detalle: 'Fabricación bajo pedido en un plazo de 25 a 45 días.',
+  etiqueta: 'Elaboración de 25 a 45 días',
+  detalle: 'Elaboración en un plazo de 25 a 45 días.',
   dias_min: 25, dias_max: 45, especial: true, icono: '⏱️',
 }
 

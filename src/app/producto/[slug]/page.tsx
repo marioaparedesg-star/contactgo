@@ -107,6 +107,12 @@ export async function generateMetadata(
   if (!data) return { title: 'Producto no encontrado' }
 
   const url = `https://www.contactgo.net/producto/${slug}`
+  const toAbsoluteMetadataImage = (value: string) => {
+    const raw = String(value ?? '').trim()
+    if (!raw) return 'https://www.contactgo.net/og-1200x630.jpg'
+    if (raw.startsWith('http://') || raw.startsWith('https://')) return raw
+    return `https://www.contactgo.net${raw.startsWith('/') ? '' : '/'}${raw}`
+  }
   const desc = data.descripcion
     ? data.descripcion.slice(0, 155)
     : `${data.nombre} — Compra ${data.nombre} en ContactGo República Dominicana. Consulta el plazo de entrega según el tipo de lente. ${data.marca ? 'Marca: ' + data.marca + '.' : ''}`
@@ -123,9 +129,9 @@ export async function generateMetadata(
       images: (() => {
       const colImgs = (data as any).imagenes_por_color as Record<string,string> | undefined
       const firstColorImg = colImgs && Object.values(colImgs)[0]
-        ? `https://www.contactgo.net${Object.values(colImgs)[0]}`
+        ? toAbsoluteMetadataImage(Object.values(colImgs)[0])
         : null
-      const ogImgUrl = firstColorImg ?? data.imagen_url ?? 'https://www.contactgo.net/og-1200x630.jpg'
+      const ogImgUrl = firstColorImg ?? toAbsoluteMetadataImage(data.imagen_url)
       return [{ url: ogImgUrl, width: 800, height: 800, alt: data.nombre }]
     })(),
       locale: 'es_DO',
@@ -135,7 +141,7 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: `${data.nombre} — RD$${Number(data.precio).toLocaleString()} | ContactGo`,
       description: desc,
-      images: data.imagen_url ? [data.imagen_url] : ['https://www.contactgo.net/og-1200x630.jpg'],
+      images: [toAbsoluteMetadataImage(data.imagen_url)],
     },
     other: {
       'product:price:amount': String(data.precio),
@@ -168,8 +174,14 @@ export default async function ProductoPage(
     ? reviews.reduce((s: number, r: any) => s + r.rating, 0) / reviews.length
     : null
 
+  const isToricProduct = product.tipo === "torico" || product.tipo === "multifocal_torico" || /toric|tórico|torico/i.test(product.nombre)
   const entregaInfo = getEntrega(product.tipo, product.nombre)
-  const esTorico = product.tipo === 'torico' || product.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(product.nombre)
+  const toAbsoluteImageUrl = (value: unknown) => {
+    const raw = String(value ?? '').trim()
+    if (!raw) return 'https://www.contactgo.net/icon-512.png'
+    if (raw.startsWith('http://') || raw.startsWith('https://')) return raw
+    return `https://www.contactgo.net${raw.startsWith('/') ? '' : '/'}${raw}`
+  }
 
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {
@@ -178,13 +190,13 @@ export default async function ProductoPage(
     "@id": `https://www.contactgo.net/producto/${product.slug}#product`,
     "name": product.nombre,
     "description": product.descripcion ?? `${product.nombre} disponible en ContactGo República Dominicana.`,
-    "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
+    "image": toAbsoluteImageUrl(product.imagen_url),
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
-    "sku": product.id,
-    "mpn": product.sku ? String(product.sku) : `CG-${String(product.id).slice(0,8).toUpperCase()}`,
+    "sku": String(product.sku ?? product.id),
+    ...((product as any).mpn ? { "mpn": String((product as any).mpn) } : {}),
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
-      const raw = String((product as any).gtin ?? (product as any).ean ?? '').replace(/[^0-9]/g, '')
+      const raw = String((product as any).gtin ?? (product as any).ean ?? (product as any).upc ?? '').replace(/[^0-9]/g, '')
       if (![8, 12, 13, 14].includes(raw.length)) return {}
       const digits = raw.split('').map(Number)
       const check = digits.pop()!
@@ -202,7 +214,7 @@ export default async function ProductoPage(
     ...(() => {
       const colImgs = (product as any).imagenes_por_color as Record<string,string> | undefined
       if (!colImgs || !Object.values(colImgs)[0]) return {}
-      return { "image": [`https://www.contactgo.net${Object.values(colImgs)[0]}`, product.imagen_url].filter(Boolean) }
+      return { "image": [toAbsoluteImageUrl(Object.values(colImgs)[0]), toAbsoluteImageUrl(product.imagen_url)].filter(Boolean) }
     })(),
     "url": `https://www.contactgo.net/producto/${product.slug}`,
     "offers": {
@@ -211,9 +223,11 @@ export default async function ProductoPage(
       "priceCurrency": "DOP",
       "price": String(product.precio ?? 0),
       "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stock > 0
-        ? "https://schema.org/InStock"
-        : "https://schema.org/OutOfStock",
+      "availability": isToricProduct
+        ? "https://schema.org/BackOrder"
+        : product.stock > 0
+          ? "https://schema.org/InStock"
+          : "https://schema.org/OutOfStock",
       "seller": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net" },
       "hasMerchantReturnPolicy": {
           "@type": "MerchantReturnPolicy",
@@ -233,8 +247,8 @@ export default async function ProductoPage(
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": entregaInfo.dias_min, "maxValue": entregaInfo.dias_max, "unitCode": "DAY" }
           }
         },
         {
@@ -244,12 +258,12 @@ export default async function ProductoPage(
           "shippingSettingsLink": "https://www.contactgo.net/ayuda/envios",
           "deliveryTime": {
             "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": esTorico ? entregaInfo.dias_min : 0, "maxValue": esTorico ? entregaInfo.dias_max : 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY" }
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": entregaInfo.dias_min, "maxValue": entregaInfo.dias_max, "unitCode": "DAY" }
           }
         }
       ],
-      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color al día siguiente; esféricos 24 a 72 horas en todo el país; multifocales 1–5 días; tóricos 25–45 días; soluciones y gotas 24 h. Consulta https://www.contactgo.net/ayuda/envios."
+      "description": "Envío: RD$250 en Gran Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000. Plazos según categoría: color 24–48 h; esféricos 24–72 h en todo el país; multifocales 1–5 días; tóricos: elaboración de 25 a 45 días; soluciones y gotas 24–48 h. Consulta https://www.contactgo.net/ayuda/envios."
     }
   }
 

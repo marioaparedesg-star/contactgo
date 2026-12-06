@@ -32,7 +32,7 @@ const secciones = [
   },
   {
     title: '5. Envíos y entregas',
-    body: 'Realizamos entregas en toda la República Dominicana. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo y RD$350 en el interior. En compras desde RD$8,000, el envío es gratis. Los plazos estimados son: esféricos, 24 a 72 horas; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, fabricación bajo pedido de 25 a 45 días; soluciones y gotas, entrega de 24 a 48 horas. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable. Los plazos pueden variar por disponibilidad y factores externos. Los lentes tóricos se fabrican bajo pedido y pueden cancelarse dentro de las primeras 48 horas desde la confirmación.'
+    body: 'Realizamos entregas en toda la República Dominicana. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo y RD$350 en el interior. En compras desde RD$8,000, el envío es gratis. Los plazos estimados son: esféricos, 24 a 72 horas; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, elaboración de 25 a 45 días; soluciones y gotas, entrega de 24 a 48 horas. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable. Los plazos pueden variar por disponibilidad y factores externos. Los lentes tóricos se fabrican bajo pedido y pueden cancelarse dentro de las primeras 48 horas desde la confirmación.'
   },
   {
     title: '6. Devoluciones y reembolsos',

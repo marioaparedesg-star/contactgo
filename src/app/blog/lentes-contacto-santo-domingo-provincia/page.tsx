@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const MARCAS = [
     { nombre: 'ACUVUE® Oasys', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', tipo: 'Quincenal' },
-    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,700', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
+    { nombre: 'Air Optix® HydraGlyde', precio: 'RD$3,818', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', tipo: 'Mensual' },
     { nombre: 'Biofinity®', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', tipo: 'Mensual' },
     { nombre: '1-DAY ACUVUE® MOIST®', precio: 'RD$3,500', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana', tipo: 'Diario' },
     { nombre: 'Air Optix® COLORS', precio: 'RD$1,990', slug: 'air-optix-colors-lentes-contacto-color-dominicana', tipo: 'Color mensual' },
@@ -44,7 +44,7 @@ export default function Page() {
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra) según el tipo de lente y su disponibilidad para lentes esféricos. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío se calcula al momento del checkout según tu dirección exacta. Consulta el costo exacto al agregar tu dirección de entrega." } },
-              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 y 48 horas para lentes esféricos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
+              { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 24 a 72 horas para lentes esféricos. Pedidos realizados antes de las 3pm suelen salir el mismo día." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santo Domingo (provincia)?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
             ] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -95,7 +95,7 @@ export default function Page() {
                 { paso: '1', titulo: 'Elige tu lente en línea', desc: 'Busca por marca, tipo o graduación. Más de 30 productos disponibles.' },
                 { paso: '2', titulo: 'Ingresa tu dirección en Santo Domingo (provincia)', desc: 'Al hacer checkout, ingresa tu dirección exacta en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra).' },
                 { paso: '3', titulo: 'Paga con AZUL de forma segura', desc: 'Tarjeta VISA o Mastercard. Procesado por AZUL/Banco Popular.' },
-                { paso: '4', titulo: 'Recibe en 24-48h para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
+                { paso: '4', titulo: 'Recibe en 24-72h para lentes esféricos', desc: 'El mensajero te contacta para coordinar. Sin necesidad de estar en un lugar fijo.' },
               ].map(s => (
                 <div key={s.paso} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <div className="w-7 h-7 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-black shrink-0">{s.paso}</div>
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Santo Domingo (provincia)?', a: 'Sí. ContactGo entrega lentes de contacto en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra) según el tipo de lente y su disponibilidad para lentes esféricos.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega?', a: 'Los lentes esféricos se entregan en 24 a 48 horas en Santo Domingo y Gran Santo Domingo. El transporte estimado en Santo Domingo es de según el tipo de lente y su disponibilidad.' },
+                { q: '¿Cuánto tarda la entrega?', a: 'Los lentes esféricos se entregan en 24 a 72 horas en todo el país. Los demás productos mantienen sus plazos por categoría: color, soluciones y gotas, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, elaboración de 25 a 45 días.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
@@ -131,7 +131,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Santo Domingo (provincia) en 24-48h para lentes esféricos</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-1">Recibe en Santo Domingo (provincia) en 24-72h para lentes esféricos</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL · Sin salir de casa</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</a>

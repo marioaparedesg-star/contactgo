@@ -50,7 +50,7 @@ export default function Page() {
       <div className="space-y-2">
         {[
           { nombre: '1-DAY ACUVUE Moist 30u', desc: 'LACREON retiene humedad. Al descartar cada día, no hay acumulación de alérgenos.', precio: 'RD$3,500', slug: '1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
-          { nombre: 'clariti 1 day 30u', desc: 'Silicona hidrogel diario. Sin conservantes, máxima higiene para ojos sensibles.', precio: 'RD$3,255', slug: 'clariti-1-day-lentes-contacto-diarios-dominicana' },
+          { nombre: 'clariti 1 day 30u', desc: 'Silicona hidrogel diario. Sin conservantes, máxima higiene para ojos sensibles.', precio: 'RD$3,418', slug: 'clariti-1-day-lentes-contacto-diarios-dominicana' },
           { nombre: 'PRECISION1 30u', desc: 'Verofilcon A con tecnología SMARTSURFACE®, superficie de alto contenido de agua para comodidad diaria.', precio: 'RD$3,390', slug: 'precision1-lentes-contacto-diarios-dominicana' },
         ].map(l => (
           <a key={l.nombre} href={`/producto/${l.slug}`} className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-amber-200 hover:bg-amber-50/20 transition-all group">

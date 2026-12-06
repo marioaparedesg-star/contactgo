@@ -15,7 +15,7 @@ const meta: BlogMeta = {
     { q: '¿Cuál es la mejor marca de lentes de contacto en RD?',
       a: 'No existe una "mejor" marca universal — depende de tu graduación, sensibilidad ocular y presupuesto. ACUVUE y AIR OPTIX son las más reconocidas mundialmente; CooperVision (Biofinity, clariti) ofrece muy buena relación calidad-precio; Bausch+Lomb es sólida para ojo seco. Lo ideal es probar y ver cuál se adapta mejor a ti.' },
     { q: '¿Cuánto cuestan los lentes de contacto en RD en 2026?',
-      a: 'Varía mucho según el tipo: esféricos desde RD$3,255, tóricos (astigmatismo) desde RD$4,200, multifocales (presbicia) desde RD$4,450, y de color desde RD$1,990. El precio depende de la marca, si es diario/quincenal/mensual, y si necesitas corrección especial.' },
+      a: 'Varía mucho según el tipo: esféricos desde RD$3,418, tóricos (astigmatismo) desde RD$4,250, multifocales (presbicia) desde RD$4,450, y de color desde RD$1,990. El precio depende de la marca, si es diario/quincenal/mensual, y si necesitas corrección especial.' },
     { q: '¿Es mejor comprar lentes de contacto en óptica física o en línea en RD?',
       a: 'Ambas opciones son válidas. Una óptica física ofrece examen visual presencial; una tienda online especializada suele tener mejores precios (menos costos fijos de local) y comodidad de entrega a domicilio. Lo importante es que ambas trabajen con distribuidores autorizados de marcas originales.' },
   ],

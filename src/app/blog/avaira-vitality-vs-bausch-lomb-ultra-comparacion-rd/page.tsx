@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es la diferencia de precio entre Avaira Vitality y ULTRA?',
-      a: 'Avaira Vitality cuesta RD$4,200 frente a RD$3,750 de Bausch+Lomb ULTRA: RD$450 más por caja. Avaira es quincenal y ULTRA mensual; no se debe comparar solo el precio por caja.' },
+      a: 'Avaira Vitality cuesta RD$3,350 frente a RD$3,750 de Bausch+Lomb ULTRA: RD$400 menos por caja con Avaira. Avaira es quincenal y ULTRA mensual; no se debe comparar solo el precio por caja.' },
     { q: '¿Avaira Vitality es de menor calidad?',
       a: 'No — es la línea de entrada de CooperVision, pero usa un material de silicona hidrogel de buena calidad. La diferencia de precio refleja un posicionamiento de marca más económico, no un salto de calidad dramático.' },
     { q: '¿Cuál retiene mejor la humedad?',
@@ -44,8 +44,8 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Avaira Vitality®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$4,200</td><td>RD$3,750</td></tr>
-          <tr><td>Diferencia por caja</td><td colSpan={2}>RD$450 más por caja con Avaira</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,750</td></tr>
+          <tr><td>Diferencia por caja</td><td colSpan={2}>RD$400 menos por caja con Avaira</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal (14 días)</td><td>Mensual (30 días)</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology (versión de entrada)</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Bausch+Lomb</td></tr>
@@ -70,7 +70,7 @@ export default function Page() {
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si nunca has usado ninguna de las dos, empieza por <strong>Avaira Vitality</strong> — tiene un precio por caja mayor que ULTRA; confirma con tu profesional cuál modalidad y diseño corresponden a tu receta. Solo si después de 1-2 cajas notas resequedad, vale la pena invertir en <strong>ULTRA</strong> específicamente por su tecnología de retención de humedad.</p>
+      <p>Si nunca has usado ninguna de las dos, empieza por <strong>Avaira Vitality</strong> — tiene un precio por caja menor que ULTRA; confirma con tu profesional cuál modalidad y diseño corresponden a tu receta. Solo si después de 1-2 cajas notas resequedad, vale la pena invertir en <strong>ULTRA</strong> específicamente por su tecnología de retención de humedad.</p>
       <p>¿Quieres ver ambas con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong>.</p>
     </BlogArticle>
   )
