@@ -1114,7 +1114,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 </div>
               </div>
               {isLente && (
-                <div className="grid grid-cols-2 xl:grid-cols-4 gap-2">
+                <div className="hidden lg:grid grid-cols-2 xl:grid-cols-4 gap-2">
                   {[{l:'Comodidad durante el uso'},{l:'Hidratación'},{l:'Visión nítida y estable'},{l:(product as any).proteccion_uv?'Protección UV':'Calidad de fabricante'}].map(b => (
                     <div key={b.l} className="flex flex-col items-center gap-1 bg-slate-50 rounded-lg p-2 border border-slate-100 text-center">
                       
@@ -1164,9 +1164,7 @@ export default function ProductoClient({ product, variants }: Props) {
                   <p className="text-xs text-gray-500">Habla con un asesor · Respuesta inmediata</p>
                 </div>
               </a>
-              <WhyBlock tipo={tipo} proteccion_uv={(product as any).proteccion_uv} />
-              {product.descripcion && <SpecsAcordeon product={product} />}
-              <CrossSelling tipo={tipo} currentId={product.id} />
+
             </div>
 
             {/* COL 3: PANEL DE COMPRA — debajo del contenido en tablet, lateral en escritorio */}
@@ -1274,8 +1272,13 @@ export default function ProductoClient({ product, variants }: Props) {
           </div>
 
 
-          {/* BELOW FOLD DESKTOP */}
-          <div className="hidden lg:block px-6 xl:px-8 pb-8 mt-6 space-y-6">
+          {/* INFORMACIÓN SECUNDARIA: después de la acción de compra en tablet y escritorio */}
+          <div className="hidden md:block px-6 xl:px-8 pb-8 mt-6 space-y-6">
+            <div className="grid lg:grid-cols-2 gap-4">
+              <WhyBlock tipo={tipo} proteccion_uv={(product as any).proteccion_uv} />
+              {product.descripcion && <SpecsAcordeon product={product} />}
+            </div>
+            <CrossSelling tipo={tipo} currentId={product.id} />
             <div className="grid grid-cols-4 gap-3 bg-gray-50 rounded-2xl p-4 border border-gray-100">
               {([
                 {icon:'',t:'Envío gratis',d:'Desde RD$2,500', azul:false},
