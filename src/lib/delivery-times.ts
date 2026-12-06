@@ -4,7 +4,7 @@
  *
  * Reglas:
  * - Color: 24 a 48 horas desde el inicio de procesamiento.
- * - Esféricos: 24–48 horas en Santo Domingo y 24–72 horas en el interior.
+ * - Esféricos: entrega de 24 a 72 horas.
  * - Multifocales: 1–5 días laborables desde el inicio de procesamiento.
  * - Tóricos: 25–45 días calendario desde el inicio de procesamiento.
  * - Soluciones/gotas: 1 día laborable.
@@ -22,28 +22,28 @@ export interface EntregaInfo {
 }
 
 const T_24H: EntregaInfo = {
-  etiqueta: '1 día laborable',
-  detalle: 'Entrega estimada de 1 día laborable.',
+  etiqueta: 'Entrega en 1 día laborable',
+  detalle: 'Entrega estimada en 1 día laborable.',
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_COLOR: EntregaInfo = {
-  etiqueta: '24 a 48 horas',
-  detalle: 'Entrega estimada en 24 a 48 horas.',
+  etiqueta: 'Entrega de 24 a 48 horas',
+  detalle: 'Entrega estimada de 24 a 48 horas.',
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
   etiqueta: 'Entrega: 24 a 72 horas',
-  detalle: 'Entrega estimada: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. El plazo comienza según el horario de corte y los días laborables.',
+  detalle: 'Entrega estimada de 24 a 72 horas. El plazo comienza según el horario de corte y los días laborables.',
   dias_min: 1, dias_max: 3, especial: false, icono: '📦',
 }
 const T_MULTIFOCAL: EntregaInfo = {
-  etiqueta: '1 a 5 días laborables',
+  etiqueta: 'Entrega de 1 a 5 días laborables',
   detalle: 'Entrega estimada de 1 a 5 días laborables.',
   dias_min: 1, dias_max: 5, especial: true, icono: '📦',
 }
 const T_TORICO: EntregaInfo = {
-  etiqueta: 'Bajo pedido · 25 a 45 días calendario',
-  detalle: 'Bajo pedido · 25 a 45 días calendario.',
+  etiqueta: 'Entrega bajo pedido: 25 a 45 días calendario',
+  detalle: 'Entrega bajo pedido en un plazo de 25 a 45 días calendario.'
   dias_min: 25, dias_max: 45, especial: true, icono: '⏱️',
 }
 
