@@ -169,6 +169,12 @@ export default async function ProductoPage(
     : null
 
   const entregaInfo = getEntrega(product.tipo, product.nombre)
+  const toAbsoluteImageUrl = (value: unknown) => {
+    const raw = String(value ?? '').trim()
+    if (!raw) return 'https://www.contactgo.net/icon-512.png'
+    if (/^https?:\\/\\//i.test(raw)) return raw
+    return `https://www.contactgo.net${raw.startsWith('/') ? '' : '/'}${raw}`
+  }
 
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {
@@ -177,7 +183,7 @@ export default async function ProductoPage(
     "@id": `https://www.contactgo.net/producto/${product.slug}#product`,
     "name": product.nombre,
     "description": product.descripcion ?? `${product.nombre} disponible en ContactGo República Dominicana.`,
-    "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
+    "image": toAbsoluteImageUrl(product.imagen_url),
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
     "sku": String(product.sku ?? product.id),
     ...((product as any).mpn ? { "mpn": String((product as any).mpn) } : {}),
@@ -201,7 +207,7 @@ export default async function ProductoPage(
     ...(() => {
       const colImgs = (product as any).imagenes_por_color as Record<string,string> | undefined
       if (!colImgs || !Object.values(colImgs)[0]) return {}
-      return { "image": [`https://www.contactgo.net${Object.values(colImgs)[0]}`, product.imagen_url].filter(Boolean) }
+      return { "image": [toAbsoluteImageUrl(Object.values(colImgs)[0]), toAbsoluteImageUrl(product.imagen_url)].filter(Boolean) }
     })(),
     "url": `https://www.contactgo.net/producto/${product.slug}`,
     "offers": {
