@@ -107,6 +107,12 @@ export async function generateMetadata(
   if (!data) return { title: 'Producto no encontrado' }
 
   const url = `https://www.contactgo.net/producto/${slug}`
+  const toAbsoluteMetadataImage = (value: string) => {
+    const raw = String(value ?? '').trim()
+    if (!raw) return 'https://www.contactgo.net/og-1200x630.jpg'
+    if (raw.startsWith('http://') || raw.startsWith('https://')) return raw
+    return `https://www.contactgo.net${raw.startsWith('/') ? '' : '/'}${raw}`
+  }
   const desc = data.descripcion
     ? data.descripcion.slice(0, 155)
     : `${data.nombre} — Compra ${data.nombre} en ContactGo República Dominicana. Consulta el plazo de entrega según el tipo de lente. ${data.marca ? 'Marca: ' + data.marca + '.' : ''}`
@@ -123,9 +129,9 @@ export async function generateMetadata(
       images: (() => {
       const colImgs = (data as any).imagenes_por_color as Record<string,string> | undefined
       const firstColorImg = colImgs && Object.values(colImgs)[0]
-        ? `https://www.contactgo.net${Object.values(colImgs)[0]}`
+        ? toAbsoluteMetadataImage(Object.values(colImgs)[0])
         : null
-      const ogImgUrl = firstColorImg ?? data.imagen_url ?? 'https://www.contactgo.net/og-1200x630.jpg'
+      const ogImgUrl = firstColorImg ?? toAbsoluteMetadataImage(data.imagen_url)
       return [{ url: ogImgUrl, width: 800, height: 800, alt: data.nombre }]
     })(),
       locale: 'es_DO',
@@ -135,7 +141,7 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: `${data.nombre} — RD$${Number(data.precio).toLocaleString()} | ContactGo`,
       description: desc,
-      images: data.imagen_url ? [data.imagen_url] : ['https://www.contactgo.net/og-1200x630.jpg'],
+      images: [toAbsoluteMetadataImage(data.imagen_url)],
     },
     other: {
       'product:price:amount': String(data.precio),
