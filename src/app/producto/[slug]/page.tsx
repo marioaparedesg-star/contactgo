@@ -179,11 +179,11 @@ export default async function ProductoPage(
     "description": product.descripcion ?? `${product.nombre} disponible en ContactGo República Dominicana.`,
     "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
-    "sku": product.id,
+    "sku": String(product.sku ?? product.id),
     ...((product as any).mpn ? { "mpn": String((product as any).mpn) } : {}),
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
-      const raw = String((product as any).gtin ?? (product as any).ean ?? '').replace(/[^0-9]/g, '')
+      const raw = String((product as any).gtin ?? (product as any).ean ?? (product as any).upc ?? '').replace(/[^0-9]/g, '')
       if (![8, 12, 13, 14].includes(raw.length)) return {}
       const digits = raw.split('').map(Number)
       const check = digits.pop()!
