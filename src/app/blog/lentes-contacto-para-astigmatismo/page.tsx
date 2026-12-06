@@ -22,15 +22,15 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const productos = [
-    { nombre: 'ACUVUE Oasys for Astigmatism 6u', freq: 'Quincenal', precio: 6250, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
-    { nombre: '1-DAY ACUVUE Moist for Astigmatism 30u', freq: 'Diario', precio: 5800, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
-    { nombre: 'Biofinity Toric 6u', freq: 'Mensual', precio: 4800, link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
-    { nombre: 'AIR OPTIX HydraGlyde for Astigmatism 6u', freq: 'Mensual', precio: 6250, link: '/producto/air-optix-hydraglyde-astigmatismo-lentes-contacto-toricos-dominicana' },
+    { nombre: 'ACUVUE Oasys for Astigmatism 6u', freq: 'Quincenal', precio: 6505, link: '/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana' },
+    { nombre: '1-DAY ACUVUE Moist for Astigmatism 30u', freq: 'Diario', precio: 6505, link: '/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana' },
+    { nombre: 'Biofinity Toric 6u', freq: 'Mensual', precio: 4871, link: '/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana' },
+    { nombre: 'AIR OPTIX HydraGlyde for Astigmatism 6u', freq: 'Mensual', precio: 6788, link: '/producto/air-optix-hydraglyde-astigmatismo-lentes-contacto-toricos-dominicana' },
     { nombre: 'Biofinity XR Toric 6u', freq: 'Mensual', precio: 9400, link: '/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana' },
     { nombre: 'clariti 1 day toric 30u', freq: 'Diario', precio: 4250, link: '/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana' },
-    { nombre: 'Avaira Vitality Toric 6u', freq: 'Quincenal', precio: 4200, link: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana' },
+    { nombre: 'Avaira Vitality Toric 6u', freq: 'Quincenal', precio: 4326, link: '/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana' },
     { nombre: 'BL ULTRA for Astigmatism 6u', freq: 'Mensual', precio: 4500, link: '/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana' },
-    { nombre: 'Proclear Multifocal Toric 6u', freq: 'Mensual', precio: 12000, link: '/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana' },
+    { nombre: 'Proclear Multifocal Toric 6u', freq: 'Mensual', precio: 12213, link: '/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana' },
   ]
 
   return (
@@ -56,7 +56,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Qué son los lentes de contacto para astigmatismo?", "acceptedAnswer": { "@type": "Answer", "text": "Son lentes tóricos, un tipo especial de lentes de contacto diseñados para corregir el astigmatismo. Tienen una forma diferente a los lentes esféricos y un sistema de estabilización que los mantiene en la orientación correcta sobre el ojo." } },
-              { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde RD$4,250 (clariti 1 day toric); Avaira Vitality Toric cuesta RD$4,250 hasta RD$12,213 (Proclear Multifocal Toric). ACUVUE OASYS for Astigmatism cuesta RD$6,505 y Biofinity Toric RD$4,871." } },
+              { "@type": "Question", "name": "¿Cuánto cuestan los lentes para astigmatismo en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo los lentes tóricos van desde RD$4,250 (clariti 1 day toric); Avaira Vitality Toric cuesta RD$4,326 hasta RD$12,213 (Proclear Multifocal Toric). ACUVUE OASYS for Astigmatism cuesta RD$6,505 y Biofinity Toric RD$4,871." } },
               { "@type": "Question", "name": "¿Cómo sé si tengo astigmatismo en mi receta?", "acceptedAnswer": { "@type": "Answer", "text": "Mira tu receta: si tiene un valor CYL (cilindro) diferente de 0 y un valor AXIS (eje), tienes astigmatismo y necesitas lentes tóricos. Si solo tienes SPH, tus lentes son esféricos normales." } },
               { "@type": "Question", "name": "¿Los lentes para astigmatismo son más caros?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes, porque su diseño y fabricación es más compleja. Pero en ContactGo los precios son competitivos con plazo estimado de elaboración de 25 a 45 días; el envío se calcula por separado." } }
             ]
@@ -294,7 +294,7 @@ export default function Page() {
               {[
                 { q: '¿Los lentes tóricos se ponen diferente?', a: 'El proceso es el mismo que para cualquier lente blando. Sin embargo, los tóricos tienen marcadores de orientación que te ayudan a verificar que están en la posición correcta. Al principio pueden tardar un poco más en acomodarse, pero rápidamente lo dominarás.' },
                 { q: '¿Puedo usar lentes esféricos si tengo astigmatismo leve?', a: 'Si el astigmatismo es muy leve (CYL de -0.25 o -0.50), algunos especialistas permiten usar lentes esféricos. Sin embargo, para corregir correctamente el astigmatismo y evitar fatiga visual, siempre es mejor usar el lente tórico indicado en tu receta.' },
-                { q: '¿Los lentes tóricos son más caros?', a: 'Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes. En ContactGo los tóricos van desde RD$4,250 (clariti 1 day toric); Avaira Vitality Toric cuesta RD$4,250 hasta RD$12,213 (Proclear Multifocal Toric).' },
+                { q: '¿Los lentes tóricos son más caros?', a: 'Sí, generalmente cuestan entre 20-40% más que los esféricos equivalentes. En ContactGo los tóricos van desde RD$4,250 (clariti 1 day toric); Avaira Vitality Toric cuesta RD$4,326 hasta RD$12,213 (Proclear Multifocal Toric).' },
                 { q: '¿Se puede ver bien con lentes tóricos desde el primer día?', a: 'La mayoría de personas ve bien desde el primer momento. Algunos usuarios necesitan unos pocos días de adaptación para que la estabilización del lente funcione de manera óptima con sus movimientos oculares específicos.' },
                 { q: '¿Qué pasa si el lente tórico rota en mi ojo?', a: 'Los lentes tóricos modernos tienen sistemas de estabilización avanzados (prism ballast, doble fina zona, BLINK STABILIZED) que corrigen automáticamente la rotación al parpadear. Si notas visión inestable o fluctuante, consulta a tu especialista — puede que necesites ajustar los parámetros.' },
               ].map(({ q, a }, i) => (
