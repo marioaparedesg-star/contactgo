@@ -93,7 +93,7 @@ return [
         { '@type': 'OfferCatalog', name: 'Gotas Lubricantes', url: 'https://www.contactgo.net/gotas' },
       ],
     },
-    priceRange: 'RD$650 - RD$12,213',
+    priceRange: '__PRICE_RANGE_CATALOGO__',
     paymentAccepted: 'Credit Card, Debit Card',
     currenciesAccepted: 'DOP',
   },
@@ -227,9 +227,22 @@ export default async function LentesRDPage() {
     : 0
   const schemas = getSchemas()
 
+  // Rango de precios desde el catálogo (fuente única), no escrito a mano.
+  let rangoPrecios = ''
+  if (process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+    const sbPrecios = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)
+    const { data: precios } = await sbPrecios.from('products').select('precio').eq('activo', true)
+    const valores = (precios ?? []).map((r: any) => Number(r.precio)).filter((n: number) => n > 0)
+    if (valores.length) {
+      const fmt = (n: number) => 'RD$' + Math.round(n).toLocaleString('es-DO')
+      rangoPrecios = `${fmt(Math.min(...valores))} - ${fmt(Math.max(...valores))}`
+    }
+  }
+  const schemasFinal = schemas.map((s: any) => s.priceRange ? { ...s, priceRange: rangoPrecios || undefined } : s)
+
   return (
     <>
-      {schemas.map((s, i) => (
+      {schemasFinal.map((s, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
       ))}
       <Navbar />
