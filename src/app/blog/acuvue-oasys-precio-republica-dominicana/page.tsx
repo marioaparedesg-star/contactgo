@@ -164,7 +164,7 @@ export default function Page() {
 
           {/* Por qué ACUVUE Oasys */}
           <section>
-            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Por qué ACUVUE Oasys es el lente más vendido en RD?</h2>
+            <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Qué debes saber sobre ACUVUE Oasys?</h2>
             <p>Los <strong>ACUVUE Oasys</strong> son los lentes de contacto quincenales más recomendados por optometristas a nivel mundial, y en República Dominicana no es diferente. Hay razones concretas para esa popularidad:</p>
             <ul className="mt-4 space-y-3 text-sm">
               {[

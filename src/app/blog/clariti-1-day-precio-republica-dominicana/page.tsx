@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'clariti 1 day precio en República Dominicana 2026 — ContactGo',
-  description: 'Precio de clariti 1 day en RD: esférico RD$3,418 · tórico RD$4,250 · multifocal RD$4,450. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.',
+  description: 'Precio de clariti 1 day en RD: esférico RD$3,418 · tórico RD$4,250 · multifocal RD$4,450. CooperVision. Diarios. Entrega según tipo de lente y destino.',
   alternates: { canonical: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'clariti® 1 day precio en República Dominicana 2026',
-    description: 'Precio de clariti 1 day en RD: esférico RD$3,418 · tórico RD$4,250 · multifocal RD$4,450. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.',
+    description: 'Precio de clariti 1 day en RD: esférico RD$3,418 · tórico RD$4,250 · multifocal RD$4,450. CooperVision. Diarios. Entrega según tipo de lente y destino.',
     url: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/clariti-1-day-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'clariti® 1 day precio en República Dominicana 2026' }],
@@ -25,7 +25,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "clariti® 1 day precio en República Dominicana 2026",
-            "description": "Precio de clariti 1 day en RD: esférico RD$3,418 · tórico RD$4,250 · multifocal RD$4,450. CooperVision certificados. Diarios. Entrega según tipo de lente y destino.",
+            "description": "Precio de clariti 1 day en RD: esférico RD$3,418 · tórico RD$4,250 · multifocal RD$4,450. CooperVision. Diarios. Entrega según tipo de lente y destino.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-11-24",

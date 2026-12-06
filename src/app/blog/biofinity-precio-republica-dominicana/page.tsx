@@ -128,7 +128,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Los <strong>Biofinity®</strong> de CooperVision son los lentes de contacto mensuales más vendidos en muchos países de América Latina — y con razón. En República Dominicana, cada vez más personas los eligen por su comodidad, transmisión de oxígeno superior y un precio competitivo por día de uso. Esta guía tiene todo lo que necesitas saber sobre los precios y versiones de Biofinity disponibles en RD.</p>
+          <p>Los <strong>Biofinity®</strong> de CooperVision son lentes de contacto mensuales de hidrogel de silicona. Esta guía resume sus versiones, características generales y precios vigentes en el catálogo de ContactGo para República Dominicana.</p>
 
           <section id="que-es">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Qué son los lentes de contacto Biofinity</h2>
@@ -288,7 +288,7 @@ export default function Page() {
           <section>
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Conclusión</h2>
             <p>Los Biofinity son una de las mejores opciones de lentes de contacto mensuales disponibles en República Dominicana — y en ContactGo los encuentras en toda su línea: esférico, XR, Toric, XR Toric y Multifocal, con precios vigentes visibles en el catálogo y plazos de entrega según el tipo de lente y destino.</p>
-            <p className="mt-3">Su Dk/t de 160 y la tecnología Aquaform® los posicionan como uno de los lentes con mejor relación calidad-precio por día de uso disponibles en el mercado dominicano.</p>
+            <p className="mt-3">Su Dk/t de 160 y la tecnología Aquaform® son características del diseño del lente; la elección debe basarse en la receta y la valoración de un profesional de salud visual.</p>
           </section>
         </div>
 
@@ -299,7 +299,7 @@ export default function Page() {
 
         <div className="mt-8 bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Biofinity: precios y plazos de entrega por tipo</h3>
-          <p className="text-sm text-gray-600 mb-4">Toda la línea Biofinity disponible · CooperVision certificados · Pago seguro con AZUL</p>
+          <p className="text-sm text-gray-600 mb-4">Toda la línea Biofinity disponible · Marca CooperVision · Pago seguro con AZUL</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/marca/coopervision" className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-blue-700 transition-colors text-sm">Ver todos los Biofinity →</Link>
             <Link href="/receta" className="inline-flex items-center justify-center gap-2 bg-white border border-blue-200 text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm">Calcular mi receta</Link>
