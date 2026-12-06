@@ -7,12 +7,12 @@ import ProductCard from '@/components/shop/ProductCard'
 
 export const metadata: Metadata = {
   title: 'Gotas para Ojos en República Dominicana — ContactGo',
-  description: 'Gotas lubricantes y artificiales para ojos en RD. Refresh, Systane, Manzanilla Sophia. Para ojos secos, lentes de contacto y alergia. Envío 24h.',
+  description: 'Gotas lubricantes para ojos en República Dominicana. Actualmente no hay productos activos en el catálogo; consulta disponibilidad. Plazo oficial cuando estén disponibles: 24 a 48 horas.',
   alternates: { canonical: 'https://www.contactgo.net/gotas' },
   robots: { index: false, follow: true },
   openGraph: {
-    title: 'Gotas para Ojos en RD | Refresh, Systane — ContactGo',
-    description: 'Gotas lubricantes y artificiales para ojos en República Dominicana. Refresh Tears, Manzanilla Sophia, Systane Ultra. Alivio inmediato para ojos secos.',
+    title: 'Gotas lubricantes para ojos en RD — ContactGo',
+    description: 'Consulta disponibilidad de gotas lubricantes para ojos en República Dominicana. No hay productos activos publicados en el catálogo en este momento.',
     url: 'https://www.contactgo.net/gotas',
     locale: 'es_DO',
     siteName: 'ContactGo',
@@ -25,19 +25,19 @@ export const revalidate = 60
 const faqs = [
   {
     q: '¿Para qué sirven las gotas para ojos?',
-    a: 'Las gotas lubricantes alivian la sequedad, el picor y la irritación ocular. Son especialmente útiles para usuarios de lentes de contacto, personas que pasan muchas horas frente a pantallas, o quienes viven en climas con aire acondicionado constante.',
+    a: 'Las gotas lubricantes pueden aliviar la sensación de sequedad ocular. La opción adecuada depende de la causa de los síntomas y de la compatibilidad del producto. Si hay dolor, visión borrosa o irritación persistente, consulta a un profesional de salud visual.',
   },
   {
     q: '¿Puedo usar gotas con mis lentes de contacto puestos?',
-    a: 'Depende del tipo de gota. Las gotas sin conservantes como Refresh Tears son compatibles con lentes de contacto. Las que contienen conservantes deben usarse sin lentes o esperar 15 minutos antes de ponérselos.',
+    a: 'No todas las gotas son compatibles con lentes de contacto. Utiliza solo productos que indiquen esa compatibilidad en su etiqueta y sigue las instrucciones del fabricante.',
   },
   {
     q: '¿Cuántas veces al día puedo usar las gotas?',
-    a: 'Las gotas lubricantes sin conservantes se pueden usar tan frecuentemente como sea necesario, incluso varias veces por hora si hay mucha sequedad. Las que contienen conservantes se recomiendan máximo 4-6 veces al día.',
+    a: 'La frecuencia de uso depende de la fórmula y de las indicaciones del fabricante o del profesional que te atiende. No existe una frecuencia única válida para todas las gotas.',
   },
   {
-    q: '¿Cuál es la diferencia entre Refresh Optive y Refresh Tears?',
-    a: 'Refresh Tears contiene 0.5% de carboximetilcelulosa, ideal para sequedad leve. Refresh Optive Advanced tiene una fórmula triple acción con lípidos, CMC y glicerina, para sequedad moderada a severa. Si tus ojos están muy secos, Optive Advanced es la mejor opción.',
+    q: '¿Cómo elijo unas gotas lubricantes?',
+    a: 'Las fórmulas pueden diferir en ingredientes, conservantes y compatibilidad con lentes de contacto. Revisa la etiqueta y consulta a un profesional de salud visual para elegir el producto adecuado.',
   },
 ]
 
@@ -73,10 +73,10 @@ export default async function Page() {
             Gotas para Ojos en República Dominicana
           </h1>
           <p className="text-sky-100 text-lg max-w-xl mx-auto">
-            Alivio inmediato para ojos secos e irritados. Refresh, Systane y más marcas certificadas con envío a domicilio.
+            Actualmente no hay gotas lubricantes activas en el catálogo. Consulta disponibilidad y verifica la compatibilidad del producto con tus lentes de contacto.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
-            {['✅ Certificados', '🚚 Envío 24h', '💊 Sin receta', '💧 Para lentes'].map(b => (
+            {['Entrega 24–48 h cuando disponibles', 'Consulta indicaciones', 'Compatibilidad por confirmar'].map(b => (
               <span key={b} className="bg-white/15 text-white text-xs font-semibold px-3 py-1.5 rounded-full">{b}</span>
             ))}
           </div>
