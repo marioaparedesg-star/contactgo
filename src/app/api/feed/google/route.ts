@@ -20,6 +20,9 @@ export async function GET() {
                  p.tipo === 'multifocal' ? 'Lentes Multifocales' : p.tipo === 'color' ? 'Lentes de Color' :
                  p.tipo === 'solucion' ? 'Solución para Lentes' : 'Lentes de Contacto'
     const desc = (p.descripcion ?? `${tipo} ${p.marca} en República Dominicana.`).slice(0, 500)
+    const imageUrl = /^https?:\/\//i.test(String(p.imagen_url))
+      ? String(p.imagen_url)
+      : `${BASE}${String(p.imagen_url).startsWith('/') ? '' : '/'}${p.imagen_url}`
     const gtin = p.ean ?? p.upc ?? ''
     const mpn = p.mpn ?? ''
     return `<item>
@@ -27,7 +30,7 @@ export async function GET() {
       <g:title><![CDATA[${p.nombre} — Lentes de Contacto RD]]></g:title>
       <g:description><![CDATA[${desc}]]></g:description>
       <g:link>${BASE}/producto/${slug}</g:link>
-      <g:image_link>${p.imagen_url}</g:image_link>
+      <g:image_link>${imageUrl}</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>${(p.stock ?? 0) > 0 ? 'in stock' : 'out of stock'}</g:availability>
       <g:price>${Number(p.precio).toFixed(2)} DOP</g:price>
