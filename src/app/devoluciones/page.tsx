@@ -46,7 +46,7 @@ export default function DevolucionesPage() {
           <section className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
             <h2 className="font-bold text-amber-900 text-xl mb-3">🔶 Política especial para lentes tóricos (astigmatismo)</h2>
             <p className="text-sm text-amber-900">
-              Los lentes de contacto tóricos se solicitan al proveedor bajo la graduación específica de cada cliente (esfera, cilindro y eje) y <strong>no forman parte de nuestro inventario estándar</strong>. Por esta razón, aplica una política diferenciada:
+              Los lentes de contacto tóricos se fabrican bajo pedido según la graduación específica de cada cliente (esfera, cilindro y eje), con un plazo estimado de 25 a 45 días y <strong>no forman parte de nuestro inventario estándar</strong>. Por esta razón, aplica una política diferenciada:
             </p>
             <ul className="mt-3 space-y-2 text-sm text-amber-900 list-disc list-inside">
               <li>El cliente cuenta con un plazo de <strong>48 horas a partir de la confirmación de la orden</strong> para solicitar la cancelación y recibir el reembolso completo.</li>
