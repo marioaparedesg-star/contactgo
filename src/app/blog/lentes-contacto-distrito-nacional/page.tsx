@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto en Distrito Nacional — Entrega a domicilio 2026 — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24 a 72 horas para lentes esféricos. Sin salir de casa. Pago con AZUL.',
+  description: 'Compra lentes de contacto con entrega en Distrito Nacional y Santo Domingo. ACUVUE, Biofinity, Air Optix certificados. Entrega 24 a 72 horas para lentes esféricos. Sin salir de casa. Pago con AZUL.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-distrito-nacional' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026',
@@ -111,7 +111,7 @@ export default function Page() {
               {[
                 { q: '¿Hacen entrega en Distrito Nacional?', a: 'Sí. ContactGo entrega lentes de contacto en Ciudad de Santo Domingo y el Distrito Nacional según el tipo de lente y su disponibilidad para lentes esféricos.' },
                 { q: '¿Necesito receta para pedir?', a: 'Para lentes graduados sí necesitas tu prescripción. Para lentes de color sin graduación no es necesaria.' },
-                { q: '¿Cuánto tarda la entrega en Distrito Nacional?', a: 'Los lentes esféricos se entregan en 24 a 72 horas en Santo Domingo y Gran Santo Domingo. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
+                { q: '¿Cuánto tarda la entrega en Distrito Nacional?', a: 'Los lentes esféricos se entregan en 24 a 72 horas en todo el país. Los demás productos mantienen sus plazos según su categoría y disponibilidad.' },
                 { q: '¿Cómo pago?', a: 'Con tarjeta de crédito o débito VISA/Mastercard a través de AZUL/Banco Popular. Pago 100% seguro.' },
               ].map((item, i) => (
                 <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
