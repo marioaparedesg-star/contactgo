@@ -2,7 +2,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ShoppingCart, Eye, Heart, ArrowLeftRight } from 'lucide-react'
+import { ShoppingCart, Eye, Heart, ArrowLeftRight, Truck } from 'lucide-react'
 import { getEntrega } from '@/lib/delivery-times'
 import { createClient } from '@/lib/supabase'
 import type { Product } from '@/types'
@@ -97,7 +97,7 @@ export default function ProductCard({ product }: Props) {
         </Link>
 
         <div className="mt-2 flex min-h-[34px] items-start gap-1.5 text-[11px] font-semibold leading-[15px] text-[#007f83] sm:text-[12px] sm:leading-[16px]">
-          <span aria-hidden="true" className="shrink-0 text-[13px] leading-[15px]">🚚</span>
+          <Truck aria-hidden="true" className="mt-px h-4 w-4 shrink-0 text-[#002455]" strokeWidth={1.8} />
           <p className="line-clamp-2 whitespace-normal">{entrega.etiqueta}</p>
         </div>
 
