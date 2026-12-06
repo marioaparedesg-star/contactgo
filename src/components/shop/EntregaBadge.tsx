@@ -32,9 +32,6 @@ export default function EntregaBadge({ tipo, nombre = '', sph, variant = 'pdp' }
           <p className="text-[11px] font-bold leading-snug">
             Entrega estimada: {estimacion?.texto ?? fechaProducto.texto}
           </p>
-          <p className="text-[10px] leading-snug text-slate-500">
-            {info.etiqueta} · Según calendario laboral de República Dominicana
-          </p>
         </div>
       </div>
     )
