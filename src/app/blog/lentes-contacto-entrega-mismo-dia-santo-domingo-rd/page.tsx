@@ -7,7 +7,7 @@ const meta: BlogMeta = {
   slug: 'lentes-contacto-entrega-mismo-dia-santo-domingo-rd',
   title: 'Entrega de lentes de contacto en Santo Domingo: plazos reales',
   h1: '¿Cuánto tarda un pedido de lentes de contacto en Santo Domingo?',
-  description: 'Consulta los plazos reales de entrega en Santo Domingo: esféricos 24–48 horas, color 24 a 48 horas, multifocales 1–5 días y tóricos fabricación bajo pedido: 25 a 45 días.',
+  description: 'Consulta los plazos reales de entrega en Santo Domingo: esféricos 24–48 horas, color 24 a 48 horas, multifocales 1–5 días y tóricos fabricación bajo pedido de 25 a 45 días.',
   publishedAt: '2026-08-27',
   readMinutes: 5,
   category: 'Entrega',
@@ -15,7 +15,7 @@ const meta: BlogMeta = {
     { q: '¿ContactGo garantiza la entrega el mismo día?',
       a: 'No. ContactGo no garantiza entregas el mismo día. En Santo Domingo, los lentes esféricos tienen un plazo estimado de 24 a 48 horas; los lentes de color se entregan en 24 a 48 horas.' },
     { q: '¿Cuáles son los plazos por tipo de lente?',
-      a: 'Esféricos: 24 a 48 horas en Santo Domingo; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: fabricación bajo pedido: 25 a 45 días. Los pedidos especiales se confirman según disponibilidad.' },
+      a: 'Esféricos: 24 a 48 horas en Santo Domingo; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: fabricación bajo pedido de 25 a 45 días. Los pedidos especiales se confirman según disponibilidad.' },
     { q: '¿Qué pasa si hago el pedido después de las 3:00 p. m.?',
       a: 'Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
   ],
@@ -54,7 +54,7 @@ export default function Page() {
           <tr><td>Lentes esféricos</td><td>24 a 48 horas</td></tr>
           <tr><td>Lentes de color</td><td>24 a 48 horas</td></tr>
           <tr><td>Lentes multifocales</td><td>1 a 5 días</td></tr>
-          <tr><td>Lentes tóricos</td><td>fabricación bajo pedido: 25 a 45 días</td></tr>
+          <tr><td>Lentes tóricos</td><td>fabricación bajo pedido de 25 a 45 días</td></tr>
           <tr><td>Soluciones y gotas</td><td>1 día laborable</td></tr>
         </tbody>
       </table>

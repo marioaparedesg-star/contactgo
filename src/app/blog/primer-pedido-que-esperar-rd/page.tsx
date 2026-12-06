@@ -12,7 +12,7 @@ const meta: BlogMeta = {
   readMinutes: 5,
   category: 'Guías',
   faq: [
-    { q: '¿Cuánto tarda en llegar mi primer pedido?', a: 'Esféricos: 24 a 72 horas; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: fabricación bajo pedido: 25 a 45 días; Soluciones y gotas: entrega de 24 a 48 horas.' },
+    { q: '¿Cuánto tarda en llegar mi primer pedido?', a: 'Esféricos: 24 a 72 horas; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: fabricación bajo pedido de 25 a 45 días; Soluciones y gotas: entrega de 24 a 48 horas.' },
     { q: '¿Recibo alguna confirmación después de pagar?', a: 'Sí — notificación automática por WhatsApp y correo apenas se procesa el pago, y luego actualizaciones en cada cambio de estado hasta la entrega.' },
     { q: '¿Necesito estar en casa para recibirlo?', a: 'Depende de la empresa de envío asignada — normalmente coordinan contigo directamente por teléfono antes de la entrega.' },
   ],
@@ -52,10 +52,10 @@ export default function Page() {
       <table>
         <thead><tr><th>Zona</th><th>tiempo</th></tr></thead>
         <tbody>
-          <tr><td>Lentes esféricos</td><td>24 a 48 horas en Santo Domingo; 24 a 72 horas en el interior</td></tr>
+          <tr><td>Lentes esféricos</td><td>Entrega de 24 a 72 horas</td></tr>
           <tr><td>Lentes de color disponibles</td><td>24 a 48 horas</td></tr>
           <tr><td>Lentes multifocales</td><td>1 a 5 días</td></tr>
-          <tr><td>Lentes tóricos bajo pedido</td><td>fabricación bajo pedido: 25 a 45 días</td></tr>
+          <tr><td>Lentes tóricos bajo pedido</td><td>fabricación bajo pedido de 25 a 45 días</td></tr>
         </tbody>
       </table>
       <p>La empresa de envío suele coordinar contigo directamente por teléfono antes de la entrega, así que ten tu número accesible los días siguientes a tu pedido.</p>
