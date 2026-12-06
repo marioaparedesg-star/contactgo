@@ -13,7 +13,7 @@ const meta: BlogMeta = {
   category: 'Comparativas',
   faq: [
     { q: '¿Cuál es más económico, Air Optix o Biofinity?',
-      a: 'Son prácticamente iguales en precio: Biofinity cuesta RD$3,650 la caja de 6 y Air Optix plus HydraGlyde RD$3,818 — una diferencia de solo RD$50.' },
+      a: 'Biofinity cuesta RD$3,650 la caja de 6 y Air Optix plus HydraGlyde RD$3,818. Biofinity cuesta RD$168 menos por caja.' },
     { q: '¿Cuál tiene mejor transmisión de oxígeno?',
       a: 'Ambos usan materiales de silicona hidrogel de alta transmisión de oxígeno de última generación — Air Optix usa lotrafilcon B y Biofinity usa comfilcon A. Ambos son aptos para uso prolongado.' },
     { q: '¿Alguno es mejor si uso pantallas todo el día?',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Alcon y CooperVision son dos de los tres fabricantes más grandes del mundo en lentes de contacto, y estas son sus líneas mensuales insignia. El precio prácticamente empata — así que la decisión real está en la tecnología detrás de cada uno.</p>
+      <p>Alcon y CooperVision son dos de los tres fabricantes más grandes del mundo en lentes de contacto, y estas son sus líneas mensuales insignia. La diferencia de precio es de RD$168 por caja; la decisión también depende de la tecnología detrás de cada lente.</p>
 
       <h2>La tabla comparativa</h2>
 
@@ -83,7 +83,7 @@ export default function Page() {
       <p>Air Optix ofrece <strong>Air Optix plus HydraGlyde for Astigmatism</strong> y <strong>Air Optix plus HydraGlyde Multifocal</strong>. Biofinity ofrece <strong>Biofinity Toric</strong>, <strong>Biofinity XR Toric</strong> y <strong>Biofinity Multifocal</strong> — con una gama más extensa para graduaciones altas o combinadas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Con precios prácticamente idénticos, esta decisión es puramente de tecnología y preferencia personal. Si tienes un estilo de vida con más exposición a polvo, humo o maquillaje, <strong>Air Optix</strong> tiene la ventaja técnica de SmartShield. Si buscas la opción más versátil con más variantes disponibles para graduaciones especiales, <strong>Biofinity</strong> es la apuesta más segura.</p>
+      <p>Biofinity cuesta RD$168 menos por caja en el catálogo activo. Esta decisión también debe considerar la tecnología, la adaptación y los parámetros indicados por tu profesional de salud visual.</p>
 
       <p>¿Quieres ver ambas opciones con tu graduación exacta? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>
