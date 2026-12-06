@@ -6,11 +6,11 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Avaira Vitality precio en República Dominicana 2026 — ContactGo',
-  description: 'Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,200. Lentes quincenales CooperVision. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: fabricación bajo pedido de 25 a 45 días.',
+  description: 'Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,200. Lentes quincenales CooperVision. Esférico: 24 a 72 horas en todo el país · Tórico: fabricación bajo pedido de 25 a 45 días.',
   alternates: { canonical: 'https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Avaira Vitality® precio en República Dominicana 2026',
-    description: 'Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,200. Lentes quincenales CooperVision. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: fabricación bajo pedido de 25 a 45 días.',
+    description: 'Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,200. Lentes quincenales CooperVision. Esférico: 24 a 72 horas en todo el país · Tórico: fabricación bajo pedido de 25 a 45 días.',
     url: 'https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/avaira-vitality-precio-republica-dominicana.webp', width: 1200, height: 630, alt: 'Avaira Vitality® precio en República Dominicana 2026' }],
@@ -25,7 +25,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Avaira Vitality® precio en República Dominicana 2026",
-            "description": "Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,200. Lentes quincenales CooperVision. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: fabricación bajo pedido de 25 a 45 días.",
+            "description": "Precio de Avaira Vitality en RD: esférico RD$3,350 · tórico RD$4,200. Lentes quincenales CooperVision. Esférico: 24 a 72 horas en todo el país · Tórico: fabricación bajo pedido de 25 a 45 días.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-28", "dateModified": "2026-06-28",
@@ -128,7 +128,7 @@ export default function Page() {
         </section>
 
           <section id="productos">
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: fabricación bajo pedido de 25 a 45 días</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Esférico: 24 a 72 horas en todo el país · Tórico: fabricación bajo pedido de 25 a 45 días</h2>
             <div className="space-y-2">
             <Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® 6u</p><p className="text-xs text-gray-500">Esférico quincenal CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3" >RD$3,350</span></Link>
             <Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® Toric 6u</p><p className="text-xs text-gray-500">Tórico quincenal para astigmatismo</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$4,200</span></Link>

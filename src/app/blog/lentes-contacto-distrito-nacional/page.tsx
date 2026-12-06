@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto en Distrito Nacional — Entrega a domicilio 2026 — ContactGo',
-  description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
+  description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-distrito-nacional' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026',
-    description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
+    description: 'Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h para lentes esféricos. Sin salir de casa. Pago con AZUL.',
     url: 'https://www.contactgo.net/blog/lentes-contacto-distrito-nacional',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/lentes-contacto-entrega-rd.webp', width: 1200, height: 630, alt: 'Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026' }],
@@ -34,7 +34,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto en Distrito Nacional — Entrega a tu puerta 2026",
-            "description": "Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-48h para lentes esféricos. Sin salir de casa. Pago con AZUL.",
+            "description": "Compra lentes de contacto con entrega en Distrito Nacional, Distrito Nacional. ACUVUE, Biofinity, Air Optix certificados. Entrega 24-72h para lentes esféricos. Sin salir de casa. Pago con AZUL.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -67,7 +67,7 @@ export default function Page() {
         <div className="flex items-center gap-3 mb-5 p-4 bg-green-50 border border-green-100 rounded-2xl">
           <span className="text-2xl">🚀</span>
           <div>
-            <p className="text-sm font-bold text-green-800">Entrega 24-48h para lentes esféricos en Distrito Nacional y Ciudad de Santo Domingo y el Distrito Nacional</p>
+            <p className="text-sm font-bold text-green-800">Entrega 24-72h para lentes esféricos en Distrito Nacional y Ciudad de Santo Domingo y el Distrito Nacional</p>
             <p className="text-xs text-green-600">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
           </div>
         </div>

@@ -471,7 +471,7 @@ export default function Page() {
         {/* CTA */}
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">¿Listo para encontrar tus lentes de contacto?</h3>
-          <p className="text-sm text-gray-600 mb-4">Más de 30 productos, directo del fabricante. Esféricos: 24–48 horas en Santo Domingo y 24–72 horas en el interior; color: siguiente día laborable; multifocales: 1–5 días laborables; tóricos: 25–45 días calendario; soluciones y gotas: 1 día laborable.</p>
+          <p className="text-sm text-gray-600 mb-4">Más de 30 productos, directo del fabricante. Esféricos: 24 a 72 horas en todo el país; color: siguiente día laborable; multifocales: 1–5 días laborables; tóricos: 25–45 días calendario; soluciones y gotas: 1 día laborable.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">
               Ver catálogo completo →
