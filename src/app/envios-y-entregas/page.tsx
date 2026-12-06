@@ -44,7 +44,7 @@ export default function EnviosPage() {
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
                 <p className="font-bold text-amber-800 text-lg mb-1">⏱️ 25 a 45 días</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes tóricos</p>
-                <p className="text-gray-600 text-sm">Astigmatismo. Bajo pedido, de elaboración de 25 a 45 días.</p>
+                <p className="text-gray-600 text-sm">Astigmatismo. Elaboración de 25 a 45 días.</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
                 <p className="font-bold text-pink-800 text-lg mb-1">🚀 24 a 48 horas</p>

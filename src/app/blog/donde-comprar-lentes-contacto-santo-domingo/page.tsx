@@ -7,12 +7,12 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Dónde comprar lentes de contacto en Santo Domingo 2026',
-  description: 'Guía actualizada 2026: dónde comprar lentes de contacto certificados en Santo Domingo con entrega a domicilio en 24-48h. ACUVUE, Air Optix, Biofinity y más.',
+  description: 'Guía actualizada 2026: dónde comprar lentes de contacto certificados en Santo Domingo con entrega a domicilio en 24-72h. ACUVUE, Air Optix, Biofinity y más.',
   alternates: { canonical: 'https://www.contactgo.net/blog/donde-comprar-lentes-contacto-santo-domingo' },
   openGraph: {
     type: 'article',
     title: 'Dónde comprar lentes de contacto en Santo Domingo',
-    description: 'Guía 2026 para comprar lentes de contacto certificados en Santo Domingo. Entrega 24-48h.',
+    description: 'Guía 2026 para comprar lentes de contacto certificados en Santo Domingo. Entrega 24-72h.',
     url: 'https://www.contactgo.net/blog/donde-comprar-lentes-contacto-santo-domingo',
     siteName: 'ContactGo',
     locale: 'es_DO',
@@ -44,7 +44,7 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-48h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
+              { "@type": "Question", "name": "¿Dónde comprar lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "ContactGo es la única tienda online especializada exclusivamente en lentes de contacto en República Dominicana, con entrega en 24-72h en Santo Domingo. También encuentras lentes en clínicas oftalmológicas y algunas ópticas de la ciudad." } },
               { "@type": "Question", "name": "¿Cuánto cuestan los lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Los precios varían según la marca y tipo. En ContactGo los lentes ACUVUE Oasys están desde RD$3,500, Biofinity desde RD$3,650 y Air Optix desde RD$3,818, con envío a RD$250 en Santo Domingo, gratis desde RD$8,000." } },
               { "@type": "Question", "name": "¿Hay entrega a domicilio de lentes de contacto en Santo Domingo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo ofrece entrega según el tipo de lente y su disponibilidad en todo el país y áreas metropolitanas como Boca Chica, San Cristóbal, La Romana y alrededores." } }
             ]
@@ -286,7 +286,7 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
             <div className="space-y-3">
               {[
-                { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con entrega en 24-48h en Santo Domingo y toda la República Dominicana. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
+                { q: '¿Dónde comprar lentes de contacto en Santo Domingo?', a: 'ContactGo es la única tienda dominicana especializada 100% en lentes de contacto, con entrega en 24-72h en Santo Domingo y toda la República Dominicana. También puedes encontrarlos en clínicas oftalmológicas de la ciudad.' },
                 { q: '¿Cuánto cuestan los lentes de contacto en Santo Domingo?', a: 'En ContactGo los precios van desde RD$1,990 (lentes de color) según el producto y su graduación; consulta el precio vigente en cada ficha. Los lentes esféricos más populares como ACUVUE Oasys están desde RD$3,500.' },
                 { q: '¿Hay entrega a domicilio en Santo Domingo?', a: 'Sí. ContactGo entrega según el tipo de lente y su disponibilidad en todo el país y áreas metropolitanas (Boca Chica, San Cristóbal, La Romana, etc.).' },
                 { q: '¿Los lentes de ContactGo son certificados?', a: 'Sí, directo del fabricante. ContactGo garantiza la autenticidad de todos sus productos.' },
@@ -329,7 +329,7 @@ export default function Page() {
 
         {/* CTA */}
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Tu pedido llega a Santo Domingo en 24-48h</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Tu pedido llega a Santo Domingo en 24-72h</h3>
           <p className="text-sm text-gray-600 mb-1">Más de 30 productos, directo del fabricante. Pago seguro con AZUL.</p>
           <p className="text-xs text-gray-400 mb-4">Sin salir de casa · Sin esperas · Sin complicaciones</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
