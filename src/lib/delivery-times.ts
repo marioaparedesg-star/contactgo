@@ -3,7 +3,7 @@
  * Zona comercial: República Dominicana. Corte: 15:00 (America/Santo_Domingo).
  *
  * Reglas:
- * - Color: siguiente día laborable desde el inicio de procesamiento.
+ * - Color: 24 a 48 horas desde el inicio de procesamiento.
  * - Esféricos: 24–48 horas en Santo Domingo y 24–72 horas en el interior.
  * - Multifocales: 1–5 días laborables desde el inicio de procesamiento.
  * - Tóricos: 25–45 días calendario desde el inicio de procesamiento.
@@ -27,9 +27,9 @@ const T_24H: EntregaInfo = {
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_COLOR: EntregaInfo = {
-  etiqueta: 'Siguiente día laborable',
-  detalle: 'Entrega estimada para el siguiente día laborable.',
-  dias_min: 1, dias_max: 1, especial: false, icono: '📦',
+  etiqueta: '24 a 48 horas',
+  detalle: 'Entrega estimada de 24 a 48 horas, según destino y disponibilidad.',
+  dias_min: 1, dias_max: 2, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
   etiqueta: 'Esféricos: 24–48 h en Santo Domingo · 24–72 h en el interior',
