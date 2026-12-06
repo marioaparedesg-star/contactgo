@@ -66,12 +66,12 @@ export default function ProductCard({ product }: Props) {
   const tipoLabel = TIPO_BADGE[product.tipo || ''] || 'ContactGo'
 
   return (
-    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-2xl bg-white shadow-[0_2px_10px_rgba(0,36,85,0.08)] transition-shadow duration-200 hover:shadow-md">
+    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-2xl bg-white shadow-none ring-0 outline-none">
       <div className="relative aspect-[1.12/1] w-full shrink-0 overflow-hidden bg-white">
         <Link href={href} aria-label={'Ver ' + product.nombre} className="absolute inset-0">
           {product.imagen_url ? (
             <Image src={product.imagen_url} unoptimized alt={product.nombre + (product.marca ? ' — ' + product.marca : '')} fill
-              className="object-contain p-0 transition-transform duration-300 group-hover:scale-[1.02]"
+              className="object-contain bg-white p-0 transition-transform duration-300 group-hover:scale-[1.02]"
               sizes="(max-width: 400px) 50vw, (max-width: 768px) 45vw, (max-width: 1024px) 33vw, 25vw" />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-1 text-slate-300">
