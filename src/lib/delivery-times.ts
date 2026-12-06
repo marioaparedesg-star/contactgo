@@ -32,7 +32,7 @@ const T_COLOR: EntregaInfo = {
   dias_min: 1, dias_max: 1, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
-  etiqueta: 'Entrega: 24 a 48 horas en Santo Domingo · 24 a 72 horas en el interior',
+  etiqueta: 'Entrega: 24 a 72 horas',
   detalle: 'Entrega estimada: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. El plazo comienza según el horario de corte y los días laborables.',
   dias_min: 1, dias_max: 3, especial: false, icono: '📦',
 }
