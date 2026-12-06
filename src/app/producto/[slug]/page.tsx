@@ -174,6 +174,7 @@ export default async function ProductoPage(
     ? reviews.reduce((s: number, r: any) => s + r.rating, 0) / reviews.length
     : null
 
+  const isToricProduct = product.tipo === "torico" || product.tipo === "multifocal_torico" || /toric|tórico|torico/i.test(product.nombre)
   const entregaInfo = getEntrega(product.tipo, product.nombre)
   const toAbsoluteImageUrl = (value: unknown) => {
     const raw = String(value ?? '').trim()
@@ -222,9 +223,11 @@ export default async function ProductoPage(
       "priceCurrency": "DOP",
       "price": String(product.precio ?? 0),
       "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stock > 0
-        ? "https://schema.org/InStock"
-        : "https://schema.org/OutOfStock",
+      "availability": isToricProduct
+        ? "https://schema.org/BackOrder"
+        : product.stock > 0
+          ? "https://schema.org/InStock"
+          : "https://schema.org/OutOfStock",
       "seller": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net" },
       "hasMerchantReturnPolicy": {
           "@type": "MerchantReturnPolicy",
