@@ -66,7 +66,7 @@ export default function ProductCard({ product }: Props) {
   const tipoLabel = TIPO_BADGE[product.tipo || ''] || 'ContactGo'
 
   return (
-    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_2px_10px_rgba(0,36,85,0.07)] transition-shadow duration-200 hover:border-slate-300 hover:shadow-md">
+    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-2xl bg-white shadow-[0_2px_10px_rgba(0,36,85,0.08)] transition-shadow duration-200 hover:shadow-md">
       <div className="relative aspect-[1.12/1] w-full shrink-0 overflow-hidden bg-white">
         <Link href={href} aria-label={'Ver ' + product.nombre} className="absolute inset-0">
           {product.imagen_url ? (
@@ -94,13 +94,13 @@ export default function ProductCard({ product }: Props) {
         <p className="flex h-4 w-full items-center justify-center overflow-hidden whitespace-nowrap text-[10px] leading-4 text-slate-500">
           {details[0] || (product as any).contenido || "Presentación por caja"}
         </p>
-        <Link href={href} className="mt-0.5 flex h-10 w-full min-w-0 items-center justify-center text-[14px] font-extrabold leading-[18px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px]">
+        <Link href={href} className="mt-0.5 flex h-10 w-full min-w-0 shrink-0 items-center justify-center text-[14px] font-extrabold leading-[18px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px]">
           <h3 className="line-clamp-2 max-h-10 w-full overflow-hidden break-words">{formatProductName(product.nombre)}</h3>
         </Link>
 
         <div className="mt-1.5 flex h-[30px] w-full shrink-0 items-center justify-center gap-1.5 overflow-hidden rounded-full bg-[#e9f8f8] px-2 text-[9px] font-semibold leading-[13px] text-[#007f83] sm:text-[10px]">
           <Truck aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-[#01a6aa]" strokeWidth={1.9} />
-          <span className="line-clamp-2">{entrega.etiqueta.replace(/^Entrega de /i, 'Recíbelo en ')}</span>
+          <span className="truncate whitespace-nowrap">{entrega.etiqueta.replace(/^Entrega de /i, 'Recíbelo en ')}</span>
         </div>
 
         <div className="mt-2 flex h-[38px] w-full shrink-0 flex-col items-center justify-center">
@@ -117,7 +117,7 @@ export default function ProductCard({ product }: Props) {
 
         <Link href={href} aria-disabled={stock === 0}
           onClick={e => { if (stock === 0) e.preventDefault() }}
-          className={'mt-2 flex h-9 w-full shrink-0 items-center justify-center gap-2 rounded-lg px-2 text-[11px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#002455] focus-visible:ring-offset-2 sm:text-[12px] ' + (stock === 0 ? 'pointer-events-none bg-slate-100 text-slate-400' : 'bg-[#01B2B7] text-white hover:bg-[#009da2]')}>
+          className={'mt-auto flex h-9 w-full shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-1.5 text-[10px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#002455] focus-visible:ring-offset-2 sm:text-[12px] ' + (stock === 0 ? 'pointer-events-none bg-slate-100 text-slate-400' : 'bg-[#01B2B7] text-white hover:bg-[#009da2]')}>
           <ShoppingCart className="h-3.5 w-3.5" aria-hidden="true" />
           {stock === 0 ? 'Agotado' : actionLabel}
         </Link>
