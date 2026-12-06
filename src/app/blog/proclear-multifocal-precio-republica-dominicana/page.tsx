@@ -96,7 +96,7 @@ export default function Page() {
               </Link>
               <Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>AIR OPTIX HydraGlyde Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,500</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,882</p>
               </Link>
               <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>clariti 1 day multifocal</strong>
