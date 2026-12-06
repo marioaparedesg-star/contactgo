@@ -6,14 +6,14 @@ import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
 const meta: BlogMeta = {
   slug: 'avaira-vitality-vs-acuvue-oasys-comparacion-rd',
   title: 'Avaira Vitality vs ACUVUE Oasys — Comparación Completa RD 2026',
-  h1: 'Avaira Vitality vs ACUVUE Oasys: económico vs premium',
+  h1: 'Avaira Vitality vs ACUVUE Oasys: comparación de dos lentes quincenales',
   description: 'La opción más económica de CooperVision frente a la línea quincenal más popular de ACUVUE. Precio, reemplazo y para quién es cada uno. Precios reales RD 2026.',
   publishedAt: '2026-09-03',
   readMinutes: 7,
   category: 'Comparativas',
   faq: [
-    { q: '¿Cuál es más económico, Avaira Vitality o ACUVUE Oasys?',
-      a: 'Avaira Vitality cuesta RD$3,350 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
+    { q: '¿Cuál tiene menor precio por caja, Avaira Vitality o ACUVUE Oasys?',
+      a: 'Avaira Vitality cuesta RD$4,200 la caja de 6 y ACUVUE Oasys RD$3,500. Ambos son quincenales; ACUVUE Oasys cuesta RD$700 menos por caja. Confirma siempre cuál corresponde a tu receta.' },
     { q: '¿Qué distingue a Avaira Vitality dentro de CooperVision?',
       a: 'Avaira Vitality es un lente quincenal de CooperVision. Su material y frecuencia de reemplazo son distintos a los de otras líneas de la marca; el precio vigente por caja es RD$4,200. La elección debe basarse en los parámetros y la adaptación indicados por el profesional de salud visual.' },
     { q: '¿Puedo cambiar de ACUVUE Oasys a Avaira Vitality sin visitar a mi optometrista?',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>Esta comparación es distinta a las demás: no son solo dos marcas distintas, son dos filosofías de precio distintas — Avaira Vitality es la opción de entrada de CooperVision, y ACUVUE Oasys es una de las líneas premium más reconocidas del mundo. Aun así, la diferencia de comodidad es menor de lo que el precio sugiere.</p>
+      <p>Esta comparación reúne dos lentes quincenales de fabricantes distintos. El precio por caja de ACUVUE Oasys es menor en el catálogo actual; la elección debe considerar también los parámetros y la adaptación.</p>
 
       <h2>La tabla comparativa</h2>
 
@@ -51,7 +51,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>ACUVUE® Oasys®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,500</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>RD$4,200</td><td>RD$3,500</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año (aprox.)</td><td>9</td><td>9</td></tr>
           <tr><td>Frecuencia de reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
@@ -83,7 +83,7 @@ export default function Page() {
       <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>ACUVUE Oasys for Astigmatism</strong> — la misma lógica de comparación entre dos modelos quincenales aplica entre ambas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si el presupuesto es un factor importante, <strong>Avaira Vitality</strong> cuesta RD$150 menos por caja que ACUVUE OASYS. Ambos son quincenales; la diferencia anual depende de la cantidad de cajas que requiera cada receta. Si el presupuesto no es la limitante y priorizas la sensación de “lente siempre fresco”, <strong>ACUVUE Oasys</strong> sigue siendo una apuesta sólida y comprobada.</p>
+      <p>Si el presupuesto es un factor importante, <strong>Avaira Vitality</strong> cuesta RD$700 más por caja que ACUVUE OASYS. Ambos son quincenales; la diferencia anual depende de la cantidad de cajas que requiera cada receta. Si el presupuesto no es la limitante y priorizas la sensación de “lente siempre fresco”, <strong>ACUVUE Oasys</strong> sigue siendo una apuesta sólida y comprobada.</p>
 
       <p>¿Quieres ver el costo real anual de ambas opciones según tu graduación? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>

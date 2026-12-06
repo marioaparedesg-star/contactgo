@@ -49,7 +49,7 @@ export default function EnviosPage() {
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
                 <p className="font-bold text-pink-800 text-lg mb-1">🚀 Siguiente día laborable</p>
                 <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
-                <p className="text-gray-600 text-sm">Entrega el siguiente día laborable.</p>
+                <p className="text-gray-600 text-sm">Entrega estimada en 24 a 48 horas.</p>
               </div>
               <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
                 <p className="font-bold text-teal-800 text-lg mb-1">🚀 1 día laborable</p>
