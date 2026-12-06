@@ -13,11 +13,11 @@ const meta: BlogMeta = {
   category: 'Guías',
   faq: [
     { q: '¿Cuánto gasto al año usando lentes de contacto en RD?',
-      a: 'Depende del tipo: lentes diarios cuestan entre RD$40,000-50,000 anuales, mensuales entre RD$25,000-35,000 (incluyendo solución), y tóricos o multifocales entre RD$35,000-60,000 según la marca y complejidad de tu graduación.' },
+      a: 'Con los precios actuales del catálogo, el costo anual de los lentes para ambos ojos puede estimarse en RD$81,360–84,000 para diarios; RD$14,600 en Biofinity mensuales, RD$19,484 en Biofinity Toric y RD$24,500 en Biofinity Multifocal. A estos importes hay que sumar solución y accesorios según consumo.' },
     { q: '¿Es más barato usar lentes de contacto o gafas al año?',
       a: 'A corto plazo, gafas son más baratas (una compra dura 1-3 años). A largo plazo son similares si consideras que renuevas gafas cada 2-3 años. Muchos usuarios combinan ambas: lentes de contacto para el día a día, gafas de respaldo.' },
     { q: '¿Qué gastos extra aparte del lente debo considerar?',
-      a: 'Si usas mensuales o quincenales: solución multipropósito (RD$650–1,200 cada 300ml, dura ~1 mes) y estuche (RD$150, cambiar cada 3 meses). Si usas diarios, no necesitas ninguno de los dos. Considera también gotas humectantes ocasionales (RD$600-900).' },
+      a: 'Si usas mensuales o quincenales: solución multipropósito según la presentación y el consumo. En el catálogo activo: Opti-Free Puremoist 90 ml RD$650, Dream Eye 80 ml RD$650 y Prolub Hyfresh 60 ml RD$900. El gasto anual depende del consumo y de la frecuencia de reposición. Actualmente no hay gotas oftálmicas activas en el catálogo.' },
   ],
   relatedSlugs: ['cuanto-cuestan-lentes-contacto-rd', 'lentes-diarios-vs-mensuales', 'lentes-contacto-vs-gafas-cual-es-mejor'],
 }
@@ -50,23 +50,23 @@ export default function Page() {
       <p>Con mensuales, un lente dura 30 días pero necesitas limpieza diaria con solución.</p>
       <ul>
         <li>4 cajas de 6 lentes al año (Biofinity): 4 × RD$3,650 = RD$14,600</li>
-        <li>Solución multipropósito: 1 frasco de 300ml dura ~1 mes ≈ RD$1,000/mes = RD$12,000/año</li>
-        <li>Estuche nuevo cada 3 meses: RD$150 × 4 = RD$600/año</li>
-        <li><strong>Total anual: ≈ RD$27,200</strong></li>
+        <li>Solución multipropósito: el gasto depende de la presentación y el consumo. El catálogo activo incluye envases de 60 ml, 80 ml y 90 ml.</li>
+        <li>Estuche: gasto adicional variable; no se incluye en este cálculo.</li>
+        <li><strong>Total anual en lentes: RD$14,600, más solución y accesorios según consumo.</strong></li>
       </ul>
 
       <h2>Presupuesto anual: lentes tóricos (astigmatismo)</h2>
       <ul>
         <li>4 cajas de 6 lentes al año (Biofinity Toric): 4 × RD$4,871 = RD$19,484</li>
-        <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$32,084</strong></li>
+        <li>Solución y accesorios: gasto adicional variable según presentación, consumo e indicaciones.</li>
+        <li><strong>Total anual en lentes: RD$19,484, más solución y accesorios según consumo.</strong></li>
       </ul>
 
       <h2>Presupuesto anual: lentes multifocales (presbicia)</h2>
       <ul>
         <li>4 cajas de 6 lentes al año (Biofinity Multifocal): 4 × RD$6,125 = RD$24,500</li>
         <li>Solución + estuche: ≈ RD$12,600/año</li>
-        <li><strong>Total anual: ≈ RD$37,100</strong></li>
+        <li><strong>Total anual en lentes: RD$24,500, más solución y accesorios según consumo.</strong></li>
       </ul>
       <p>Con Bausch+Lomb Ultra for Presbyopia (más económico): ≈ <strong>RD$31,600 anuales</strong>.</p>
 
@@ -74,9 +74,9 @@ export default function Page() {
       <ul>
         <li><strong>Diarios estándar:</strong> RD$84,000/año</li>
         <li><strong>Diarios premium:</strong> RD$81,360/año</li>
-        <li><strong>Mensuales esféricos:</strong> RD$27,200/año</li>
-        <li><strong>Mensuales tóricos:</strong> RD$32,084/año</li>
-        <li><strong>Mensuales multifocales:</strong> RD$31,600 – 40,128/año</li>
+        <li><strong>Mensuales esféricos:</strong> RD$14,600/año + solución</li>
+        <li><strong>Mensuales tóricos:</strong> RD$19,484/año + solución</li>
+        <li><strong>Mensuales multifocales:</strong> desde RD$19,000/año + solución</li>
       </ul>
 
       <h2>¿Lentes de contacto o gafas — qué sale más barato?</h2>
