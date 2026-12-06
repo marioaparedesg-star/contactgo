@@ -169,7 +169,6 @@ export default async function ProductoPage(
     : null
 
   const entregaInfo = getEntrega(product.tipo, product.nombre)
-  const esTorico = product.tipo === 'torico' || product.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(product.nombre)
 
   // ── Product Schema ──────────────────────────────────────────
   const productSchema: any = {

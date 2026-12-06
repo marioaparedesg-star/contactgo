@@ -29,7 +29,7 @@ const T_24H: EntregaInfo = {
 const T_COLOR: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 48 horas',
   detalle: 'Entrega estimada de 24 a 48 horas.',
-  dias_min: 1, dias_max: 1, especial: false, icono: '📦',
+  dias_min: 1, dias_max: 2, especial: false, icono: '📦',
 }
 const T_24_72H: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 72 horas',
