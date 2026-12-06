@@ -7,7 +7,7 @@ const meta: BlogMeta = {
   slug: 'cuanto-cuesta-un-ano-completo-lentes-contacto-rd',
   title: 'Cuánto Cuesta un Año Completo de Lentes de Contacto en RD',
   h1: 'Cuánto cuesta usar lentes de contacto todo el año en República Dominicana',
-  description: 'Presupuesto real anual de lentes de contacto en RD: diarios, mensuales, tóricos y multifocales. Incluye solución, gotas y estuche. Con precios reales 2026.',
+  description: 'Presupuesto real anual de lentes de contacto en RD: diarios, mensuales, tóricos y multifocales. Incluye lentes y explica los gastos adicionales de mantenimiento. Con precios reales 2026.',
   publishedAt: '2026-07-31',
   readMinutes: 7,
   category: 'Guías',
@@ -65,10 +65,10 @@ export default function Page() {
       <h2>Presupuesto anual: lentes multifocales (presbicia)</h2>
       <ul>
         <li>4 cajas de 6 lentes al año (Biofinity Multifocal): 4 × RD$6,125 = RD$24,500</li>
-        <li>Solución + estuche: ≈ RD$12,600/año</li>
+        <li>Solución y accesorios: gasto adicional variable según presentación y consumo.</li>
         <li><strong>Total anual en lentes: RD$24,500, más solución y accesorios según consumo.</strong></li>
       </ul>
-      <p>Con Bausch+Lomb Ultra for Presbyopia (más económico): ≈ <strong>RD$31,600 anuales</strong>.</p>
+      <p>Con Bausch+Lomb ULTRA for Presbyopia: 4 cajas al año × RD$4,750 = <strong>RD$19,000 anuales en lentes</strong>, más solución y accesorios según consumo.</p>
 
       <h2>Tabla resumen comparativa</h2>
       <ul>
@@ -76,7 +76,7 @@ export default function Page() {
         <li><strong>Diarios premium:</strong> RD$81,360/año</li>
         <li><strong>Mensuales esféricos:</strong> RD$14,600/año + solución</li>
         <li><strong>Mensuales tóricos:</strong> RD$19,484/año + solución</li>
-        <li><strong>Mensuales multifocales:</strong> desde RD$19,000/año + solución</li>
+        <li><strong>Mensuales multifocales:</strong> RD$19,000–24,500/año + solución</li>
       </ul>
 
       <h2>¿Lentes de contacto o gafas — qué sale más barato?</h2>
