@@ -180,7 +180,7 @@ export default async function ProductoPage(
     "image": product.imagen_url ?? "https://www.contactgo.net/icon-512.png",
     "brand": { "@type": "Brand", "name": product.marca ?? "ContactGo" },
     "sku": product.id,
-    "mpn": product.sku ? String(product.sku) : `CG-${String(product.id).slice(0,8).toUpperCase()}`,
+    ...((product as any).mpn ? { "mpn": String((product as any).mpn) } : {}),
     // Publicar GTIN solo cuando tiene formato global válido. Nunca inventar identificadores.
     ...(() => {
       const raw = String((product as any).gtin ?? (product as any).ean ?? '').replace(/[^0-9]/g, '')
