@@ -58,7 +58,7 @@ export default function AdminAjustePrecios() {
     setSelected(p)
     setForm(settings[p.id] ? { ...settings[p.id] } : DEFAULTS(p))
   }
-  const update = (key: keyof PricingSettings, value: string) => {
+  const update = (key: Exclude<keyof PricingSettings, 'product_id'>, value: string) => {
     if (!form) return
     setForm({ ...form, [key]: numberValue(value) })
   }
@@ -74,20 +74,23 @@ export default function AdminAjustePrecios() {
     return { base, dgii, totalCost, profit, beforeAzul, azul, final: beforeAzul + azul }
   }, [form])
 
-  const saveSettings = async () => {
-    if (!form || !selected) return
+  const saveSettings = async (): Promise<boolean> => {
+    if (!form || !selected) return false
     setSaving(true)
     const payload = { ...form, updated_at: new Date().toISOString() }
     const { error } = await sb.from('product_pricing_settings').upsert(payload, { onConflict: 'product_id' })
     setSaving(false)
-    if (error) { console.error(error); toast.error('No se pudieron guardar los costos'); return }
+    if (error) { console.error(error); toast.error('No se pudieron guardar los costos'); return false }
     setSettings(prev => ({ ...prev, [selected.id]: form }))
     toast.success('Estructura de costos guardada. El precio público no cambió.')
+    return true
   }
 
   const applyPrice = async () => {
     if (!form || !selected || !calc) return
     if (!confirm('¿Actualizar el precio público de ' + selected.nombre + ' a ' + money(calc.final) + '? Esta acción sí modifica el precio del catálogo.')) return
+    const settingsSaved = await saveSettings()
+    if (!settingsSaved) return
     setApplying(true)
     const { error } = await sb.from('products').update({
       precio: Math.round(calc.final),
@@ -96,7 +99,6 @@ export default function AdminAjustePrecios() {
     }).eq('id', selected.id)
     setApplying(false)
     if (error) { console.error(error); toast.error('No se pudo actualizar el precio del producto'); return }
-    await saveSettings()
     setProducts(prev => prev.map(p => p.id === selected.id ? { ...p, precio: Math.round(calc.final), costo: Math.round(calc.totalCost) } : p))
     setSelected(prev => prev ? { ...prev, precio: Math.round(calc.final), costo: Math.round(calc.totalCost) } : prev)
     toast.success('Precio de venta actualizado en el catálogo')
