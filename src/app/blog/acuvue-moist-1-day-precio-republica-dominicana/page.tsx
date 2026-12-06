@@ -6,11 +6,11 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: '1-DAY ACUVUE Moist precio en RD 2026 — ContactGo',
-  description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,500 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: 25–45 días calendario.',
+  description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,500 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: fabricación bajo pedido de 25 a 45 días.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana' },
   openGraph: {
     type: 'article', title: '1-DAY ACUVUE® MOIST® precio en República Dominicana 2026',
-    description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,500 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: 25–45 días calendario.',
+    description: 'Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,500 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: fabricación bajo pedido de 25 a 45 días.',
     url: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana',
     siteName: 'ContactGo', locale: 'es_DO',
     images: [{ url: 'https://www.contactgo.net/blog/acuvue-moist-1-day-precio-republica-dominicana.webp', width: 1200, height: 630, alt: '1-DAY ACUVUE® MOIST® precio en República Dominicana 2026' }],
@@ -25,7 +25,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "1-DAY ACUVUE® MOIST® precio en República Dominicana 2026",
-            "description": "Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,500 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: 25–45 días calendario.",
+            "description": "Precio de 1-DAY ACUVUE Moist en República Dominicana: RD$3,500 la caja de 30. Moist for Astigmatism RD$5,800. J&J certificados. Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior. Tórico: fabricación bajo pedido de 25 a 45 días.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -77,7 +77,7 @@ export default function Page() {
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,800</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
-          <p className="text-[11px] text-gray-400 text-center">Productos sellados · Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: 25–45 días calendario</p>
+          <p className="text-[11px] text-gray-400 text-center">Productos sellados · Esférico: 24–48 h en Santo Domingo y 24–72 h en el interior · Tórico: fabricación bajo pedido de 25 a 45 días</p>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">

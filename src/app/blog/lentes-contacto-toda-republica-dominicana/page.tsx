@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto con entrega a toda República Dominicana — ContactGo',
-  description: 'Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix certificados. Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior.',
+  description: 'Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix certificados. Esféricos: 24 a 72 horas.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-toda-republica-dominicana' },
   openGraph: {
     type: 'article', title: 'Lentes de contacto con entrega en toda República Dominicana — 2026',
@@ -34,7 +34,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
           { "@context": "https://schema.org", "@type": "Article",
             "headline": "Lentes de contacto con entrega en toda República Dominicana — 2026",
-            "description": "Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix certificados. Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color, 24 a 48 horas; multifocales, 1 a 5 días laborables; tóricos, 25 a 45 días calendario.",
+            "description": "Compra lentes de contacto online con entrega en las 31 provincias de RD. ACUVUE, Biofinity, Air Optix certificados. Esféricos: 24 a 72 horas; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos: fabricación bajo pedido de 25 a 45 días.",
             "author": { "@type": "Organization", "name": "Equipo ContactGo" },
             "publisher": { "@type": "Organization", "name": "ContactGo", "url": "https://www.contactgo.net", "logo": { "@type": "ImageObject", "url": "https://www.contactgo.net/logo.png" } },
             "datePublished": "2026-06-20", "dateModified": "2026-06-20",
@@ -42,7 +42,7 @@ export default function Page() {
             "about": { "@type": "Place", "name": "República Dominicana", "addressCountry": "DO" } },
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
-              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD. Los esféricos se entregan en 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color, 24 a 48 horas; multifocales, 1 a 5 días laborables; tóricos, 25 a 45 días calendario." } },
+              { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto en todas las provincias y municipios de RD. Los esféricos se entregan en 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos: fabricación bajo pedido de 25 a 45 días." } },
               { "@type": "Question", "name": "¿Cuánto cuesta el envío a República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a República Dominicana se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
               { "@type": "Question", "name": "¿Cuánto tarda La entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Los lentes esféricos tienen entrega de 1 a 3 días laborables en todo el país. Los demás productos siguen el plazo indicado en su ficha." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, disponibles a través de canales de distribución autorizados." } }
