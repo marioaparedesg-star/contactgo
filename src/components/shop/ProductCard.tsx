@@ -91,19 +91,19 @@ export default function ProductCard({ product }: Props) {
         {stockCritical && <span className="absolute bottom-2 left-2 rounded-full bg-amber-50 px-2 py-0.5 text-[9px] font-semibold text-amber-800">Últimas unidades</span>}
       </div>
 
-      <div className="flex min-w-0 flex-col gap-2 px-3 pb-3 pt-2">
-        <Link href={href} className="block min-h-[40px] min-w-0 text-[15px] font-bold leading-[19px] tracking-normal text-[#002455] transition-colors hover:text-[#009da2] sm:text-[16px] sm:leading-5">
+      <div className="flex min-w-0 flex-col gap-1.5 px-3 pb-3 pt-2">
+        <Link href={href} className="block min-h-[40px] min-w-0 text-[14px] font-bold leading-[18px] tracking-normal text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px] sm:leading-[19px]">
           <h3 className="line-clamp-2 break-words">{formatProductName(product.nombre)}</h3>
         </Link>
 
-        <div className="min-h-[30px] text-[11px] font-semibold leading-[15px] text-[#007f83]">
+        <div className="min-h-[30px] text-[10px] font-semibold leading-[14px] text-[#007f83] sm:text-[11px] sm:leading-[15px]">
           <p className="line-clamp-2 whitespace-normal">{entrega.etiqueta}</p>
         </div>
 
-        <div className="mt-auto border-t border-slate-100 pt-1.5">
+        <div className="mt-auto border-t border-slate-100 pt-2">
           <div className="flex min-w-0 items-end justify-between gap-1">
-            <div className="min-w-0 min-h-[36px]">
-              <p className="truncate text-[18px] font-extrabold leading-6 tracking-tight text-[#002455] sm:text-[19px]">{money(precioActual)}</p>
+            <div className="min-w-0 min-h-[40px]">
+              <p className="truncate text-[20px] font-extrabold leading-6 tracking-tight text-[#002455] sm:text-[22px]">{money(precioActual)}</p>
               {tieneDescuento && (
                 <div className="flex items-center gap-1">
                   <span className="text-[9px] text-slate-400 line-through">{money(precioAnterior)}</span>
