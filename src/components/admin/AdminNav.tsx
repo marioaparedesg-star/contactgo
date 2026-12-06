@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import {
   LayoutDashboard, ShoppingBag, Package, Users, BarChart2, Plus,
   Repeat, ShoppingCart, TrendingUp, Tag, Gift, Settings, ChevronLeft,
-  ChevronRight, LogOut, Menu, X, Bell, ExternalLink, FileText, Scan, AlertTriangle, CheckCircle, DollarSign
+  ChevronRight, LogOut, Menu, X, Bell, ExternalLink, FileText, Scan, AlertTriangle, CheckCircle, DollarSign, Calculator
 } from 'lucide-react'
 import WhatsAppIcon from '@/components/ui/WhatsAppIcon'
 import { createClient } from '@/lib/supabase'
@@ -26,6 +26,7 @@ const NAV_SECTIONS = [
     label: 'Catálogo',
     items: [
       { href: '/M1Alexander/productos',     icon: Package,         label: 'Productos',      badge: null },
+      { href: '/M1Alexander/ajuste-precios', icon: Calculator,      label: 'Ajuste de precios', badge: null },
       { href: '/M1Alexander/inventario',    icon: BarChart2,       label: 'Inventario',     badge: 'stock' },
       { href: '/M1Alexander/inventario/escaner', icon: Scan,         label: '⚡ Escáner',      badge: null },
       { href: '/M1Alexander/cupones',       icon: Tag,             label: 'Cupones',        badge: null },
