@@ -62,7 +62,7 @@ const POSTS = [
 
   // ── COMPRA ONLINE ──────────────────────────────────────────────────────────
   { slug: 'comprar-lentes-contacto-online-republica-dominicana', titulo: 'Comprar lentes de contacto online en RD — Guía segura 2026', desc: 'Cómo comprar lentes de contacto por internet en RD con seguridad. Productos sellados, transporte según destino y pago con AZUL.', emoji: '🛒', cat: 'Compra', mins: 8, fecha: '2026-06-15', hot: true },
-  { slug: 'donde-comprar-lentes-contacto-santo-domingo', titulo: 'Dónde comprar lentes de contacto en Santo Domingo 2026', desc: 'Opciones para comprar lentes de contacto en Santo Domingo. Esféricos: 24 a 72 horas en Santo Domingo y 24–72 h en el interior; otros tipos según categoría.', emoji: '📍', cat: 'Compra', mins: 8, fecha: '2026-06-01' },
+  { slug: 'donde-comprar-lentes-contacto-santo-domingo', titulo: 'Dónde comprar lentes de contacto en Santo Domingo 2026', desc: 'Opciones para comprar lentes de contacto en Santo Domingo. Esféricos: 24 a 72 horas en Santo Domingo y 24 a 72 h en el todo el país; otros tipos según categoría.', emoji: '📍', cat: 'Compra', mins: 8, fecha: '2026-06-01' },
 
   // ── COMPARATIVAS ───────────────────────────────────────────────────────────
   { slug: 'acuvue-oasys-vs-air-optix-hydraglyde', titulo: 'ACUVUE Oasys vs Air Optix HydraGlyde — ¿Cuál elegir?', desc: 'Comparativa completa. Precio, oxígeno, hidratación. La guía definitiva para elegir entre los dos más populares.', emoji: '⚖️', cat: 'Comparativas', mins: 8, fecha: '2026-06-20', hot: true },
