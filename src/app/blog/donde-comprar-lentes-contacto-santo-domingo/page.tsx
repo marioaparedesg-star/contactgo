@@ -218,7 +218,7 @@ export default function Page() {
                 <tbody>
                   {[
                     ['ACUVUE Oasys 6u', 'Quincenal', 'RD$3,500'],
-                    ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,350'],
+                    ['1-DAY ACUVUE Moist 30u', 'Diario', 'RD$3,500'],
                     ['Air Optix HydraGlyde 6u', 'Mensual', 'RD$3,700'],
                     ['Biofinity 6u', 'Mensual', 'RD$3,650'],
                     ['clariti 1 day 30u', 'Diario', 'RD$3,255'],

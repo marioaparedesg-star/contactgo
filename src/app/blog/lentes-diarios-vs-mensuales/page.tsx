@@ -156,7 +156,7 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mt-5 mb-3">Lentes diarios disponibles en ContactGo:</h3>
             <div className="space-y-2">
               {[
-                { nombre: '1-DAY ACUVUE Moist 30u', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
+                { nombre: '1-DAY ACUVUE Moist 30u', precio: 3500, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
                 { nombre: 'clariti 1 day 30u (CooperVision)', precio: 3255, link: '/producto/clariti-1-day-lentes-contacto-diarios-dominicana' },
               ].map(({ nombre, precio, link }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-green-100 bg-green-50 rounded-xl hover:border-green-300 transition-all">
@@ -195,7 +195,7 @@ export default function Page() {
             <div className="mt-5 bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm">
               <p className="font-bold text-amber-800 mb-2">💰 Coste anual estimado para 2 ojos:</p>
               <div className="space-y-1.5 text-amber-700">
-                <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,350 = <strong>~RD$80,400/año</strong></p>
+                <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,500 = <strong>~RD$80,400/año</strong></p>
                 <p><strong>Mensuales</strong> (Biofinity): unas 4 cajas × RD$3,650 = <strong>~RD$14,600/año en lentes</strong>, más la solución de mantenimiento.</p>
                 <p className="text-amber-800 font-bold mt-2">El gasto total cambia según la receta de cada ojo, la cantidad de cajas y el costo de la solución.</p>
               </div>
@@ -242,7 +242,7 @@ export default function Page() {
               </ul>
               <div className="mt-4 grid gap-2">
                 {[
-                  { nombre: '1-DAY ACUVUE Moist', precio: 3350, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
+                  { nombre: '1-DAY ACUVUE Moist', precio: 3500, link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana' },
                 ].map(({ nombre, precio, link }) => (
                   <Link key={link} href={link} className="flex items-center justify-between p-2 bg-white rounded-xl border border-green-200">
                     <span className="text-sm font-semibold text-gray-900">{nombre}</span>
@@ -286,7 +286,7 @@ export default function Page() {
           {/* Quincenales */}
           <section id="quincenales">
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Y los quincenales? La opción intermedia</h2>
-            <p>Los lentes quincenales disponibles incluyen ACUVUE OASYS (RD$3,500) y Avaira Vitality (RD$3,350); ambos se reemplazan cada 14 días. Ofrecen un equilibrio entre los diarios y los mensuales:</p>
+            <p>Los lentes quincenales disponibles incluyen ACUVUE OASYS (RD$3,500) y Avaira Vitality (RD$4,200); ambos se reemplazan cada 14 días. Ofrecen un equilibrio entre los diarios y los mensuales:</p>
             <ul className="mt-3 space-y-1.5 text-sm">
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más higiénicos que los mensuales (menor acumulación de depósitos)</li>
               <li className="flex items-start gap-2"><span className="text-blue-500">+</span> Más económicos que los diarios</li>

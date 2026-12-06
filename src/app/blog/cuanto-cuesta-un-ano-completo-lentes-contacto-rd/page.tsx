@@ -40,7 +40,7 @@ export default function Page() {
       <h2>Presupuesto anual: lentes diarios</h2>
       <p>Con lentes diarios usas uno nuevo cada día — no necesitas solución ni estuche.</p>
       <ul>
-        <li>Caja de 30 lentes (1-DAY ACUVUE Moist) ≈ RD$3,350 = 15 días de uso (un par por ojo cada día)</li>
+        <li>Caja de 30 lentes (1-DAY ACUVUE Moist) ≈ RD$3,500 = 15 días de uso (un par por ojo cada día)</li>
         <li>Al mes necesitas 2 cajas ≈ <strong>RD$3,700/mes</strong></li>
         <li><strong>Total anual: ≈ RD$44,400</strong></li>
       </ul>

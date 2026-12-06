@@ -40,10 +40,7 @@ export default function PoliticaRecetaPage() {
                 organismo dependiente del Ministerio de Salud Pública.
               </p>
               <p>
-                ContactGo opera en cumplimiento con la{' '}
-                <strong>Ley 6-06 sobre Medicamentos</strong> y las normativas sanitarias vigentes que clasifican
-                los lentes de contacto correctivos como productos sanitarios de clase II que requieren
-                prescripción profesional.
+                ContactGo procura observar las disposiciones sanitarias dominicanas vigentes aplicables a los productos sanitarios y a la comercialización de lentes de contacto. Los requisitos de registro, clasificación y prescripción pueden variar según el producto y las disposiciones de la autoridad competente.
               </p>
             </section>
 

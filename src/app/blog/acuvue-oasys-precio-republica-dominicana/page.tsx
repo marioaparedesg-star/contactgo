@@ -197,7 +197,7 @@ export default function Page() {
                 {
                   pregunta: 'Quiero lentes diarios (sin estuche ni solución)',
                   respuesta: '1-DAY ACUVUE Moist (30u) — diario',
-                  precio: 'RD$3,350',
+                  precio: 'RD$3,500',
                   link: '/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana',
                   color: 'border-green-200 bg-green-50',
                 },
