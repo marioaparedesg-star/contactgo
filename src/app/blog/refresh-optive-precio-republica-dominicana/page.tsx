@@ -77,7 +77,7 @@ export default function Page() {
           <p className="mt-3">Está especialmente recomendada para personas que usan lentes de contacto, trabajan frente a pantallas, viven en ambientes secos o con aire acondicionado, o sufren irritación ocular frecuente.</p>
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
             <p className="font-bold text-blue-800 mb-1">💡 Compatibilidad con lentes de contacto</p>
-            <p className="text-blue-700">Refresh Optive es compatible con lentes de contacto blandos, incluyendo los de silicona hidrogel. Puedes aplicar las gotas directamente con los lentes puestos para refrescamiento instantáneo durante el día.</p>
+            <p className="text-blue-700">La compatibilidad depende de la presentación. Verifica que el envase indique expresamente que puede usarse con lentes de contacto y sigue las instrucciones del fabricante.</p>
           </div>
         </section>
 
@@ -160,7 +160,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Se puede usar Refresh Optive con lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, Refresh Optive es compatible con lentes de contacto blandos. Puedes aplicar las gotas mientras llevas los lentes puestos para refrescamiento durante el día. Asegúrate de que las gotas estén indicadas como &quot;compatibles con lentes de contacto&quot; en el envase.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">La compatibilidad depende de la presentación. Verifica que el envase indique expresamente que puede usarse con lentes de contacto y sigue las instrucciones del fabricante.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar Refresh Optive en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -188,7 +188,7 @@ export default function Page() {
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24 horas en toda República Dominicana</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Consulta el catálogo para ver los productos disponibles y sus plazos de entrega.</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
