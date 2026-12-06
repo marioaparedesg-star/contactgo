@@ -18,16 +18,14 @@
 ContactGo comercializa lentes de contacto esféricos, tóricos, multifocales y de color, además de soluciones de mantenimiento y gotas lubricantes. El catálogo puede incluir productos de ACUVUE, Alcon/Air Optix, CooperVision/Biofinity y Bausch + Lomb. La disponibilidad, las graduaciones, los colores y los precios cambian; consulta siempre la ficha del producto y el catálogo en vivo.
 
 ## Entregas en República Dominicana
-- Esféricos: 24 a 72 horas.
-- Lentes de color: 24 a 48 horas.
-- Multifocales: 1 a 5 días.
-- Tóricos (bajo pedido): fabricación bajo pedido de 25 a 45 días.
-- Soluciones y gotas: entrega de 24 a 48 horas.
-- Pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.
-- Envío: RD$250 en Santo Domingo y Gran Santo Domingo; RD$350 en el interior.
-- Envío gratis en compras desde RD$8,000.
-
-Los plazos pueden variar por disponibilidad, graduación, destino y logística. La ficha del producto y la confirmación del pedido prevalecen si muestran una condición específica.
+- Lentes esféricos: entrega en 24 a 72 horas, en todo el país.
+- Lentes de color: entrega en 24 a 48 horas, en todo el país.
+- Lentes multifocales: entrega en 1 a 5 días, en todo el país.
+- Lentes tóricos (bajo pedido): fabricación de 25 a 45 días, en todo el país.
+- Soluciones y gotas: entrega en 24 a 48 horas, en todo el país.
+- Envío a Santo Domingo: RD$250.
+- Envío al interior del país: RD$350.
+- Los plazos comienzan según el horario de corte y los días laborables.
 
 ## Compra y pagos
 Los clientes pueden consultar el catálogo, seleccionar la graduación disponible y completar el proceso de compra en el sitio. Los pagos con tarjeta se procesan mediante AZUL. ContactGo no debe solicitar ni almacenar datos completos de tarjeta fuera del flujo seguro del procesador.
