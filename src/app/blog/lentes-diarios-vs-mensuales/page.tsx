@@ -131,7 +131,7 @@ export default function Page() {
                     ['Necesita solución', '❌ No', '✅ Sí (costo variable según presentación y uso)'],
                     ['Necesita estuche', '❌ No', '✅ Sí'],
                     ['Higiene', '⭐⭐⭐⭐⭐ Máxima', '⭐⭐⭐⭐ Muy buena'],
-                    ['Coste/caja', 'RD$3,390–3,500 (30u)', 'RD$3,650-4,261 (6u esféricos)'],
+                    ['Coste/caja', 'RD$3,390–3,500 (30u)', 'RD$3,650–4,261 (6u esféricos)'],
                     ['Coste anual estimado', 'RD$81,360–84,000', 'RD$14,600–17,044 (sin solución)'],
                     ['Ideal para alergias', '✅ Muy recomendado', '⚠️ Aceptable'],
                     ['Para ojos secos', '✅ Buena opción', '✅ Silicona hidrogel buena'],
@@ -182,7 +182,7 @@ export default function Page() {
                 <Link key={link} href={link} className="flex items-center justify-between p-3 border border-purple-100 bg-purple-50 rounded-xl hover:border-purple-300 transition-all">
                   <div>
                     <p className="text-sm font-semibold text-gray-900">{nombre}</p>
-                    <p className="text-xs text-gray-500">6 lentes mensuales — {meses} meses por ojo</p>
+                    <p className="text-xs text-gray-500">6 lentes mensuales — hasta {meses} meses por ojo</p>
                   </div>
                   <div className="text-right">
                     <p className="font-black text-purple-700">RD${precio.toLocaleString()}</p>
@@ -330,7 +330,7 @@ export default function Page() {
             <div className="space-y-3">
               {[
                 { q: '¿Son mejores los lentes diarios o mensuales?', a: 'Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (sin mantenimiento), mientras que los mensuales tienen un coste anual mucho menor. Si usas lentes todos los días, los mensuales son más económicos. Si los usas ocasionalmente, los diarios pueden ser más rentables.' },
-                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'El coste anual de los diarios puede ser 2-3 veces mayor que los mensuales. En ContactGo: diarios (1-DAY MOIST) cuestan ~RD$84,000/año para 2 ojos; mensuales (Biofinity) cuestan ~RD$14,600/año para 2 ojos (sin contar solución).' },
+                { q: '¿Cuánto más cuestan los diarios que los mensuales?', a: 'Con los precios del catálogo, el costo estimado para ambos ojos es de RD$84,000 al año en 1-DAY ACUVUE MOIST y RD$14,600 al año en Biofinity, sin incluir solución ni accesorios. El costo puede variar según la graduación y el modelo indicado.' },
                 { q: '¿Puedo cambiar de diarios a mensuales?', a: 'Sí, pero necesitas que tu prescripción sea compatible con el modelo mensual que quieres. Algunos parámetros (BC, DIA) pueden variar entre marcas. Consulta con tu especialista si tienes dudas.' },
                 { q: '¿Los lentes mensuales son peligrosos si no los limpio bien?', a: 'No son peligrosos si se limpian correctamente. El riesgo aumenta cuando no se sigue el protocolo de limpieza, se reutiliza la solución, o se usan más tiempo del indicado. Siguiendo las instrucciones, son completamente seguros.' },
                 { q: '¿Qué necesito comprar además de los lentes mensuales?', a: 'Para lentes mensuales necesitas solución multipropósito (como Opti-Free Puremoist o Dream Eye, disponibles en ContactGo desde RD$650) y un estuche para almacenarlos cada noche. Los diarios no necesitan nada adicional.' },
