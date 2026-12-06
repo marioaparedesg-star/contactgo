@@ -84,7 +84,7 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>El <strong>Opti-Free® Puremoist</strong> de Alcon es la solución multipropósito más vendida en el mundo para lentes de contacto blandos — y en República Dominicana es la preferida por la mayoría de usuarios de lentes mensuales y quincenales. En ContactGo la encuentras en presentación de 90ml, con entrega en 24 horas.</p>
+          <p>El <strong>Opti-Free® Puremoist</strong> de Alcon es una solución multipropósito para limpiar, desinfectar y conservar lentes de contacto blandos. En ContactGo está disponible en presentación de 90ml, con entrega de 24 a 48 horas.</p>
 
           <section>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precios completos — Tabla actualizada diciembre 2026</h2>
@@ -167,7 +167,7 @@ export default function Page() {
         </div>
 
         <div className="mt-8 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
-          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tus lentes en 24 horas en toda RD</h3>
+          <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe tu solución en 24 a 48 horas en todo el país.</h3>
           <p className="text-sm text-gray-600 mb-4">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/catalogo" className="inline-flex items-center justify-center gap-2 bg-teal-500 text-white font-bold px-6 py-3 rounded-xl hover:bg-teal-600 transition-colors text-sm">Ver catálogo completo →</Link>
