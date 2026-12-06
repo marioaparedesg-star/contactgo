@@ -1281,9 +1281,9 @@ export default function ProductoClient({ product, variants }: Props) {
             <CrossSelling tipo={tipo} currentId={product.id} />
             <div className="grid grid-cols-4 gap-3 bg-gray-50 rounded-2xl p-4 border border-gray-100">
               {([
-                {icon:'',t:'Envío gratis',d:'Desde RD$2,500', azul:false},
+                {icon:'',t:'Envío gratis',d:'Desde RD$8,000', azul:false},
                 {icon:null,t:'Pago AZUL',d:'100% protegido', azul:true},
-                {icon:'↩️',t:'7 días dev.',d:'Sin preguntas', azul:false},
+                {icon:'↩️',t:'7 días',d:'Solo cajas selladas', azul:false},
                 {icon:'✅',t:'Originales',d:'Dist. oficial', azul:false},
               ] as any[]).map(b => (
                 <div key={b.t} className="flex items-center gap-2.5">
