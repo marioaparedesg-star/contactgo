@@ -67,11 +67,11 @@ export default function ProductCard({ product }: Props) {
 
   return (
     <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_2px_8px_rgba(15,35,65,0.06)] transition-shadow duration-200 hover:border-slate-300 hover:shadow-md">
-      <div className="relative aspect-[5/4] w-full shrink-0 overflow-hidden border-b border-slate-100 bg-white">
+      <div className="relative aspect-square w-full shrink-0 overflow-hidden border-b border-slate-100 bg-white">
         <Link href={href} aria-label={'Ver ' + product.nombre} className="absolute inset-0">
           {product.imagen_url ? (
             <Image src={product.imagen_url} unoptimized alt={product.nombre + (product.marca ? ' — ' + product.marca : '')} fill
-              className="object-contain p-0.5 transition-transform duration-300 group-hover:scale-[1.02]"
+              className="object-contain p-3 sm:p-4 transition-transform duration-300 group-hover:scale-[1.02]"
               sizes="(max-width: 400px) 50vw, (max-width: 768px) 45vw, (max-width: 1024px) 33vw, 25vw" />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-1 text-slate-300">
@@ -104,9 +104,9 @@ export default function ProductCard({ product }: Props) {
         </div>
 
         <div className="mt-auto border-t border-slate-100 pt-2">
-          <div className="flex min-w-0 items-end justify-between gap-1">
-            <div className="min-w-0">
-              <p className="truncate text-[21px] font-extrabold leading-6 tracking-tight text-[#002455] sm:text-[22px]">{money(precioActual)}</p>
+          <div className="flex min-w-0 flex-col gap-1">
+            <div className="w-full min-w-0">
+              <p className="whitespace-nowrap text-[clamp(17px,5vw,22px)] font-extrabold leading-7 tracking-tight text-[#002455]">{money(precioActual)}</p>
               {tieneDescuento && (
                 <div className="flex items-center gap-1">
                   <span className="text-[9px] text-slate-400 line-through">{money(precioAnterior)}</span>
@@ -115,7 +115,7 @@ export default function ProductCard({ product }: Props) {
               )}
             </div>
             <Link href={'/comparar?p=' + ((product as any).slug || product.id)} aria-label={'Comparar ' + product.nombre}
-              className="mb-1 flex shrink-0 items-center gap-1 text-[10px] font-semibold text-slate-500 sm:text-[11px] hover:text-[#002455]">
+              className="flex w-fit shrink-0 items-center gap-1 self-end text-[10px] font-semibold text-slate-500 sm:text-[11px] hover:text-[#002455]">
               <ArrowLeftRight className="h-3 w-3" aria-hidden="true" /> Comparar
             </Link>
           </div>
