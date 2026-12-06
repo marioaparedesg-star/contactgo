@@ -40,7 +40,7 @@ const secciones = [
   },
   {
     title: '7. Tus derechos (ARCO)',
-    body: 'Conforme a la Ley 172-13, tienes derecho a: Acceso a tus datos, Rectificación de datos incorrectos, Cancelación (eliminación), Oposición al tratamiento. Para ejercerlos escríbenos a info@contactgo.net indicando tu nombre, email y el derecho que deseas ejercer. Respondemos en máximo 15 días hábiles.'
+    body: 'Conforme a la Ley 172-13, tienes derecho a: Acceso a tus datos, Rectificación de datos incorrectos, Cancelación (eliminación), Oposición al tratamiento. Para ejercerlos escríbenos a info@contactgo.net indicando tu nombre, email y el derecho que deseas ejercer. Respondemos dentro de los plazos establecidos por la Ley 172-13 y la normativa aplicable.'
   },
   {
     title: '8. Cookies',

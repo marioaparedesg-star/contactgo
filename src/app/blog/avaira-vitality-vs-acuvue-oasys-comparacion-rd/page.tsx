@@ -14,8 +14,8 @@ const meta: BlogMeta = {
   faq: [
     { q: '¿Cuál es más económico, Avaira Vitality o ACUVUE Oasys?',
       a: 'Avaira Vitality cuesta RD$3,350 la caja de 6 (reemplazo quincenal), frente a RD$3,500 de ACUVUE Oasys (reemplazo quincenal) — ambos son quincenales, por lo que la comparación debe considerar el precio por caja y tu receta.' },
-    { q: '¿Por qué Avaira Vitality es tan económico si es de un fabricante grande?',
-      a: 'CooperVision posiciona a Avaira Vitality como su línea de entrada — usa una versión más simple del mismo tipo de material que Biofinity, pensada para ofrecer buena comodidad a un precio más accesible, no porque sea de menor calidad, sino porque el material de fabricación es distinto (más económico de producir).' },
+    { q: '¿Qué distingue a Avaira Vitality dentro de CooperVision?',
+      a: 'Avaira Vitality es un lente quincenal de CooperVision. Su material y frecuencia de reemplazo son distintos a los de otras líneas de la marca; el precio vigente por caja es RD$4,200. La elección debe basarse en los parámetros y la adaptación indicados por el profesional de salud visual.' },
     { q: '¿Puedo cambiar de ACUVUE Oasys a Avaira Vitality sin visitar a mi optometrista?',
       a: 'Si tu graduación está disponible en ambas líneas, en muchos casos sí — pero cualquier cambio de marca debería confirmarse con tu receta vigente, ya que la curva base puede variar.' },
   ],

@@ -7,15 +7,15 @@ const meta: BlogMeta = {
   slug: 'lentes-contacto-entrega-mismo-dia-santo-domingo-rd',
   title: 'Entrega de lentes de contacto en Santo Domingo: plazos reales',
   h1: '¿Cuánto tarda un pedido de lentes de contacto en Santo Domingo?',
-  description: 'Consulta los plazos reales de entrega en Santo Domingo: esféricos 24–48 horas, color siguiente día laborable, multifocales 1–5 días y tóricos 25–45 días calendario.',
+  description: 'Consulta los plazos reales de entrega en Santo Domingo: esféricos 24–48 horas, color 24 a 48 horas, multifocales 1–5 días y tóricos 25–45 días calendario.',
   publishedAt: '2026-08-27',
   readMinutes: 5,
   category: 'Entrega',
   faq: [
     { q: '¿ContactGo garantiza la entrega el mismo día?',
-      a: 'No. ContactGo no garantiza entregas el mismo día. En Santo Domingo, los lentes esféricos tienen un plazo estimado de 24 a 48 horas; los lentes de color se entregan el siguiente día laborable.' },
+      a: 'No. ContactGo no garantiza entregas el mismo día. En Santo Domingo, los lentes esféricos tienen un plazo estimado de 24 a 48 horas; los lentes de color se entregan en 24 a 48 horas.' },
     { q: '¿Cuáles son los plazos por tipo de lente?',
-      a: 'Esféricos: 24 a 48 horas en Santo Domingo; color: siguiente día laborable; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario. Los pedidos especiales se confirman según disponibilidad.' },
+      a: 'Esféricos: 24 a 48 horas en Santo Domingo; color: 24 a 48 horas; multifocales: 1 a 5 días laborables; tóricos: 25 a 45 días calendario. Los pedidos especiales se confirman según disponibilidad.' },
     { q: '¿Qué pasa si hago el pedido después de las 3:00 p. m.?',
       a: 'Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable.' },
   ],
@@ -45,14 +45,14 @@ export default function Page() {
       <p>Si necesitas reponer tus lentes, es importante conocer el plazo real según el producto y el destino. ContactGo publica estos tiempos estimados para que puedas planificar tu compra sin depender de una promesa de entrega inmediata.</p>
 
       <h2>¿ContactGo ofrece entrega el mismo día?</h2>
-      <p>No ofrecemos una garantía general de entrega el mismo día. En Santo Domingo, el plazo estándar para lentes esféricos es de 24 a 48 horas. Los lentes de color se entregan el siguiente día laborable, sujeto a disponibilidad del tono.</p>
+      <p>No ofrecemos una garantía general de entrega el mismo día. En Santo Domingo, el plazo estándar para lentes esféricos es de 24 a 48 horas. Los lentes de color se entregan en 24 a 48 horas, sujeto a disponibilidad del tono.</p>
 
       <h2>Plazos de entrega por tipo de lente</h2>
       <table>
         <thead><tr><th>Tipo de producto</th><th>Plazo estimado en Santo Domingo</th></tr></thead>
         <tbody>
           <tr><td>Lentes esféricos</td><td>24 a 48 horas</td></tr>
-          <tr><td>Lentes de color</td><td>Siguiente día laborable</td></tr>
+          <tr><td>Lentes de color</td><td>24 a 48 horas</td></tr>
           <tr><td>Lentes multifocales</td><td>1 a 5 días laborables</td></tr>
           <tr><td>Lentes tóricos</td><td>25 a 45 días calendario</td></tr>
           <tr><td>Soluciones y gotas</td><td>1 día laborable</td></tr>

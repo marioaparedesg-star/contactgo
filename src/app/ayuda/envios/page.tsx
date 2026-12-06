@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Envíos y Entregas | ContactGo República Dominicana',
-  description: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. Color: siguiente día laborable. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.',
+  description: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. Color: 24 a 48 horas. Multifocales: 1 a 5 días laborables. Tóricos: 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.',
   alternates: { canonical: 'https://www.contactgo.net/ayuda/envios' },
   openGraph: {
     title: 'Envíos y Entregas | ContactGo República Dominicana',
@@ -27,7 +27,7 @@ export default function EnviosPage() {
         </div>
         <div className="space-y-6">
           {[
-            { title: '⏱️ Tiempo de entrega', body: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. Color: siguiente día laborable. Multifocales: 1 a 5 días laborables. Tóricos: bajo pedido, de 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.' },
+            { title: '⏱️ Tiempo de entrega', body: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. Color: 24 a 48 horas. Multifocales: 1 a 5 días laborables. Tóricos: bajo pedido, de 25 a 45 días calendario. Soluciones y gotas: 1 día laborable.' },
             { title: '💵 Costo de envío', body: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. En compras desde RD$8,000, el envío es GRATIS.' },
             { title: '🗺️ Cobertura', body: 'Hacemos envíos a todas las provincias de República Dominicana, incluyendo zonas rurales y turísticas como Punta Cana, Samaná y Las Terrenas.' },
             { title: '📱 Seguimiento de pedido', body: 'Una vez confirmado tu pedido te notificamos por WhatsApp. Cuando esté en camino recibirás los datos del mensajero para coordinar la entrega.' },

@@ -54,7 +54,7 @@ export default function Page() {
       <h2>Los mejores lentes de contacto por categoría (2026)</h2>
 
       <h3>🥇 Mejor lente diario: 1-DAY ACUVUE Moist</h3>
-      <p>Ganador indiscutible en la categoría &quot;diarios&quot; para uso general. La tecnología LACREON® ayuda a mantener la comodidad durante el uso diario. Cajas de 30 lentes desde <strong>RD$3,350</strong>. Ideal si tienes ojos ligeramente sensibles o si viajas mucho — no necesitas cargar solución.</p>
+      <p>Ganador indiscutible en la categoría &quot;diarios&quot; para uso general. La tecnología LACREON® ayuda a mantener la comodidad durante el uso diario. Cajas de 30 lentes desde <strong>RD$3,500</strong>. Ideal si tienes ojos ligeramente sensibles o si viajas mucho — no necesitas cargar solución.</p>
       <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,390) pero excelente para uso en aire acondicionado o pantallas.</p>
 
       <h3>🥇 Mejor lente mensual: Biofinity de CooperVision</h3>
@@ -86,7 +86,7 @@ export default function Page() {
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
-      <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong>RD$3,350</strong>. Calidad muy buena para su precio.</p>
+      <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong>RD$4,200</strong>. Calidad muy buena para su precio.</p>
 
       <h3>Si tienes graduación alta (más de -6.00)</h3>
       <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. El plazo de entrega de la versión esférica se estima en 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; las graduaciones especiales se confirman según disponibilidad.</p>
@@ -107,9 +107,9 @@ export default function Page() {
       <h2>Comparativa rápida de precios (2026)</h2>
       <p>Precios de referencia en pesos dominicanos por caja de 6 lentes (mensuales) o 30 lentes (diarios):</p>
       <ul>
-        <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,350 (caja 30)</li>
+        <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,500 (caja 30)</li>
         <li><strong>Precision1</strong> — RD$3,390 (caja 30)</li>
-        <li><strong>Avaira Vitality</strong> — RD$3,350 (caja 6)</li>
+        <li><strong>Avaira Vitality</strong> — RD$4,200 (caja 6)</li>
         <li><strong>Biofinity</strong> — RD$3,650 (caja 6)</li>
         <li><strong>ACUVUE Oasys</strong> — RD$3,500 (caja 6)</li>
         <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (caja 6)</li>

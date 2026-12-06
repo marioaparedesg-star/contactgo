@@ -69,7 +69,7 @@ export default function DevolucionesPage() {
           <section>
             <h2 className="font-bold text-gray-900 text-xl mb-3">¿Cómo iniciar una devolución?</h2>
             <ol className="space-y-3 text-sm list-decimal list-inside">
-              <li>Contáctanos por WhatsApp al (809) 694-2268 o escríbenos a info@contactgo.net dentro de las 7 días</li>
+              <li>Contáctanos por WhatsApp al (809) 694-2268 o escríbenos a info@contactgo.net dentro de los 7 días</li>
               <li>Indica tu número de pedido y el motivo de la devolución</li>
               <li>Te indicaremos la dirección para enviar el producto</li>
               <li>Una vez recibido y verificado, procesamos el reembolso en 3-5 días hábiles</li>

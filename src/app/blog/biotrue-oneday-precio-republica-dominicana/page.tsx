@@ -26,7 +26,7 @@ export default function Page() {
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Alternativas diarias en el catálogo activo</h2>
       <div className="space-y-3">
         <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-4 hover:border-primary-200">
-          <span className="font-semibold">1-DAY ACUVUE MOIST 30u</span><span className="font-black">RD$3,350</span>
+          <span className="font-semibold">1-DAY ACUVUE MOIST 30u</span><span className="font-black">RD$3,500</span>
         </Link>
         <Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-4 hover:border-primary-200">
           <span className="font-semibold">clariti 1 day 30u</span><span className="font-black">RD$3,255</span>

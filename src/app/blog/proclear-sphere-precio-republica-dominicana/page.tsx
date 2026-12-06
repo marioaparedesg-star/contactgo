@@ -34,7 +34,7 @@ export default function Page() {
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Alternativas CooperVision disponibles</h2>
 <div className="space-y-2">
 <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Biofinity 6u</span><span className="font-black">RD$3,650</span></Link>
-<Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Avaira Vitality 6u</span><span className="font-black">RD$3,350</span></Link>
+<Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Avaira Vitality 6u</span><span className="font-black">RD$4,200</span></Link>
 </div></section>
       <section id="faq">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
@@ -45,7 +45,7 @@ export default function Page() {
         </details>
         <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
           <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Qué alternativas CooperVision están disponibles?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/></svg></summary>
-          <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En el catálogo activo puedes consultar Biofinity a RD$3,650 y Avaira Vitality esférico a RD$3,350. Verifica que el producto corresponda a tu receta vigente.</p>
+          <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En el catálogo activo puedes consultar Biofinity a RD$3,650 y Avaira Vitality esférico a RD$4,200. Verifica que el producto corresponda a tu receta vigente.</p>
         </details>
       </div>
     </section>

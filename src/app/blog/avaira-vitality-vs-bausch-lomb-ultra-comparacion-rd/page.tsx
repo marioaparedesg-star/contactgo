@@ -45,7 +45,7 @@ export default function Page() {
         <thead><tr><th>Característica</th><th>Avaira Vitality®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
           <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,750</td></tr>
-          <tr><td>Diferencia por caja</td><td colSpan={2}>RD$400 menos por caja con Avaira</td></tr>
+          <tr><td>Diferencia por caja</td><td colSpan={2}>RD$450 más por caja con Avaira</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal (14 días)</td><td>Mensual (30 días)</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology (versión de entrada)</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Bausch+Lomb</td></tr>
