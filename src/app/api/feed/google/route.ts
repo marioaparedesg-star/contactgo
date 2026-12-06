@@ -20,6 +20,7 @@ export async function GET() {
                  p.tipo === 'multifocal' ? 'Lentes Multifocales' : p.tipo === 'color' ? 'Lentes de Color' :
                  p.tipo === 'solucion' ? 'Solución para Lentes' : 'Lentes de Contacto'
     const desc = (p.descripcion ?? `${tipo} ${p.marca} en República Dominicana.`).slice(0, 500)
+    const imageLink = String(p.imagen_url).startsWith('http') ? p.imagen_url : `${BASE}${String(p.imagen_url).startsWith('/') ? '' : '/'}${p.imagen_url}`
     const imageUrl = /^https?:\/\//i.test(String(p.imagen_url))
       ? String(p.imagen_url)
       : `${BASE}${String(p.imagen_url).startsWith('/') ? '' : '/'}${p.imagen_url}`
@@ -39,7 +40,6 @@ export async function GET() {
       ${gtin ? `<g:gtin>${gtin}</g:gtin>` : ''}
       <g:google_product_category>2271</g:google_product_category>
       <g:product_type><![CDATA[Salud > Óptica > ${tipo}]]></g:product_type>
-      <g:shipping_label>${p.tipo ?? 'lente'}</g:shipping_label>
       <g:return_policy_label>standard-return-policy</g:return_policy_label>
       <g:custom_label_0>${p.tipo ?? 'lente'}</g:custom_label_0>
       <g:custom_label_1>${p.marca}</g:custom_label_1>
