@@ -12,6 +12,7 @@ create table if not exists public.product_pricing_settings (
 );
 alter table public.product_pricing_settings enable row level security;
 grant select, insert, update, delete on public.product_pricing_settings to authenticated;
+drop policy if exists "Admin gestiona ajustes de precio" on public.product_pricing_settings;
 create policy "Admin gestiona ajustes de precio"
 on public.product_pricing_settings
 for all
