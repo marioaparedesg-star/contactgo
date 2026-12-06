@@ -31,7 +31,7 @@ export default function Page() {
             "datePublished": "2026-06-28", "dateModified": "2026-06-28",
             "url": "https://www.contactgo.net/blog/gotas-para-ojos-secos-republica-dominicana", "inLanguage": "es-DO" },
           { "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":'¿Cuál es la mejor gota para ojos secos en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'Para elegir gotas lubricantes, revisa siempre su indicación de uso y consulta a un profesional si las molestias persisten. Consulta el catálogo para ver los productos actualmente disponibles.'}},{"@type":"Question","name":'¿Puedo usar gotas para ojos secos con lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Sí, pero debes verificar que la etiqueta indique "compatible con lentes de contacto". Utiliza únicamente gotas cuya etiqueta indique expresamente que son compatibles con lentes de contacto.'}},{"@type":"Question","name":'¿Con qué frecuencia puedo usar gotas lubricantes?',"acceptedAnswer":{"@type":"Answer","text":'Las gotas lubricantes sin conservantes pueden usarse tan frecuentemente como sea necesario, incluso varias veces por hora. Las que contienen conservantes se recomienda usarlas máximo 4-6 veces al día para evitar toxicidad corneal por el conservante.'}},{"@type":"Question","name":'¿Dónde comprar gotas para ojos secos con entrega en RD?',"acceptedAnswer":{"@type":"Answer","text":'Consulta el catálogo de ContactGo para verificar los productos disponibles y sus condiciones de entrega. Pago seguro con AZUL/Banco Popular.'}}] },
+            "mainEntity": [{"@type":"Question","name":'¿Cuál es la mejor gota para ojos secos en República Dominicana?',"acceptedAnswer":{"@type":"Answer","text":'Para elegir gotas lubricantes, revisa siempre su indicación de uso y consulta a un profesional si las molestias persisten. Consulta el catálogo para ver los productos actualmente disponibles.'}},{"@type":"Question","name":'¿Puedo usar gotas para ojos secos con lentes de contacto?',"acceptedAnswer":{"@type":"Answer","text":'Sí, pero debes verificar que la etiqueta indique "compatible con lentes de contacto". Utiliza únicamente gotas cuya etiqueta indique expresamente que son compatibles con lentes de contacto.'}},{"@type":"Question","name":'¿Con qué frecuencia puedo usar gotas lubricantes?',"acceptedAnswer":{"@type":"Answer","text":'La frecuencia depende de la formulación y de las instrucciones del fabricante. Sigue el prospecto; si necesitas aplicarlas con mucha frecuencia o los síntomas persisten, consulta con un profesional de salud visual.'}},{"@type":"Question","name":'¿Dónde comprar gotas para ojos secos con entrega en RD?',"acceptedAnswer":{"@type":"Answer","text":'Consulta el catálogo de ContactGo para verificar los productos disponibles y sus condiciones de entrega. Pago seguro con AZUL/Banco Popular.'}}] },
           { "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.contactgo.net" },
@@ -52,13 +52,13 @@ export default function Page() {
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
           <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-          <p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 9 min · Actualizado junio 2026</p></div>
+          <p className="text-xs text-gray-500">Contenido informativo del equipo editorial de ContactGo · ⏱ 9 min · Actualizado diciembre 2026</p></div>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
           <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
-            <li key="0"><a href="#tipos" className="text-primary-600 hover:underline">Todas las opciones disponibles</a></li>
+            <li key="0"><a href="#tipos" className="text-primary-600 hover:underline">Diferencia entre gotas y solución para lentes</a></li>
             <li key="1"><a href="#cuando-usar" className="text-primary-600 hover:underline">Síntomas del ojo seco</a></li>
             <li key="2"><a href="#comparativa" className="text-primary-600 hover:underline">¿Cuál elegir según tus síntomas?</a></li>
             <li key="3"><a href="#productos" className="text-primary-600 hover:underline">Disponibles en ContactGo</a></li>
@@ -67,12 +67,12 @@ export default function Page() {
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>El <strong>ojo seco</strong> es una de las condiciones oculares más frecuentes en República Dominicana — y el uso de lentes de contacto, el aire acondicionado y las horas frente a pantallas lo agravan. Si buscas las mejores gotas para tratar la sequedad ocular en RD con entrega a domicilio, esta guía tiene todo lo que necesitas.</p>
+          <p>El <strong>ojo seco</strong> puede provocar ardor, sensación de arenilla e incomodidad. Esta guía explica qué considerar al elegir gotas lubricantes y por qué es importante distinguirlas de las soluciones multipropósito para limpiar y conservar lentes de contacto. Actualmente, el catálogo de ContactGo no incluye gotas oftálmicas activas.</p>
         <section id="tipos">
-          <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Producto relacionado disponible en ContactGo</h2>
+          <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Producto de cuidado de lentes disponible en ContactGo</h2>
           <div className="space-y-4">
             {[
-              { nombre: 'Prolub Hyfresh', precio: 'RD$900', para: 'Solución para limpieza y cuidado de lentes de contacto', slug: 'prolub-hyfresh-solucion-multiproposito-dominicana', rec: 'Disponible' },
+              { nombre: 'Prolub Hyfresh', precio: 'RD$900', para: 'Solución multipropósito para limpiar y conservar lentes de contacto; no es una gota oftálmica', slug: 'prolub-hyfresh-solucion-multiproposito-dominicana', rec: 'Disponible' },
             ].map((g, i) => (
               <a key={i} href={`/producto/${g.slug}`} className="flex items-start gap-3 p-4 border border-gray-100 rounded-2xl hover:border-teal-200 hover:bg-teal-50/20 transition-all group">
                 <div className="flex-1">
@@ -97,7 +97,7 @@ export default function Page() {
           </ul>
         </section>
         <section id="comparativa">
-          <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Comparativa — ¿Cuál es la mejor para ti?</h2>
+          <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Comparativa — ¿Qué debes comprobar antes de elegir?</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
               <thead><tr className="bg-gray-50"><th className="p-3 text-left border border-gray-100 font-bold">Si tienes...</th><th className="p-3 text-left border border-gray-100 font-bold">Elige</th></tr></thead>
@@ -108,7 +108,7 @@ export default function Page() {
                   ['Irritación ocasional sin lentes', 'Consulta las opciones lubricantes disponibles'],
                   ['Ojos secos al despertar', 'Consulta con un profesional si es recurrente'],
                   ['Preferencia por una fórmula específica', 'Verifica ingredientes y recomendaciones profesionales'],
-                  ['Cuidado de lentes de contacto', 'Prolub Hyfresh (solución multipropósito)'],
+                  ['Cuidado de lentes de contacto', 'Prolub Hyfresh (solución multipropósito; no aplicar al ojo)'],
                 ].map(([cond, rec], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="p-3 border border-gray-100">{cond}</td>
@@ -121,7 +121,7 @@ export default function Page() {
         </section>
 
           <section id="productos">
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega 24 horas</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Solución multipropósito en catálogo</h2>
             <div className="space-y-2">
             </div>
             <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
@@ -132,11 +132,11 @@ export default function Page() {
             <div className="space-y-3">
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Cuál es la mejor gota para ojos secos en República Dominicana?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Para ojo seco moderado a severo, el Refresh Optive Advanced (RD$1,000) es la mejor opción: actúa en las tres capas de la película lagrimal. Para usuarios de lentes de contacto con sequedad moderada, el Refresh Optive Lubricant (RD$900) es muy efectivo. Todas disponibles en ContactGo con entrega en 24 horas.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">ContactGo no tiene gotas oftálmicas activas en su catálogo actual. Prolub Hyfresh es una solución multipropósito para limpiar y conservar lentes de contacto; no es una gota lubricante y no debe aplicarse directamente en los ojos.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Puedo usar gotas para ojos secos con lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí, pero debes verificar que la etiqueta indique &quot;compatible con lentes de contacto&quot;. Refresh Optive, Refresh Tears y Prolub Hyfresh son compatibles. Manzanilla Sophia también puede usarse, aunque algunos especialistas prefieren gotas específicamente formuladas para lentes.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Solo utiliza gotas cuya etiqueta indique expresamente que son compatibles con lentes de contacto. Prolub Hyfresh es una solución multipropósito para limpiar y conservar lentes, no una gota oftálmica. No apliques soluciones de limpieza ni productos herbales directamente en el ojo.</p>
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Con qué frecuencia puedo usar gotas lubricantes?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
@@ -144,7 +144,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Dónde comprar gotas para ojos secos con entrega en RD?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">En ContactGo tienes disponibles Refresh Optive Advanced, Refresh Optive Lubricant, Refresh Tears, Manzanilla Sophia y Prolub Hyfresh con entrega en 24 horas en toda República Dominicana. Pago seguro con AZUL/Banco Popular.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Actualmente, ContactGo no tiene gotas oftálmicas activas en el catálogo. Prolub Hyfresh sí está listado como solución multipropósito para lentes de contacto, no como gota lubricante.</p>
           </details>
             </div>
           </section>

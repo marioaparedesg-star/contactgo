@@ -96,7 +96,7 @@ const POSTS = [
 
   // ── SPRINT 3 — 15 ARTÍCULOS DE INTENCIÓN DE BÚSQUEDA ─────────────────────
   // Gotas oculares
-  { slug: 'refresh-optive-precio-republica-dominicana', titulo: 'Refresh Optive precio en República Dominicana 2026', desc: 'Información sobre Refresh Optive y opciones para ojos secos. Consulta disponibilidad y precio vigentes en el catálogo.', emoji: '💧', cat: 'Precios', mins: 7, fecha: '2026-06-28', hot: true },
+  { slug: 'refresh-optive-precio-republica-dominicana', titulo: 'Refresh Optive precio en República Dominicana 2026', desc: 'Información general sobre Refresh Optive. No figura actualmente en el catálogo activo de ContactGo.', emoji: '💧', cat: 'Precios', mins: 7, fecha: '2026-06-28', hot: true },
   { slug: 'refresh-tears-precio-republica-dominicana', titulo: 'Refresh Tears: información y disponibilidad en RD', desc: 'Información sobre Refresh Tears. No figura actualmente en el catálogo activo de ContactGo.', emoji: '💧', cat: 'Precios', mins: 6, fecha: '2026-06-28' },
   { slug: 'manzanilla-sophia-precio-republica-dominicana', titulo: 'Manzanilla Sophia: información y disponibilidad en RD', desc: 'Información sobre Manzanilla Sophia y precauciones de uso. No figura en el catálogo activo de ContactGo.', emoji: '🌿', cat: 'Precios', mins: 6, fecha: '2026-06-28' },
   { slug: 'gotas-para-ojos-secos-republica-dominicana', titulo: 'Las mejores gotas para ojos secos en RD 2026', desc: 'Información general sobre gotas para ojos secos. Consulta siempre el catálogo activo y la indicación profesional.', emoji: '💧', cat: 'Salud ocular', mins: 9, fecha: '2026-06-28', hot: true },
