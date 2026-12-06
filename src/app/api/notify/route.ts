@@ -6,8 +6,15 @@ import { enviarNotificacionPedido } from '@/lib/email/order-notifications'
 export async function POST(req: NextRequest) {
   // Endpoint de compatibilidad HTTP. El panel administrativo invoca el
   // servicio interno directamente y no pasa por una petición HTTP pública.
-  const guardErr = guardRequest(req, { limitPerMin: 10 })
-  if (guardErr) return guardErr
+  // Las llamadas internas server-to-server (p. ej. retorno verificado de AZUL)
+  // se autentican con CRON_SECRET; las solicitudes públicas mantienen rate limit y origin guard.
+  const internalSecret = process.env.CRON_SECRET
+  const isInternalRequest = !!internalSecret &&
+    req.headers.get('x-internal-secret') === internalSecret
+  if (!isInternalRequest) {
+    const guardErr = guardRequest(req, { limitPerMin: 10 })
+    if (guardErr) return guardErr
+  }
 
   try {
     const { order_id, evento = 'nuevo_pedido', nuevo_estado } = await req.json()
