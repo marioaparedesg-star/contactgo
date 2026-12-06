@@ -14,7 +14,7 @@ type PricingSettings = {
   costo_transferencia: number; tasa_dgii: number; margen_ganancia: number; tasa_azul: number
 }
 const DEFAULTS = (p: Product): PricingSettings => ({
-  product_id: p.id, costo_suplidor: Number(p.costo || 0), costo_transportacion: 0,
+  product_id: p.id, costo_suplidor: 0, costo_transportacion: 0,
   costo_transferencia: 0, tasa_dgii: 18, margen_ganancia: 0, tasa_azul: 7,
 })
 const money = (n: number) => 'RD$' + Math.round(n || 0).toLocaleString('es-DO', { maximumFractionDigits: 0 })
@@ -104,16 +104,7 @@ export default function AdminAjustePrecios() {
     toast.success('Precio de venta actualizado en el catálogo')
   }
 
-  const Field = ({ label, value, field, suffix }: { label: string; value: number; field: keyof PricingSettings; suffix?: string }) => (
-    <label className="block">
-      <span className="mb-1.5 block text-xs font-semibold text-slate-600">{label}</span>
-      <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
-        <input type="number" min="0" step="0.01" value={value} onChange={e => update(field, e.target.value)}
-          className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-sm font-semibold text-slate-900 outline-none" />
-        {suffix && <span className="pr-3 text-xs font-semibold text-slate-400">{suffix}</span>}
-      </div>
-    </label>
-  )
+
 
   return (
     <div className="mx-auto w-full max-w-7xl pb-12">
@@ -159,12 +150,54 @@ export default function AdminAjustePrecios() {
             </header>
             <div className="overflow-y-auto p-5">
               <div className="grid gap-4 sm:grid-cols-2">
-                <Field label="Costo al suplidor" value={form.costo_suplidor} field="costo_suplidor" />
-                <Field label="Costo de transportación" value={form.costo_transportacion} field="costo_transportacion" />
-                <Field label="Costo de transferencia" value={form.costo_transferencia} field="costo_transferencia" />
-                <Field label="DGII" value={form.tasa_dgii} field="tasa_dgii" suffix="%" />
-                <Field label="Margen de ganancia" value={form.margen_ganancia} field="margen_ganancia" suffix="%" />
-                <Field label="Cargo de AZUL" value={form.tasa_azul} field="tasa_azul" suffix="%" />
+                <label className="block">
+                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">Costo al suplidor</span>
+                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
+                    <input type="text" inputMode="decimal" autoComplete="off" value={form.costo_suplidor === 0 ? '' : String(form.costo_suplidor)} onChange={e => update('costo_suplidor', e.target.value.replace(',', '.'))}
+                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
+                    
+                  </div>
+                </label>
+                <label className="block">
+                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">Costo de transportación</span>
+                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
+                    <input type="text" inputMode="decimal" autoComplete="off" value={form.costo_transportacion === 0 ? '' : String(form.costo_transportacion)} onChange={e => update('costo_transportacion', e.target.value.replace(',', '.'))}
+                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
+                    
+                  </div>
+                </label>
+                <label className="block">
+                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">Costo de transferencia</span>
+                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
+                    <input type="text" inputMode="decimal" autoComplete="off" value={form.costo_transferencia === 0 ? '' : String(form.costo_transferencia)} onChange={e => update('costo_transferencia', e.target.value.replace(',', '.'))}
+                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
+                    
+                  </div>
+                </label>
+                <label className="block">
+                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">DGII</span>
+                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
+                    <input type="text" inputMode="decimal" autoComplete="off" value={form.tasa_dgii === 0 ? '' : String(form.tasa_dgii)} onChange={e => update('tasa_dgii', e.target.value.replace(',', '.'))}
+                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
+                    <span className="pr-3 text-xs font-semibold text-slate-400">%</span>
+                  </div>
+                </label>
+                <label className="block">
+                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">Margen de ganancia</span>
+                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
+                    <input type="text" inputMode="decimal" autoComplete="off" value={form.margen_ganancia === 0 ? '' : String(form.margen_ganancia)} onChange={e => update('margen_ganancia', e.target.value.replace(',', '.'))}
+                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
+                    <span className="pr-3 text-xs font-semibold text-slate-400">%</span>
+                  </div>
+                </label>
+                <label className="block">
+                  <span className="mb-1.5 block text-xs font-semibold text-slate-600">Cargo de AZUL</span>
+                  <div className="flex items-center rounded-xl border border-slate-200 bg-white focus-within:border-[#01B2B7] focus-within:ring-2 focus-within:ring-[#01B2B7]/15">
+                    <input type="text" inputMode="decimal" autoComplete="off" value={form.tasa_azul === 0 ? '' : String(form.tasa_azul)} onChange={e => update('tasa_azul', e.target.value.replace(',', '.'))}
+                      placeholder="0.00" className="w-full min-w-0 rounded-xl bg-transparent px-3 py-2.5 text-base font-semibold text-slate-900 outline-none" />
+                    <span className="pr-3 text-xs font-semibold text-slate-400">%</span>
+                  </div>
+                </label>
               </div>
 
               <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-4">
