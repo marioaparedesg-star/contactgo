@@ -28,7 +28,7 @@ export default function Page() {
           <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 6 min · Junio 2026</p></div>
         </div>
         <div className="space-y-8 text-gray-700 leading-relaxed">
-          <p>Las <strong>Refresh Tears</strong> de Allergan son las lágrimas artificiales más vendidas en el mundo — simples, efectivas y compatibles con lentes de contacto. En República Dominicana están disponibles en ContactGo a No listado en catálogo activo con entrega en 24 horas.</p>
+          <p>Refresh Tears es una línea de lágrimas artificiales. No figura actualmente en el catálogo activo de ContactGo; esta página ofrece información general y no publica precio ni disponibilidad de compra.</p>
         <section id="que-son">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Para qué sirven las Refresh Tears?</h2>
           <p>Refresh Tears Lubricant Eye Drops son lágrimas artificiales de uso oftálmico indicadas para el alivio del ojo seco leve y la irritación ocular ocasional. Contienen carboximetilcelulosa sódica (CMC) al 0.5%, un agente lubricante que imita las lágrimas naturales.</p>
@@ -71,7 +71,7 @@ export default function Page() {
           </details>
           <details className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
             <summary className="flex items-center justify-between p-4 cursor-pointer font-semibold text-gray-900 text-sm list-none">¿Se pueden usar Refresh Tears con lentes de contacto?<svg className="w-4 h-4 text-gray-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/></svg></summary>
-            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">Sí. Refresh Tears es compatible con lentes de contacto blandos y puede aplicarse con los lentes puestos. Es una de las gotas más utilizadas por usuarios de lentes de contacto en todo el mundo.</p>
+            <p className="px-4 pb-4 text-gray-600 text-sm leading-relaxed">No asumas que todas las presentaciones son compatibles con lentes de contacto. Verifica la etiqueta del producto y consulta con tu profesional antes de aplicarlo con los lentes puestos.</p>
           </details>
             </div>
           </section>
