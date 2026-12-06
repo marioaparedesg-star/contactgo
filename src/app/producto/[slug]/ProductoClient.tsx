@@ -899,7 +899,7 @@ export default function ProductoClient({ product, variants }: Props) {
               <div className="flex items-center gap-3 mt-2 flex-wrap">
                 <span className="text-xs font-bold text-slate-600 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#01B2B7]" />
-                  Disponible
+                  {isToric ? "Elaboración bajo pedido" : "Disponible"}
                 </span>
                 {(()=>{
                   const fi = getFechaEntrega(tipo, product.nombre, eyeFlow.sph)
@@ -1105,7 +1105,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 {product.contenido && <p className="text-xs text-gray-400 mt-1">{product.contenido}{product.reemplazo?` · ${product.reemplazo}`:''}</p>}
                 <div className="flex items-center gap-3 mt-2 flex-wrap">
                   <span className="text-sm font-bold text-slate-600 flex items-center gap-1.5">
-                    <span className="w-2 h-2 rounded-full bg-green-500" />Disponible
+                    <span className="w-2 h-2 rounded-full bg-green-500" />{isToric ? "Elaboración bajo pedido" : "Disponible"}
                   </span>
                   {(()=>{
                     const fi=getFechaEntrega(tipo,product.nombre); const ei=getEntrega(tipo,product.nombre)
