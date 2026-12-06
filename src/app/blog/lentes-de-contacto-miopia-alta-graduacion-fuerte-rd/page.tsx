@@ -13,13 +13,13 @@ const meta: BlogMeta = {
   category: 'Salud',
   faq: [
     { q: '¿Hasta cuántas dioptrías cubren los lentes de contacto en RD?',
-      a: 'La mayoría de marcas estándar cubren hasta -6.00 o -8.00. Para graduaciones altas (más de -8.00, hasta -15.00 y más), se necesitan versiones XR (Extended Range) como Biofinity XR, ACUVUE Oasys XR o Air Optix XR. Estos requieren pedido especial con 2-3 semanas de espera.' },
+      a: 'La mayoría de marcas estándar cubren hasta -6.00 o -8.00. Para graduaciones altas (más de -8.00, hasta -15.00 y más), se necesitan versiones XR (Extended Range), como Biofinity XR. Biofinity XR esférico tiene un plazo oficial de 24 a 72 horas, sujeto a disponibilidad y parámetros de la ficha.' },
     { q: '¿Por qué mi graduación de lentes de contacto es diferente a mis gafas si tengo miopía alta?',
       a: 'Se llama "efecto vértice". Cuando la graduación de tus gafas es mayor a -4.00, la distancia entre el cristal y el ojo (12mm) hace que necesites una graduación ligeramente MENOR en lentes de contacto (que están directamente sobre la córnea). Por ejemplo, -8.00 en gafas puede equivaler a -7.25 en lentes. Nuestra calculadora hace la conversión automáticamente.' },
     { q: '¿Puedo usar lentes de contacto con -10.00 o -12.00 en RD?',
-      a: 'Sí, con Biofinity XR (Extended Range) que cubre hasta -15.00 esférico. Requiere ordenarse (no siempre hay stock inmediato). También hay opciones ACUVUE Oasys en rangos altos. Escríbenos por WhatsApp para verificar disponibilidad de tu graduación exacta.' },
+      a: 'Sí, Biofinity XR (Extended Range) cubre hasta -15.00 esférico. Su plazo oficial de entrega es de 24 a 72 horas, sujeto a disponibilidad y a los parámetros indicados en la ficha del producto. Escríbenos por WhatsApp para verificar disponibilidad de tu graduación exacta.' },
     { q: '¿Son más caros los lentes de contacto para miopía alta?',
-      a: 'Ligeramente. Los XR de Biofinity cuestan alrededor de RD$4,261 vs RD$3,650 del Biofinity estándar. Para uso diario, un año de lentes mensuales XR ronda los RD$62,000-70,000, aún mucho más económico que gafas nuevas de alta graduación con antireflejante premium.' },
+      a: 'Ligeramente. Los XR de Biofinity cuestan alrededor de RD$4,261 vs RD$3,650 del Biofinity estándar. El costo anual depende de la presentación y de la cantidad de cajas que necesite cada ojo.' },
   ],
   relatedSlugs: [
     'biofinity-xr-precio-republica-dominicana',
@@ -76,7 +76,7 @@ export default function Page() {
       <p>Todas las marcas líderes cubren rangos hasta -8.00 con sus productos regulares:</p>
       <ul>
         <li><strong>Biofinity</strong> — RD$3,650 (mensual)</li>
-        <li><strong>ACUVUE Oasys</strong> — RD$3,500 (mensual)</li>
+        <li><strong>ACUVUE Oasys</strong> — RD$3,500 (quincenal)</li>
         <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (mensual)</li>
         <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,500 (diario)</li>
       </ul>
@@ -84,8 +84,8 @@ export default function Page() {
       <h3>De -8.00 a -12.00 → versiones XR (Extended Range)</h3>
       <p>Cuando pasas de -8.00, necesitas versiones especiales:</p>
       <ul>
-        <li><strong>Biofinity XR</strong> — cubre hasta -15.00 esférico. RD$4,261. Pedido especial, disponibilidad en 2-3 semanas.</li>
-        <li><strong>ACUVUE Oasys 1-Day</strong> en rangos altos — cubre hasta -12.00.</li>
+        <li><strong>Biofinity XR</strong> — cubre hasta -15.00 esférico. RD$4,261. Plazo oficial de entrega: 24 a 72 horas, sujeto a disponibilidad.</li>
+        <li><strong>ACUVUE Oasys</strong> quincenal — confirma los parámetros disponibles en la ficha del producto.</li>
         <li><strong>Air Optix HydraGlyde</strong> — hasta -10.00 estándar.</li>
       </ul>
 
@@ -119,20 +119,20 @@ export default function Page() {
       <h2>Costo real de usar lentes de contacto con miopía alta</h2>
       <p>Comparativa anual (uso diario con lentes mensuales Biofinity XR):</p>
       <ul>
-        <li>4 cajas de 6 lentes/año (3 pares por caja) × RD$4,261 = <strong>RD$17,044 anuales</strong></li>
-        <li>+ solución multipropósito 12 frascos × RD$1,000 = RD$12,000</li>
-        <li><strong>Total: RD$29,044 al año</strong></li>
+        <li>4 cajas de 6 lentes al año × RD$4,261 = <strong>RD$17,044 anuales en lentes</strong></li>
+        <li>+ solución multipropósito: el gasto depende del consumo. En el catálogo activo hay presentaciones entre RD$650 y RD$1,200.</li>
+        <li><strong>Costo anual de lentes: RD$17,044, más solución según consumo.</strong></li>
       </ul>
       <p>Comparado con: unas gafas premium de alta graduación con cristales de índice 1.74 + antireflejante Zeiss cuestan RD$18,000-35,000 pero duran 2-3 años. El costo por año es similar (~RD$10-15k anuales en gafas), pero los lentes de contacto ofrecen una experiencia visual y estética muy superior.</p>
 
       <h2>Cómo pedir tus lentes XR en ContactGo</h2>
-      <p>Como los lentes XR no son stock regular, seguimos este proceso:</p>
+      <p>Biofinity XR está publicado en el catálogo activo. Para solicitarlo:</p>
       <ol>
         <li>Nos contactas por <strong>WhatsApp (809) 694-2268</strong> con tu graduación exacta de gafas.</li>
-        <li>Confirmamos disponibilidad en el distribuidor autorizado (CooperVision RD).</li>
-        <li>Te confirmamos tiempo estimado (usualmente 2-3 semanas).</li>
-        <li>Envías el pago con el 50% de adelanto (política estándar para pedidos especiales).</li>
-        <li>Recibes tus lentes con envío gratuito a domicilio.</li>
+        <li>Verificamos que la graduación y los parámetros de tu receta estén disponibles.</li>
+        <li>El plazo oficial para Biofinity XR es de 24 a 72 horas, sujeto a disponibilidad.</li>
+        <li>Completa el pedido mediante las opciones de pago disponibles en ContactGo.</li>
+        <li>Recibes el pedido con el costo de envío correspondiente a tu destino.</li>
       </ol>
 
       <p>Si aún no tienes claro qué graduación de lentes te corresponde a partir de tu receta de gafas, prueba nuestra <Link href="/receta">calculadora gratuita</Link>.</p>
