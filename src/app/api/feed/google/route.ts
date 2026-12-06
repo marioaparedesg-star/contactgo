@@ -16,6 +16,7 @@ export async function GET() {
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '') // quitar diacríticos
       .replace(/[^a-z0-9\-]/gi, '-')                    // no-ASCII → guión
       .replace(/-+/g, '-')                               // guiones dobles → uno
+    const isToric = p.tipo === 'torico' || p.tipo === 'multifocal_torico' || /toric|tórico|torico/i.test(p.nombre ?? '')
     const tipo = p.tipo === 'esferico' ? 'Lentes Esféricos' : p.tipo === 'torico' ? 'Lentes Tóricos' :
                  p.tipo === 'multifocal' ? 'Lentes Multifocales' : p.tipo === 'color' ? 'Lentes de Color' :
                  p.tipo === 'solucion' ? 'Solución para Lentes' : 'Lentes de Contacto'
@@ -33,7 +34,7 @@ export async function GET() {
       <g:link>${BASE}/producto/${slug}</g:link>
       <g:image_link>${imageUrl}</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>${(p.stock ?? 0) > 0 ? 'in stock' : 'out of stock'}</g:availability>
+      <g:availability>${isToric ? 'backorder' : (p.stock ?? 0) > 0 ? 'in_stock' : 'out_of_stock'}</g:availability>
       <g:price>${Number(p.precio).toFixed(2)} DOP</g:price>
       <g:brand><![CDATA[${p.marca}]]></g:brand>
       ${mpn ? `<g:mpn>${mpn}</g:mpn>` : ''}
