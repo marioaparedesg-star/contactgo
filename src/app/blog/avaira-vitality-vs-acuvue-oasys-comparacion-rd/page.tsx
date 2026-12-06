@@ -83,7 +83,7 @@ export default function Page() {
       <p>Ambas marcas ofrecen versión tórica: <strong>Avaira Vitality Toric</strong> y <strong>ACUVUE Oasys for Astigmatism</strong> — la misma lógica de comparación entre dos modelos quincenales aplica entre ambas.</p>
 
       <h2>Nuestra recomendación honesta</h2>
-      <p>Si el presupuesto es un factor importante, <strong>Avaira Vitality</strong> cuesta RD$700 más por caja que ACUVUE OASYS. Ambos son quincenales; la diferencia anual depende de la cantidad de cajas que requiera cada receta. Si el presupuesto no es la limitante y priorizas la sensación de “lente siempre fresco”, <strong>ACUVUE Oasys</strong> sigue siendo una apuesta sólida y comprobada.</p>
+      <p>Si el presupuesto es un factor importante, <strong>ACUVUE Oasys</strong> tiene el menor precio por caja: RD$3,500 frente a RD$4,200 de Avaira Vitality. Ambos son quincenales; confirma con tu profesional cuál diseño y parámetros corresponden a tu receta.</p>
 
       <p>¿Quieres ver el costo real anual de ambas opciones según tu graduación? Usa nuestra <Link href="/receta">calculadora gratuita</Link> o escríbenos por WhatsApp al <strong>(809) 694-2268</strong> y te ayudamos a decidir.</p>
     </BlogArticle>
