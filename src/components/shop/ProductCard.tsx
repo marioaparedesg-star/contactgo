@@ -91,36 +91,38 @@ export default function ProductCard({ product }: Props) {
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col items-center px-3 pb-3 pt-1.5 text-center">
-        <p className="min-h-[16px] text-[10px] leading-4 text-slate-500">
+        <p className="flex h-4 w-full items-center justify-center overflow-hidden whitespace-nowrap text-[10px] leading-4 text-slate-500">
           {details[0] || (product as any).contenido || "Presentación por caja"}
         </p>
-        <Link href={href} className="mt-0.5 block w-full min-w-0 text-[14px] font-extrabold leading-[18px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px]">
-          <h3 className="line-clamp-2 break-words">{formatProductName(product.nombre)}</h3>
+        <Link href={href} className="mt-0.5 flex h-10 w-full min-w-0 items-center justify-center text-[14px] font-extrabold leading-[18px] tracking-tight text-[#002455] transition-colors hover:text-[#009da2] sm:text-[15px]">
+          <h3 className="line-clamp-2 max-h-10 w-full overflow-hidden break-words">{formatProductName(product.nombre)}</h3>
         </Link>
 
-        <div className="mt-1.5 flex min-h-[25px] w-full items-center justify-center gap-1.5 rounded-full bg-[#e9f8f8] px-2 py-1 text-[9px] font-semibold leading-[13px] text-[#007f83] sm:text-[10px]">
+        <div className="mt-1.5 flex h-[30px] w-full shrink-0 items-center justify-center gap-1.5 overflow-hidden rounded-full bg-[#e9f8f8] px-2 text-[9px] font-semibold leading-[13px] text-[#007f83] sm:text-[10px]">
           <Truck aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-[#01a6aa]" strokeWidth={1.9} />
-          <span className="line-clamp-2">{entrega.etiqueta}</span>
+          <span className="line-clamp-2">{entrega.etiqueta.replace(/^Entrega de /i, 'Recíbelo en ')}</span>
         </div>
 
-        <div className="mt-2 flex w-full flex-col items-center">
-          <p className="whitespace-nowrap text-[clamp(17px,4.4vw,21px)] font-extrabold leading-7 tracking-tight text-[#002455]">{money(precioActual)}</p>
-          {tieneDescuento && (
-            <div className="flex items-center gap-1">
-              <span className="text-[9px] text-slate-400 line-through">{money(precioAnterior)}</span>
-              <span className="rounded bg-rose-50 px-1 py-0.5 text-[8px] font-bold text-rose-600">-{descuento}%</span>
-            </div>
-          )}
+        <div className="mt-2 flex h-[38px] w-full shrink-0 flex-col items-center justify-center">
+          <p className="whitespace-nowrap text-[16px] font-extrabold leading-5 tracking-tight text-[#002455] sm:text-[18px]">{money(precioActual)}</p>
+          <div className="flex h-[12px] items-center gap-1">
+            {tieneDescuento ? (
+              <>
+                <span className="text-[9px] text-slate-400 line-through">{money(precioAnterior)}</span>
+                <span className="rounded bg-rose-50 px-1 py-0.5 text-[8px] font-bold text-rose-600">-{descuento}%</span>
+              </>
+            ) : <span className="invisible text-[9px]">Sin descuento</span>}
+          </div>
         </div>
 
         <Link href={href} aria-disabled={stock === 0}
           onClick={e => { if (stock === 0) e.preventDefault() }}
-          className={'mt-2 flex min-h-9 w-full items-center justify-center gap-2 rounded-lg px-2 text-[11px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#002455] focus-visible:ring-offset-2 sm:text-[12px] ' + (stock === 0 ? 'pointer-events-none bg-slate-100 text-slate-400' : 'bg-[#01B2B7] text-white hover:bg-[#009da2]')}>
+          className={'mt-2 flex h-9 w-full shrink-0 items-center justify-center gap-2 rounded-lg px-2 text-[11px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#002455] focus-visible:ring-offset-2 sm:text-[12px] ' + (stock === 0 ? 'pointer-events-none bg-slate-100 text-slate-400' : 'bg-[#01B2B7] text-white hover:bg-[#009da2]')}>
           <ShoppingCart className="h-3.5 w-3.5" aria-hidden="true" />
           {stock === 0 ? 'Agotado' : actionLabel}
         </Link>
         <Link href={'/comparar?p=' + ((product as any).slug || product.id)} aria-label={'Comparar ' + product.nombre}
-          className="mt-1.5 text-[10px] font-medium text-slate-500 underline underline-offset-2 hover:text-[#002455]">
+          className="mt-1.5 flex h-4 shrink-0 items-center text-[10px] font-medium text-slate-500 underline underline-offset-2 hover:text-[#002455]">
           Comparar
         </Link>
       </div>
