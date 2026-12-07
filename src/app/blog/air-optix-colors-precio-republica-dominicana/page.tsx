@@ -28,7 +28,7 @@ export default function Page() {
     <section id="precio">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precio Air Optix COLORS en RD — Julio 2026</h2>
       <div className="bg-pink-50 border-2 border-pink-200 rounded-2xl p-5 mb-4">
-        <div className="flex items-baseline gap-2"><span className="text-4xl font-black text-gray-900">RD$1,990</span><span className="text-gray-500 text-sm">caja de 2 lentes (1 par) — mensual</span></div>
+        <div className="flex items-baseline gap-2"><span className="text-4xl font-black text-gray-900"><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></span><span className="text-gray-500 text-sm">caja de 2 lentes (1 par) — mensual</span></div>
         <p className="text-xs text-gray-500 mt-1">Con y sin graduación · colores disponibles según inventario</p>
         <div className="flex gap-2 mt-4">
           <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="flex-1 bg-pink-600 text-white font-bold px-4 py-2.5 rounded-xl text-xs text-center hover:bg-pink-700 transition-colors">Comprar Air Optix COLORS →</Link>
