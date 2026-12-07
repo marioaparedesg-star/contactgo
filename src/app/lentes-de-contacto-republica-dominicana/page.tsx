@@ -16,11 +16,11 @@ import { ChevronRight, ShieldCheck, Truck, Award, Users, Clock, MapPin, CheckCir
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Lentes de Contacto en República Dominicana — Marcas Originales · ContactGo',
+  title: 'Óptica en línea: Lentes de Contacto en República Dominicana · ContactGo',
   description: 'Compra lentes de contacto originales en toda República Dominicana: Acuvue, Biofinity, Air Optix, Ultra, Precision1 y clariti. Entrega según el tipo de lente. Pago seguro con AZUL. Especialistas exclusivos en lentes de contacto.',
   alternates: { canonical: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana' },
   openGraph: {
-    title: 'Lentes de Contacto en República Dominicana — ContactGo®',
+    title: 'Óptica en línea: Lentes de Contacto en República Dominicana — ContactGo®',
     description: 'Tienda online especializada exclusivamente en lentes de contacto en RD. Marcas originales, entrega a domicilio, pago seguro.',
     url: 'https://www.contactgo.net/lentes-de-contacto-republica-dominicana',
     type: 'website',
