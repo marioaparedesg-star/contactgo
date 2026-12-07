@@ -71,16 +71,16 @@ export default function Page() {
           <h2 className="font-bold text-gray-900 text-lg mb-3">Precios oficiales del catálogo ContactGo</h2>
           <p className="text-sm text-gray-700 mb-3">Estos son ejemplos de precios vigentes tomados del catálogo activo. El importe aplicable a tu compra es el que aparece en la ficha del producto al momento de realizar el pedido.</p>
           <ul className="grid sm:grid-cols-2 gap-2 text-sm">
-            <li>1-DAY ACUVUE MOIST: <strong>RD$3,500</strong></li>
+            <li>1-DAY ACUVUE MOIST: <strong><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></strong></li>
             <li>ACUVUE OASYS: <strong>RD$3,500</strong></li>
-            <li>Avaira Vitality: <strong>RD$3,350</strong></li>
-            <li>Biofinity: <strong>RD$3,650</strong></li>
+            <li>Avaira Vitality: <strong><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></strong></li>
+            <li>Biofinity: <strong><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></strong></li>
             <li>AIR OPTIX HydraGlyde: <strong>RD$3,818</strong></li>
-            <li>AIR OPTIX COLORS: <strong>RD$1,990</strong></li>
+            <li>AIR OPTIX COLORS: <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong></li>
             <li>Biofinity Toric: <strong>RD$4,871</strong></li>
-            <li>ACUVUE OASYS for Astigmatism: <strong>RD$6,505</strong></li>
+            <li>ACUVUE OASYS for Astigmatism: <strong><PrecioVivo slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /></strong></li>
             <li>Biofinity Multifocal: <strong>RD$6,125</strong></li>
-            <li>Proclear Multifocal Toric: <strong>RD$12,213</strong></li>
+            <li>Proclear Multifocal Toric: <strong><PrecioVivo slug="proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" /></strong></li>
           </ul>
           <p className="text-xs text-gray-500 mt-3">Los precios de otros comercios varían según marca, presentación y disponibilidad. No publicamos comparaciones externas sin cotizaciones verificables.</p>
           <Link href="/catalogo" className="inline-block mt-3 text-sm font-semibold text-primary-700 hover:underline">Consultar catálogo completo →</Link>

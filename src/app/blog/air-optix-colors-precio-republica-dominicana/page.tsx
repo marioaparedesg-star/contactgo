@@ -24,7 +24,7 @@ export default function Page() {
       <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 7 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
-      <p>Los <strong>Air Optix® COLORS</strong> de Alcon son los lentes de contacto de color más vendidos del mundo — disponibles en ContactGo a <strong>RD$1,990</strong> la caja de 2 lentes (1 par). Con o sin graduación, en 12 colores.</p>
+      <p>Los <strong>Air Optix® COLORS</strong> de Alcon son los lentes de contacto de color más vendidos del mundo — disponibles en ContactGo a <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong> la caja de 2 lentes (1 par). Con o sin graduación, en 12 colores.</p>
     <section id="precio">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precio Air Optix COLORS en RD — Julio 2026</h2>
       <div className="bg-pink-50 border-2 border-pink-200 rounded-2xl p-5 mb-4">
