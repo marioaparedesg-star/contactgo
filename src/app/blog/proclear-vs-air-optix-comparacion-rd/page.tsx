@@ -7,7 +7,7 @@ const meta: BlogMeta = {
   slug: 'proclear-vs-air-optix-comparacion-rd',
   title: 'Proclear Sphere vs Air Optix HydraGlyde: disponibilidad actual en RD',
   h1: 'Proclear Sphere vs Air Optix: diferencias y disponibilidad actual',
-  description: 'Proclear Sphere está archivado y no aparece en el catálogo activo. Conoce sus características y consulta Air Optix HydraGlyde, disponible en ContactGo a RD$3,818.',
+ description: 'Proclear Sphere está archivado y no aparece en el catálogo activo. Conoce sus características y consulta Air Optix HydraGlyde, disponible en ContactGo a.',
   publishedAt: '2026-09-04',
   readMinutes: 7,
   category: 'Comparativas',

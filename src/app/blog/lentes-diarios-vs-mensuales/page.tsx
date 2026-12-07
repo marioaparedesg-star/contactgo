@@ -45,7 +45,7 @@ export default function Page() {
             "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Son mejores los lentes diarios o mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de tu estilo de vida. Los diarios son más higiénicos y convenientes (no necesitan limpieza), ideales para uso 4-5 días por semana o personas con alergias. Los mensuales tienen menor coste diario y son ideales para uso diario intensivo." } },
-              { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre RD$3,390–3,500 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan RD$3,650 por 6 meses por ojo. Los diarios suelen requerir más cajas; los mensuales requieren solución y cuidados adecuados." } },
+ { "@type": "Question", "name": "¿Cuánto más cuestan los lentes diarios vs los mensuales?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo, los lentes diarios cuestan entre–3,500 por caja de 30 (1 mes por ojo), mientras que los mensuales como Biofinity cuestan por 6 meses por ojo. Los diarios suelen requerir más cajas; los mensuales requieren solución y cuidados adecuados." } },
               { "@type": "Question", "name": "¿Los lentes diarios son más saludables?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en general. Al usar un lente nuevo cada día, eliminamos la acumulación de depósitos de proteínas y bacterias. Son especialmente recomendados para personas con alergias, ojos secos o tendencia a infecciones." } }
             ]
           },

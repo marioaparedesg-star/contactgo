@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys Astigmatism precio en RD 2026 — ContactGo',
-  description: 'Precio de ACUVUE Oasys for Astigmatism en República Dominicana: RD$6,505 la caja de 6. También 1-DAY ACUVUE Moist Astig. Elaboración de 25 a 45 días. Originales J&J.',
+ description: 'Precio de ACUVUE Oasys for Astigmatism en República Dominicana: caja de 6. También 1-DAY ACUVUE Moist Astig. Elaboración de 25 a 45 días. Originales J&J.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-oasys-for-astigmatism-precio-rd' },
   openGraph: {
     type: 'article',
