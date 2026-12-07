@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'bausch-lomb-ultra-vs-acuvue-oasys-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Bausch+Lomb ULTRA®</th><th>ACUVUE® Oasys®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,750</td><td>RD$3,500</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td><td>RD$3,500</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año</td><td>12 (una por mes)</td><td>24 (dos por mes)</td></tr>
           <tr><td>Tecnología destacada</td><td>MoistureSeal®</td><td>HYDRACLEAR® Plus</td></tr>

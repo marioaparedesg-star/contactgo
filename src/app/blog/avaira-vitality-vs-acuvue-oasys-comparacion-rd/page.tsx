@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'avaira-vitality-vs-acuvue-oasys-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>ACUVUE® Oasys®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,500</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></td><td>RD$3,500</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>
           <tr><td>Cajas necesarias al año (aprox.)</td><td>9</td><td>9</td></tr>
           <tr><td>Frecuencia de reemplazo</td><td>Quincenal</td><td>Quincenal</td></tr>

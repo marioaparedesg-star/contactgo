@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'proclear-vs-biofinity-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Proclear® Sphere</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>No disponible: producto archivado</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td>No disponible: producto archivado</td><td><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>PC Technology™</td><td>Aquaform Technology</td></tr>
           <tr><td>Enfoque principal</td><td>Comodidad en ojo seco</td><td>Comodidad general + oxígeno</td></tr>
