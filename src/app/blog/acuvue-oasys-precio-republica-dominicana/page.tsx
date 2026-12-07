@@ -4,6 +4,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys precio en República Dominicana 2026',
@@ -354,7 +355,7 @@ export default function Page() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana"
               className="inline-flex items-center justify-center gap-2 bg-red-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-red-700 transition-colors text-sm">
-              Comprar ACUVUE Oasys — RD$3,500 →
+              Comprar ACUVUE Oasys — <PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /> →
             </Link>
             <Link href="/marca/acuvue" className="inline-flex items-center justify-center gap-2 bg-white border border-red-200 text-red-600 font-bold px-6 py-3 rounded-xl hover:bg-red-50 transition-colors text-sm">
               Ver todos los modelos ACUVUE

@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'Lentes multifocales precio en RD 2026 — Guía completa',
@@ -69,29 +70,29 @@ export default function Page() {
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Biofinity® Multifocal 6u</p><p className="text-xs text-gray-500">Más vendido</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$6,125</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">ACUVUE® OASYS® Multifocal 6u</p><p className="text-xs text-gray-500">Quincenal J&J</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$5,900</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="acuvue-oasys-multifocal-lentes-contacto-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">AIR OPTIX® HydraGlyde® Multifocal 6u</p><p className="text-xs text-gray-500">Mensual Alcon</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$6,882</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             
             <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">clariti® 1 day multifocal 30u</p><p className="text-xs text-gray-500">Diario accesible</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,450</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</p><p className="text-xs text-gray-500">Multifocal mensual</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$4,750</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             
             <Link href="/producto/proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" className="flex items-center justify-between p-4 border-2 border-teal-100 rounded-2xl hover:border-teal-300 hover:shadow-sm transition-all group bg-teal-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Proclear® Multifocal Toric 6u</p><p className="text-xs text-gray-500">Multi + astigmatismo</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$12,213</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
           <p className="text-[11px] text-gray-400 text-center">*Multifocales estándar: 1 a 5 días · Proclear Multifocal Toric: elaboración de 25 a 45 días</p>

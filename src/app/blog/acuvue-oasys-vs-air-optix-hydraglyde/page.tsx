@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys vs Air Optix HydraGlyde 2026 — ¿Cuál elegir?',
@@ -120,7 +121,7 @@ export default function Page() {
                 <p className="text-xs font-bold text-red-600 mb-1">Johnson & Johnson</p>
                 <p className="font-bold text-gray-900">ACUVUE® Oasys® 6u</p>
                 <p className="text-xs text-gray-500 mt-0.5">Quincenal · 14 días</p>
-                <p className="text-2xl font-black text-gray-900 mt-2">RD$3,500</p>
+                <p className="text-2xl font-black text-gray-900 mt-2"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></p>
                 <p className="text-xs text-gray-500">Quincenal</p>
                 <p className="text-xs text-red-600 font-semibold mt-2">Ver producto →</p>
               </Link>
@@ -128,7 +129,7 @@ export default function Page() {
                 <p className="text-xs font-bold text-teal-600 mb-1">Alcon</p>
                 <p className="font-bold text-gray-900">Air Optix® HydraGlyde® 6u</p>
                 <p className="text-xs text-gray-500 mt-0.5">Mensual · 30 días</p>
-                <p className="text-2xl font-black text-gray-900 mt-2">RD$3,818</p>
+                <p className="text-2xl font-black text-gray-900 mt-2"><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></p>
                 <p className="text-xs text-gray-500">Mensual</p>
                 <p className="text-xs text-teal-600 font-semibold mt-2">Ver producto →</p>
               </Link>

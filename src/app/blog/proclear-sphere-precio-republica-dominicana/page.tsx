@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: 'Proclear® Sphere: disponibilidad y alternativas en ContactGo', description: 'Proclear Sphere está archivado y no forma parte del catálogo activo de ContactGo. Consulta alternativas CooperVision disponibles y sus precios vigentes.',
   robots: { index: false, follow: true },
@@ -33,8 +34,8 @@ export default function Page() {
 </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Alternativas CooperVision disponibles</h2>
 <div className="space-y-2">
-<Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Biofinity 6u</span><span className="font-black">RD$3,650</span></Link>
-<Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Avaira Vitality 6u</span><span className="font-black">RD$3,350</span></Link>
+<Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Biofinity 6u</span><span className="font-black"><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></span></Link>
+<Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3"><span className="font-semibold">Avaira Vitality 6u</span><span className="font-black"><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></span></Link>
 </div></section>
       <section id="faq">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-5">Preguntas frecuentes</h2>
