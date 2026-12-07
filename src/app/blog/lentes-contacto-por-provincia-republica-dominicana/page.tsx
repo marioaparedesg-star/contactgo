@@ -36,6 +36,7 @@ export default function Page() {
       <p>Revisado por el Equipo de Oftalmólogos de ContactGo.</p>
       <h2>Costo de envío por provincia</h2>
       <p>Distrito Nacional y los municipios del Gran Santo Domingo pagan <strong>RD$250</strong>. El resto del país paga <strong>RD$350</strong>.</p>
+      <p>Los municipios del Gran Santo Domingo son: Santo Domingo Este, Santo Domingo Oeste, Santo Domingo Norte, Boca Chica, Los Alcarrizos, Pedro Brand y San Antonio de Guerra.</p>
       <h2>Plazos de entrega (iguales en todo el país)</h2>
       <ul className="list-disc pl-5">
         <li>Lentes esféricos: 24 a 72 horas.</li>
