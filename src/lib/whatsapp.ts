@@ -26,7 +26,7 @@ export function normalizePhone(phone: string): string {
 
 // ─── Interruptor de pausa (2026-10-07, a pedido explícito de Mario) ───
 // Bloquea TODO mensaje saliente hacia clientes hasta que él mismo lo
-// reactive — el número de Mario (809-694-2268) queda exento a propósito,
+// reactive — el número de Mario (809) 694-2268) queda exento a propósito,
 // para que él nunca se quede sin sus propias notificaciones de admin.
 // Se revisa una sola vez por request y se cachea 30s para no golpear la
 // base de datos en cada envío dentro del mismo lote de un cron.
