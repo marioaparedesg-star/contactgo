@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: 'ACUVUE® 2: disponibilidad y alternativas en ContactGo', description: 'ACUVUE 2 está archivado y no forma parte del catálogo activo de ContactGo. Consulta las alternativas ACUVUE disponibles y sus precios vigentes.',
   robots: { index: false, follow: true },
@@ -38,7 +39,7 @@ export default function Page() {
           <span className="font-semibold">ACUVUE® OASYS 6u</span><span className="font-black">RD$3,500</span>
         </Link>
         <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3">
-          <span className="font-semibold">1-DAY ACUVUE® MOIST 30u</span><span className="font-black">RD$3,500</span>
+          <span className="font-semibold">1-DAY ACUVUE® MOIST 30u</span><span className="font-black"><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></span>
         </Link>
       </div>
     </section>

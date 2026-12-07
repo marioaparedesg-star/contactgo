@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: 'Air Optix COLORS precio en República Dominicana 2026 — ContactGo', description: 'Precio de Air Optix COLORS en República Dominicana: RD$1,990 la caja de 2. Con y sin graduación. colores disponibles según inventario. Alcon certificados. Entrega estimada en 24 a 48 horas.',
   alternates: { canonical: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana' },
@@ -23,7 +24,7 @@ export default function Page() {
       <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · 7 min · Julio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
-      <p>Los <strong>Air Optix® COLORS</strong> de Alcon son los lentes de contacto de color más vendidos del mundo — disponibles en ContactGo a <strong>RD$1,990</strong> la caja de 2 lentes (1 par). Con o sin graduación, en 12 colores.</p>
+      <p>Los <strong>Air Optix® COLORS</strong> de Alcon son los lentes de contacto de color más vendidos del mundo — disponibles en ContactGo a <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong> la caja de 2 lentes (1 par). Con o sin graduación, en 12 colores.</p>
     <section id="precio">
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Precio Air Optix COLORS en RD — Julio 2026</h2>
       <div className="bg-pink-50 border-2 border-pink-200 rounded-2xl p-5 mb-4">
@@ -73,7 +74,7 @@ export default function Page() {
       </div>
     </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega en 24 a 48 horas</h2>
-        <div className="space-y-2">            <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix COLORS 2u</p><p className="text-xs text-gray-500">Color con/sin graduación — mensual</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$1,990</span></Link>
+        <div className="space-y-2">            <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix COLORS 2u</p><p className="text-xs text-gray-500">Color con/sin graduación — mensual</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></span></Link>
             </div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
       </section>

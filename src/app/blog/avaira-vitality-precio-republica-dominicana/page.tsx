@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'Avaira Vitality precio en República Dominicana 2026 — ContactGo',
@@ -74,7 +75,7 @@ export default function Page() {
             <table className="w-full text-sm border-collapse">
               <thead><tr className="bg-green-50"><th className="p-3 text-left border border-gray-100 font-bold">Producto</th><th className="p-3 text-center border border-gray-100 font-bold">Tipo</th><th className="p-3 text-right border border-gray-100 font-bold">Precio RD$</th></tr></thead>
               <tbody>
-                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="text-primary-600 font-medium hover:underline">Avaira Vitality® 6u</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Esférico quincenal</td><td className="p-3 border border-gray-100 text-right font-black" >RD$3,350</td></tr>
+                <tr className="bg-white"><td className="p-3 border border-gray-100"><Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="text-primary-600 font-medium hover:underline">Avaira Vitality® 6u</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Esférico quincenal</td><td className="p-3 border border-gray-100 text-right font-black" ><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
                 <tr className="bg-gray-50"><td className="p-3 border border-gray-100"><Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="text-primary-600 font-medium hover:underline">Avaira Vitality® Toric 6u</Link></td><td className="p-3 border border-gray-100 text-center text-gray-500">Tórico quincenal</td><td className="p-3 border border-gray-100 text-right font-black">RD$4,326</td></tr>
               </tbody>
             </table>
@@ -130,9 +131,9 @@ export default function Page() {
           <section id="productos">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Esférico: 24 a 72 horas en todo el país · Tórico: elaboración de 25 a 45 días</h2>
             <div className="space-y-2">
-            <Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® 6u</p><p className="text-xs text-gray-500">Esférico quincenal CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3" >RD$3,350</span></Link>
+            <Link href="/producto/avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® 6u</p><p className="text-xs text-gray-500">Esférico quincenal CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3" ><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></span></Link>
             <Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Avaira Vitality® Toric 6u</p><p className="text-xs text-gray-500">Tórico quincenal para astigmatismo</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$4,326</span></Link>
-            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity® 6u</p><p className="text-xs text-gray-500">Mensual premium CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,650</span></Link>
+            <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity® 6u</p><p className="text-xs text-gray-500">Mensual premium CooperVision</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></span></Link>
             </div>
             <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
           </section>

@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: 'Contact Lenses Punta Cana | ContactGo Dominican Republic', description: 'Buy ACUVUE, Biofinity and Air Optix contact lenses in Punta Cana. Spherical lenses have an estimated delivery of 24-72 hours; other product types have category-specific delivery estimates. Secure payment and authorized distribution channels.',
   alternates: { canonical: 'https://www.contactgo.net/blog/contact-lenses-punta-cana-hotel-delivery' },
@@ -64,7 +65,7 @@ export default function Page() {
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Available now — spherical lenses: 24-72h</h2>
         <div className="space-y-2">
           <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE Oasys 6u</p><p className="text-xs text-gray-500">Most popular worldwide</p></div><span className="font-black text-gray-900 text-sm">RD$3,500</span></Link>
-          <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity 6u</p><p className="text-xs text-gray-500">Monthly · CooperVision</p></div><span className="font-black text-gray-900 text-sm">RD$3,650</span></Link>
+          <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Biofinity 6u</p><p className="text-xs text-gray-500">Monthly · CooperVision</p></div><span className="font-black text-gray-900 text-sm"><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></span></Link>
           <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix HydraGlyde 6u</p><p className="text-xs text-gray-500">Monthly · Alcon</p></div><span className="font-black text-gray-900 text-sm">RD$3,818</span></Link>
         </div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">View full catalog →</Link>

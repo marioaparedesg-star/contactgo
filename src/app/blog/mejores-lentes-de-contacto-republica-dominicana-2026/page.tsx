@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'mejores-lentes-de-contacto-republica-dominicana-2026',
@@ -86,7 +87,7 @@ export default function Page() {
       <h3>Si tienes ojos secos o vives con aire acondicionado</h3>
 
       <h3>Si buscas la opción más económica sin sacrificar calidad</h3>
-      <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong>RD$3,350</strong>. Calidad muy buena para su precio.</p>
+      <p><strong>Avaira Vitality</strong> (CooperVision) — lente quincenal. Caja de 6 desde <strong><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></strong>. Calidad muy buena para su precio.</p>
 
       <h3>Si tienes graduación alta (más de -6.00)</h3>
       <p><strong>Biofinity XR</strong> — cubre rangos ampliados hasta ±15.00 esférico. Muchas marcas no llegan a esas graduaciones. El plazo de entrega de la versión esférica se estima en 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; las graduaciones especiales se confirman según disponibilidad.</p>

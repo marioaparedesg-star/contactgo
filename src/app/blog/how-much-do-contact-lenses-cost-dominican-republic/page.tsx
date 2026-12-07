@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'how-much-do-contact-lenses-cost-dominican-republic',
@@ -52,7 +53,7 @@ export default function Page() {
       <p>Similarly priced above standard spherical, typically <strong>RD$4,450 to RD$12,213</strong> depending on brand and whether it\u2019s combined with astigmatism correction.</p>
 
       <h2>Cosmetic color lenses</h2>
-      <p>AIR OPTIX Colors, available with or without prescription, typically runs around <strong>RD$1,990</strong> per box.</p>
+      <p>AIR OPTIX Colors, available with or without prescription, typically runs around <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong> per box.</p>
 
       <h2>Solution and accessories</h2>
       <p>Multipurpose solutions in the current catalog range from <strong>RD$650 to RD$1,200</strong>.</p>
