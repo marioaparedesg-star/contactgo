@@ -32,6 +32,15 @@ const ALLOWED_ORIGINS = ['https://www.contactgo.net', 'https://www.contactgo.net
 
 export async function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl
+  // Dominio canónico: sin www redirige a www (301), para una sola versión del sitio en buscadores.
+  const host = req.headers.get('host') ?? ''
+  if (host === 'contactgo.net' || host.startsWith('contactgo.net:')) {
+    const destino = req.nextUrl.clone()
+    destino.host = 'www.contactgo.net'
+    destino.protocol = 'https:'
+    destino.port = ''
+    return NextResponse.redirect(destino, 301)
+  }
   const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown'
   const origin = req.headers.get('origin') ?? ''
 
