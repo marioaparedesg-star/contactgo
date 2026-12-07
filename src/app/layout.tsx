@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
     title: 'ContactGo',
   },
-  description: 'ContactGo — Compra lentes de contacto en República Dominicana. ACUVUE, Air Optix, Biofinity y más. Entrega estimada según tipo de lente y destino.',
+  description: 'ContactGo, óptica en línea de lentes de contacto en República Dominicana. ACUVUE, Air Optix, Biofinity y más. Entrega según tipo de lente y destino.',
   authors: [{ name: 'ContactGo', url: 'https://www.contactgo.net' }],
   creator: 'ContactGo',
   publisher: 'ContactGo',
