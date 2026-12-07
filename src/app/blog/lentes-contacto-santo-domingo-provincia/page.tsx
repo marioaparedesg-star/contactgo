@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'Lentes de contacto en Santo Domingo (provincia) — Entrega a domicilio 2026 — ContactGo',
@@ -81,7 +82,7 @@ export default function Page() {
               {MARCAS.map(m => (
                 <a key={m.slug} href={`/producto/${m.slug}`} className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group">
                   <div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">{m.nombre}</p><p className="text-xs text-gray-500">{m.tipo}</p></div>
-                  <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900 text-sm">{m.precio}</p><p className="text-[11px] text-primary-600">Ver →</p></div>
+                  <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900 text-sm"><PrecioVivo slug={m.slug} /></p><p className="text-[11px] text-primary-600">Ver →</p></div>
                 </a>
               ))}
             </div>
@@ -103,6 +104,11 @@ export default function Page() {
                 </div>
               ))}
             </div>
+          </section>
+
+          <section className="my-8 rounded-2xl border border-teal-100 bg-teal-50 p-5">
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-2">Envío en esta zona</h2>
+            <p className="text-gray-700 text-sm leading-relaxed">Costo de envío: <strong>RD$350</strong>. Los municipios de la provincia de Santo Domingo fuera del Gran Santo Domingo pagan RD$350 de envío. Los plazos dependen del tipo de lente.</p>
           </section>
 
           <section>
