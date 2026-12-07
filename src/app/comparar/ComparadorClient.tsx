@@ -249,7 +249,7 @@ export default function ComparadorClient({ productos }: { productos: Producto[] 
                     onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
                   >
                     <div style={{ width: 36, height: 36, background: '#F5F5F7', borderRadius: 10, position: 'relative', overflow: 'hidden', flexShrink: 0 }}>
-                      {p.imagen_url && <Image src={p.imagen_url} alt="" fill className="object-contain p-1" unoptimized />}
+                      {p.imagen_url && <Image src={p.imagen_url} alt={p.nombre} fill className="object-contain p-1" unoptimized />}
                     </div>
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <p style={{ fontSize: 13, fontWeight: 600, color: '#1D1D1F', margin: 0, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.nombre}</p>
