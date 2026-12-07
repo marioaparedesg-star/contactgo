@@ -11,7 +11,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.contactgo.net/envios-y-entregas' },
   title: 'Envíos y Entregas | ContactGo — Lentes de Contacto RD',
-  description: 'Información sobre envíos y entregas en República Dominicana. Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. Color: 24 a 48 horas. Multifocales: 1 a 5 días. Tóricos: elaboración de 25 a 45 días. Soluciones y gotas: entrega de 24 a 48 horas.',
+  description: 'Información sobre envíos y entregas en República Dominicana. Esféricos: 24 a 72 horas en todo el país. Color: 24 a 48 horas. Multifocales: 1 a 5 días. Tóricos: elaboración de 25 a 45 días. Soluciones y gotas: entrega de 24 a 48 horas.',
 }
 
 export default function EnviosPage() {
@@ -32,7 +32,7 @@ export default function EnviosPage() {
             <p className="text-gray-500 text-sm mb-4">Los plazos dependen del tipo de lente y del destino. Son estimaciones sujetas al horario de corte, fines de semana y feriados.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
-                <p className="font-bold text-green-800 text-lg mb-1">Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior</p>
+                <p className="font-bold text-green-800 text-lg mb-1">Esféricos: 24 a 72 horas en todo el país</p>
                 <p className="text-green-700 text-sm font-semibold mb-2">Lentes esféricos</p>
                 <p className="text-gray-600 text-sm">Lentes esféricos: entrega en 24 a 72 horas en todo el país.</p>
               </div>
@@ -116,7 +116,7 @@ export default function EnviosPage() {
               </div>
               <div className="bg-white border border-gray-100 rounded-2xl p-4 shadow-sm text-center">
                 <ShieldCheck className="w-10 h-10 text-primary-600 mx-auto mb-2" strokeWidth={1.8} />
-                <p className="font-bold text-gray-900 text-sm mb-1">Pago 100% seguro</p>
+                <p className="font-bold text-gray-900 text-sm mb-1">Pago seguro</p>
                 <p className="text-gray-500 text-xs">Tecnología 3D Secure. ContactGo no almacena datos de tu tarjeta.</p>
               </div>
             </div>

@@ -1096,7 +1096,7 @@ export default function CheckoutPage() {
 
                     <div className="flex items-center justify-center gap-1.5 text-[11px] text-gray-500">
                       <ShieldCheck className="w-3.5 h-3.5" strokeWidth={2} />
-                      <span>Pago 100% seguro · SSL · 3D Secure · ContactGo no almacena datos de tarjetas</span>
+                      <span>Pago seguro · SSL · 3D Secure · ContactGo no almacena datos de tarjetas</span>
                     </div>
 
                   </div>
