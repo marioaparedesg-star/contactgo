@@ -108,7 +108,14 @@ export default function Page() {
 
           <section className="my-8 rounded-2xl border border-teal-100 bg-teal-50 p-5">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-2">Envío en esta zona</h2>
-            <p className="text-gray-700 text-sm leading-relaxed">Costo de envío: <strong>RD$250</strong>. Distrito Nacional y el Gran Santo Domingo pagan RD$250 de envío. Los plazos dependen del tipo de lente.</p>
+            <p className="text-gray-700 text-sm leading-relaxed">Costo de envío en Distrito Nacional y Santo Domingo: <strong>RD$250</strong>. Al resto del país: <strong>RD$350</strong>.</p>
+            <ul className="mt-3 text-sm text-gray-700 space-y-1 list-disc pl-5">
+              <li>Lentes esféricos: <strong>24 a 72 horas</strong>.</li>
+              <li>Lentes de color: <strong>24 a 48 horas</strong>.</li>
+              <li>Lentes multifocales: <strong>1 a 5 días</strong>.</li>
+              <li>Lentes tóricos (bajo pedido): <strong>25 a 45 días</strong>.</li>
+            </ul>
+            <p className="mt-3 text-sm text-gray-700">Guías relacionadas: <Link href="/blog/comprar-lentes-contacto-online-republica-dominicana" className="text-teal-700 underline">cómo comprar online</Link>, <Link href="/blog/como-leer-receta-optica-rd" className="text-teal-700 underline">cómo leer tu receta</Link> y <Link href="/blog/acuvue-oasys-precio-republica-dominicana" className="text-teal-700 underline">precio de ACUVUE OASYS</Link>.</p>
           </section>
 
           <section>
