@@ -41,7 +41,7 @@ export default function Page() {
       <p>A box of 30 (roughly one month of daily wear per eye) typically runs <strong>RD$3,390\u20133,500</strong>, depending on brand. Popular options in this range include PRECISION1, clariti 1 day, and 1-DAY ACUVUE Moist.</p>
 
       <h2>Biweekly lenses</h2>
-      <p>A box of 6 (about six weeks of wear for both eyes with biweekly replacement) typically runs <strong>RD$3,500</strong> for standard spherical prescriptions, such as ACUVUE Oasys.</p>
+      <p>A box of 6 (about six weeks of wear for both eyes with biweekly replacement) typically runs <strong><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></strong> for standard spherical prescriptions, such as ACUVUE Oasys.</p>
 
       <h2>Monthly lenses</h2>
       <p>A box of 6 (about 3 months of wear with monthly replacement) ranges from <strong>RD$3,650 to RD$4,261</strong> depending on brand — Biofinity starts at RD$3,650 and Biofinity XR reaches RD$4,261. Avaira Vitality is biweekly, not monthly, at RD$3,350 per box.</p>

@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'bausch-lomb-ultra-vs-biofinity-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Bausch+Lomb ULTRA®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,750</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td><td><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (samfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Tecnología destacada</td><td>MoistureSeal®</td><td>Aquaform Technology</td></tr>

@@ -109,7 +109,7 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Más vendido</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$6,125</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="font-medium text-primary-600 hover:underline text-sm">ACUVUE® OASYS® Multifocal 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Quincenal J&J</span></td>
@@ -122,11 +122,11 @@ export default function Page() {
               
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day multifocal 30u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Diario accesible</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,450</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</Link><span className="ml-2 text-[10px] bg-teal-50 text-teal-600 px-1.5 py-0.5 rounded-full font-bold">Mensual</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,750</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" /></td>
               </tr>
               
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">

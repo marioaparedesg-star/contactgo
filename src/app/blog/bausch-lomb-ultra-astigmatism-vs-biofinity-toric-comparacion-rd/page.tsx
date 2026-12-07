@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'bausch-lomb-ultra-astigmatism-vs-biofinity-toric-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Bausch+Lomb ULTRA® for Astigmatism</th><th>Biofinity® Toric</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$4,500</td><td>RD$4,871</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" /></td><td><PrecioVivo slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Diseño de estabilización</td><td>Sistema de eje digital de alta definición</td><td>Diseño Optimized Toric</td></tr>
           <tr><td>Tecnología de hidratación</td><td>MoistureSeal®</td><td>Aquaform Technology</td></tr>

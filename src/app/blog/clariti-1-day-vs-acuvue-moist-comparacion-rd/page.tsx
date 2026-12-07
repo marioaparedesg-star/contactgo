@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'clariti-1-day-vs-acuvue-moist-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>clariti® 1 day</th><th>1-DAY ACUVUE® MOIST®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (30 lentes)</td><td>RD$3,418</td><td>RD$3,500</td></tr>
+          <tr><td>Precio (30 lentes)</td><td><PrecioVivo slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></td><td><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>Johnson &amp; Johnson Vision</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (somofilcon A)</td><td>Etafilcon A + LACREON®</td></tr>
           <tr><td>Tecnología de hidratación</td><td>Alto contenido de agua natural</td><td>LACREON® (retención de humedad)</td></tr>
