@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: '¿Puedo usar lentes de contacto en el embarazo? — Guía 2026', description: '¿Los lentes de contacto son seguros durante el embarazo? Qué cambios esperar en tu visión, qué lentes son más cómodos y cuándo consultar al médico. Guía médica 2026.',
   alternates: { canonical: 'https://www.contactgo.net/blog/lentes-contacto-embarazo-republica-dominicana' },
@@ -70,8 +71,8 @@ export default function Page() {
         </section>
           <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo</h2>
             <div className="space-y-2">
-            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE® Oasys® 6u</p><p className="text-xs text-gray-500">Quincenal · HYDRACLEAR Plus</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,500</span></Link>
-            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix® HydraGlyde® 6u</p><p className="text-xs text-gray-500">Mensual · Hidratación 16h</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$3,818</span></Link>
+            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE® Oasys® 6u</p><p className="text-xs text-gray-500">Quincenal · HYDRACLEAR Plus</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
+            <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix® HydraGlyde® 6u</p><p className="text-xs text-gray-500">Mensual · Hidratación 16h</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></span></Link>
             <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Advanced</p><p className="text-xs text-gray-500">Gotas · Compatible con lentes</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$1,000</span></Link>
             </div><Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
           </section>

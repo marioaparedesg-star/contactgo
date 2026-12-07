@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'Opti-Free Puremoist precio en RD 2026 — ContactGo',
@@ -69,15 +70,15 @@ export default function Page() {
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/opti-free-puremoist-solucion-multiproposito-dominicana" className="flex items-center justify-between p-4 border-2 border-blue-100 rounded-2xl hover:border-blue-300 hover:shadow-sm transition-all group bg-blue-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Opti-Free Puremoist 90ml</p><p className="text-xs text-gray-500">Para llevar</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$650</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="opti-free-puremoist-solucion-multiproposito-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/dream-eye-solucion-lentes-contacto-dominicana" className="flex items-center justify-between p-4 border-2 border-blue-100 rounded-2xl hover:border-blue-300 hover:shadow-sm transition-all group bg-blue-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Dream Eye Solución 80ml</p><p className="text-xs text-gray-500">Alternativa accesible</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$650</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="dream-eye-solucion-lentes-contacto-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/prolub-hyfresh-solucion-multiproposito-dominicana" className="flex items-center justify-between p-4 border-2 border-blue-100 rounded-2xl hover:border-blue-300 hover:shadow-sm transition-all group bg-blue-50/20">
               <div><p className="font-bold text-gray-900 text-sm">Prolub Hyfresh 60ml</p><p className="text-xs text-gray-500">Alta hidratación</p></div>
-              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900">RD$900</p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
+              <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="prolub-hyfresh-solucion-multiproposito-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
 
           <p className="text-[11px] text-gray-400 text-center">Entrega de 24 a 48 horas · Precio del catálogo vigente en diciembre de 2026</p>

@@ -2,6 +2,7 @@ export const revalidate = 86400
 
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'Lentes de Contacto para Niños y Adolescentes en RD — ¿A qué edad? — ContactGo',
@@ -106,7 +107,7 @@ export default function Page() {
               <span className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center text-lg">👁️</span>
               <div>
                 <p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST®</p>
-                <p className="text-xs text-gray-500">Diario · El más recomendado para principiantes · RD$3,500</p>
+                <p className="text-xs text-gray-500">Diario · El más recomendado para principiantes · <PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></p>
               </div>
               <span className="ml-auto text-primary-600 font-bold text-sm">Ver →</span>
             </Link>

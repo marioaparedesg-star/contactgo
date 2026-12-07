@@ -36,7 +36,7 @@ export default function Page() {
       <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Alternativas ACUVUE disponibles</h2>
       <div className="space-y-2">
         <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3">
-          <span className="font-semibold">ACUVUE® OASYS 6u</span><span className="font-black">RD$3,500</span>
+          <span className="font-semibold">ACUVUE® OASYS 6u</span><span className="font-black"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span>
         </Link>
         <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-3">
           <span className="font-semibold">1-DAY ACUVUE® MOIST 30u</span><span className="font-black"><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></span>
