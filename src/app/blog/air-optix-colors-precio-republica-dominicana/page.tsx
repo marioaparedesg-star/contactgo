@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: 'Air Optix COLORS precio en República Dominicana 2026 — ContactGo', description: 'Precio de Air Optix COLORS en República Dominicana: RD$1,990 la caja de 2. Con y sin graduación. colores disponibles según inventario. Alcon certificados. Entrega estimada en 24 a 48 horas.',
   alternates: { canonical: 'https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana' },
@@ -73,7 +74,7 @@ export default function Page() {
       </div>
     </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega en 24 a 48 horas</h2>
-        <div className="space-y-2">            <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix COLORS 2u</p><p className="text-xs text-gray-500">Color con/sin graduación — mensual</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">RD$1,990</span></Link>
+        <div className="space-y-2">            <Link href="/producto/air-optix-colors-lentes-contacto-color-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix COLORS 2u</p><p className="text-xs text-gray-500">Color con/sin graduación — mensual</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></span></Link>
             </div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
       </section>

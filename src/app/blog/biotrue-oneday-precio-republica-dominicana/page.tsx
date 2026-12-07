@@ -3,6 +3,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 export const metadata: Metadata = {
   title: 'Biotrue ONEday: disponibilidad y alternativas en ContactGo', description: 'Biotrue ONEday ya no forma parte del catálogo activo de ContactGo. Consulta las alternativas diarias disponibles y sus precios vigentes.',
   alternates: { canonical: 'https://www.contactgo.net/blog/biotrue-oneday-precio-republica-dominicana' },
@@ -26,10 +27,10 @@ export default function Page() {
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Alternativas diarias en el catálogo activo</h2>
       <div className="space-y-3">
         <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-4 hover:border-primary-200">
-          <span className="font-semibold">1-DAY ACUVUE MOIST 30u</span><span className="font-black">RD$3,500</span>
+          <span className="font-semibold">1-DAY ACUVUE MOIST 30u</span><span className="font-black"><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></span>
         </Link>
         <Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="flex items-center justify-between rounded-xl border border-gray-100 p-4 hover:border-primary-200">
-          <span className="font-semibold">clariti 1 day 30u</span><span className="font-black">RD$3,418</span>
+          <span className="font-semibold">clariti 1 day 30u</span><span className="font-black"><PrecioVivo slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></span>
         </Link>
       </div>
       <p className="text-sm text-gray-500 mt-3">La elección del lente debe corresponder a tu prescripción y adaptación profesional. Confirma siempre los parámetros en la ficha del producto.</p>

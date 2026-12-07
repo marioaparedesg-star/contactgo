@@ -4,6 +4,7 @@ import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'Proclear Multifocal en RD: disponibilidad y alternativas actuales — ContactGo',
@@ -88,23 +89,23 @@ export default function Page() {
             <div className="space-y-3">
               <Link href="/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>Biofinity Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,125</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia <PrecioVivo slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></p>
               </Link>
               <Link href="/producto/acuvue-oasys-multifocal-lentes-contacto-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>ACUVUE OASYS Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal quincenal · precio de catálogo de referencia RD$5,900</p>
+                <p className="text-sm text-gray-500">Multifocal quincenal · precio de catálogo de referencia <PrecioVivo slug="acuvue-oasys-multifocal-lentes-contacto-dominicana" /></p>
               </Link>
               <Link href="/producto/air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>AIR OPTIX HydraGlyde Multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$6,882</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia <PrecioVivo slug="air-optix-hydraglyde-multifocal-lentes-presbicia-dominicana" /></p>
               </Link>
               <Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>clariti 1 day multifocal</strong>
-                <p className="text-sm text-gray-500">Multifocal diario · precio de catálogo de referencia RD$4,450</p>
+                <p className="text-sm text-gray-500">Multifocal diario · precio de catálogo de referencia <PrecioVivo slug="clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" /></p>
               </Link>
               <Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="block border border-gray-200 rounded-xl p-4 hover:border-primary-300">
                 <strong>Bausch+Lomb ULTRA for Presbyopia</strong>
-                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia RD$4,750</p>
+                <p className="text-sm text-gray-500">Multifocal mensual · precio de catálogo de referencia <PrecioVivo slug="bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" /></p>
               </Link>
             </div>
           </section>
