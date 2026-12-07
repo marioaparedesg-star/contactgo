@@ -9,6 +9,7 @@ import { Toaster } from 'react-hot-toast'
 import WelcomePopup from '@/components/ui/WelcomePopup'
 import ScrollToTop from '@/components/ui/ScrollToTop'
 import ReferralTracker from '@/components/ui/ReferralTracker'
+import PWARegister from '@/components/ui/PWARegister'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.contactgo.net'),
@@ -224,12 +225,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         
 
         <meta name="facebook-domain-verification" content="521fb5uvf0p1bbtgc59jz9j7fumekg" />
-        {/* Google AdSense — código de verificación del sitio */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9458553818654665"
-          crossOrigin="anonymous"
-        />
+        {/* Verificación de AdSense sin cargar el proveedor antes del consentimiento. */}
+        <meta name="google-adsense-account" content="ca-pub-9458553818654665" />
         <meta name="theme-color" content="#002455" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <link rel="manifest" href="/manifest.json" />
@@ -253,6 +250,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
 
         <ReferralTracker />
+        <PWARegister />
         <div id="content-start" tabIndex={-1}>{children}</div>
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(websiteSchema)}} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(organizationSchema)}} />

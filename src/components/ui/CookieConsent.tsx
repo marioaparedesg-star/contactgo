@@ -12,7 +12,14 @@ function syncClarityConsent(granted: boolean) {
     analytics_Storage: granted ? 'granted' : 'denied',
   }
 
-  // Queue consent before loading Clarity. Without consent, Clarity stays cookieless.
+  // No cargar Clarity antes del consentimiento. Si ya estaba cargado y el
+  // usuario retira su permiso, comunicar la revocación inmediatamente.
+  if (!granted) {
+    if (typeof w.clarity === 'function') w.clarity('consentv2', consent)
+    w.__cgClarityConsentSynced = true
+    window.dispatchEvent(new Event('cg-clarity-consent-synced'))
+    return
+  }
   if (!w.clarity) {
     const clarityFn: any = function (...args: any[]) {
       ;(clarityFn.q = clarityFn.q || []).push(args)
@@ -58,6 +65,16 @@ function loadOptionalVendors() {
   googleAds.async = true
   googleAds.src = 'https://www.googletagmanager.com/gtag/js?id=AW-830060688'
   document.head.appendChild(googleAds)
+
+  // AdSense solo se carga después de que el visitante acepta las cookies.
+  if (!document.getElementById('cg-adsense-script')) {
+    const adsense = document.createElement('script')
+    adsense.id = 'cg-adsense-script'
+    adsense.async = true
+    adsense.crossOrigin = 'anonymous'
+    adsense.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9458553818654665'
+    document.head.appendChild(adsense)
+  }
 
   const gtm = document.createElement('script')
   gtm.async = true
