@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'air-optix-vs-biofinity-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Air Optix® plus HydraGlyde®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,818</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></td><td><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (lotrafilcon B)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Tecnología destacada</td><td>SmartShield® + HydraGlyde® Moisture Matrix</td><td>Aquaform Technology</td></tr>

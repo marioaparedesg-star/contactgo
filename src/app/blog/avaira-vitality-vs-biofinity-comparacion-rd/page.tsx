@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'avaira-vitality-vs-biofinity-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Avaira Vitality®</th><th>Biofinity®</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,650</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></td><td><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Quincenal (14 días)</td><td>Mensual (30 días)</td></tr>
           <tr><td>Material</td><td>Silicona hidrogel (enfilcon A)</td><td>Silicona hidrogel (comfilcon A)</td></tr>
           <tr><td>Posicionamiento</td><td>Alternativa quincenal de CooperVision</td><td>Línea insignia de CooperVision</td></tr>

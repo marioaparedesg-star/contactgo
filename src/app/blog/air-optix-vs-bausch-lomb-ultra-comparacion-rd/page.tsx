@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'air-optix-vs-bausch-lomb-ultra-comparacion-rd',
@@ -44,7 +45,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Air Optix® plus HydraGlyde®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,818</td><td>RD$3,750</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></td><td><PrecioVivo slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Tecnología destacada</td><td>SmartShield® + HydraGlyde® Moisture Matrix</td><td>MoistureSeal®</td></tr>
           <tr><td>Fabricante</td><td>Alcon</td><td>Bausch+Lomb</td></tr>

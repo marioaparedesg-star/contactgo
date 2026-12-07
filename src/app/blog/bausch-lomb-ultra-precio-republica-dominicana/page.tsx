@@ -96,15 +96,15 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® 6u</Link><span className="ml-2 text-[10px] bg-orange-50 text-orange-600 px-1.5 py-0.5 rounded-full font-bold">Esférico mensual</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$3,750</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-orange-50 text-orange-600 px-1.5 py-0.5 rounded-full font-bold">Para astigmatismo</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,500</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Presbyopia 6u</Link><span className="ml-2 text-[10px] bg-orange-50 text-orange-600 px-1.5 py-0.5 rounded-full font-bold">Para presbicia</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,750</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="bausch-lomb-ultra-presbyopia-lentes-multifocales-dominicana" /></td>
               </tr>
 
                 </tbody>

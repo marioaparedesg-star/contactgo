@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'avaira-vitality-vs-bausch-lomb-ultra-comparacion-rd',
@@ -44,7 +45,7 @@ export default function Page() {
       <table>
         <thead><tr><th>Característica</th><th>Avaira Vitality®</th><th>Bausch+Lomb ULTRA®</th></tr></thead>
         <tbody>
-          <tr><td>Precio (6 lentes)</td><td>RD$3,350</td><td>RD$3,750</td></tr>
+          <tr><td>Precio (6 lentes)</td><td><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></td><td><PrecioVivo slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td></tr>
           <tr><td>Diferencia por caja</td><td colSpan={2}>RD$400 menos por caja con Avaira</td></tr>
           <tr><td>Reemplazo</td><td>Quincenal (14 días)</td><td>Mensual (30 días)</td></tr>
           <tr><td>Tecnología destacada</td><td>Aquaform Technology (versión de entrada)</td><td>MoistureSeal®</td></tr>

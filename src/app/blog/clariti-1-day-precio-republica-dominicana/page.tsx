@@ -95,15 +95,15 @@ export default function Page() {
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-lentes-contacto-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day 30u</Link><span className="ml-2 text-[10px] bg-green-50 text-green-600 px-1.5 py-0.5 rounded-full font-bold">Esférico — más popular</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$3,418</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="clariti-1-day-lentes-contacto-diarios-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day toric 30u</Link><span className="ml-2 text-[10px] bg-green-50 text-green-600 px-1.5 py-0.5 rounded-full font-bold">Para astigmatismo</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,250</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day multifocal 30u</Link><span className="ml-2 text-[10px] bg-green-50 text-green-600 px-1.5 py-0.5 rounded-full font-bold">Para presbicia</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,450</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="clariti-1-day-multifocal-lentes-presbicia-diarios-dominicana" /></td>
               </tr>
 
                 </tbody>

@@ -2,6 +2,7 @@ export const revalidate = 86400
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BlogArticle, { type BlogMeta } from '@/components/blog/BlogArticle'
+import PrecioVivo from '@/components/ui/PrecioVivo'
 
 const meta: BlogMeta = {
   slug: 'lentes-multifocales-biofinity-proclear-air-optix-comparacion-rd',
@@ -51,7 +52,7 @@ export default function Page() {
           <tr><th>Característica</th><th>Biofinity® Multifocal</th><th>Proclear® Multifocal Toric</th><th>Air Optix® HydraGlyde® Multifocal</th></tr>
         </thead>
         <tbody>
-          <tr><td>Precio por caja</td><td>RD$6,125</td><td>RD$12,213</td><td>RD$6,882</td></tr>
+          <tr><td>Precio por caja</td><td><PrecioVivo slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></td><td><PrecioVivo slug="proclear-multifocal-toric-lentes-presbicia-astigmatismo-dominicana" /></td><td>RD$6,882</td></tr>
           <tr><td>Reemplazo</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr>
           <tr><td>Fabricante</td><td>CooperVision</td><td>CooperVision</td><td>Alcon</td></tr>
           <tr><td>Versión tórico-multifocal</td><td>No disponible</td><td>Sí (Proclear Multifocal Toric)</td><td>No disponible</td></tr>

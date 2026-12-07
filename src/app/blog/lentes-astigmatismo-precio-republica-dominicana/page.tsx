@@ -115,27 +115,27 @@ export default function Page() {
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="font-medium text-primary-600 hover:underline text-sm">1-DAY ACUVUE® MOIST® for Astigmatism 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Diario J&J</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$6,505</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/biofinity-toric-lentes-astigmatismo-coopervision-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Mensual</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,871</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">clariti® 1 day toric 30u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Diario accesible</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,250</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="clariti-1-day-toric-lentes-contacto-diarios-astigmatismo-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/avaira-vitality-toric-lentes-astigmatismo-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Avaira Vitality® Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Mejor precio quincenal</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,326</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="avaira-vitality-toric-lentes-astigmatismo-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Bausch+Lomb ULTRA® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Opción económica</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$4,500</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="bausch-lomb-ultra-astigmatism-lentes-toricos-dominicana" /></td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
                 <td className="py-3 pr-3"><Link href="/producto/biofinity-xr-toric-lentes-alta-graduacion-dominicana" className="font-medium text-primary-600 hover:underline text-sm">Biofinity® XR Toric 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">Astigmatismo severo</span></td>
-                <td className="py-3 text-right font-black text-gray-900">RD$9,400</td>
+                <td className="py-3 text-right font-black text-gray-900"><PrecioVivo slug="biofinity-xr-toric-lentes-alta-graduacion-dominicana" /></td>
               </tr>
 
                 </tbody>
