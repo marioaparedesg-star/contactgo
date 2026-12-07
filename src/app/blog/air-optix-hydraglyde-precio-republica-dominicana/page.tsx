@@ -88,7 +88,7 @@ export default function Page() {
         <div className="bg-gradient-to-br from-teal-50 to-blue-50 border-2 border-teal-200 rounded-2xl p-5 mb-6">
           <p className="text-xs font-bold text-teal-600 uppercase tracking-wide mb-1">Precio actual en ContactGo</p>
           <div className="flex items-baseline gap-2">
-            <span className="text-4xl font-black text-gray-900">RD$3,818</span>
+            <span className="text-4xl font-black text-gray-900">Ver precio en el catálogo</span>
             <span className="text-gray-500 text-sm">caja de 6 lentes</span>
           </div>
           <p className="text-xs text-gray-500 mt-1">≈ RD$729 por lente · Lente mensual por ojo</p>

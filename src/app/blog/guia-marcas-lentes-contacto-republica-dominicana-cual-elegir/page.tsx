@@ -52,7 +52,7 @@ export default function Page() {
           <tr><th>Fabricante</th><th>Línea insignia</th><th>Punto fuerte</th><th>Desde</th></tr>
         </thead>
         <tbody>
-          <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Marca #1 más vendida a nivel mundial</td><td>RD$3,500</td></tr>
+          <tr><td>ACUVUE (J&amp;J Vision)</td><td>Oasys / 1-DAY Moist</td><td>Marca #1 más vendida a nivel mundial</td><td>Ver precio en el catálogo</td></tr>
           <tr><td>Alcon</td><td>Air Optix plus HydraGlyde</td><td>SmartShield, anti-depósitos</td><td><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></td></tr>
           <tr><td>Bausch+Lomb</td><td>ULTRA</td><td>MoistureSeal, retención de humedad</td><td><PrecioVivo slug="bausch-lomb-ultra-lentes-contacto-mensuales-dominicana" /></td></tr>
           <tr><td>CooperVision</td><td>Biofinity / Proclear / clariti / Avaira</td><td>Mayor variedad de líneas y tecnologías</td><td><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></td></tr>
