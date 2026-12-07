@@ -43,7 +43,7 @@ export default function Page() {
           { "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [
               { "@type": "Question", "name": "¿Hacen entrega de lentes de contacto en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. ContactGo entrega lentes de contacto certificados en Santiago de los Caballeros y el Cibao en 24-72 horas. El proceso es 100% online y el pago con tarjeta a través de AZUL/Banco Popular." } },
-              { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Santiago se calcula al momento del checkout. Los pedidos superiores a RD$8,000 tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
+ { "@type": "Question", "name": "¿Cuánto cuesta el envío a Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "El costo de envío a Santiago se calcula al momento del checkout. Los pedidos superiores a tienen envío gratuito. Consulta el costo exacto al agregar tu dirección de entrega." } },
               { "@type": "Question", "name": "¿Cuánto tarda la entrega en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega en Santiago es en 24-72 horas hábiles para la mayoría de los pedidos. El transporte estimado para el interior es de 24 a 72 horas." } },
               { "@type": "Question", "name": "¿Qué marcas de lentes puedo comprar con entrega en Santiago?", "acceptedAnswer": { "@type": "Answer", "text": "En ContactGo tienes acceso a más de 30 productos de ACUVUE, Air Optix, Biofinity, Bausch+Lomb, CooperVision y más, todos certificados y directo del fabricante." } }
             ] },

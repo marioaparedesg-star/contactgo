@@ -7,7 +7,7 @@ const meta: BlogMeta = {
   slug: 'proclear-vs-biofinity-comparacion-rd',
   title: 'Proclear Sphere vs Biofinity: disponibilidad y alternativas en RD',
   h1: 'Proclear Sphere vs Biofinity: qué está disponible actualmente',
-  description: 'Proclear Sphere está archivado y no forma parte del catálogo activo. Biofinity está disponible en ContactGo a RD$3,650. Revisa alternativas CooperVision vigentes.',
+ description: 'Proclear Sphere está archivado y no forma parte del catálogo activo. Biofinity está disponible en ContactGo a. Revisa alternativas CooperVision vigentes.',
   publishedAt: '2026-09-03',
   readMinutes: 7,
   category: 'Comparativas',

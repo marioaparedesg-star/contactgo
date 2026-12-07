@@ -46,7 +46,7 @@ export default function Page() {
         {
           '@type': 'Question',
           name: '¿Proclear Multifocal Toric sigue disponible?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Proclear Multifocal Toric sí aparece en el catálogo actual. Su precio de referencia es RD$12,213 y, por ser tórico, el plazo es de 25 a 45 días. Confirma precio y disponibilidad en su ficha antes de comprar.' },
+ acceptedAnswer: { '@type': 'Answer', text: 'Proclear Multifocal Toric sí aparece en el catálogo actual. Su precio de referencia es y, por ser tórico, el plazo es de 25 a 45 días. Confirma precio y disponibilidad en su ficha antes de comprar.' },
         },
         {
           '@type': 'Question',

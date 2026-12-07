@@ -8,7 +8,7 @@ import PrecioVivo from '@/components/ui/PrecioVivo'
 
 export const metadata: Metadata = {
   title: 'ACUVUE Oasys precio en República Dominicana 2026',
-  description: 'Precio actualizado de ACUVUE Oasys en RD: RD$3,500 la caja de 6 lentes. Compara modelos y consulta el plazo de entrega según el tipo de lente.',
+ description: 'Precio actualizado de ACUVUE Oasys en RD: caja de 6 lentes. Compara modelos y consulta el plazo de entrega según el tipo de lente.',
   alternates: { canonical: 'https://www.contactgo.net/blog/acuvue-oasys-precio-republica-dominicana' },
   openGraph: {
     type: 'article',
