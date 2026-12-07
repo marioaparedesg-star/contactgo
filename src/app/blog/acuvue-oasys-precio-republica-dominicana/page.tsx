@@ -116,7 +116,7 @@ export default function Page() {
         <div className="bg-gradient-to-br from-red-50 to-orange-50 border-2 border-red-200 rounded-2xl p-5 mb-8">
           <p className="text-xs font-bold text-red-600 uppercase tracking-wide mb-1">Precio de referencia consultado el 5 de diciembre de 2026</p>
           <div className="flex items-baseline gap-2">
-            <p className="text-4xl font-black text-gray-900">RD$3,500</p>
+            <p className="text-4xl font-black text-gray-900">Ver precio en el catálogo</p>
             <p className="text-gray-500 text-sm">caja de 6 lentes</p>
           </div>
           <p className="text-sm text-gray-600 mt-1">ACUVUE® Oasys® quincenal · Entrega según destino</p>

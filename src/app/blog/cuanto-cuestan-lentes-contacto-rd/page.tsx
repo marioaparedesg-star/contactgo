@@ -75,7 +75,7 @@ export default function Page() {
             <li>ACUVUE OASYS: <strong><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></strong></li>
             <li>Avaira Vitality: <strong><PrecioVivo slug="avaira-vitality-lentes-contacto-mensuales-coopervision-dominicana" /></strong></li>
             <li>Biofinity: <strong><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></strong></li>
-            <li>AIR OPTIX HydraGlyde: <strong>RD$3,818</strong></li>
+            <li>AIR OPTIX HydraGlyde: <strong>Ver precio en el catálogo</strong></li>
             <li>AIR OPTIX COLORS: <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong></li>
             <li>Biofinity Toric: <strong><PrecioVivo slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></strong></li>
             <li>ACUVUE OASYS for Astigmatism: <strong><PrecioVivo slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /></strong></li>
