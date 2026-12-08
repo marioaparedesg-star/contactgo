@@ -1,9 +1,10 @@
-// Ventana de envío de WhatsApp a clientes: lunes a sábado, 9:00 a. m. a 6:00 p. m.,
-// hora de República Dominicana (America/Santo_Domingo). Fuera de esta ventana no se
-// envía nada a clientes: el mensaje se encola y sale en la siguiente ventana.
+// Ventana de atención y envío de WhatsApp: lunes a viernes 9:00 a. m.–8:00 p. m.,
+// sábados 9:00 a. m.–7:00 p. m.; domingos cerrado.
+// Hora de República Dominicana (America/Santo_Domingo). El límite final es exclusivo.
 export const ZONA_RD = 'America/Santo_Domingo'
 export const HORA_INICIO = 9   // 09:00 incluido
-export const HORA_FIN = 18     // 18:00 excluido
+export const HORA_FIN_SEMANA = 20 // Lunes a viernes: 20:00 excluido
+export const HORA_FIN_SABADO = 19 // Sábado: 19:00 excluido
 
 type Partes = { dow: number; hour: number; minute: number }
 
@@ -20,7 +21,9 @@ export function partesRD(d: Date): Partes {
 
 export function enVentanaWhatsApp(d: Date = new Date()): boolean {
   const { dow, hour } = partesRD(d)
-  return dow >= 1 && dow <= 6 && hour >= HORA_INICIO && hour < HORA_FIN
+  if (dow >= 1 && dow <= 5) return hour >= HORA_INICIO && hour < HORA_FIN_SEMANA
+  if (dow === 6) return hour >= HORA_INICIO && hour < HORA_FIN_SABADO
+  return false
 }
 
 // Próximo instante (>= d) en que se permite enviar: próximo día hábil a las 9:00 RD.
