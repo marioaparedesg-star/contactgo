@@ -31,6 +31,7 @@ export default function CuentaPage() {
   const [user, setUser]       = useState<any>(null)
   const [authChecked, setAuthChecked] = useState(false)
   const [perfil, setPerfil]   = useState<any>(null)
+  const [perfilListo, setPerfilListo] = useState(false)
   const [pedidos, setPedidos] = useState<any[]>([])
   const [pedidosLoading, setPedidosLoading] = useState(true)
   const [selectedPedido, setSelectedPedido] = useState<any>(null)
@@ -137,6 +138,7 @@ export default function CuentaPage() {
             setPerfil(d)
             setForm({ nombre: d.nombre || '', telefono: d.telefono || '' })
           }
+          setPerfilListo(true)
           if (rOrdenes.status === 'fulfilled') {
             const ordenes = rOrdenes.value.data || []
             const ids = ordenes.map((pedido: any) => pedido.id).filter(Boolean)
@@ -731,10 +733,10 @@ export default function CuentaPage() {
               </button>
             )}
             <div className="w-10 h-10 bg-gradient-to-br from-teal-400 to-teal-500 rounded-2xl flex items-center justify-center shadow-sm shadow-teal-100">
-              <span className="text-white font-black text-base">{(perfil?.nombre || user.email)[0].toUpperCase()}</span>
+              <span className="text-white font-black text-base">{perfilListo ? (perfil?.nombre || user.email || 'C')[0].toUpperCase() : ''}</span>
             </div>
             <div>
-              <p className="font-bold text-gray-900 text-sm leading-tight">{perfil?.nombre || 'Mi cuenta'}</p>
+              <p className="font-bold text-gray-900 text-sm leading-tight">{perfilListo ? (perfil?.nombre || 'Mi cuenta') : <span className="inline-block h-3 w-24 rounded bg-gray-200 animate-pulse" />}</p>
               <p className="text-[11px] text-gray-400 leading-tight">{user.email}</p>
             </div>
           </div>
@@ -768,7 +770,7 @@ export default function CuentaPage() {
             <section className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#002455] to-[#01B2B7] px-4 py-3.5 text-white shadow-md shadow-blue-950/10">
               <div className="relative z-10 max-w-xl">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/70">Tu espacio ContactGo</p>
-                <h1 className="mt-1 text-xl font-black tracking-tight">Hola, {(perfil?.nombre || user.email?.split('@')[0] || 'bienvenido').split(' ')[0]}</h1>
+                <h1 className="mt-1 text-xl font-black tracking-tight">{perfilListo ? `Hola, ${(perfil?.nombre || user.email?.split('@')[0] || 'bienvenido').split(' ')[0]}` : 'Hola'}</h1>
                 <p className="mt-1 max-w-md text-xs leading-relaxed text-white/85">Gestiona tus pedidos, recetas y datos de entrega desde un solo lugar.</p>
                 <button onClick={() => setTab('pedidos')} className="mt-2.5 inline-flex min-h-10 items-center gap-2 rounded-xl bg-white px-4 py-2 text-sm font-bold text-[#002455] shadow-sm transition hover:bg-slate-100">
                   Ver mis pedidos <ChevronRight className="h-4 w-4" />
