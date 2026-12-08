@@ -32,7 +32,7 @@ const secciones = [
   },
   {
     title: '5. Envíos y entregas',
-    body: 'Realizamos entregas en toda la República Dominicana. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo y RD$350 en el interior. En compras desde RD$8,000, el envío es gratis. Los plazos estimados son: esféricos, 24 a 72 horas; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, elaboración de 25 a 45 días; soluciones y gotas, entrega de 24 a 48 horas. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable. Los plazos pueden variar por disponibilidad y factores externos. Los lentes tóricos se fabrican bajo pedido y pueden cancelarse dentro de las primeras 48 horas desde la confirmación.'
+    body: 'Realizamos entregas en toda la República Dominicana. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo y RD$350 en el interior. En compras desde RD$8,000, el envío es gratis. Los plazos estimados son: esféricos, 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, elaboración de 25 a 45 días; soluciones y gotas, 24 a 48 horas. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable. Los plazos pueden variar por disponibilidad y factores externos. Los lentes tóricos se fabrican bajo pedido y pueden cancelarse dentro de las primeras 48 horas desde la confirmación.'
   },
   {
     title: '6. Devoluciones y reembolsos',
@@ -60,7 +60,7 @@ export default function TerminosPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="max-w-2xl mx-auto px-4 py-12 pb-24">
+      <main id="main-content" className="max-w-3xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
         <div className="mb-4"><Link href="/" className="text-sm text-primary-600 font-semibold">← Inicio</Link></div>
         <h1 className="font-display text-3xl font-bold text-gray-900 mb-2">Términos y Condiciones</h1>
         <p className="text-gray-400 text-sm mb-8">Última actualización: 19 de noviembre de 2026</p>
