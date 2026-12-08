@@ -74,7 +74,7 @@ export default function Page() {
       </ol>
 
       <h2>Cómo trabajamos en ContactGo</h2>
-      <p>En ContactGo trabajamos exclusivamente con distribuidores autorizados en República Dominicana de las marcas líderes mundiales. Cada producto llega con su empaque original sellado de fábrica, información completa de lote y vencimiento, y garantía del fabricante. No manejamos importaciones paralelas ni productos de origen incierto.</p>
+      <p>En ContactGo somos vendedor oficial: compramos solo a distribuidores autorizados en República Dominicana y vendemos al consumidor final de las marcas líderes mundiales. Cada producto llega con su empaque original sellado de fábrica, información completa de lote y vencimiento, y garantía del fabricante. No manejamos importaciones paralelas ni productos de origen incierto.</p>
 
       <p>Si tienes dudas sobre la autenticidad de un producto que compraste en otro lugar, o quieres verificar antes de comprar con nosotros, escríbenos por WhatsApp al <strong>(809) 694-2268</strong>. Puedes revisar nuestro <Link href="/catalogo">catálogo completo</Link> con marcas 100% originales.</p>
     </BlogArticle>

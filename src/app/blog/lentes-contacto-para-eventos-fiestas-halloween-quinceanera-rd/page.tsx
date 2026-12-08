@@ -43,7 +43,7 @@ export default function Page() {
       </ul>
 
       <h2>Opciones de color disponibles en RD</h2>
-      <p>La línea más confiable con distribución oficial es <strong>AIR OPTIX COLORS</strong> de Alcon, disponible en 12 tonos:</p>
+      <p>La línea más confiable con vendedor oficial es <strong>AIR OPTIX COLORS</strong> de Alcon, disponible en 12 tonos:</p>
       <ul>
         <li><strong>Tonos naturales/sutiles:</strong> True Sapphire, Sterling Gray, Pure Hazel, Honey — ideales para un cambio discreto que se ve realista en fotos.</li>
         <li><strong>Tonos llamativos:</strong> Amethyst, Turquoise, Brilliant Blue, Gemstone Green — para un efecto más dramático, ideal para fiestas temáticas o fotografía artística.</li>
