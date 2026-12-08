@@ -474,7 +474,7 @@ export default async function LentesRDPage() {
                 },
                 {
                   q: '¿Los lentes son originales del fabricante?',
-                  a: 'Sí. Trabajamos exclusivamente con distribuidores autorizados en República Dominicana. Cada producto viene con su empaque original sellado y garantía del fabricante.',
+                  a: 'Sí. Somos vendedor oficial: compramos solo a distribuidores autorizados en República Dominicana y vendemos al consumidor final. Cada producto viene con su empaque original sellado y garantía del fabricante.',
                 },
               ].map((f, i) => (
                 <details key={i} className="group bg-white rounded-2xl border border-gray-100 overflow-hidden">

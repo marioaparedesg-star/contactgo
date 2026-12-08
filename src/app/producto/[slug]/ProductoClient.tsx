@@ -855,7 +855,7 @@ export default function ProductoClient({ product, variants }: Props) {
                   </div>
                 )}
                 <span className="absolute top-3 left-3 text-[10px] font-semibold text-slate-600 bg-white/95 border border-slate-200 px-3 py-1 rounded-full">
-                  Distribución oficial
+                  Vendedor oficial
                 </span>
                 {(product as any).proteccion_uv && (
                   <span className="absolute top-3 right-3 text-[10px] font-semibold text-slate-600 bg-white border border-slate-200 px-3 py-1 rounded-full">
@@ -925,7 +925,7 @@ export default function ProductoClient({ product, variants }: Props) {
 
             {/* BLOQUE 3: TRUST BAR — scroll horizontal */}
             <div className="grid grid-cols-3 gap-2 px-4 py-3 border-y border-slate-100 bg-slate-50/70">
-              <div className="flex flex-col items-center gap-1 text-center"><span className="text-[11px] font-semibold text-slate-700">Distribución oficial</span><span className="text-[10px] text-slate-500">Producto de marca</span></div>
+              <div className="flex flex-col items-center gap-1 text-center"><span className="text-[11px] font-semibold text-slate-700">Vendedor oficial</span><span className="text-[10px] text-slate-500">Producto de marca</span></div>
               <div className="flex flex-col items-center gap-1 text-center"><AzulLogo size="xs" /><span className="text-[10px] text-slate-500">Pago seguro</span></div>
               <div className="flex flex-col items-center gap-1 text-center"><span className="text-[11px] font-semibold text-slate-700">Envíos nacionales</span><span className="text-[10px] text-slate-500">A todo RD</span></div>
             </div>
