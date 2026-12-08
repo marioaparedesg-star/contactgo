@@ -29,10 +29,10 @@ export default async function AlconPage() {
     <>
       <Navbar />
       <main className="pb-20">
-        <section className="bg-gradient-to-br from-blue-700 to-cyan-600 text-white py-14 px-4 text-center">
-          <p className="text-blue-200 text-sm font-semibold uppercase tracking-wide mb-2">Marca oficial</p>
+        <section className="bg-[#F7F9FC] text-white py-14 px-4 text-center">
+          <p className="text-white/80 text-sm font-semibold uppercase tracking-wide mb-2">Marca oficial</p>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Lentes Alcon en RD</h1>
-          <p className="text-blue-100 max-w-xl mx-auto">AIR OPTIX Colors, AIR OPTIX HydraGlyde y PRECISION1. Innovación óptica de nivel mundial disponible en República Dominicana.</p>
+          <p className="text-white/80 max-w-xl mx-auto">AIR OPTIX Colors, AIR OPTIX HydraGlyde y PRECISION1. Innovación óptica de nivel mundial disponible en República Dominicana.</p>
         </section>
         <section className="max-w-6xl mx-auto px-4 py-12">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Productos Alcon disponibles</h2>
@@ -40,7 +40,7 @@ export default async function AlconPage() {
             {(productos??[]).map((p:any) => (
               <Link key={p.id} href={`/producto/${(p as any).slug || p.id}`} className="bg-white border border-gray-100 rounded-2xl p-4 hover:shadow-md transition-shadow">
                 {p.imagen_url && <div className="aspect-square mb-3 flex items-center justify-center"><Image src={p.imagen_url} unoptimized alt={p.nombre} width={120} height={120} className="object-contain" /></div>}
-                <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full">{TIPO[p.tipo]??p.tipo}</span>
+                <span className="text-xs font-semibold text-primary-600 bg-[#E6FBFB] px-2 py-0.5 rounded-full">{TIPO[p.tipo]??p.tipo}</span>
                 <p className="font-semibold text-gray-900 text-sm mt-2 leading-tight">{p.nombre}</p>
                 <p className="font-bold text-gray-900 mt-1">RD${p.precio?.toLocaleString()}</p>
               </Link>

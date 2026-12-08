@@ -83,11 +83,11 @@ export default function ProductCard({ product }: Props) {
           {tipoLabel}
         </span>
         <button type="button" onClick={toggleFav} aria-label={isFav ? 'Quitar de favoritos' : 'Agregar a favoritos'}
-          className={'absolute right-2 top-2 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-white/95 shadow-sm transition-colors ' + (isFav ? 'text-rose-500' : 'text-slate-400 hover:text-rose-600')}>
+          className={'absolute right-2 top-2 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-white/95 shadow-sm transition-colors ' + (isFav ? 'text-[#01B2B7]' : 'text-slate-400 hover:text-[#018E92]')}>
           <Heart className={'h-4 w-4 ' + (isFav ? 'fill-current' : '')} aria-hidden="true" />
         </button>
         {product.stock === 0 && <div className="absolute inset-0 flex items-center justify-center bg-white/70"><span className="rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">Agotado</span></div>}
-        {stockCritical && <span className="absolute bottom-2 left-2 rounded-full bg-amber-50 px-2 py-0.5 text-[9px] font-semibold text-amber-800">Últimas unidades</span>}
+        {stockCritical && <span className="absolute bottom-2 left-2 rounded-full bg-[#F7F9FC] px-2 py-0.5 text-[9px] font-semibold text-[#002455]">Últimas unidades</span>}
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col items-center px-3 pb-3 pt-1.5 text-center">
@@ -109,7 +109,7 @@ export default function ProductCard({ product }: Props) {
             {tieneDescuento ? (
               <>
                 <span className="text-[9px] text-slate-400 line-through">{money(precioAnterior)}</span>
-                <span className="rounded bg-rose-50 px-1 py-0.5 text-[8px] font-bold text-rose-600">-{descuento}%</span>
+                <span className="rounded bg-[#E6FBFB] px-1 py-0.5 text-[8px] font-bold text-[#016A6D]">-{descuento}%</span>
               </>
             ) : <span className="invisible text-[9px]">Sin descuento</span>}
           </div>

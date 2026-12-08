@@ -22,7 +22,7 @@ export default function DevolucionesPage() {
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
 
-          <div className="bg-teal-50 border border-primary-100 rounded-2xl p-5">
+          <div className="bg-[#F7F9FC] border border-primary-100 rounded-2xl p-5">
             <h2 className="font-bold text-primary-800 text-lg mb-2">Resumen rápido</h2>
             <ul className="space-y-1 text-sm text-primary-700">
               <li> <strong>Plazo general:</strong> 7 días desde la recepción del pedido</li>
@@ -43,12 +43,12 @@ export default function DevolucionesPage() {
             </ul>
           </section>
 
-          <section className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-            <h2 className="font-bold text-amber-900 text-xl mb-3"> Política especial para lentes tóricos (astigmatismo)</h2>
-            <p className="text-sm text-amber-900">
+          <section className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-5">
+            <h2 className="font-bold text-[#002455] text-xl mb-3"> Política especial para lentes tóricos (astigmatismo)</h2>
+            <p className="text-sm text-[#002455]">
               Los lentes de contacto tóricos se fabrican bajo pedido según la graduación específica de cada cliente (esfera, cilindro y eje), con un plazo estimado de 25 a 45 días y <strong>no forman parte de nuestro inventario estándar</strong>. Por esta razón, aplica una política diferenciada:
             </p>
-            <ul className="mt-3 space-y-2 text-sm text-amber-900 list-disc list-inside">
+            <ul className="mt-3 space-y-2 text-sm text-[#002455] list-disc list-inside">
               <li>El cliente cuenta con un plazo de <strong>48 horas a partir de la confirmación de la orden</strong> para solicitar la cancelación y recibir el reembolso completo.</li>
               <li>Transcurridas esas 48 horas, la orden <strong>no admite cancelación, devolución ni reembolso</strong>, dado que el producto ya habrá sido solicitado a fabricación/proveedor bajo las especificaciones únicas del cliente.</li>
               <li>Esta restricción aplica <strong>aún cuando la caja llegue sellada, sin abrir y dentro del plazo general de 7 días</strong>.</li>

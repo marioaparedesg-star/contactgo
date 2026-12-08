@@ -19,7 +19,7 @@ const MARCA_INFO: Record<string, {
     descripcion: 'Johnson & Johnson Vision es el fabricante de lentes de contacto más vendido del mundo. Sus lentes ACUVUE® combinan comodidad extrema, salud ocular y tecnología de punta, con más de 35 años de innovación continua.',
     tecnologia: ['Tecnología HYDRACLEAR® para máxima hidratación', 'Filtro UV incorporado clase 1 y 2', 'Material silicona hidrogel de alta permeabilidad al oxígeno', 'Diseño PUPIL INTELLIGENT® para visión nítida en todo momento'],
     indicaciones: ['Miopía y hipermetropía', 'Astigmatismo (lentes tóricos)', 'Presbicia / Vista cansada (multifocales)', 'Uso diario y quincenal'],
-    color: 'bg-blue-600',
+    color: 'bg-[#002455]',
     faqs: [
       { q: '¿Cuánto tiempo puedo usar los ACUVUE Oasys?', a: 'Son de uso quincenal — se reemplazan cada 2 semanas. Pueden usarse hasta 14 días consecutivos con uso diario.' },
       { q: '¿Los ACUVUE tienen filtro UV?', a: 'Sí, todos los lentes ACUVUE incluyen el mayor nivel de protección UV disponible en lentes de contacto.' },
@@ -31,7 +31,7 @@ const MARCA_INFO: Record<string, {
     descripcion: 'Alcon es líder mundial en cuidado ocular con más de 75 años de experiencia. Sus lentes AIR OPTIX® y PRECISION1® están disponibles en nuestro catálogo por su comodidad superior y tecnología SmartShield® que protege la superficie del lente.',
     tecnologia: ['Tecnología SmartShield® contra depósitos', 'HydraGlyde® Moisture Matrix para hidratación duradera', 'Material Lotrafilcon B de alta permeabilidad', 'Diseño para uso extendido hasta 6 noches'],
     indicaciones: ['Miopía e hipermetropía mensuales', 'Lentes de color cosméticos', 'Ojos secos o sensibles', 'Uso mensual y uso extendido'],
-    color: 'bg-teal-600',
+    color: 'bg-[#018E92]',
     faqs: [
       { q: '¿Air Optix se puede dormir con ellos puestos?', a: 'Air Optix Night & Day está aprobado para uso extendido hasta 30 días. El Air Optix Plus es para uso diario.' },
       { q: '¿AIR OPTIX Colors necesita graduación?', a: 'Sí, AIR OPTIX Colors está disponible en versión plana y graduada.' },
@@ -54,7 +54,7 @@ const MARCA_INFO: Record<string, {
     descripcion: 'CooperVision es especialista en lentes de contacto con más de 40 años de experiencia. Sus marcas Biofinity® y clariti® son líderes en materiales de silicona hidrogel, ofreciendo excelente permeabilidad al oxígeno y comodidad todo el día.',
     tecnologia: ['Material Comfilcon A de silicona hidrogel', 'Aquaform® Technology para hidratación natural', 'Perfil de borde optimizado para inserción fácil', 'Lentes tóricos con estabilización precisa para astigmatismo'],
     indicaciones: ['Miopía e hipermetropía', 'Astigmatismo de alta graduación (Biofinity XR)', 'Uso mensual', 'Lentes diarios clariti® 1 day'],
-    color: 'bg-indigo-600',
+    color: 'bg-[#002455]',
     faqs: [
       { q: '¿Qué diferencia hay entre Biofinity y Biofinity XR?', a: 'El XR cubre graduaciones extremas que el Biofinity estándar no alcanza, hasta -20.00 y +20.00.' },
       { q: '¿clariti 1 day se puede reusar?', a: 'No — son de uso diario desechable. Se usan una vez y se descartan.' },
@@ -147,7 +147,7 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
                     </div>
                   )}
                   {p.tipo && (
-                    <span className="text-[10px] font-bold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full">
+                    <span className="text-[10px] font-bold text-primary-600 bg-[#E6FBFB] px-2 py-0.5 rounded-full">
                       {TIPO_LABELS[p.tipo] ?? p.tipo}
                     </span>
                   )}
@@ -179,7 +179,7 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
             <ul className="space-y-2">
               {info.indicaciones.map(i => (
                 <li key={i} className="flex items-start gap-2 text-sm text-gray-600">
-                  <span className="text-green-500 mt-0.5 shrink-0"></span>
+                  <span className="text-[#01B2B7] mt-0.5 shrink-0"></span>
                   {i}
                 </li>
               ))}
@@ -201,8 +201,8 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
         </div>
 
         {/* Advertencia médica */}
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mb-8">
-          <p className="text-sm text-amber-800 font-medium">
+        <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-5 mb-8">
+          <p className="text-sm text-[#002455] font-medium">
              Los lentes de contacto son dispositivos médicos. Consulta siempre con un profesional de la salud visual antes de usar lentes de contacto por primera vez.
           </p>
         </div>

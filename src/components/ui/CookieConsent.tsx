@@ -155,7 +155,7 @@ export default function CookieConsent() {
           <button onClick={() => accept('essential')} className="px-4 py-2 text-xs font-semibold text-gray-600 border border-gray-200 rounded-xl hover:bg-gray-50 transition-colors">
             Solo esenciales
           </button>
-          <button onClick={() => accept('all')} className="px-4 py-2 text-xs font-semibold text-white bg-teal-600 rounded-xl hover:bg-teal-700 transition-colors">
+          <button onClick={() => accept('all')} className="px-4 py-2 text-xs font-semibold text-white bg-[#018E92] rounded-xl hover:bg-[#002455] transition-colors">
             Aceptar todas
           </button>
         </div>

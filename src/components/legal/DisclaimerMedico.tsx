@@ -35,13 +35,13 @@ export default function DisclaimerMedico({ onAceptar, onCancelar, items = [], sh
   if (!showModal) return null
 
   return (
-    <div className="fixed inset-0 z-[60] bg-black/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-3 sm:p-4">
+    <div className="fixed inset-0 z-[60] bg-black/60  flex items-end sm:items-center justify-center p-3 sm:p-4">
       <div className="bg-white rounded-2xl w-full max-w-sm shadow-2xl">
 
         {/* Header */}
         <div className="px-5 py-4 border-b border-gray-100 flex items-center gap-3">
-          <div className="w-9 h-9 bg-amber-100 rounded-xl flex items-center justify-center shrink-0">
-            <Shield className="w-4 h-4 text-amber-600" />
+          <div className="w-9 h-9 bg-[#E6FBFB] rounded-xl flex items-center justify-center shrink-0">
+            <Shield className="w-4 h-4 text-[#016A6D]" />
           </div>
           <p className="font-black text-gray-900 text-sm">Aviso médico</p>
           {onCancelar && (
@@ -73,10 +73,10 @@ export default function DisclaimerMedico({ onAceptar, onCancelar, items = [], sh
 
           {/* Checkbox único */}
           <label className={`flex items-start gap-3 p-3.5 rounded-xl border cursor-pointer transition-all ${
-            aceptado ? 'bg-green-50 border-green-300' : 'bg-gray-50 border-gray-200 hover:border-gray-300'
+            aceptado ? 'bg-[#E6FBFB] border-[#CCF7F8]' : 'bg-gray-50 border-gray-200 hover:border-gray-300'
           }`}>
             <div className={`w-5 h-5 rounded shrink-0 mt-0.5 flex items-center justify-center border-2 transition-all ${
-              aceptado ? 'bg-green-500 border-green-500' : 'border-gray-300 bg-white'
+              aceptado ? 'bg-[#01B2B7] border-[#01B2B7]' : 'border-gray-300 bg-white'
             }`}>
               {aceptado && (
                 <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -102,7 +102,7 @@ export default function DisclaimerMedico({ onAceptar, onCancelar, items = [], sh
           <button onClick={handleAceptar} disabled={!aceptado}
             className={`flex-1 font-bold py-3.5 rounded-xl text-sm transition-all ${
               aceptado
-                ? 'bg-teal-500 hover:bg-teal-600 text-white'
+                ? 'bg-[#01B2B7] hover:bg-[#018E92] text-white'
                 : 'bg-gray-200 text-gray-400 cursor-not-allowed'
             }`}>
             Acepto y continúo

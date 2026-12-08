@@ -42,11 +42,11 @@ export default function DevolucionesPage() {
             </div>
           ))}
         </div>
-        <div className="mt-10 bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
+        <div className="mt-10 bg-[#F7F9FC] border border-primary-100 rounded-2xl p-6 text-center">
           <p className="font-semibold text-gray-900 mb-1">¿Necesitas iniciar una devolución?</p>
           <p className="text-gray-500 text-sm mb-4">Escríbenos por WhatsApp y te ayudamos de inmediato.</p>
           <a href="https://wa.me/18096942268" target="_blank"
-            className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm">
+            className="inline-flex items-center gap-2 bg-[#01B2B7] hover:bg-[#018E92] text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm">
              Contactar por WhatsApp
           </a>
         </div>

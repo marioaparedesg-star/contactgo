@@ -268,25 +268,25 @@ export default async function LentesRDPage() {
 
           {/* Trust bar */}
           <div className="mt-6 flex items-center gap-3 flex-wrap">
-            <div className="flex items-center gap-1.5 bg-teal-50 border border-primary-100 rounded-full px-3 py-1.5">
+            <div className="flex items-center gap-1.5 bg-[#E6FBFB] border border-primary-100 rounded-full px-3 py-1.5">
               <ShieldCheck className="w-4 h-4 text-primary-600" />
               <span className="text-xs font-semibold text-primary-700">ONAPI Núm. 944205</span>
             </div>
-            <div className="flex items-center gap-1.5 bg-amber-50 border border-amber-200 rounded-full px-3 py-1.5">
-              <Star className="w-4 h-4 text-amber-500 fill-amber-500" />
-              <span className="text-xs font-semibold text-amber-700">{reseñasAvg.toFixed(1)} · {reseñasCount} reseñas</span>
+            <div className="flex items-center gap-1.5 bg-[#F7F9FC] border border-[#D8E1EE] rounded-full px-3 py-1.5">
+              <Star className="w-4 h-4 text-[#01B2B7] fill-amber-500" />
+              <span className="text-xs font-semibold text-[#526174]">{reseñasAvg.toFixed(1)} · {reseñasCount} reseñas</span>
             </div>
-            <div className="flex items-center gap-1.5 bg-green-50 border border-green-200 rounded-full px-3 py-1.5">
-              <Truck className="w-4 h-4 text-green-600" />
-              <span className="text-xs font-semibold text-green-700">Entrega según tipo de lente y disponibilidad</span>
+            <div className="flex items-center gap-1.5 bg-[#E6FBFB] border border-[#CCF7F8] rounded-full px-3 py-1.5">
+              <Truck className="w-4 h-4 text-[#016A6D]" />
+              <span className="text-xs font-semibold text-[#016A6D]">Entrega según tipo de lente y disponibilidad</span>
             </div>
           </div>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <Link href="/catalogo" className="bg-teal-500 hover:bg-teal-600 text-white font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
+            <Link href="/catalogo" className="bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
               Ver catálogo completo
             </Link>
-            <Link href="/receta" className="bg-white border border-primary-200 text-primary-700 hover:bg-teal-50 font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
+            <Link href="/receta" className="bg-white border border-primary-200 text-primary-700 hover:bg-[#E6FBFB] font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
               Convertir mi receta de gafas
             </Link>
           </div>
@@ -426,7 +426,7 @@ export default async function LentesRDPage() {
                 { n: '4', t: 'Recibe en casa', d: 'Los plazos dependen del tipo de lente y del destino: esféricos: 24 a 72 horas en todo el país; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: elaboración de 25 a 45 días; soluciones y gotas: 24 a 48 horas. Incluye seguimiento del pedido.' },
               ].map((p) => (
                 <div key={p.n} className="p-5 rounded-2xl border border-gray-100">
-                  <div className="w-8 h-8 bg-teal-500 text-white rounded-full flex items-center justify-center font-black text-sm mb-3">{p.n}</div>
+                  <div className="w-8 h-8 bg-[#E6FBFB]0 text-white rounded-full flex items-center justify-center font-black text-sm mb-3">{p.n}</div>
                   <h3 className="font-bold text-gray-900 text-sm mb-1">{p.t}</h3>
                   <p className="text-xs text-gray-500 leading-relaxed">{p.d}</p>
                 </div>
@@ -500,10 +500,10 @@ export default async function LentesRDPage() {
               Sin visitar ninguna óptica.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <Link href="/receta" className="bg-teal-500 hover:bg-teal-600 text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors">
+              <Link href="/receta" className="bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors">
                 Calcular con mi receta →
               </Link>
-              <Link href="/catalogo" className="bg-white border border-primary-200 text-primary-700 hover:bg-teal-50 font-bold px-6 py-3 rounded-xl text-sm transition-colors">
+              <Link href="/catalogo" className="bg-white border border-primary-200 text-primary-700 hover:bg-[#E6FBFB] font-bold px-6 py-3 rounded-xl text-sm transition-colors">
                 Ver todo el catálogo
               </Link>
             </div>

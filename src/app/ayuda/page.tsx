@@ -25,8 +25,7 @@ const faqSchema = {
 
 const SECCIONES = [
   {
-    id: 'envios', emoji: '', titulo: 'Envíos y Entregas',
-    color: 'bg-blue-50 border-blue-100', badge: 'bg-blue-100 text-blue-700',
+    id: 'envios', icon: 'truck', titulo: 'Envíos y Entregas',
     items: [
       { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Esféricos: 24 a 72 horas en todo el país; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: elaboración de 25 a 45 días; Soluciones y gotas: entrega de 24 a 48 horas.' },
       { q: '¿Por qué los lentes tóricos tardan más en llegar?', a: 'Los lentes tóricos (para astigmatismo) se elaboran según la graduación exacta de cada paciente. Su entrega es de 25 a 45 días. Te notificaremos por WhatsApp sobre el estado de tu pedido.' },
@@ -37,8 +36,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'devoluciones', emoji: '', titulo: 'Devoluciones y Cambios',
-    color: 'bg-amber-50 border-amber-100', badge: 'bg-amber-100 text-amber-700',
+    id: 'devoluciones', icon: 'refresh', titulo: 'Devoluciones y Cambios',
     items: [
       { q: '¿Puedo devolver un producto?', a: 'Aceptamos devoluciones dentro de los 7 días calendario posteriores a la entrega para productos sellados, sin abrir y en su empaque original. Los lentes tóricos solo pueden cancelarse durante las primeras 48 horas desde la confirmación; después no admiten cancelación ni devolución.' },
       { q: '¿Qué productos NO son devolvibles?', a: 'Por razones de higiene: lentes de contacto abiertos, soluciones y gotas ya usadas. Solo aplica a productos sin abrir.' },
@@ -48,8 +46,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'adaptacion', emoji: '', titulo: 'Adaptación y Uso',
-    color: 'bg-teal-50 border-teal-100', badge: 'bg-teal-100 text-teal-700',
+    id: 'adaptacion', icon: 'eye', titulo: 'Adaptación y Uso',
     items: [
       { q: '¿Cuánto tiempo toma adaptarse a los lentes de contacto?', a: 'La mayoría de personas se adaptan en 1-2 semanas. Los primeros días es normal sentir leve sensación de cuerpo extraño. Comienza usando los lentes pocas horas e increméntalo gradualmente. Si el malestar persiste más de 2 semanas, consulta a tu optometrista.' },
       { q: '¿Cuántas horas puedo usar mis lentes al día?', a: 'En general, 10-12 horas máximo. Los lentes de silicona hidrogel permiten uso más prolongado. Nunca duermas con lentes a menos que sean específicamente aprobados para uso nocturno.' },
@@ -59,8 +56,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'ojos-secos', emoji: '', titulo: 'Lentes Secos y Comodidad',
-    color: 'bg-cyan-50 border-cyan-100', badge: 'bg-cyan-100 text-cyan-700',
+    id: 'ojos-secos', icon: 'droplet', titulo: 'Lentes Secos y Comodidad',
     items: [
       { q: '¿Por qué siento los lentes secos?', a: 'Las causas más comunes: uso prolongado (más de 10h), aire acondicionado intenso, pantallas sin pausas, deshidratación o lentes de bajo contenido de agua. Los lentes de silicona hidrogel reducen este problema significativamente.' },
       { q: '¿Qué gotas puedo usar con lentes de contacto?', a: 'Solo gotas específicas para lentes de contacto como Blink Contacts, Refresh Contacts o Systane Ultra sin conservantes. Nunca uses gotas para ojos rojos (vasoconstrictoras) con lentes puestos.' },
@@ -70,8 +66,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'errores', emoji: '', titulo: 'Errores Comunes',
-    color: 'bg-red-50 border-red-100', badge: 'bg-red-100 text-red-700',
+    id: 'errores', icon: 'alert', titulo: 'Errores Comunes',
     items: [
       { q: '¿Puedo usar el mismo par de lentes más días de lo indicado?', a: 'No. Usar lentes más tiempo del recomendado aumenta el riesgo de infecciones, úlceras corneales y daño permanente. Los plazos (diario, quincenal, mensual) existen por razones de salud, no solo de marketing.' },
       { q: '¿Puedo dormir con mis lentes de contacto?', a: 'Solo si son lentes de uso nocturno aprobados por el fabricante. Dormir con lentes convencionales reduce el oxígeno al ojo y puede causar desde irritación hasta infecciones graves.' },
@@ -81,8 +76,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'cuando-dejar', emoji: '', titulo: '¿Cuándo Dejar de Usar Lentes?',
-    color: 'bg-orange-50 border-orange-100', badge: 'bg-orange-100 text-orange-700',
+    id: 'cuando-dejar', icon: 'shield', titulo: '¿Cuándo Dejar de Usar Lentes?',
     items: [
       { q: '¿Cuáles son las señales de alarma para quitar los lentes inmediatamente?', a: 'Quítatelos de inmediato si sientes: dolor ocular intenso, enrojecimiento severo, visión borrosa repentina, sensibilidad extrema a la luz, o secreción inusual. Consulta a un médico el mismo día.' },
       { q: '¿Debo dejar de usar lentes si tengo conjuntivitis?', a: 'Sí, definitivamente. Con cualquier infección ocular, retírate los lentes y no los uses hasta que el médico lo autorice. Descarta el par que usabas cuando empezó la infección.' },
@@ -92,8 +86,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'materiales', emoji: '', titulo: 'Diferencias entre Materiales',
-    color: 'bg-purple-50 border-purple-100', badge: 'bg-purple-100 text-purple-700',
+    id: 'materiales', icon: 'ruler', titulo: 'Diferencias entre Materiales',
     items: [
       { q: '¿Cuál es la diferencia entre silicona hidrogel e hidrogel tradicional?', a: 'La silicona hidrogel transmite hasta 6 veces más oxígeno al ojo, permitiendo uso más prolongado y menor riesgo de hipoxia corneal. El hidrogel tradicional es más económico y suficiente para uso ocasional (pocas horas/día). Para uso diario intensivo, la silicona hidrogel es superior.' },
       { q: '¿Qué lentes tienen más contenido de agua?', a: 'Los hidrogeles tradicionales suelen tener 38-75% de agua. Más agua no siempre es mejor — los lentes muy húmedos evaporan más rápido y pueden resecar el ojo. La silicona hidrogel logra alta transmisión de oxígeno con menos agua.' },
@@ -103,8 +96,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'garantias', emoji: '', titulo: 'Garantías y Autenticidad',
-    color: 'bg-green-50 border-green-100', badge: 'bg-green-100 text-green-700',
+    id: 'garantias', icon: 'award', titulo: 'Garantías y Autenticidad',
     items: [
       { q: '¿Son certificados los productos?', a: 'Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque original, con garantía de autenticidad.' },
       { q: '¿Los lentes están dentro de su fecha de vencimiento?', a: 'Sí, todos los productos tienen al menos 18 meses de vida útil desde la fecha de compra.' },
@@ -112,8 +104,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'pagos', emoji: '', titulo: 'Pagos y Seguridad',
-    color: 'bg-indigo-50 border-indigo-100', badge: 'bg-indigo-100 text-indigo-700',
+    id: 'pagos', icon: 'credit-card', titulo: 'Pagos y Seguridad',
     items: [
       { q: '¿Qué métodos de pago aceptan?', a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa a través de AZUL.' },
       { q: '¿Es seguro pagar con tarjeta?', a: 'El pago se completa en la plataforma de AZUL. La autenticación 3D Secure puede solicitarse según la tarjeta y el banco emisor.' },
@@ -121,6 +112,23 @@ const SECCIONES = [
     ],
   },
 ]
+
+
+function CategoryIcon({ name, className = 'h-6 w-6' }: { name: string; className?: string }) {
+  const common = { fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const }
+  const paths: Record<string, import('react').ReactNode> = {
+    truck: <><path d="M3 7h11v10H3z" /><path d="M14 10h4l3 3v4h-7z" /><circle cx="7.5" cy="18" r="1.8" /><circle cx="17.5" cy="18" r="1.8" /></>,
+    refresh: <><path d="M20 7v5h-5" /><path d="M4.8 9A7.5 7.5 0 0 1 18 6l2 6" /><path d="M4 17v-5h5" /><path d="M19.2 15A7.5 7.5 0 0 1 6 18l-2-6" /></>,
+    eye: <><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z" /><circle cx="12" cy="12" r="2.8" /></>,
+    droplet: <><path d="M12 3s6.5 7.1 6.5 11.4a6.5 6.5 0 0 1-13 0C5.5 10.1 12 3 12 3Z" /><path d="M9 15a3.2 3.2 0 0 0 3 2" /></>,
+    alert: <><path d="M12 3 21 19H3L12 3Z" /><path d="M12 9v4" /><path d="M12 16.5h.01" /></>,
+    shield: <><path d="M12 3 19 6v5c0 4.5-2.8 7.8-7 10-4.2-2.2-7-5.5-7-10V6l7-3Z" /><path d="m9 12 2 2 4-4" /></>,
+    ruler: <><path d="m4 16 12-12 4 4L8 20H4v-4Z" /><path d="m13 7 4 4M10 10l2 2M7 13l2 2" /></>,
+    award: <><circle cx="12" cy="9" r="6" /><path d="m8.5 14-1 7 4.5-2.5 4.5 2.5-1-7" /><path d="m10 9 1.4 1.4L14.5 7" /></>,
+    'credit-card': <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18M7 15h4" /></>,
+  }
+  return <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...common}>{paths[name] ?? paths.shield}</svg>
+}
 
 export default function AyudaPage() {
   const allFaqs = SECCIONES.flatMap(s => s.items)
@@ -150,8 +158,8 @@ export default function AyudaPage() {
         <div className="grid grid-cols-3 sm:grid-cols-4 gap-2 mb-10">
           {SECCIONES.map(s => (
             <a key={s.id} href={`#${s.id}`}
-              className="bg-white border border-gray-100 rounded-2xl p-3 text-center hover:border-gray-300 hover:shadow-sm transition-all">
-              <p className="text-xl mb-1">{s.emoji}</p>
+              className="bg-white border border-[#E5EAF0] rounded-xl p-3 text-center hover:border-[#01B2B7] transition-colors">
+              <span className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-[#E6FBFB] text-[#002455]"><CategoryIcon name={s.icon} className="h-5 w-5" /></span>
               <p className="text-[11px] font-semibold text-gray-700 leading-tight">{s.titulo}</p>
             </a>
           ))}
@@ -161,11 +169,11 @@ export default function AyudaPage() {
         <div className="space-y-8">
           {SECCIONES.map(s => (
             <section key={s.id} id={s.id}>
-              <div className={`border rounded-2xl overflow-hidden ${s.color}`}>
+              <div className="border border-[#E5EAF0] rounded-2xl overflow-hidden bg-white">
                 <div className="px-5 py-4 flex items-center gap-3">
-                  <span className="text-2xl">{s.emoji}</span>
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E6FBFB] text-[#002455]"><CategoryIcon name={s.icon} /></span>
                   <h2 className="font-black text-gray-900 text-xl">{s.titulo}</h2>
-                  <span className={`ml-auto text-xs font-semibold px-2.5 py-1 rounded-full ${s.badge}`}>
+                  <span className="ml-auto text-xs font-semibold px-2.5 py-1 rounded-full bg-[#F3F5F8] text-[#002455]">
                     {s.items.length} preguntas
                   </span>
                 </div>
@@ -174,7 +182,7 @@ export default function AyudaPage() {
                     <details key={i} className="group px-5 py-4">
                       <summary className="flex items-start justify-between gap-3 cursor-pointer list-none">
                         <p className="font-semibold text-gray-900 text-sm leading-snug">{item.q}</p>
-                        <span className="shrink-0 w-5 h-5 rounded-full bg-gray-100 group-open:bg-teal-50 flex items-center justify-center text-xs text-gray-500 group-open:text-primary-600 transition-colors mt-0.5">
+                        <span className="shrink-0 w-5 h-5 rounded-full bg-gray-100 group-open:bg-[#E6FBFB] flex items-center justify-center text-xs text-gray-500 group-open:text-primary-600 transition-colors mt-0.5">
                           <svg className="w-3 h-3 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
                           </svg>
@@ -190,13 +198,13 @@ export default function AyudaPage() {
         </div>
 
         {/* CTA WhatsApp */}
-        <div className="mt-10 bg-green-50 border border-green-100 rounded-2xl p-6 text-center">
-          <p className="text-2xl mb-2"></p>
+        <div className="mt-10 bg-[#E6FBFB] border border-[#CCF7F8] rounded-2xl p-6 text-center">
+          <span className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-[#E6FBFB] text-[#002455]"><CategoryIcon name="shield" /></span>
           <h3 className="font-black text-gray-900 text-lg mb-1">¿No encontraste tu respuesta?</h3>
           <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 9:00 p. m. · Sábados · 9:00 a. m. – 6:00 p. m. · Domingos cerrado</p>
           <a href="https://wa.me/18096942268?text=Hola%20ContactGo%2C%20tengo%20una%20pregunta"
             target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-3 rounded-xl transition-colors">
+            className="inline-flex items-center gap-2 bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl transition-colors">
             Escribir por WhatsApp
           </a>
         </div>

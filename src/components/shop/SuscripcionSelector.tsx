@@ -47,7 +47,7 @@ const OPCIONES = [
 const COLORS = {
   gray:    { border: 'border-gray-200',    bg: 'bg-white',         text: 'text-gray-900',  sub: 'text-gray-500',  badge: '' },
   blue:    { border: 'border-primary-300', bg: 'bg-[#EEF2F8]', text: 'text-primary-700', sub: 'text-primary-500', badge: 'bg-primary-600' },
-  primary: { border: 'border-[#01B2B7]', bg: 'bg-[#F0FAFA]', text: 'text-teal-900', sub: 'text-teal-700', badge: 'bg-teal-600' },
+  primary: { border: 'border-[#01B2B7]', bg: 'bg-[#F0FAFA]', text: 'text-[#002455]', sub: 'text-[#016A6D]', badge: 'bg-[#018E92]' },
   purple:  { border: 'border-primary-300', bg: 'bg-[#EEF2F8]', text: 'text-primary-700', sub: 'text-primary-500', badge: 'bg-primary-600' },
 }
 

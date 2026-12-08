@@ -82,11 +82,11 @@ export default function Reviews({ productId, initialReviews }: {
   if (reviews.length === 0 && !showForm) return (
     <section className="max-w-screen-xl mx-auto px-4 pb-10">
       <div className="border-t border-gray-100 pt-10">
-        {enviado && <div className="bg-green-50 border border-green-200 rounded-2xl p-4 mb-5 text-sm text-green-700 font-semibold">Gracias. Recibimos tu reseña y será revisada antes de publicarse.</div>}
+        {enviado && <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-4 mb-5 text-sm text-[#016A6D] font-semibold">Gracias. Recibimos tu reseña y será revisada antes de publicarse.</div>}
         <div className="flex items-center justify-between mb-6">
           <h3 className="font-bold text-gray-900 text-lg">Reseñas</h3>
           <button onClick={() => setShowForm(true)}
-            className="text-sm font-semibold text-primary-600 border border-primary-200 px-4 py-2 rounded-xl hover:bg-teal-50 transition-colors">
+            className="text-sm font-semibold text-primary-600 border border-primary-200 px-4 py-2 rounded-xl hover:bg-[#E6FBFB] transition-colors">
             + Escribir reseña
           </button>
         </div>
@@ -103,16 +103,16 @@ export default function Reviews({ productId, initialReviews }: {
             <div className="space-y-3">
               <div className="grid grid-cols-2 gap-3">
                 <input value={form.nombre} onChange={e => setForm(f => ({...f, nombre: e.target.value}))}
-                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-400" placeholder="Tu nombre *" />
+                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#01B2B7]" placeholder="Tu nombre *" />
                 <input value={form.ciudad} onChange={e => setForm(f => ({...f, ciudad: e.target.value}))}
-                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-400" placeholder="Ciudad" />
+                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#01B2B7]" placeholder="Ciudad" />
               </div>
               <textarea value={form.texto} onChange={e => setForm(f => ({...f, texto: e.target.value}))}
-                rows={3} className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-400 resize-none"
+                rows={3} className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#01B2B7] resize-none"
                 placeholder="¿Cómo fue tu experiencia con este producto? *" />
               <div className="flex gap-2">
                 <button onClick={enviar} disabled={sending || !form.nombre || !form.texto}
-                  className="flex-1 bg-teal-500 hover:bg-teal-600 text-white font-bold py-2.5 rounded-xl text-sm transition-colors disabled:opacity-50">
+                  className="flex-1 bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold py-2.5 rounded-xl text-sm transition-colors disabled:opacity-50">
                   {sending ? 'Enviando...' : 'Publicar reseña'}
                 </button>
                 <button onClick={() => setShowForm(false)}
@@ -138,7 +138,7 @@ export default function Reviews({ productId, initialReviews }: {
             </p>
           </div>
           <button onClick={() => setShowForm(s => !s)}
-            className="text-sm font-semibold text-primary-600 border border-primary-200 px-4 py-2 rounded-xl hover:bg-teal-50 transition-colors shrink-0">
+            className="text-sm font-semibold text-primary-600 border border-primary-200 px-4 py-2 rounded-xl hover:bg-[#E6FBFB] transition-colors shrink-0">
             + Escribir reseña
           </button>
         </div>
@@ -158,7 +158,7 @@ export default function Reviews({ productId, initialReviews }: {
                     <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
                   </svg>
                   <div className="flex-1 bg-gray-200 rounded-full h-1.5 overflow-hidden">
-                    <div className="bg-amber-400 h-full rounded-full transition-all duration-500" style={{ width: `${pct}%` }} />
+                    <div className="bg-[#01B2B7] h-full rounded-full transition-all duration-500" style={{ width: `${pct}%` }} />
                   </div>
                   <span className="text-[10px] text-gray-400 w-6 text-right">{count}</span>
                 </div>
@@ -174,16 +174,16 @@ export default function Reviews({ productId, initialReviews }: {
             <div className="space-y-3">
               <div className="grid grid-cols-2 gap-3">
                 <input value={form.nombre} onChange={e => setForm(f => ({...f, nombre: e.target.value}))}
-                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-400" placeholder="Tu nombre *" />
+                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#01B2B7]" placeholder="Tu nombre *" />
                 <input value={form.ciudad} onChange={e => setForm(f => ({...f, ciudad: e.target.value}))}
-                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-400" placeholder="Ciudad" />
+                  className="border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#01B2B7]" placeholder="Ciudad" />
               </div>
               <textarea value={form.texto} onChange={e => setForm(f => ({...f, texto: e.target.value}))}
-                rows={3} className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-400 resize-none"
+                rows={3} className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#01B2B7] resize-none"
                 placeholder="¿Cómo fue tu experiencia? *" />
               <div className="flex gap-2">
                 <button onClick={enviar} disabled={sending || !form.nombre || !form.texto}
-                  className="flex-1 bg-teal-500 hover:bg-teal-600 text-white font-bold py-2.5 rounded-xl text-sm transition-colors disabled:opacity-50">
+                  className="flex-1 bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold py-2.5 rounded-xl text-sm transition-colors disabled:opacity-50">
                   {sending ? 'Enviando...' : 'Publicar reseña'}
                 </button>
                 <button onClick={() => setShowForm(false)}
@@ -196,7 +196,7 @@ export default function Reviews({ productId, initialReviews }: {
         )}
 
         {enviado && (
-          <div className="bg-green-50 border border-green-200 rounded-2xl p-4 mb-5 text-sm text-green-700 font-semibold">
+          <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-4 mb-5 text-sm text-[#016A6D] font-semibold">
             Gracias. Recibimos tu reseña y será revisada antes de publicarse.
           </div>
         )}
@@ -215,7 +215,7 @@ export default function Reviews({ productId, initialReviews }: {
             return (
               <div key={r.id ?? i} className="bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
                 <div className="flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-teal-300 to-emerald-500 flex items-center justify-center shrink-0 text-white font-bold text-sm">
+                  <div className="w-9 h-9 rounded-full bg-[#002455] flex items-center justify-center shrink-0 text-white font-bold text-sm">
                     {(nombre[0] ?? '?').toUpperCase()}
                   </div>
                   <div className="flex-1 min-w-0">
@@ -223,7 +223,7 @@ export default function Reviews({ productId, initialReviews }: {
                       <span className="font-semibold text-gray-900 text-sm">{nombre}</span>
                       {ciudad && <span className="text-xs text-gray-400">{ciudad}</span>}
                       {verif && (
-                        <span className="text-[10px] bg-green-100 text-green-700 px-1.5 py-0.5 rounded-full font-bold">
+                        <span className="text-[10px] bg-[#E6FBFB] text-[#016A6D] px-1.5 py-0.5 rounded-full font-bold">
                            Compra verificada
                         </span>
                       )}

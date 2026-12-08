@@ -35,22 +35,22 @@ export default async function Page() {
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span>
           <span className="text-gray-700 font-medium">Soluciones y Gotas</span>
         </nav>
-        <section className="bg-gradient-to-br from-teal-700 via-teal-500 to-blue-600 text-white py-14 px-4 text-center mt-2">
+        <section className="bg-[#002455] text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Cuidado ocular</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Soluciones y Gotas para Lentes en RD</h1>
-          <p className="text-teal-100 text-lg max-w-xl mx-auto">Opti-Free Puremoist, Dream Eye, Prolub Hyfresh y Sprainer: soluciones para limpiar, desinfectar y almacenar tus lentes de contacto.</p>
+          <p className="text-white/80 text-lg max-w-xl mx-auto">Opti-Free Puremoist, Dream Eye, Prolub Hyfresh y Sprainer: soluciones para limpiar, desinfectar y almacenar tus lentes de contacto.</p>
         </section>
         {/* ── Soluciones Multipropósito ─────────────────────────────────── */}
         <section className="max-w-7xl mx-auto px-4 pt-10 pb-6">
           <div className="flex items-center gap-3 mb-5">
-            <div className="w-9 h-9 rounded-xl bg-blue-100 flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-xl bg-[#EEF2F8] flex items-center justify-center shrink-0">
               <span className="text-lg"></span>
             </div>
             <div>
               <h2 className="font-display font-bold text-gray-900 text-lg">Soluciones Multipropósito</h2>
               <p className="text-xs text-gray-500">Limpieza, desinfección y almacenamiento de lentes</p>
             </div>
-            <span className="ml-auto text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-full border border-blue-100">
+            <span className="ml-auto text-xs font-bold bg-[#F7F9FC] text-[#002455] px-2.5 py-1 rounded-full border border-[#E5EAF0]">
               {(soluciones ?? []).length} productos
             </span>
           </div>
@@ -62,14 +62,14 @@ export default async function Page() {
         {/* ── Gotas Lubricantes ─────────────────────────────────────────── */}
         <section className="max-w-7xl mx-auto px-4 pt-4 pb-10 border-t border-gray-100">
           <div className="flex items-center gap-3 mb-5 mt-6">
-            <div className="w-9 h-9 rounded-xl bg-teal-100 flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-xl bg-[#E6FBFB] flex items-center justify-center shrink-0">
               <span className="text-lg"></span>
             </div>
             <div>
               <h2 className="font-display font-bold text-gray-900 text-lg">Gotas Lubricantes</h2>
               <p className="text-xs text-gray-500">Para ojos secos y confort durante todo el día</p>
             </div>
-            <span className="ml-auto text-xs font-bold bg-teal-50 text-teal-700 px-2.5 py-1 rounded-full border border-teal-100">
+            <span className="ml-auto text-xs font-bold bg-[#E6FBFB] text-[#016A6D] px-2.5 py-1 rounded-full border border-[#CCF7F8]">
               {(gotas ?? []).length} productos
             </span>
           </div>

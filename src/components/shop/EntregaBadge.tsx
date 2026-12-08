@@ -18,7 +18,7 @@ export default function EntregaBadge({ tipo, nombre = '', sph, variant = 'pdp' }
   if (variant === 'compact') {
     return (
       <span className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full
-        ${info.especial ? 'bg-amber-100 text-amber-800' : 'bg-teal-50 text-teal-800'}`}>
+        ${info.especial ? 'bg-[#F3F5F8] text-[#002455]' : 'bg-[#E6FBFB] text-[#016A6D]'}`}>
         {info.icono} {info.etiqueta}
       </span>
     )
@@ -26,7 +26,7 @@ export default function EntregaBadge({ tipo, nombre = '', sph, variant = 'pdp' }
 
   if (variant === 'cart' || variant === 'checkout') {
     return (
-      <div className={`flex items-start gap-1.5 mt-1 ${info.especial ? 'text-amber-700' : 'text-teal-800'}`}>
+      <div className={`flex items-start gap-1.5 mt-1 ${info.especial ? 'text-[#526174]' : 'text-[#016A6D]'}`}>
         <span className="text-sm" aria-hidden="true">{info.icono}</span>
         <div>
           <p className="text-[11px] font-bold leading-snug">
@@ -40,10 +40,10 @@ export default function EntregaBadge({ tipo, nombre = '', sph, variant = 'pdp' }
   // Ficha de producto: conservar el plazo comercial general, sin fecharlo.
   return (
     <div className={`rounded-xl px-3 py-2.5 flex items-start gap-2 border
-      ${info.especial ? 'bg-amber-50 border-amber-100' : 'bg-teal-50 border-teal-100'}`}>
+      ${info.especial ? 'bg-[#F7F9FC] border-[#E5EAF0]' : 'bg-[#F7F9FC] border-[#E5EAF0]'}`}>
       <span className="text-lg shrink-0 mt-0.5">{info.icono}</span>
       <div>
-        <p className={`font-black text-sm leading-none ${info.especial ? 'text-amber-800' : 'text-teal-900'}`}>
+        <p className={`font-black text-sm leading-none ${info.especial ? 'text-[#002455]' : 'text-[#002455]'}`}>
           {fechaProducto.texto}
         </p>
       </div>

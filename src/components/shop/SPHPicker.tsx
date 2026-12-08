@@ -149,9 +149,9 @@ export default function SPHPicker({
         <label className="text-xs font-bold text-gray-600 uppercase tracking-wide">{label}</label>
         {normValue && (
           <span className={`text-xs font-black px-2.5 py-0.5 rounded-full ${
-            isNeg   ? 'bg-blue-100 text-blue-800'
+            isNeg   ? 'bg-[#EEF2F8] text-[#002455]'
             : isPlano ? 'bg-gray-100 text-gray-700'
-            : 'bg-orange-100 text-orange-800'
+            : 'bg-[#E6FBFB] text-[#016A6D]'
           }`}>
             {displayVal}
             {' '}
@@ -169,7 +169,7 @@ export default function SPHPicker({
         onClick={() => setOpen(o => !o)}
         className={`w-full flex items-center justify-between gap-3 px-4 py-3.5 rounded-2xl border-2 text-sm font-semibold transition-all ${
           open
-            ? 'border-primary-500 bg-teal-50 shadow-sm'
+            ? 'border-primary-500 bg-[#E6FBFB] shadow-sm'
             : normValue
               ? 'border-primary-300 bg-white text-gray-900'
               : 'border-gray-200 bg-white text-gray-400 hover:border-gray-300'
@@ -221,17 +221,17 @@ export default function SPHPicker({
 
           {/* Cabecera columnas */}
           <div className="grid grid-cols-2 border-b border-gray-100">
-            <div className="flex items-center justify-center gap-1.5 py-2.5 bg-blue-50">
-              <span className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center">
+            <div className="flex items-center justify-center gap-1.5 py-2.5 bg-[#F7F9FC]">
+              <span className="w-5 h-5 rounded-full bg-[#002455] flex items-center justify-center">
                 <span className="text-white text-[11px] font-black leading-none">−</span>
               </span>
-              <span className="text-[11px] font-black text-blue-800 uppercase tracking-wide">Miopía</span>
+              <span className="text-[11px] font-black text-[#002455] uppercase tracking-wide">Miopía</span>
             </div>
-            <div className="flex items-center justify-center gap-1.5 py-2.5 bg-orange-50 border-l border-gray-100">
-              <span className="w-5 h-5 rounded-full bg-orange-500 flex items-center justify-center">
+            <div className="flex items-center justify-center gap-1.5 py-2.5 bg-[#F7F9FC] border-l border-gray-100">
+              <span className="w-5 h-5 rounded-full bg-[#F7F9FC]0 flex items-center justify-center">
                 <span className="text-white text-[11px] font-black leading-none">+</span>
               </span>
-              <span className="text-[11px] font-black text-orange-800 uppercase tracking-wide">
+              <span className="text-[11px] font-black text-[#002455] uppercase tracking-wide">
                 {sphPlano ? 'Plano / Hipermetropía' : 'Hipermetropía'}
               </span>
             </div>
@@ -258,8 +258,8 @@ export default function SPHPicker({
                         onClick={() => select(v)}
                         className={`w-full text-center py-2.5 text-sm font-medium border-b border-gray-50 last:border-0 transition-colors ${
                           sel
-                            ? 'bg-blue-600 text-white font-black'
-                            : 'text-gray-700 hover:bg-blue-50 hover:text-blue-700'
+                            ? 'bg-[#002455] text-white font-black'
+                            : 'text-gray-700 hover:bg-[#F7F9FC] hover:text-[#002455]'
                         }`}>
                         {v}
                       </button>
@@ -287,10 +287,10 @@ export default function SPHPicker({
                           sel && isPlanoRow
                             ? 'bg-gray-600 text-white font-black'
                             : sel
-                              ? 'bg-orange-500 text-white font-black'
+                              ? 'bg-[#F7F9FC]0 text-white font-black'
                               : isPlanoRow
                                 ? 'text-gray-500 hover:bg-gray-50 italic'
-                                : 'text-gray-700 hover:bg-orange-50 hover:text-orange-700'
+                                : 'text-gray-700 hover:bg-[#F7F9FC] hover:text-[#016A6D]'
                         }`}>
                         {isPlanoRow ? 'Plano' : v}
                       </button>

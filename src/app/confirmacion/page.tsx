@@ -214,7 +214,7 @@ function ConfirmacionContent() {
           </Link>
           <a href={`https://wa.me/${waNumber}?text=${waMsg}`} target="_blank" rel="noopener noreferrer"
             className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl border border-gray-200 text-sm text-gray-600 font-medium hover:bg-gray-50 transition-colors">
-            <WhatsAppIcon className="w-4 h-4 text-green-500" /> ¿Necesitas ayuda?
+            <WhatsAppIcon className="w-4 h-4 text-[#01B2B7]" /> ¿Necesitas ayuda?
           </a>
         </div>
       </div>
@@ -226,7 +226,7 @@ function ConfirmacionContent() {
     <div className="min-h-screen bg-gray-50 pb-32">
 
       {/* Hero */}
-      <div className="bg-gradient-to-br from-green-500 to-emerald-600 px-4 pt-12 pb-24 text-center relative overflow-hidden">
+      <div className="bg-[#01B2B7] px-4 pt-12 pb-24 text-center relative overflow-hidden">
         {/* Confetti */}
         {dots && (
           <div className="absolute inset-0 pointer-events-none">
@@ -238,7 +238,7 @@ function ConfirmacionContent() {
           </div>
         )}
         <div className="relative">
-          <div className="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-3xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+          <div className="w-20 h-20 bg-white/20  rounded-3xl flex items-center justify-center mx-auto mb-4 shadow-lg">
             <CheckCircle className="w-11 h-11 text-white" strokeWidth={1.5} />
           </div>
           <p className="text-green-200 text-sm font-medium mb-1">¡Todo listo!</p>
@@ -255,14 +255,14 @@ function ConfirmacionContent() {
 
         {/* Tiempo de entrega — card destacada */}
         {/* Tiempo de entrega dinámico por categoría */}
-        <div className={`rounded-2xl p-4 text-center border shadow-sm ${entregaInfo.especial ? 'bg-amber-50 border-amber-200' : 'bg-white border-gray-100'}`}>
-          <p className={`font-black text-sm uppercase tracking-wide mb-1 ${entregaInfo.especial ? 'text-amber-500' : 'text-green-500'}`}>
+        <div className={`rounded-2xl p-4 text-center border shadow-sm ${entregaInfo.especial ? 'bg-[#F7F9FC] border-[#D8E1EE]' : 'bg-white border-gray-100'}`}>
+          <p className={`font-black text-sm uppercase tracking-wide mb-1 ${entregaInfo.especial ? 'text-[#01B2B7]' : 'text-[#01B2B7]'}`}>
             {entregaInfo.icono} {entregaInfo.especial ? 'Fabricación especial' : 'Envío rápido'}
           </p>
-          <p className={`text-2xl font-black mb-0.5 ${entregaInfo.especial ? 'text-amber-700' : 'text-green-600'}`}>
+          <p className={`text-2xl font-black mb-0.5 ${entregaInfo.especial ? 'text-[#526174]' : 'text-[#016A6D]'}`}>
             {entregaInfo.etiqueta}
           </p>
-          <p className={`text-xs font-medium ${entregaInfo.especial ? 'text-amber-600' : 'text-gray-500'}`}>
+          <p className={`text-xs font-medium ${entregaInfo.especial ? 'text-[#016A6D]' : 'text-gray-500'}`}>
             {entregaInfo.detalle}
           </p>
         </div>
@@ -274,7 +274,7 @@ function ConfirmacionContent() {
             {/* Línea fondo */}
             <div className="absolute top-4 left-6 right-6 h-0.5 bg-gray-100" />
             {/* Línea progreso */}
-            <div className="absolute top-4 left-6 h-0.5 bg-green-400 transition-all duration-700"
+            <div className="absolute top-4 left-6 h-0.5 bg-[#01B2B7] transition-all duration-700"
               style={{width: curStep > 0 ? `calc(${(curStep/(PASOS.length-1))*100}% - 0px)` : '0%'}} />
             {PASOS.map((paso, i) => {
               const done    = i < curStep
@@ -282,11 +282,11 @@ function ConfirmacionContent() {
               return (
                 <div key={paso.key} className="flex flex-col items-center gap-2 z-10 flex-1">
                   <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm transition-all shadow-sm
-                    ${done ? 'bg-green-500 text-white' : current ? 'bg-white border-2 border-green-500 shadow-green-100' : 'bg-gray-100 text-gray-400'}`}>
+                    ${done ? 'bg-[#E6FBFB]0 text-white' : current ? 'bg-white border-2 border-[#01B2B7] shadow-green-100' : 'bg-gray-100 text-gray-400'}`}>
                     {done ? '' : paso.icon}
                   </div>
                   <p className={`text-[9px] font-bold text-center leading-tight
-                    ${current ? 'text-green-600' : done ? 'text-green-400' : 'text-gray-400'}`}>
+                    ${current ? 'text-[#016A6D]' : done ? 'text-[#01B2B7]' : 'text-gray-400'}`}>
                     {paso.label}
                   </p>
                 </div>
@@ -299,7 +299,7 @@ function ConfirmacionContent() {
         {items.length > 0 && (
           <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
             <div className="flex items-center gap-2 mb-4">
-              <Package className="w-4 h-4 text-green-500" />
+              <Package className="w-4 h-4 text-[#01B2B7]" />
               <p className="font-black text-gray-900 text-sm">Tu pedido</p>
             </div>
             <div className="space-y-4">
@@ -308,18 +308,18 @@ function ConfirmacionContent() {
                 const ojolbl = ojoLabel(item.ojo)
                 return (
                   <div key={i} className="flex items-start gap-3 pb-4 border-b border-gray-50 last:border-0 last:pb-0">
-                    <div className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center shrink-0 text-base"></div>
+                    <div className="w-10 h-10 bg-[#E6FBFB] rounded-xl flex items-center justify-center shrink-0 text-base"></div>
                     <div className="flex-1 min-w-0">
                       <p className="font-bold text-gray-900 text-sm leading-snug">{item.nombre}</p>
                       {ojolbl && (
                         <span className={`inline-block text-[10px] font-bold px-2 py-0.5 rounded-full mt-1 ${
-                          item.ojo === 'OD' ? 'bg-blue-100 text-blue-700' : 'bg-green-100 text-green-700'
+                          item.ojo === 'OD' ? 'bg-[#EEF2F8] text-[#002455]' : 'bg-[#E6FBFB] text-[#016A6D]'
                         }`}>{ojolbl}</span>
                       )}
                       {receta && (
-                        <div className="mt-1.5 bg-blue-50 border border-blue-100 rounded-lg px-2.5 py-1.5">
-                          <p className="text-[10px] text-blue-400 font-semibold mb-0.5">Receta</p>
-                          <p className="text-xs font-mono font-bold text-blue-800">{receta}</p>
+                        <div className="mt-1.5 bg-[#F7F9FC] border border-[#E5EAF0] rounded-lg px-2.5 py-1.5">
+                          <p className="text-[10px] text-[#526174] font-semibold mb-0.5">Receta</p>
+                          <p className="text-xs font-mono font-bold text-[#002455]">{receta}</p>
                         </div>
                       )}
                       <p className="text-xs text-gray-400 mt-1">Cantidad: {item.cantidad}</p>
@@ -338,7 +338,7 @@ function ConfirmacionContent() {
                 <span>RD${order.subtotal?.toLocaleString()}</span>
               </div>
               {order.descuento > 0 && (
-                <div className="flex justify-between text-sm text-green-600 font-semibold">
+                <div className="flex justify-between text-sm text-[#016A6D] font-semibold">
                   <span>Descuento</span>
                   <span>-RD${order.descuento?.toLocaleString()}</span>
                 </div>
@@ -349,7 +349,7 @@ function ConfirmacionContent() {
               </div>
               <div className="flex justify-between font-black text-gray-900 text-base border-t border-gray-100 pt-2">
                 <span>Total pagado</span>
-                <span className="text-green-600">RD${order.total?.toLocaleString()}</span>
+                <span className="text-[#016A6D]">RD${order.total?.toLocaleString()}</span>
               </div>
             </div>
           </div>
@@ -359,7 +359,7 @@ function ConfirmacionContent() {
         <div className="grid grid-cols-2 gap-3">
           <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-4">
             <div className="flex items-center gap-1.5 mb-3">
-              <MapPin className="w-3.5 h-3.5 text-green-500" />
+              <MapPin className="w-3.5 h-3.5 text-[#01B2B7]" />
               <p className="text-[10px] font-black text-gray-400 uppercase tracking-wider">Entrega a</p>
             </div>
             <p className="font-bold text-gray-900 text-sm">{order.cliente_nombre}</p>
@@ -367,14 +367,14 @@ function ConfirmacionContent() {
           </div>
           <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-4">
             <div className="flex items-center gap-1.5 mb-3">
-              <CreditCard className="w-3.5 h-3.5 text-green-500" />
+              <CreditCard className="w-3.5 h-3.5 text-[#01B2B7]" />
               <p className="text-[10px] font-black text-gray-400 uppercase tracking-wider">Pago</p>
             </div>
             <p className="font-bold text-gray-900 text-sm">Tarjeta AZUL</p>
             <span className={`inline-block mt-1.5 text-xs font-bold px-2 py-0.5 rounded-full ${
               order.pago_estado === 'pagado'
-                ? 'bg-green-100 text-green-700'
-                : 'bg-amber-100 text-amber-700'
+                ? 'bg-[#E6FBFB] text-[#016A6D]'
+                : 'bg-[#EEF2F8] text-[#526174]'
             }`}>
               {order.pago_estado === 'pagado' ? ' Aprobado' : ' Procesando...'}
             </span>
@@ -383,11 +383,11 @@ function ConfirmacionContent() {
 
         {/* Email */}
         {order.cliente_email && (
-          <div className="bg-blue-50 border border-blue-100 rounded-2xl p-4 flex items-start gap-3">
+          <div className="bg-[#F7F9FC] border border-[#E5EAF0] rounded-2xl p-4 flex items-start gap-3">
             <span className="text-xl shrink-0"></span>
             <div>
-              <p className="font-bold text-blue-900 text-sm">Confirmación enviada por email</p>
-              <p className="text-blue-600 text-xs mt-0.5">
+              <p className="font-bold text-[#002455] text-sm">Confirmación enviada por email</p>
+              <p className="text-[#002455] text-xs mt-0.5">
                 Revisa <span className="font-semibold">{order.cliente_email}</span> — también puede estar en spam.
               </p>
             </div>
@@ -421,12 +421,12 @@ function ConfirmacionContent() {
         <div className="space-y-3 pt-1">
           {order?.numero_orden ? (
             <Link href={`/pedido/${order.numero_orden}`}
-              className="w-full bg-teal-500 hover:bg-teal-600 active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
+              className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
               <Package className="w-5 h-5" /> Seguir mi pedido
             </Link>
           ) : (
             <Link href="/cuenta"
-              className="w-full bg-teal-500 hover:bg-teal-600 active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
+              className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
               <Package className="w-5 h-5" /> Seguir mi pedido
             </Link>
           )}
@@ -438,7 +438,7 @@ function ConfirmacionContent() {
           )}
           <a href={`https://wa.me/${waNumber}?text=${waMsg}`} target="_blank" rel="noopener noreferrer"
             className="w-full bg-white border-2 border-gray-200 hover:border-gray-300 text-gray-700 font-semibold py-3.5 rounded-2xl flex items-center justify-center gap-2 transition-all text-sm">
-            <WhatsAppIcon className="w-4 h-4 text-green-500" /> ¿Preguntas? Escríbenos por WhatsApp
+            <WhatsAppIcon className="w-4 h-4 text-[#01B2B7]" /> ¿Preguntas? Escríbenos por WhatsApp
           </a>
           {/*  Reseña Google — justo cuando el cliente está más feliz */}
           {order.pago_estado === 'pagado' && (
@@ -457,13 +457,13 @@ function ConfirmacionContent() {
         {/* Upsell post-compra: solución si no pidió una */}
         {!items.some((i:any) => /soluc/i.test(i.nombre ?? '') || /renu/i.test(i.nombre ?? '') || /opti.free/i.test(i.nombre ?? '') || /prolub/i.test(i.nombre ?? '')) &&
          items.some((i:any) => /acuvue|air optix|biofinity|clariti|proclear|bausch/i.test(i.nombre ?? '')) && (
-          <div className="bg-blue-50 border border-blue-200 rounded-2xl p-4">
-            <p className="font-bold text-blue-800 text-sm mb-1"> ¿Ya tienes tu solución?</p>
-            <p className="text-xs text-blue-600 mb-3">
+          <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-4">
+            <p className="font-bold text-[#002455] text-sm mb-1"> ¿Ya tienes tu solución?</p>
+            <p className="text-xs text-[#002455] mb-3">
               Tus lentes necesitan solución multipropósito para limpieza diaria y almacenamiento.
             </p>
             <Link href="/catalogo?tipo=solucion"
-              className="inline-flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors">
+              className="inline-flex items-center gap-1.5 bg-[#002455] hover:bg-[#001F4A] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors">
               Ver soluciones <ChevronRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -471,8 +471,8 @@ function ConfirmacionContent() {
 
         {/* Nota médica */}
         {items.some((i:any) => /acuvue|air optix|biofinity|clariti|proclear|bausch/i.test(i.nombre ?? '')) && (
-          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4">
-            <p className="text-xs text-amber-700 leading-relaxed">
+          <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-4">
+            <p className="text-xs text-[#526174] leading-relaxed">
               <strong>Un detalle importante:</strong> Los lentes de contacto son dispositivos médicos. Si sientes molestias, enrojecimiento o visión borrosa al usarlos, retíralos y consulta a tu especialista.
             </p>
           </div>

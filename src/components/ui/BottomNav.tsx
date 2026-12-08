@@ -21,7 +21,7 @@ export default function BottomNav() {
   ]
 
   return (
-    <nav aria-label="Navegación" className="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-gray-100 z-40 bottom-nav-safe shadow-lg shadow-black/5">
+    <nav aria-label="Navegación" className="fixed bottom-0 left-0 right-0 bg-white/95  border-t border-gray-100 z-40 bottom-nav-safe shadow-lg shadow-black/5">
       <div className="flex items-center justify-around h-16 px-1">
         {tabs.map(tab => {
           const Icon = tab.icon
@@ -33,11 +33,11 @@ export default function BottomNav() {
               aria-current={active ? 'page' : undefined}>
               {/* Indicador activo */}
               {active && (
-                <span className="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-0.5 bg-teal-500 rounded-full" />
+                <span className="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-0.5 bg-[#01B2B7] rounded-full" />
               )}
               {/* Ícono con fondo activo */}
               <div className={`relative flex items-center justify-center w-10 h-7 rounded-xl transition-all duration-200 ${
-                active ? 'bg-teal-50' : 'group-hover:bg-gray-50'
+                active ? 'bg-[#E6FBFB]' : 'group-hover:bg-gray-50'
               }`}>
                 <Icon className={`w-5 h-5 transition-colors ${
                   active ? 'text-primary-600' : 'text-gray-400 group-hover:text-gray-600'

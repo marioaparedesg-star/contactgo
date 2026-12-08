@@ -32,10 +32,10 @@ export default async function Page() {
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span>
           <span className="text-gray-700 font-medium">Lentes de Color</span>
         </nav>
-        <section className="bg-gradient-to-br from-pink-600 via-purple-600 to-teal-600 text-white py-14 px-4 text-center mt-2">
+        <section className="bg-[#002455] text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Con y sin graduación</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes de Contacto de Color en RD</h1>
-          <p className="text-pink-100 text-lg max-w-xl mx-auto">AIR OPTIX Colors. Cambia tu mirada con colores naturales y vibrantes. Los lentes de color se entregan en 24 a 48 horas.</p>
+          <p className="text-white/80 text-lg max-w-xl mx-auto">AIR OPTIX Colors. Cambia tu mirada con colores naturales y vibrantes. Los lentes de color se entregan en 24 a 48 horas.</p>
         </section>
         <section className="max-w-7xl mx-auto px-4 py-10">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 items-start gap-3">

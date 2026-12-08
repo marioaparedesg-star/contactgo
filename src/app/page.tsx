@@ -107,7 +107,7 @@ export default async function HomePage() {
               <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
             </svg>
             <span className="text-sm text-gray-400 flex-1">Busca ACUVUE, Air Optix, graduación...</span>
-            <span className="text-xs font-bold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full flex-shrink-0">Buscar</span>
+            <span className="text-xs font-bold text-primary-600 bg-[#E6FBFB] px-2 py-0.5 rounded-full flex-shrink-0">Buscar</span>
           </a>
         </section>
 

@@ -638,8 +638,8 @@ export default function CheckoutPage() {
     <>
       <Navbar />
       {typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('reintento') && (
-        <div className="bg-amber-50 border-b border-amber-200 px-4 py-3">
-          <p className="text-center text-sm text-amber-800 font-semibold">
+        <div className="bg-[#F7F9FC] border-b border-[#D8E1EE] px-4 py-3">
+          <p className="text-center text-sm text-[#002455] font-semibold">
              Tu pago anterior fue declinado. Verifica tu tarjeta e intenta de nuevo.
           </p>
         </div>
@@ -648,7 +648,7 @@ export default function CheckoutPage() {
         <DisclaimerMedico showModal items={items} onAceptar={handleDisclaimerAceptado} onCancelar={() => setShowDisclaimer(false)} />
       )}
       {showAuthModal && (
-        <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+        <div className="fixed inset-0 z-50 bg-black/50  flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl w-full max-w-sm md:max-w-md shadow-2xl p-6">
             <h2 className="font-bold text-gray-900 text-lg mb-1">Necesitas una cuenta</h2>
             <p className="text-sm text-gray-500 mb-5">Para rastrear tu pedido y guardar tu historial</p>
@@ -677,7 +677,7 @@ export default function CheckoutPage() {
               <input type="email" autoComplete="email" placeholder="Email" value={authEmail} onChange={e => setAuthEmail(e.target.value)} className="input w-full" />
               <input type="password" autoComplete="current-password" placeholder="Contraseña" value={authPass} onChange={e => setAuthPass(e.target.value)} className="input w-full" />
               {authMsg && <p className="text-red-500 text-xs">{authMsg}</p>}
-              <button onClick={handleAuth} disabled={authLoading} className="w-full bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 rounded-xl transition-colors disabled:opacity-60">
+              <button onClick={handleAuth} disabled={authLoading} className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold py-3 rounded-xl transition-colors disabled:opacity-60">
                 {authLoading ? 'Procesando...' : authMode === 'register' ? 'Crear cuenta y continuar' : 'Entrar y continuar'}
               </button>
               {/* Magic Link — F7 UX FIX: sin contraseña para usuarios que no recuerdan */}
@@ -696,7 +696,7 @@ export default function CheckoutPage() {
                     setAuthMsg(' Enlace enviado a tu email. Ábrelo para entrar sin contraseña.')
                   }}
                   disabled={authLoading}
-                  className="w-full text-xs text-primary-600 hover:text-primary-700 font-semibold py-2 border border-primary-100 rounded-xl hover:bg-teal-50 transition-colors"
+                  className="w-full text-xs text-primary-600 hover:text-primary-700 font-semibold py-2 border border-primary-100 rounded-xl hover:bg-[#E6FBFB] transition-colors"
                 >
                    Entrar sin contraseña (link al email)
                 </button>
@@ -711,7 +711,7 @@ export default function CheckoutPage() {
         {/* Barra de progreso */}
         <div className="bg-white border-b border-gray-100 sticky top-0 z-40 shadow-sm">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-            <div className="flex items-center gap-1.5 text-sm text-green-700 font-semibold">
+            <div className="flex items-center gap-1.5 text-sm text-[#016A6D] font-semibold">
               <Lock className="w-4 h-4" />
               <img src="/azul-badge.png" alt="Pago seguro AZUL" width="28" height="28" className="h-7 w-7 object-contain rounded" />
               <span className="hidden sm:inline text-xs">Pago seguro</span>
@@ -722,15 +722,15 @@ export default function CheckoutPage() {
                 <div key={s.n} className="flex items-center gap-1.5">
                   <button onClick={() => step > s.n && setStep(s.n)}
                     className={`flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-full text-xs font-black transition-all ${
-                      step === s.n ? 'bg-teal-500 text-white shadow-md scale-105' :
-                      step > s.n ? 'bg-green-100 text-green-700 cursor-pointer' :
+                      step === s.n ? 'bg-[#E6FBFB]0 text-white shadow-md scale-105' :
+                      step > s.n ? 'bg-[#E6FBFB] text-[#016A6D] cursor-pointer' :
                       'bg-gray-100 text-gray-400'
                     }`}>
                     {step > s.n ? <Check className="w-3 h-3" /> : <span>{s.n}</span>}
                     <span className="hidden sm:inline">{s.label}</span>
                   </button>
                   {i < steps.length - 1 && (
-                    <div className={`w-6 h-1 rounded-full transition-all ${step > s.n ? 'bg-green-400' : 'bg-gray-200'}`} />
+                    <div className={`w-6 h-1 rounded-full transition-all ${step > s.n ? 'bg-[#01B2B7]' : 'bg-gray-200'}`} />
                   )}
                 </div>
               ))}
@@ -748,12 +748,12 @@ export default function CheckoutPage() {
               {/* Paso 1 */}
               <div className={`bg-white rounded-2xl border border-slate-200 shadow-[0_2px_12px_rgba(15,35,65,0.045)] transition-all duration-200 ${
                 step === 1 ? 'border-primary-200 shadow-sm' :
-                step > 1 ? 'border-green-200 cursor-pointer hover:border-green-300' :
+                step > 1 ? 'border-[#CCF7F8] cursor-pointer hover:border-[#CCF7F8]' :
                 'border-gray-100'
               }`}>
                 <div className="px-4 sm:px-5 py-3.5 flex items-center justify-between cursor-pointer" onClick={() => step > 1 && setStep(1)} role="button" tabIndex={step > 1 ? 0 : -1} onKeyDown={e => e.key === 'Enter' && step > 1 && setStep(1)} aria-label="Volver al paso 1">
                   <div className="flex items-center gap-3">
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 1 ? 'bg-green-500 text-white' : step === 1 ? 'bg-teal-500 text-white' : 'bg-gray-100 text-gray-400'}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 1 ? 'bg-[#E6FBFB]0 text-white' : step === 1 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>
                       {step > 1 ? <Check className="w-4 h-4" /> : '1'}
                     </div>
                     <div>
@@ -761,7 +761,7 @@ export default function CheckoutPage() {
                       {step > 1 && <p className="text-xs text-gray-400 mt-0.5">{getValues('nombre')} {getValues('apellido')} · {getValues('email')}</p>}
                     </div>
                   </div>
-                  {step > 1 && <span className="text-xs font-bold text-primary-600 bg-teal-50 px-2.5 py-1 rounded-full">Editar</span>}
+                  {step > 1 && <span className="text-xs font-bold text-primary-600 bg-[#E6FBFB] px-2.5 py-1 rounded-full">Editar</span>}
                 </div>
 
                 {step === 1 && (
@@ -771,7 +771,7 @@ export default function CheckoutPage() {
                       <label htmlFor="nombre" className="block text-xs font-semibold text-slate-600 mb-1.5">Nombre completo</label>
                       <input id="nombre" {...register('nombre')} placeholder="Nombre y apellido" autoComplete="name"
                         aria-label="Nombre completo"
-                        className="w-full pl-11 pr-4 py-3.5 border border-slate-200 rounded-xl text-base focus:outline-none focus:ring-2 focus:ring-teal-100 focus:border-teal-500 transition-colors bg-white" />
+                        className="w-full pl-11 pr-4 py-3.5 border border-slate-200 rounded-xl text-base focus:outline-none focus:ring-2 focus:ring-[#CCF7F8] focus:border-[#01B2B7] transition-colors bg-white" />
                       {errors.nombre && <p className="text-red-500 text-xs mt-1"> {errors.nombre.message}</p>}
                     </div>
                     {(errors.nombre || errors.apellido) && (
@@ -796,7 +796,7 @@ export default function CheckoutPage() {
                       </div>
                     </div>
                     {step === 1 && <button type="button" onClick={nextStep}
-                      className="w-full bg-teal-500 hover:bg-teal-600 active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
+                      className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
                       Continuar a dirección de entrega <ChevronRight className="w-4 h-4" />
                     </button>}
                   </div>
@@ -814,12 +814,12 @@ export default function CheckoutPage() {
               {/* Paso 2 */}
               <div className={`bg-white rounded-3xl border border-slate-200 shadow-sm transition-all duration-200 ${
                 (step === 2 || step === 3) ? 'border-primary-200 shadow-sm' :
-                step > 2 ? 'border-green-200 cursor-pointer hover:border-green-300' :
+                step > 2 ? 'border-[#CCF7F8] cursor-pointer hover:border-[#CCF7F8]' :
                 'border-gray-100 opacity-50'
               }`}>
                 <div className="px-4 sm:px-5 py-3.5 flex items-center justify-between cursor-pointer" onClick={() => step > 2 && setStep(2)} role="button" tabIndex={step > 2 ? 0 : -1} onKeyDown={e => e.key === 'Enter' && step > 2 && setStep(2)} aria-label="Volver al paso 2">
                   <div className="flex items-center gap-3">
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 2 ? 'bg-green-500 text-white' : step === 2 ? 'bg-teal-500 text-white' : 'bg-gray-100 text-gray-400'}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 2 ? 'bg-[#E6FBFB]0 text-white' : step === 2 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>
                       {step > 2 ? <Check className="w-4 h-4" /> : '2'}
                     </div>
                     <div>
@@ -827,7 +827,7 @@ export default function CheckoutPage() {
                       {step > 2 && <p className="text-xs text-gray-400 mt-0.5">{savedAddresses.find(a => a.id === selectedAddrId)?.direccion_formateada || [getValues('direccion'), getValues('ciudad')].filter(Boolean).join(' · ')}</p>}
                     </div>
                   </div>
-                  {step > 2 && <span className="text-xs font-bold text-primary-600 bg-teal-50 px-2.5 py-1 rounded-full">Editar</span>}
+                  {step > 2 && <span className="text-xs font-bold text-primary-600 bg-[#E6FBFB] px-2.5 py-1 rounded-full">Editar</span>}
                 </div>
 
                 {step === 2 && (
@@ -845,14 +845,14 @@ export default function CheckoutPage() {
                               setSelectedAddrId(addr.id)
                               setValue('direccion', addr.direccion, { shouldValidate: true })
                               setValue('ciudad', addr.ciudad, { shouldValidate: true })
-                            }} className={`w-full text-left p-3 rounded-xl border-2 transition-all ${isSelected ? 'border-primary-500 bg-teal-50/50' : 'border-gray-200 hover:border-gray-300 bg-white'}`}>
+                            }} className={`w-full text-left p-3 rounded-xl border-2 transition-all ${isSelected ? 'border-primary-500 bg-[#E6FBFB]/50' : 'border-gray-200 hover:border-gray-300 bg-white'}`}>
                               <div className="flex items-start gap-2">
-                                <MapPin className="w-4 h-4 mt-0.5 text-teal-600 shrink-0" />
+                                <MapPin className="w-4 h-4 mt-0.5 text-[#016A6D] shrink-0" />
                                 <div className="flex-1 min-w-0">
-                                  <p className="text-sm font-bold text-gray-900">{addr.etiqueta || 'Dirección'} {addr.principal && <span className="text-[10px] font-semibold text-primary-600 bg-teal-50 px-1.5 py-0.5 rounded-full ml-1">Principal</span>}</p>
+                                  <p className="text-sm font-bold text-gray-900">{addr.etiqueta || 'Dirección'} {addr.principal && <span className="text-[10px] font-semibold text-primary-600 bg-[#E6FBFB] px-1.5 py-0.5 rounded-full ml-1">Principal</span>}</p>
                                   <p className="text-xs text-gray-600 whitespace-normal break-words">{detalle}</p>
                                 </div>
-                                {isSelected && <Check className="w-5 h-5 text-teal-600 shrink-0" />}
+                                {isSelected && <Check className="w-5 h-5 text-[#016A6D] shrink-0" />}
                               </div>
                             </button>
                           )
@@ -872,19 +872,19 @@ export default function CheckoutPage() {
                     )}
 
                     {showAddressEditor && (
-                      <div className="rounded-2xl border border-teal-200 bg-teal-50/40 p-4 sm:p-5 space-y-3">
+                      <div className="rounded-2xl border border-[#CCF7F8] bg-[#E6FBFB]/40 p-4 sm:p-5 space-y-3">
                         <div>
                           <p className="text-base font-bold text-gray-900">{selectedAddrId ? 'Editar dirección de entrega' : 'Nueva dirección de entrega'}</p>
                           <p className="text-xs text-gray-500 mt-1">Incluye todos los detalles que ayuden al mensajero a encontrar tu ubicación.</p>
                         </div>
                         <div className="flex gap-2">
                           {['Casa','Trabajo','Otro'].map(label => (
-                            <button key={label} type="button" onClick={() => setAddressDraft(d => ({ ...d, etiqueta: label }))} className={`flex-1 rounded-lg border px-2 py-2.5 text-sm font-semibold ${addressDraft.etiqueta === label ? 'border-teal-500 bg-teal-500 text-white' : 'border-gray-200 bg-white text-gray-600'}`}>{label}</button>
+                            <button key={label} type="button" onClick={() => setAddressDraft(d => ({ ...d, etiqueta: label }))} className={`flex-1 rounded-lg border px-2 py-2.5 text-sm font-semibold ${addressDraft.etiqueta === label ? 'border-[#01B2B7] bg-[#E6FBFB]0 text-white' : 'border-gray-200 bg-white text-gray-600'}`}>{label}</button>
                           ))}
                         </div>
                         <div>
                           <label className="block text-xs font-semibold text-gray-600 mb-1">Calle, avenida, número o residencial *</label>
-                          <textarea value={addressDraft.direccion} onChange={e => setAddressDraft(d => ({ ...d, direccion: e.target.value }))} placeholder="Ej.: Av. Winston Churchill #25, Residencial Los Robles, casa 4" rows={2} maxLength={300} className="w-full rounded-xl border border-gray-200 bg-white px-3 py-3 text-sm resize-y focus:outline-none focus:border-teal-500" />
+                          <textarea value={addressDraft.direccion} onChange={e => setAddressDraft(d => ({ ...d, direccion: e.target.value }))} placeholder="Ej.: Av. Winston Churchill #25, Residencial Los Robles, casa 4" rows={2} maxLength={300} className="w-full rounded-xl border border-gray-200 bg-white px-3 py-3 text-sm resize-y focus:outline-none focus:border-[#01B2B7]" />
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           <div>
@@ -931,28 +931,28 @@ export default function CheckoutPage() {
                         )}
                         <div>
                           <label className="block text-xs font-semibold text-gray-600 mb-1">Referencias para encontrar la dirección</label>
-                          <textarea value={addressDraft.referencias} onChange={e => setAddressDraft(d => ({ ...d, referencias: e.target.value }))} placeholder="Ej.: Frente al supermercado..., portón negro, casa de dos niveles, entrar por la calle lateral. Si es necesario, llamar al llegar." rows={4} maxLength={1000} className="w-full rounded-xl border border-gray-200 bg-white px-3 py-3 text-sm resize-y focus:outline-none focus:border-teal-500" />
+                          <textarea value={addressDraft.referencias} onChange={e => setAddressDraft(d => ({ ...d, referencias: e.target.value }))} placeholder="Ej.: Frente al supermercado..., portón negro, casa de dos niveles, entrar por la calle lateral. Si es necesario, llamar al llegar." rows={4} maxLength={1000} className="w-full rounded-xl border border-gray-200 bg-white px-3 py-3 text-sm resize-y focus:outline-none focus:border-[#01B2B7]" />
                           <p className="text-[11px] text-gray-400 text-right">{addressDraft.referencias.length}/1000 caracteres</p>
                         </div>
                         <div className="flex gap-2">
                           <button type="button" onClick={() => setShowAddressEditor(false)} className="flex-1 rounded-xl bg-white border border-gray-200 py-3 text-sm font-semibold">Cancelar</button>
-                          <button type="button" disabled={savingAddress} onClick={guardarDireccionCheckout} className="flex-1 rounded-xl bg-teal-500 hover:bg-teal-600 text-white py-3 text-sm font-bold disabled:opacity-50">{savingAddress ? 'Guardando…' : 'Guardar dirección y continuar'}</button>
+                          <button type="button" disabled={savingAddress} onClick={guardarDireccionCheckout} className="flex-1 rounded-xl bg-[#E6FBFB]0 hover:bg-[#018E92] text-white py-3 text-sm font-bold disabled:opacity-50">{savingAddress ? 'Guardando…' : 'Guardar dirección y continuar'}</button>
                         </div>
                       </div>
                     )}
                     {!showAddressEditor && selectedAddrId && (
-                      <p className="text-xs text-green-700 bg-green-50 rounded-lg p-3">Dirección seleccionada. Puedes continuar al siguiente paso.</p>
+                      <p className="text-xs text-[#016A6D] bg-[#E6FBFB] rounded-lg p-3">Dirección seleccionada. Puedes continuar al siguiente paso.</p>
                     )}
 
                     {items.some(i => i.product.tipo === 'torico') && (
-                      <div className="bg-amber-50 border border-amber-200 rounded-xl p-3 flex gap-2 items-start">
-                        <span className="text-amber-500 shrink-0"></span>
-                        <p className="text-xs text-amber-700 leading-relaxed"><strong>Tu pedido incluye lentes tóricos.</strong> Elaboración de 25 a 45 días.</p>
+                      <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-xl p-3 flex gap-2 items-start">
+                        <span className="text-[#01B2B7] shrink-0"></span>
+                        <p className="text-xs text-[#526174] leading-relaxed"><strong>Tu pedido incluye lentes tóricos.</strong> Elaboración de 25 a 45 días.</p>
                       </div>
                     )}
 
                     {step === 2 && <button type="button" onClick={nextStep}
-                      className="w-full bg-teal-500 hover:bg-teal-600 active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
+                      className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
                       Continuar <ChevronRight className="w-4 h-4" />
                     </button>}
                   </div>
@@ -960,9 +960,9 @@ export default function CheckoutPage() {
               </div>
 
               {/* Paso 3 */}
-              <div className={`bg-white rounded-3xl border border-slate-200 shadow-sm transition-all duration-200 ${step === 3 ? 'border-teal-200' : 'border-slate-200'}`}>
+              <div className={`bg-white rounded-3xl border border-slate-200 shadow-sm transition-all duration-200 ${step === 3 ? 'border-[#CCF7F8]' : 'border-slate-200'}`}>
                 <div className="px-4 sm:px-6 py-4 flex items-center gap-3">
-                  <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step === 3 ? 'bg-teal-500 text-white' : 'bg-gray-100 text-gray-400'}`}>3</div>
+                  <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step === 3 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>3</div>
                   <p className="font-bold text-gray-900 text-base">Resumen del pedido y pago</p>
                 </div>
 
@@ -998,7 +998,7 @@ export default function CheckoutPage() {
                         </div>
                           <div className="mt-2 space-y-1 border-t border-gray-200 pt-2 text-xs">
                             <div className="flex justify-between gap-3 text-gray-600"><span>Subtotal</span><span>RD${sub.toLocaleString()}</span></div>
-                            {descuento > 0 && <div className="flex justify-between gap-3 text-green-700"><span>Descuento</span><span>−RD${descuento.toLocaleString()}</span></div>}
+                            {descuento > 0 && <div className="flex justify-between gap-3 text-[#016A6D]"><span>Descuento</span><span>−RD${descuento.toLocaleString()}</span></div>}
                             <div className="flex justify-between gap-3 text-gray-600"><span>Envío</span><span>{envioGratis ? 'Gratis' : `RD${envio.toLocaleString()}`}</span></div>
                             <div className="flex justify-between gap-3 border-t border-gray-200 pt-2 text-sm font-black text-gray-900"><span>Total a pagar</span><span className="text-primary-700">RD${totalFinal.toLocaleString()}</span></div>
                           </div>
@@ -1008,7 +1008,7 @@ export default function CheckoutPage() {
                     {/* Cupón accesible también en compra directa */}
                     <div className="rounded-2xl border border-slate-200/80 px-3.5 py-3.5">
                       {cuponAplicado ? (
-                        <div className="flex items-center justify-between gap-2 text-xs text-green-700">
+                        <div className="flex items-center justify-between gap-2 text-xs text-[#016A6D]">
                           <span className="font-semibold"> Cupón {cupon.toUpperCase()} aplicado · −RD${descuento.toLocaleString()}</span>
                           <button type="button" onClick={() => { setCupon(''); setCuponAplicado(false); setDescuento(0); setCuponEnvioGratis(false); clearCupon() }} className="text-gray-400">Quitar</button>
                         </div>
@@ -1025,10 +1025,10 @@ export default function CheckoutPage() {
                       <p className="text-sm font-semibold text-gray-700">Método de pago</p>
 
                       {/* Tarjeta — AZUL */}
-                      <div className="bg-white border border-blue-200 rounded-xl p-3.5">
+                      <div className="bg-white border border-[#D8E1EE] rounded-xl p-3.5">
                         <div className="flex items-center gap-3 mb-3">
-                          <div className="w-5 h-5 rounded-full border-2 border-blue-600 flex items-center justify-center shrink-0">
-                            <div className="w-2.5 h-2.5 bg-blue-600 rounded-full"/>
+                          <div className="w-5 h-5 rounded-full border-2 border-[#002455] flex items-center justify-center shrink-0">
+                            <div className="w-2.5 h-2.5 bg-[#002455] rounded-full"/>
                           </div>
                           <div className="flex-1">
                             <p className="font-bold text-gray-900 text-sm">Tarjeta de crédito / débito</p>
@@ -1040,9 +1040,9 @@ export default function CheckoutPage() {
                             <img src="/azul-badge.png" alt="AZUL" width={28} height={28} className="h-7 w-7 object-contain rounded" />
                           </div>
                         </div>
-                        <div className="flex items-start gap-2 bg-blue-50 rounded-xl px-3 py-2.5">
+                        <div className="flex items-start gap-2 bg-[#F7F9FC] rounded-xl px-3 py-2.5">
                           <img src="/azul-badge.png" alt="AZUL" width={20} height={20} className="h-5 w-5 object-contain rounded shrink-0 mt-0.5" />
-                          <p className="text-xs text-blue-700 leading-relaxed">
+                          <p className="text-xs text-[#002455] leading-relaxed">
                             Completarás el pago en la plataforma segura de <strong>AZUL</strong>. ContactGo <strong>no almacena</strong> los datos de tu tarjeta.
                           </p>
                         </div>
@@ -1051,7 +1051,7 @@ export default function CheckoutPage() {
 
                     {/* T&C */}
                     <div className="flex items-start gap-3 cursor-pointer" onClick={() => setAceptaTerminos(!aceptaTerminos)} role="checkbox" aria-checked={aceptaTerminos} tabIndex={0} onKeyDown={e => e.key === 'Enter' || e.key === ' ' ? setAceptaTerminos(!aceptaTerminos) : null}>
-                      <div className={`w-5 h-5 rounded-lg border-2 shrink-0 mt-0.5 flex items-center justify-center transition-all ${aceptaTerminos ? 'bg-teal-500 border-primary-600' : 'border-gray-300 hover:border-primary-400'}`}>
+                      <div className={`w-5 h-5 rounded-lg border-2 shrink-0 mt-0.5 flex items-center justify-center transition-all ${aceptaTerminos ? 'bg-[#E6FBFB]0 border-primary-600' : 'border-gray-300 hover:border-primary-400'}`}>
                         {aceptaTerminos && <Check className="w-3 h-3 text-white" />}
                       </div>
                       <p className="text-xs text-gray-500 leading-relaxed select-none">
@@ -1114,7 +1114,7 @@ export default function CheckoutPage() {
                     <p className="text-[11px] text-gray-400 mt-0.5">{items.length} {items.length===1?'producto':'productos'}</p>
                   </div>
                   {items.some(i => (i as any).suscripcion) && (
-                    <span className="text-[10px] bg-green-100 text-green-700 px-2 py-1 rounded-full font-bold flex items-center gap-1">
+                    <span className="text-[10px] bg-[#E6FBFB] text-[#016A6D] px-2 py-1 rounded-full font-bold flex items-center gap-1">
                        Con suscripción
                     </span>
                   )}
@@ -1137,15 +1137,15 @@ export default function CheckoutPage() {
                         <EntregaBadge tipo={(item.product as any).tipo ?? 'esferico'} nombre={item.product.nombre} sph={item.sph} variant="checkout" />
                         <div className="flex flex-wrap gap-1 mt-1">
                           {(item as any).ojo && (item as any).ojo !== 'AMBOS' && (
-                            <span className={`text-[9px] font-black px-1.5 py-0.5 rounded ${(item as any).ojo === 'OD' ? 'bg-blue-100 text-blue-700' : 'bg-green-100 text-green-700'}`}>
+                            <span className={`text-[9px] font-black px-1.5 py-0.5 rounded ${(item as any).ojo === 'OD' ? 'bg-[#EEF2F8] text-[#002455]' : 'bg-[#E6FBFB] text-[#016A6D]'}`}>
                               {(item as any).ojo === 'OD' ? ' OD' : ' OI'}
                             </span>
                           )}
-                          {item.sph != null && <span className="text-[9px] bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono font-bold">Esf. {Number(item.sph)>0?`+${Number(item.sph).toFixed(2)}`:Number(item.sph).toFixed(2)}</span>}
-                          {(item as any).cyl != null && (item as any).cyl !== 0 && <span className="text-[9px] bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono font-bold">Cil. {Number((item as any).cyl).toFixed(2)}</span>}
-                          {(item as any).axis && <span className="text-[9px] bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono font-bold">{(item as any).axis}°</span>}
-                          {(item as any).add_power && <span className="text-[9px] bg-amber-50 text-amber-700 px-1.5 py-0.5 rounded font-mono font-bold">Ad. {(item as any).add_power}</span>}
-                          {(item as any).color && <span className="text-[9px] bg-purple-50 text-purple-600 px-1.5 py-0.5 rounded font-bold">{(item as any).color}</span>}
+                          {item.sph != null && <span className="text-[9px] bg-[#F7F9FC] text-[#002455] px-1.5 py-0.5 rounded font-mono font-bold">Esf. {Number(item.sph)>0?`+${Number(item.sph).toFixed(2)}`:Number(item.sph).toFixed(2)}</span>}
+                          {(item as any).cyl != null && (item as any).cyl !== 0 && <span className="text-[9px] bg-[#F7F9FC] text-[#002455] px-1.5 py-0.5 rounded font-mono font-bold">Cil. {Number((item as any).cyl).toFixed(2)}</span>}
+                          {(item as any).axis && <span className="text-[9px] bg-[#F7F9FC] text-[#002455] px-1.5 py-0.5 rounded font-mono font-bold">{(item as any).axis}°</span>}
+                          {(item as any).add_power && <span className="text-[9px] bg-[#F7F9FC] text-[#526174] px-1.5 py-0.5 rounded font-mono font-bold">Ad. {(item as any).add_power}</span>}
+                          {(item as any).color && <span className="text-[9px] bg-[#F7F9FC] text-[#002455] px-1.5 py-0.5 rounded font-bold">{(item as any).color}</span>}
                           {/* Tamaño / variante */}
                           {(item as any).size && (
                             <span className="text-[9px] bg-gray-100 text-gray-700 px-1.5 py-0.5 rounded font-bold">
@@ -1155,11 +1155,11 @@ export default function CheckoutPage() {
                         </div>
                         {/* Suscripción */}
                         {(item as any).suscripcion && (
-                          <div className="mt-1 bg-green-50 border border-green-100 rounded-lg px-2 py-1">
-                            <p className="text-[9px] font-black text-green-700 leading-tight">
+                          <div className="mt-1 bg-[#E6FBFB] border border-[#CCF7F8] rounded-lg px-2 py-1">
+                            <p className="text-[9px] font-black text-[#016A6D] leading-tight">
                                Suscripción · {labelFrecuencia((item as any).suscripcion)}
                             </p>
-                            <p className="text-[9px] text-green-600 leading-tight">
+                            <p className="text-[9px] text-[#016A6D] leading-tight">
                               {labelDescuento((item as any).suscripcion)} · Cancela cuando quieras
                             </p>
                           </div>
@@ -1193,16 +1193,16 @@ export default function CheckoutPage() {
                 {/* Cupón — si viene del carrito, mostrar banner; si no, input */}
                 <div className="p-3 border-b border-gray-50">
                   {cuponAplicado ? (
-                    <div className="flex items-center justify-between bg-green-50 border border-green-200 rounded-xl px-3 py-2.5">
+                    <div className="flex items-center justify-between bg-[#E6FBFB] border border-[#CCF7F8] rounded-xl px-3 py-2.5">
                       <div className="flex items-center gap-2">
-                        <Check className="w-4 h-4 text-green-600 shrink-0" />
+                        <Check className="w-4 h-4 text-[#016A6D] shrink-0" />
                         <div>
-                          <p className="text-xs font-bold text-green-700">Cupón aplicado</p>
-                          <p className="text-[11px] text-green-600 font-mono">{cupon.toUpperCase()}</p>
+                          <p className="text-xs font-bold text-[#016A6D]">Cupón aplicado</p>
+                          <p className="text-[11px] text-[#016A6D] font-mono">{cupon.toUpperCase()}</p>
                         </div>
                       </div>
                       <div className="flex items-center gap-2">
-                        <span className="text-sm font-black text-green-700">−RD${descuento.toLocaleString()}</span>
+                        <span className="text-sm font-black text-[#016A6D]">−RD${descuento.toLocaleString()}</span>
                         <button onClick={() => { setCupon(''); setCuponAplicado(false); setDescuento(0); setCuponEnvioGratis(false); clearCupon() }}
                           className="text-gray-400 hover:text-red-500 text-xs"></button>
                       </div>
@@ -1237,9 +1237,9 @@ export default function CheckoutPage() {
                       return acc + (orig - fin) * i.cantidad
                     }, 0)
                     return ahorro > 0 ? (
-                      <div className="flex justify-between text-xs font-bold mb-2 bg-gradient-to-r from-green-50 to-emerald-50 border border-green-100 rounded-xl px-3 py-2">
-                        <span className="text-green-700 flex items-center gap-1"> Ahorro suscripción</span>
-                        <span className="text-green-700">−RD${Math.round(ahorro).toLocaleString()}</span>
+                      <div className="flex justify-between text-xs font-bold mb-2 bg-[#F7F9FC] border border-[#CCF7F8] rounded-xl px-3 py-2">
+                        <span className="text-[#016A6D] flex items-center gap-1"> Ahorro suscripción</span>
+                        <span className="text-[#016A6D]">−RD${Math.round(ahorro).toLocaleString()}</span>
                       </div>
                     ) : null
                   })()}
@@ -1250,13 +1250,13 @@ export default function CheckoutPage() {
                   </div>
                   <div className="flex justify-between text-sm text-gray-500">
                     <span>Envío</span>
-                    <span className={envio===0 ? 'text-green-600 font-bold' : 'font-medium text-gray-700'}>
+                    <span className={envio===0 ? 'text-[#016A6D] font-bold' : 'font-medium text-gray-700'}>
                       {envio===0 ? ' Gratis' : `RD$${envio}`}
                     </span>
                   </div>
                   {/* La fecha por producto se muestra junto a cada artículo mediante EntregaBadge. */}
                   {descuento > 0 && (
-                    <div className="flex justify-between text-sm text-green-600 font-bold">
+                    <div className="flex justify-between text-sm text-[#016A6D] font-bold">
                       <span>Cupón</span><span>−RD${descuento.toLocaleString()}</span>
                     </div>
                   )}
@@ -1267,12 +1267,12 @@ export default function CheckoutPage() {
                   </div>
 
                   {envio > 0 && sub > 0 && (
-                    <div className="bg-green-50 border border-green-200 rounded-xl px-3 py-2.5 text-xs text-green-700 text-center font-semibold flex items-center justify-center gap-1.5">
+                    <div className="bg-[#E6FBFB] border border-[#CCF7F8] rounded-xl px-3 py-2.5 text-xs text-[#016A6D] text-center font-semibold flex items-center justify-center gap-1.5">
                        Agrega <strong className="font-black">RD${(8000-sub).toLocaleString()}</strong> más y el envío es GRATIS
                     </div>
                   )}
                   {envio === 0 && (
-                    <div className="bg-green-50 border border-green-200 rounded-xl px-3 py-2 text-xs text-green-700 text-center font-semibold">
+                    <div className="bg-[#E6FBFB] border border-[#CCF7F8] rounded-xl px-3 py-2 text-xs text-[#016A6D] text-center font-semibold">
                        ¡Tu envío es gratis!
                     </div>
                   )}

@@ -280,11 +280,11 @@ export default function RecetaPage() {
 
         {/* Pop-up de captura — aparece INMEDIATAMENTE al dar clic en "Calcular", cerrable con X */}
         {showLead && !leadCaptured && (
-          <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setShowLead(false)}>
+          <div className="fixed inset-0 z-50 bg-black/50  flex items-center justify-center p-4" onClick={() => setShowLead(false)}>
             <div className="bg-white rounded-2xl w-full max-w-sm p-6 shadow-2xl relative" role="dialog" aria-modal="true" aria-labelledby="lead-dialog-title" onClick={e => e.stopPropagation()}>
               <button type="button" onClick={() => setShowLead(false)} aria-label="Cerrar formulario" className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full text-gray-400 hover:bg-gray-100 hover:text-gray-700">×</button>
               <div className="flex flex-col items-center text-center mb-5">
-                <div className="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center mb-3"><Mail className="w-6 h-6 text-green-600" /></div>
+                <div className="w-12 h-12 bg-[#E6FBFB] rounded-2xl flex items-center justify-center mb-3"><Mail className="w-6 h-6 text-[#016A6D]" /></div>
                 <h3 id="lead-dialog-title" className="font-black text-gray-900 text-lg">Guarda tu receta para la próxima vez</h3>
                 <p className="text-xs text-gray-500 mt-1">Completa tus datos si quieres que guardemos esta receta y podamos ayudarte con futuras reposiciones.</p>
               </div>
@@ -300,7 +300,7 @@ export default function RecetaPage() {
                 <input value={leadEmail} onChange={e => setLeadEmail(e.target.value)} type="email" placeholder="Correo electrónico (opcional)"
                   className="w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm outline-none focus:border-primary-500" />
               </div>
-              <button onClick={handleLeadSubmit} className="w-full bg-teal-500 hover:bg-teal-600 text-white py-3 font-black rounded-xl text-sm transition-colors mb-1">
+              <button onClick={handleLeadSubmit} className="w-full bg-[#01B2B7] hover:bg-[#018E92] text-white py-3 font-black rounded-xl text-sm transition-colors mb-1">
                 Guardar mi receta →
               </button>
               <p className="text-[10px] text-gray-400 text-center">Tus datos están protegidos y solo se utilizarán para gestionar tu receta.</p>
@@ -323,7 +323,7 @@ export default function RecetaPage() {
             <div className="grid grid-cols-2 gap-3">
               <button type="button" onClick={() => setRxSource('contacto')}
                 className={`flex min-h-[68px] flex-row items-center gap-2.5 rounded-xl border p-2.5 text-left transition-colors md:min-h-[82px] md:gap-3 md:p-4 ${
-                  rxSource === 'contacto' ? 'border-primary-500 bg-teal-50/50 ring-1 ring-primary-500' : 'border-slate-200 hover:border-slate-300'
+                  rxSource === 'contacto' ? 'border-primary-500 bg-[#E6FBFB]/50 ring-1 ring-primary-500' : 'border-slate-200 hover:border-slate-300'
                 }`}>
                 <Eye className={`h-5 w-5 ${rxSource === 'contacto' ? 'text-primary-700' : 'text-slate-400'}`} />
                 <span>
@@ -333,7 +333,7 @@ export default function RecetaPage() {
               </button>
               <button type="button" onClick={() => setRxSource('gafas')}
                 className={`flex min-h-[68px] flex-row items-center gap-2.5 rounded-xl border p-2.5 text-left transition-colors md:min-h-[82px] md:gap-3 md:p-4 ${
-                  rxSource === 'gafas' ? 'border-primary-500 bg-teal-50/50 ring-1 ring-primary-500' : 'border-slate-200 hover:border-slate-300'
+                  rxSource === 'gafas' ? 'border-primary-500 bg-[#E6FBFB]/50 ring-1 ring-primary-500' : 'border-slate-200 hover:border-slate-300'
                 }`}>
                 <Glasses className={`h-5 w-5 ${rxSource === 'gafas' ? 'text-primary-700' : 'text-slate-400'}`} />
                 <span>
@@ -396,9 +396,9 @@ export default function RecetaPage() {
                 ) : casoMixto ? (
                   // ═══════════ CASO MIXTO — 2 columnas OD/OI ═══════════
                   <>
-                    <div className="bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4">
-                      <p className="text-xs font-bold text-amber-900 mb-0.5">Recomendaciones evaluadas por separado para cada ojo</p>
-                      <p className="text-[11px] text-amber-800 leading-snug">
+                    <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-xl p-3 mb-4">
+                      <p className="text-xs font-bold text-[#002455] mb-0.5">Recomendaciones evaluadas por separado para cada ojo</p>
+                      <p className="text-[11px] text-[#526174] leading-snug">
                         Validamos la graduación de cada ojo contra los parámetros reales de fabricación. Si los modelos coinciden, puedes seleccionar
                         <strong> una caja para cada ojo</strong>. Las opciones que aparecen debajo cumplen los parámetros publicados para ese ojo.
                       </p>
@@ -412,7 +412,7 @@ export default function RecetaPage() {
                             <p className="text-[10px] font-black text-primary-700 uppercase tracking-wider">Ojo Derecho</p>
                             <p className="font-black text-gray-900 text-sm">{tipoLabel(casoMixto.od.tipo)}</p>
                           </div>
-                          <span className="text-[9px] bg-blue-100 text-blue-700 font-bold px-2 py-1 rounded-full">OD</span>
+                          <span className="text-[9px] bg-[#EEF2F8] text-[#002455] font-bold px-2 py-1 rounded-full">OD</span>
                         </div>
                         {productsOd.length === 0 ? (
                           <p className="text-xs text-gray-400 text-center py-6">No encontramos productos compatibles para este ojo.</p>
@@ -433,7 +433,7 @@ export default function RecetaPage() {
                             <p className="text-[10px] font-black text-primary-700 uppercase tracking-wider">Ojo Izquierdo</p>
                             <p className="font-black text-gray-900 text-sm">{tipoLabel(casoMixto.oi.tipo)}</p>
                           </div>
-                          <span className="text-[9px] bg-purple-100 text-purple-700 font-bold px-2 py-1 rounded-full">OI</span>
+                          <span className="text-[9px] bg-[#EEF2F8] text-[#002455] font-bold px-2 py-1 rounded-full">OI</span>
                         </div>
                         {productsOi.length === 0 ? (
                           <p className="text-xs text-gray-400 text-center py-6">No encontramos productos compatibles para este ojo</p>
@@ -459,7 +459,7 @@ export default function RecetaPage() {
                         <p className="mt-0.5 text-xs text-slate-500">{tipoLabel(result.tipo)} · opciones compatibles con tu receta</p>
                       </div>
                       {result.tipo === 'esferico' && (
-                        <span className="text-[10px] bg-green-100 text-green-700 font-bold px-2 py-1 rounded-full">Agregar directo al carrito</span>
+                        <span className="text-[10px] bg-[#E6FBFB] text-[#016A6D] font-bold px-2 py-1 rounded-full">Agregar directo al carrito</span>
                       )}
                     </div>
 
@@ -553,7 +553,7 @@ function DiagnosticoCard({ result: r }: { result: ConvertedRx }) {
         <div className="border-l-2 border-[#01B2B7] pl-3"><p className="text-[10px] font-semibold text-slate-500">OI · Ojo izquierdo</p><p className="mt-1 text-sm font-semibold text-slate-800">{eyeText(r.oi)}</p></div>
       </div>
       {r.needsVertex && <p className="mt-3 rounded-xl bg-[#f4f8fb] px-3 py-2.5 text-[11px] leading-5 text-slate-600">Conversión orientativa desde gafas con distancia al vértice de {r.vertexDistanceMm} mm. Debe confirmarse con un profesional.</p>}
-      {r.requiresClinicalReview && <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-[11px] leading-5 text-amber-900">La ADD de una receta de gafas no se convierte directamente a un multifocal. La selección requiere evaluación profesional.</p>}
+      {r.requiresClinicalReview && <p className="mt-3 rounded-xl border border-[#D8E1EE] bg-[#F7F9FC] px-3 py-2.5 text-[11px] leading-5 text-[#002455]">La ADD de una receta de gafas no se convierte directamente a un multifocal. La selección requiere evaluación profesional.</p>}
       {!r.needsVertex && r.condiciones.includes("Alta graduación") && <p className="mt-3 rounded-xl bg-[#f4f8fb] px-3 py-2.5 text-[11px] leading-5 text-slate-600">Graduación elevada: la disponibilidad depende de los parámetros de fabricación de cada lente.</p>}
       <p className="mt-3 text-[10px] leading-4 text-slate-400">Resultado orientativo. No sustituye una prescripción ni una adaptación profesional.</p>
     </section>
@@ -587,7 +587,7 @@ function ProductCard({ product: p, result, tier, onAction, cartAdded, soloOjo, c
         <h3 className="mt-1 min-h-[2.5rem] text-sm font-semibold leading-5 text-slate-900">{p.nombre}</h3>
         <p className="mt-2 text-base font-semibold text-[#0758a6]">RD${precio.toLocaleString("es-DO")}</p>
         <div className="mt-2"><RecetaMini result={productResult} soloOjo={soloOjo}/></div>
-        {p.requiere_revision && <p className="mt-2 rounded-lg bg-amber-50 px-2.5 py-2 text-[10px] leading-4 text-amber-900">Parámetros cercanos. Un especialista debe confirmar la alternativa antes de comprar.</p>}
+        {p.requiere_revision && <p className="mt-2 rounded-lg bg-[#F7F9FC] px-2.5 py-2 text-[10px] leading-4 text-[#002455]">Parámetros cercanos. Un especialista debe confirmar la alternativa antes de comprar.</p>}
       </div>
       <div className="space-y-2 px-3 pb-3">
         <button onClick={() => onAction(p, productResult)} className="flex w-full items-center justify-center rounded-lg bg-[#0758a6] py-2.5 text-xs font-semibold text-white hover:bg-[#064b8e]">
@@ -688,7 +688,7 @@ function AhorroCard({ precio }: { precio: number }) {
     <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-4">
       <p className="font-bold text-gray-900 text-sm mb-3">Tu ahorro comprando en ContactGo</p>
       <div className="grid grid-cols-3 gap-2 mb-3">
-        {[{l:'Precio estimado',v:`RD$${optica.toLocaleString()}`,c:'text-gray-400 line-through',s:`estimado +${OPTICA_MULT*100-100|0}% aprox`},{l:'ContactGo',v:`RD$${precio.toLocaleString()}`,c:'text-primary-600',s:'precio oficial'},{l:'Ahorras',v:`RD$${ahorro.toLocaleString()}`,c:'text-green-600 font-black',s:`RD$${ahorroAnual.toLocaleString()}/año`}].map(({l,v,c,s})=>(
+        {[{l:'Precio estimado',v:`RD$${optica.toLocaleString()}`,c:'text-gray-400 line-through',s:`estimado +${OPTICA_MULT*100-100|0}% aprox`},{l:'ContactGo',v:`RD$${precio.toLocaleString()}`,c:'text-primary-600',s:'precio oficial'},{l:'Ahorras',v:`RD$${ahorro.toLocaleString()}`,c:'text-[#016A6D] font-black',s:`RD$${ahorroAnual.toLocaleString()}/año`}].map(({l,v,c,s})=>(
           <div key={l} className="bg-gray-50 rounded-xl p-2.5 text-center">
             <p className="text-[10px] text-gray-500">{l}</p>
             <p className={`font-black text-sm mt-0.5 ${c}`}>{v}</p>
@@ -696,9 +696,9 @@ function AhorroCard({ precio }: { precio: number }) {
           </div>
         ))}
       </div>
-      <div className="bg-green-50 rounded-xl px-3 py-2 flex items-center gap-2">
-        <CheckCircle className="w-3.5 h-3.5 text-green-600 shrink-0"/>
-        <p className="text-xs text-green-700 font-medium">Ahorro anual estimado: <strong>RD${ahorroAnual.toLocaleString()}</strong></p>
+      <div className="bg-[#E6FBFB] rounded-xl px-3 py-2 flex items-center gap-2">
+        <CheckCircle className="w-3.5 h-3.5 text-[#016A6D] shrink-0"/>
+        <p className="text-xs text-[#016A6D] font-medium">Ahorro anual estimado: <strong>RD${ahorroAnual.toLocaleString()}</strong></p>
       </div>
     </div>
   )
@@ -714,7 +714,7 @@ function ConsumoCard({ precio, frecuencia, onChange }: { precio: number; frecuen
       <div className="flex gap-1.5 mb-3">
         {(['diario','quincenal','mensual'] as const).map(f=>(
           <button key={f} onClick={()=>onChange(f)}
-            className={`flex-1 py-2 rounded-xl text-[11px] font-semibold transition-all ${frecuencia===f?'bg-teal-500 text-white shadow-sm':'bg-gray-100 text-gray-500'}`}>
+            className={`flex-1 py-2 rounded-xl text-[11px] font-semibold transition-all ${frecuencia===f?'bg-[#01B2B7] text-white shadow-sm':'bg-gray-100 text-gray-500'}`}>
             {d[f].label}
           </button>
         ))}

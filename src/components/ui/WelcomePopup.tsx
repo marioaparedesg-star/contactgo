@@ -9,7 +9,7 @@
 // ============================================================
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { X, Mail, Phone, Sparkles, Copy, Check } from 'lucide-react'
+import { X, Mail, Phone, Eye, Copy, Check } from 'lucide-react'
 import toast from 'react-hot-toast'
 
 const STORAGE_KEY = 'cg_welcome_popup_state'  // 'completed' | 'dismissed_YYYY-MM-DD'
@@ -122,7 +122,7 @@ export default function WelcomePopup() {
   if (!visible) return null
 
   return (
-    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm animate-in fade-in duration-200"
+    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/50  animate-in fade-in duration-200"
       onClick={dismiss}>
       <div className="relative w-full max-w-md bg-white rounded-2xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-300"
         onClick={e => e.stopPropagation()}>
@@ -135,9 +135,9 @@ export default function WelcomePopup() {
 
         {!codigo ? (
           <>
-            <div className="bg-gradient-to-br from-[#002455] to-[#01B2B7] text-white px-6 pt-8 pb-6 text-center">
+            <div className="bg-[#002455] text-white px-6 pt-8 pb-6 text-center">
               <div className="w-14 h-14 mx-auto mb-3 bg-white/15 rounded-2xl flex items-center justify-center">
-                <Sparkles className="w-7 h-7 text-white" />
+                <Eye className="w-7 h-7 text-white" />
               </div>
               <h2 className="font-display text-2xl font-bold leading-tight">
                 Bienvenido a ContactGo®
@@ -166,7 +166,7 @@ export default function WelcomePopup() {
               </label>
               <div className="relative flex items-stretch">
                 <span className="inline-flex items-center gap-1 pl-3 pr-2.5 border border-r-0 border-gray-300 rounded-l-lg bg-gray-50 text-sm text-gray-600 font-medium">
-                  🇩🇴 <span className="text-xs">+1</span>
+                  RD <span className="text-xs">+1</span>
                 </span>
                 <div className="relative flex-1">
                   <Phone className="absolute left-2.5 top-3 w-4 h-4 text-gray-400 pointer-events-none" />
@@ -194,8 +194,8 @@ export default function WelcomePopup() {
           </>
         ) : (
           <div className="p-8 text-center">
-            <div className="w-16 h-16 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
-              <Check className="w-8 h-8 text-green-600" strokeWidth={3} />
+            <div className="w-16 h-16 mx-auto mb-4 bg-[#E6FBFB] rounded-full flex items-center justify-center">
+              <Check className="w-8 h-8 text-[#016A6D]" strokeWidth={3} />
             </div>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-1.5">
               ¡Listo! 
@@ -204,7 +204,7 @@ export default function WelcomePopup() {
               Te enviamos el código a tu correo. Aquí lo tienes también:
             </p>
 
-            <div className="bg-gradient-to-br from-[#002455] to-[#01B2B7] rounded-xl p-5 mb-4">
+            <div className="bg-[#002455] rounded-xl p-5 mb-4">
               <p className="text-white/70 text-[10px] font-bold uppercase tracking-widest mb-1.5">Tu código</p>
               <p className="text-white text-2xl font-black font-mono tracking-wider">{codigo}</p>
               <p className="text-white/70 text-[10px] mt-2">Válido 60 días · 10% off · Un solo uso</p>
