@@ -13,7 +13,7 @@ export default function PoliticaRecetaPage() {
   return (
     <>
       <Navbar />
-      <main className="min-h-screen bg-white">
+      <main id="main-content" className="min-h-screen bg-white cg-secondary-page">
         <div className="max-w-3xl mx-auto px-4 py-12 md:py-16">
 
           {/* Header */}
