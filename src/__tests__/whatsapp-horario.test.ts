@@ -4,12 +4,13 @@ import { enVentanaWhatsApp, proximaVentanaWhatsApp, partesRD } from '../lib/what
 // RD = UTC-4. Helper: fecha local RD → Date
 const rd = (iso: string) => new Date(iso + '-04:00')
 
-describe('ventana de WhatsApp (America/Santo_Domingo, lunes–sábado 9:00–18:00)', () => {
+describe('ventana de WhatsApp (America/Santo_Domingo, lunes–viernes 9:00–20:00 y sábado 9:00–19:00)', () => {
   it('lunes 9:00 RD está dentro', () => expect(enVentanaWhatsApp(rd('2026-11-16T09:00:00'))).toBe(true))
   it('lunes 8:59 RD está fuera', () => expect(enVentanaWhatsApp(rd('2026-11-16T08:59:00'))).toBe(false))
-  it('lunes 17:59 RD está dentro', () => expect(enVentanaWhatsApp(rd('2026-11-16T17:59:00'))).toBe(true))
-  it('lunes 18:00 RD está fuera (6 p. m. excluido)', () => expect(enVentanaWhatsApp(rd('2026-11-16T18:00:00'))).toBe(false))
-  it('sábado 12:00 RD está dentro', () => expect(enVentanaWhatsApp(rd('2026-11-21T12:00:00'))).toBe(true))
+  it('lunes 19:59 RD está dentro', () => expect(enVentanaWhatsApp(rd('2026-11-16T19:59:00'))).toBe(true))
+  it('lunes 20:00 RD está fuera (8 p. m. excluido)', () => expect(enVentanaWhatsApp(rd('2026-11-16T20:00:00'))).toBe(false))
+  it('sábado 18:59 RD está dentro', () => expect(enVentanaWhatsApp(rd('2026-11-21T18:59:00'))).toBe(true))
+  it('sábado 19:00 RD está fuera', () => expect(enVentanaWhatsApp(rd('2026-11-21T19:00:00'))).toBe(false))
   it('domingo 12:00 RD está fuera', () => expect(enVentanaWhatsApp(rd('2026-11-22T12:00:00'))).toBe(false))
   it('usa la zona RD aunque el servidor esté en UTC', () => {
     // 13:00 UTC = 9:00 RD (lunes): debe estar dentro
@@ -27,8 +28,8 @@ describe('próxima ventana', () => {
     const d = rd('2026-11-16T10:00:00')
     expect(proximaVentanaWhatsApp(d).getTime()).toBe(d.getTime())
   })
-  it('lunes 19:00 → martes 9:00 RD', () => {
-    const r = proximaVentanaWhatsApp(rd('2026-11-16T19:00:00'))
+  it('lunes 20:00 → martes 9:00 RD', () => {
+    const r = proximaVentanaWhatsApp(rd('2026-11-16T20:00:00'))
     expect(partesRD(r)).toMatchObject({ dow: 2, hour: 9 })
   })
   it('sábado 19:00 → lunes 9:00 RD (salta el domingo)', () => {
