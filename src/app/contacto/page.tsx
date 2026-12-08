@@ -37,7 +37,7 @@ export default function ContactoPage() {
 
   return (
     <><Navbar />
-    <main className="max-w-xl mx-auto px-4 py-12 pb-24">
+    <main className="max-w-xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
 
       {/* Breadcrumb */}
       <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-6">
