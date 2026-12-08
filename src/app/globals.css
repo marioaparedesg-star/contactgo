@@ -469,3 +469,47 @@ html {
 @media (max-width: 640px) {
   .cg-secondary-page .cg-page-hero { border-radius: 1.15rem; }
 }
+
+
+/* ── Normalización tipográfica para páginas informativas ───────────────────
+   Estas páginas comparten Navbar y Footer. Neutraliza el tracking global
+   demasiado agresivo y fija alturas de línea legibles sin tocar checkout,
+   carrito, cuenta, catálogo ni páginas de producto.
+*/
+body:has(.cg-secondary-page) {
+  letter-spacing: normal;
+  font-stretch: 100%;
+  text-rendering: auto;
+}
+
+body:has(.cg-secondary-page) .cg-secondary-page h1,
+body:has(.cg-secondary-page) .cg-secondary-page h2,
+body:has(.cg-secondary-page) .cg-secondary-page h3,
+body:has(.cg-secondary-page) .cg-secondary-page h4,
+body:has(.cg-secondary-page) nav h1,
+body:has(.cg-secondary-page) nav h2,
+body:has(.cg-secondary-page) footer h1,
+body:has(.cg-secondary-page) footer h2,
+body:has(.cg-secondary-page) footer h3 {
+  letter-spacing: -0.02em !important;
+  line-height: 1.25 !important;
+  font-stretch: 100%;
+}
+
+body:has(.cg-secondary-page) .cg-secondary-page p,
+body:has(.cg-secondary-page) .cg-secondary-page li,
+body:has(.cg-secondary-page) .cg-secondary-page a,
+body:has(.cg-secondary-page) .cg-secondary-page span,
+body:has(.cg-secondary-page) .cg-secondary-page strong,
+body:has(.cg-secondary-page) nav a,
+body:has(.cg-secondary-page) nav button,
+body:has(.cg-secondary-page) nav span,
+body:has(.cg-secondary-page) footer p,
+body:has(.cg-secondary-page) footer li,
+body:has(.cg-secondary-page) footer a,
+body:has(.cg-secondary-page) footer button,
+body:has(.cg-secondary-page) footer span {
+  letter-spacing: normal !important;
+  line-height: 1.5 !important;
+  font-stretch: 100%;
+}
