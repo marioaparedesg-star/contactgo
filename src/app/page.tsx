@@ -238,7 +238,7 @@ export default async function HomePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
               {[
                 { icon: Truck,    title: 'Envíos a todo el país',  desc: 'Esféricos: 24 a 72 horas en todo el país',    color: 'text-[#002455]',   bg: 'bg-slate-100' },
-                { icon: Package,  title: 'Marcas originales',   desc: 'Distribuidores autorizados de cada marca',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
+                { icon: Package,  title: 'Marcas originales',   desc: 'Vendedor oficial de cada marca',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
                 { icon: Shield, title: 'Pago seguro', desc: 'Tarjetas de crédito y débito · AZUL', color: 'text-[#002455]', bg: 'bg-slate-100' },
                 { icon: Clock,    title: 'Atención personalizada', desc: 'WhatsApp · Email · Chat',  color: 'text-[#002455]', bg: 'bg-slate-100' },
               ].map(({ icon: Icon, title, desc, color, bg }) => (
