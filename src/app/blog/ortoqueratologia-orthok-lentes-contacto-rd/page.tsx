@@ -78,18 +78,18 @@ export default function Page() {
 
       <h3>Ventajas</h3>
       <ul>
-        <li>✅ Visión nítida todo el día, sin nada puesto en el ojo mientras estás despierto</li>
-        <li>✅ Completamente reversible — no es un compromiso permanente</li>
-        <li>✅ Puede ralentizar el avance de miopía en niños</li>
-        <li>✅ Ideal para deportes acuáticos o de contacto donde gafas y lentes blandos son un problema</li>
+        <li> Visión nítida todo el día, sin nada puesto en el ojo mientras estás despierto</li>
+        <li> Completamente reversible — no es un compromiso permanente</li>
+        <li> Puede ralentizar el avance de miopía en niños</li>
+        <li> Ideal para deportes acuáticos o de contacto donde gafas y lentes blandos son un problema</li>
       </ul>
 
       <h3>Limitaciones reales</h3>
       <ul>
-        <li>❌ Requiere uso casi todas las noches, indefinidamente — no es &quot;una vez y ya&quot;</li>
-        <li>❌ El costo inicial de evaluación y lentes personalizados es más alto que lentes convencionales</li>
-        <li>❌ No todos los grados de miopía o astigmatismo son candidatos</li>
-        <li>❌ Requiere seguimiento profesional periódico, no es autoservicio</li>
+        <li> Requiere uso casi todas las noches, indefinidamente — no es &quot;una vez y ya&quot;</li>
+        <li> El costo inicial de evaluación y lentes personalizados es más alto que lentes convencionales</li>
+        <li> No todos los grados de miopía o astigmatismo son candidatos</li>
+        <li> Requiere seguimiento profesional periódico, no es autoservicio</li>
       </ul>
 
       <h2>Ortoqueratología en República Dominicana</h2>

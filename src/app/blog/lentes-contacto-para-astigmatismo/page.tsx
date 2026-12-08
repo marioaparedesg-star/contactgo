@@ -97,13 +97,13 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 Actualizado: 24 de noviembre de 2026</span>
+          <span> Actualizado: 24 de noviembre de 2026</span>
           <span>·</span>
-          <span>⏱ 8 min lectura</span>
+          <span> 8 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#precios" className="text-primary-600 hover:underline">Todos los precios tóricos</a></li>
             <li key="1"><a href="#que-es" className="text-primary-600 hover:underline">¿Qué lente necesito?</a></li>
@@ -248,7 +248,7 @@ export default function Page() {
             <p className="mt-3">Los lentes esféricos normales no pueden corregir el astigmatismo porque tienen la misma potencia en todos sus meridianos. Los <strong>lentes tóricos</strong> tienen dos potencias diferentes — una para el meridiano plano y otra para el meridiano curvo — que corresponden exactamente con los valores CYL y AXIS de tu receta.</p>
             <p className="mt-3">Además, los tóricos tienen un sistema de <strong>estabilización</strong> que los mantiene en la orientación correcta sobre el ojo, aunque parpadees o muevas los ojos. Sin esta estabilización, el lente giraría y la corrección del astigmatismo sería ineficaz.</p>
             <div className="mt-4 bg-blue-50 border border-blue-100 rounded-xl p-3 text-sm">
-              <p className="font-bold text-blue-800 mb-1">📊 Dato importante</p>
+              <p className="font-bold text-blue-800 mb-1"> Dato importante</p>
               <p className="text-blue-700">El astigmatismo es muy común — según estudios, aproximadamente el 40-50% de la población tiene algún grado de astigmatismo. La mayoría son leves y pueden corregirse con lentes tóricos estándar.</p>
             </div>
           </section>

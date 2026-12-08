@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Avaira Vitality?</h2>
       <ul>
-        <li>✅ Tu prioridad es el costo anual más bajo posible sin sacrificar calidad de marca reconocida</li>
-        <li>✅ Tienes ojos “normales”, sin sensibilidad particular a depósitos</li>
-        <li>✅ Es tu primera vez usando lentes de contacto y no quieres invertir de más antes de confirmar adaptación</li>
+        <li> Tu prioridad es el costo anual más bajo posible sin sacrificar calidad de marca reconocida</li>
+        <li> Tienes ojos “normales”, sin sensibilidad particular a depósitos</li>
+        <li> Es tu primera vez usando lentes de contacto y no quieres invertir de más antes de confirmar adaptación</li>
       </ul>
 
       <h2>¿Cuándo elegir ACUVUE Oasys?</h2>
       <ul>
-        <li>✅ Tienes ojos sensibles y notas diferencia real con reemplazo más frecuente</li>
-        <li>✅ El presupuesto no es la limitante principal en tu decisión</li>
-        <li>✅ Ya usas otros productos ACUVUE y prefieres mantener consistencia de marca</li>
+        <li> Tienes ojos sensibles y notas diferencia real con reemplazo más frecuente</li>
+        <li> El presupuesto no es la limitante principal en tu decisión</li>
+        <li> Ya usas otros productos ACUVUE y prefieres mantener consistencia de marca</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo?</h2>

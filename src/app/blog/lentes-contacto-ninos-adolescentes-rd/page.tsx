@@ -42,15 +42,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 7 min lectura</span>
+          <span> 7 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#edad" className="text-primary-600 hover:underline text-sm">¿Desde qué edad?</a></li>
             <li key="1"><a href="#tipos" className="text-primary-600 hover:underline text-sm">Qué tipo de lente elegir</a></li>
@@ -76,7 +76,7 @@ export default function Page() {
         </div>
 
         <div>
-          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-6 text-sm text-amber-800"><strong>⚠️ Importante:</strong> La adaptación de lentes de contacto en menores requiere evaluación previa por un optometrista o oftalmólogo pediátrico certificado. No se recomienda sin supervisión profesional.</div>
+          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-6 text-sm text-amber-800"><strong> Importante:</strong> La adaptación de lentes de contacto en menores requiere evaluación previa por un optometrista o oftalmólogo pediátrico certificado. No se recomienda sin supervisión profesional.</div>
 
         <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Cómo saber si mi hijo está listo?</h2>
           <div className="space-y-2">
@@ -89,8 +89,8 @@ export default function Page() {
               <div key={item.q} className="bg-white border border-gray-100 rounded-xl p-4 shadow-sm">
                 <p className="font-semibold text-gray-900 text-sm mb-2">{item.q}</p>
                 <div className="flex gap-3">
-                  <span className="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-lg font-semibold">✓ Sí → {item.si}</span>
-                  <span className="text-xs bg-red-50 text-red-600 px-2 py-1 rounded-lg font-semibold">✗ No → {item.no}</span>
+                  <span className="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-lg font-semibold"> Sí → {item.si}</span>
+                  <span className="text-xs bg-red-50 text-red-600 px-2 py-1 rounded-lg font-semibold"> No → {item.no}</span>
                 </div>
               </div>
             ))}
@@ -98,13 +98,13 @@ export default function Page() {
         </div>
 
         <div>
-          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-6 text-sm text-amber-800"><strong>⚠️ Importante:</strong> La adaptación de lentes de contacto en menores requiere evaluación previa por un optometrista o oftalmólogo pediátrico certificado. No se recomienda sin supervisión profesional.</div>
+          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-6 text-sm text-amber-800"><strong> Importante:</strong> La adaptación de lentes de contacto en menores requiere evaluación previa por un optometrista o oftalmólogo pediátrico certificado. No se recomienda sin supervisión profesional.</div>
 
         <h2 className="font-display text-xl font-bold text-gray-900 mb-3">El mejor tipo de lente para adolescentes</h2>
           <p>Para jóvenes que empiezan, siempre recomendamos <strong>lentes diarios</strong>. La razón es simple: no requieren limpieza ni mantenimiento. Se usan y se descartan. El riesgo de infección es mínimo y la higiene está garantizada.</p>
           <div className="mt-4 space-y-3">
             <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center gap-3 bg-white border border-gray-100 rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow">
-              <span className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center text-lg">👁️</span>
+              <span className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center text-lg"></span>
               <div>
                 <p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST®</p>
                 <p className="text-xs text-gray-500">Diario · El más recomendado para principiantes · <PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></p>
@@ -112,7 +112,7 @@ export default function Page() {
               <span className="ml-auto text-primary-600 font-bold text-sm">Ver →</span>
             </Link>
             <Link href="/producto/1-day-acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="flex items-center gap-3 bg-white border border-gray-100 rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow">
-              <span className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-lg">🎯</span>
+              <span className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-lg"></span>
               <div>
                 <p className="font-bold text-gray-900 text-sm">1-DAY ACUVUE® MOIST® for Astigmatism</p>
                 <p className="text-xs text-gray-500">Diario · Para astigmatismo · RD$6,505</p>
@@ -123,7 +123,7 @@ export default function Page() {
         </div>
 
         <div className="bg-amber-50 border border-amber-100 rounded-2xl p-5">
-          <h2 className="font-bold text-gray-900 mb-2">⚠️ Reglas de oro para adolescentes</h2>
+          <h2 className="font-bold text-gray-900 mb-2"> Reglas de oro para adolescentes</h2>
           <ul className="text-sm space-y-1.5">
             <li>• Nunca dormir con los lentes puestos</li>
             <li>• Lavarse las manos SIEMPRE antes de tocar los lentes</li>
@@ -181,7 +181,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
 
         <section id="faq">

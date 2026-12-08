@@ -62,11 +62,11 @@ export default function Page() {
           <span className="text-gray-600">Lentes en Santo Domingo (provincia)</span>
         </div>
 
-        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full">📍 Entrega en Santo Domingo (provincia)</span>
+        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full"> Entrega en Santo Domingo (provincia)</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto en Santo Domingo (provincia) — Entrega a tu puerta 2026</h1>
 
         <div className="flex items-center gap-3 mb-5 p-4 bg-green-50 border border-green-100 rounded-2xl">
-          <span className="text-2xl">🚀</span>
+          <span className="text-2xl"></span>
           <div>
             <p className="text-sm font-bold text-green-800">Entrega 24-72h para lentes esféricos en toda la provincia de Santo Domingo (Santo Domingo Este, Norte, Oeste, Los Alcarrizos, Boca Chica, Pedro Brand y San Antonio de Guerra)</p>
             <p className="text-xs text-green-600">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>

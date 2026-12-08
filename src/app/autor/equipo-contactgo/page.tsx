@@ -46,7 +46,7 @@ export default function AutorPage() {
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mt-4 text-sm text-amber-900">
-            <strong>⚠️ Aviso importante:</strong> Todo el contenido de ContactGo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción vigente de un profesional certificado.
+            <strong> Aviso importante:</strong> Todo el contenido de ContactGo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción vigente de un profesional certificado.
           </div>
         </div>
 

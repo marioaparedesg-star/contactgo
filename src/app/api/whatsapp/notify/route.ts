@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
     const nombre    = (cliente_nombre ?? 'Cliente').split(' ')[0]
     const pedidoNum = numero_orden ?? (order_id ?? '').substring(0, 8).toUpperCase()
     const totalFmt  = `RD$${Number(total ?? 0).toLocaleString()}`
-    const metodo    = '💳 Tarjeta AZUL'
+    const metodo    = ' Tarjeta AZUL'
 
     // OPCIÓN A: WhatsApp Business API oficial (solo si los mensajes a clientes están habilitados)
     const whatsappPaused = !WHATSAPP_AUTOMATIONS_ENABLED || await isWhatsAppClientPaused()
@@ -30,7 +30,7 @@ export async function POST(req: NextRequest) {
       const raw = (cliente_telefono ?? '').replace(/\D/g, '')
       const telefono = raw.length === 10 ? `1${raw}` : raw
 
-      const mensaje = `✅ *¡Hola ${nombre}, tu pedido está confirmado!*\n\n📦 *#${pedidoNum}*\n💰 *Total:* ${totalFmt}\n${metodo}\n\n🚚 El plazo estimado depende del tipo de lente y la disponibilidad. En el detalle de tu pedido encontrarás el plazo correspondiente.\n\n_ContactGo — contactgo.net_`
+      const mensaje = ` *¡Hola ${nombre}, tu pedido está confirmado!*\n\n *#${pedidoNum}*\n *Total:* ${totalFmt}\n${metodo}\n\n El plazo estimado depende del tipo de lente y la disponibilidad. En el detalle de tu pedido encontrarás el plazo correspondiente.\n\n_ContactGo — contactgo.net_`
 
       const res = await fetchWA(telefono, {
         method: 'POST',
@@ -47,7 +47,7 @@ export async function POST(req: NextRequest) {
 
     // OPCIÓN B: CallMeBot — notificación al ADMIN (tú) gratis, sin app
     if (CALLMEBOT_API) {
-      const adminMsg = `🛍️ NUEVO PEDIDO ContactGo!%0A📦 %23${pedidoNum}%0A👤 ${encodeURIComponent(nombre)}%0A💰 ${totalFmt}%0A${encodeURIComponent(metodo)}`
+      const adminMsg = ` NUEVO PEDIDO ContactGo!%0A %23${pedidoNum}%0A ${encodeURIComponent(nombre)}%0A ${totalFmt}%0A${encodeURIComponent(metodo)}`
       const callUrl  = `https://api.callmebot.com/whatsapp.php?phone=${ADMIN_PHONE}&text=${adminMsg}&apikey=${CALLMEBOT_API}`
       const cbRes = await fetch(callUrl)
 

@@ -58,7 +58,7 @@ export default function Page() {
           <span className="text-gray-600">¿Puedo usar agua del hotel o piscina con mis lentes de contacto en RD?</span>
         </div>
 
-        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full">💧 Seguridad ocular</span>
+        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full"> Seguridad ocular</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Puedo usar agua del hotel o piscina con mis lentes de contacto en RD?</h1>
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
@@ -70,7 +70,7 @@ export default function Page() {
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[['por-que-no','Por qué el agua nunca reemplaza la solución de lentes'],
 ['se-me-acabo-la-solucion','¿Se te acabó la solución en tu hotel?'],

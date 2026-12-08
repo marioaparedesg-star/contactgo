@@ -77,7 +77,7 @@ export async function POST(req: NextRequest) {
     </table>
     <!-- Ícono -->
     <div style="background:rgba(255,255,255,0.2);border-radius:50%;width:72px;height:72px;margin:0 auto 20px;display:table-cell;vertical-align:middle;text-align:center;">
-      <span style="font-size:36px;line-height:72px;">🔐</span>
+      <span style="font-size:36px;line-height:72px;"></span>
     </div>
     <h1 style="color:white;font-size:24px;font-weight:900;margin:16px 0 8px;">Restablece tu contraseña</h1>
     <p style="color:rgba(255,255,255,0.8);font-size:14px;margin:0;">Recibimos una solicitud para tu cuenta</p>
@@ -85,7 +85,7 @@ export async function POST(req: NextRequest) {
 
   <!-- BODY -->
   <tr><td style="background:white;padding:40px;">
-    <p style="color:#374151;font-size:16px;margin:0 0 8px;">Hola <strong>${nombre}</strong> 👋</p>
+    <p style="color:#374151;font-size:16px;margin:0 0 8px;">Hola <strong>${nombre}</strong> </p>
     <p style="color:#4b5563;font-size:14px;line-height:1.7;margin:0 0 28px;">
       Alguien solicitó restablecer la contraseña de tu cuenta en ContactGo.
       Si fuiste tú, haz clic en el botón de abajo. Si no lo solicitaste, ignora este correo.
@@ -96,7 +96,7 @@ export async function POST(req: NextRequest) {
       <tr><td align="center">
         <a href="${resetLink}"
           style="display:inline-block;background:linear-gradient(135deg,#16a34a,#15803d);color:white;font-weight:800;font-size:16px;text-decoration:none;padding:18px 48px;border-radius:14px;letter-spacing:0.3px;">
-          🔑 Crear nueva contraseña
+           Crear nueva contraseña
         </a>
       </td></tr>
     </table>
@@ -104,7 +104,7 @@ export async function POST(req: NextRequest) {
     <!-- ALERTA EXPIRACIÓN -->
     <table width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px;">
       <tr><td style="background:#fef9c3;border:1px solid #fde047;border-radius:12px;padding:16px;">
-        <p style="color:#713f12;font-size:13px;margin:0;font-weight:700;">⏱️ Este enlace expira en 1 hora</p>
+        <p style="color:#713f12;font-size:13px;margin:0;font-weight:700;"> Este enlace expira en 1 hora</p>
         <p style="color:#92400e;font-size:12px;margin:6px 0 0;">Si no lo usas a tiempo, solicita uno nuevo en contactgo.net</p>
       </td></tr>
     </table>
@@ -121,21 +121,21 @@ export async function POST(req: NextRequest) {
       <tr>
         <td align="center" width="33%">
           <div style="background:#f0fdf4;border-radius:10px;padding:12px 8px;">
-            <p style="font-size:20px;margin:0;">🔒</p>
+            <p style="font-size:20px;margin:0;"></p>
             <p style="color:#374151;font-size:11px;font-weight:700;margin:4px 0 0;text-align:center;">Pago Seguro<br>AZUL</p>
           </div>
         </td>
         <td width="8px"></td>
         <td align="center" width="33%">
           <div style="background:#f0fdf4;border-radius:10px;padding:12px 8px;">
-            <p style="font-size:20px;margin:0;">✅</p>
+            <p style="font-size:20px;margin:0;"></p>
             <p style="color:#374151;font-size:11px;font-weight:700;margin:4px 0 0;text-align:center;">Productos<br>Originales</p>
           </div>
         </td>
         <td width="8px"></td>
         <td align="center" width="33%">
           <div style="background:#f0fdf4;border-radius:10px;padding:12px 8px;">
-            <p style="font-size:20px;margin:0;">🚚</p>
+            <p style="font-size:20px;margin:0;"></p>
             <p style="color:#374151;font-size:11px;font-weight:700;margin:4px 0 0;text-align:center;">Envío a<br>todo RD</p>
           </div>
         </td>

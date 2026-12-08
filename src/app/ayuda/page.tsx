@@ -25,7 +25,7 @@ const faqSchema = {
 
 const SECCIONES = [
   {
-    id: 'envios', emoji: '🚚', titulo: 'Envíos y Entregas',
+    id: 'envios', emoji: '', titulo: 'Envíos y Entregas',
     color: 'bg-blue-50 border-blue-100', badge: 'bg-blue-100 text-blue-700',
     items: [
       { q: '¿Cuánto tarda en llegar mi pedido?', a: 'Esféricos: 24 a 72 horas en todo el país; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: elaboración de 25 a 45 días; Soluciones y gotas: entrega de 24 a 48 horas.' },
@@ -37,7 +37,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'devoluciones', emoji: '🔄', titulo: 'Devoluciones y Cambios',
+    id: 'devoluciones', emoji: '', titulo: 'Devoluciones y Cambios',
     color: 'bg-amber-50 border-amber-100', badge: 'bg-amber-100 text-amber-700',
     items: [
       { q: '¿Puedo devolver un producto?', a: 'Aceptamos devoluciones dentro de los 7 días calendario posteriores a la entrega para productos sellados, sin abrir y en su empaque original. Los lentes tóricos solo pueden cancelarse durante las primeras 48 horas desde la confirmación; después no admiten cancelación ni devolución.' },
@@ -48,7 +48,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'adaptacion', emoji: '👁', titulo: 'Adaptación y Uso',
+    id: 'adaptacion', emoji: '', titulo: 'Adaptación y Uso',
     color: 'bg-teal-50 border-teal-100', badge: 'bg-teal-100 text-teal-700',
     items: [
       { q: '¿Cuánto tiempo toma adaptarse a los lentes de contacto?', a: 'La mayoría de personas se adaptan en 1-2 semanas. Los primeros días es normal sentir leve sensación de cuerpo extraño. Comienza usando los lentes pocas horas e increméntalo gradualmente. Si el malestar persiste más de 2 semanas, consulta a tu optometrista.' },
@@ -59,7 +59,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'ojos-secos', emoji: '💧', titulo: 'Lentes Secos y Comodidad',
+    id: 'ojos-secos', emoji: '', titulo: 'Lentes Secos y Comodidad',
     color: 'bg-cyan-50 border-cyan-100', badge: 'bg-cyan-100 text-cyan-700',
     items: [
       { q: '¿Por qué siento los lentes secos?', a: 'Las causas más comunes: uso prolongado (más de 10h), aire acondicionado intenso, pantallas sin pausas, deshidratación o lentes de bajo contenido de agua. Los lentes de silicona hidrogel reducen este problema significativamente.' },
@@ -70,7 +70,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'errores', emoji: '⚠️', titulo: 'Errores Comunes',
+    id: 'errores', emoji: '', titulo: 'Errores Comunes',
     color: 'bg-red-50 border-red-100', badge: 'bg-red-100 text-red-700',
     items: [
       { q: '¿Puedo usar el mismo par de lentes más días de lo indicado?', a: 'No. Usar lentes más tiempo del recomendado aumenta el riesgo de infecciones, úlceras corneales y daño permanente. Los plazos (diario, quincenal, mensual) existen por razones de salud, no solo de marketing.' },
@@ -81,7 +81,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'cuando-dejar', emoji: '🚨', titulo: '¿Cuándo Dejar de Usar Lentes?',
+    id: 'cuando-dejar', emoji: '', titulo: '¿Cuándo Dejar de Usar Lentes?',
     color: 'bg-orange-50 border-orange-100', badge: 'bg-orange-100 text-orange-700',
     items: [
       { q: '¿Cuáles son las señales de alarma para quitar los lentes inmediatamente?', a: 'Quítatelos de inmediato si sientes: dolor ocular intenso, enrojecimiento severo, visión borrosa repentina, sensibilidad extrema a la luz, o secreción inusual. Consulta a un médico el mismo día.' },
@@ -92,7 +92,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'materiales', emoji: '🔬', titulo: 'Diferencias entre Materiales',
+    id: 'materiales', emoji: '', titulo: 'Diferencias entre Materiales',
     color: 'bg-purple-50 border-purple-100', badge: 'bg-purple-100 text-purple-700',
     items: [
       { q: '¿Cuál es la diferencia entre silicona hidrogel e hidrogel tradicional?', a: 'La silicona hidrogel transmite hasta 6 veces más oxígeno al ojo, permitiendo uso más prolongado y menor riesgo de hipoxia corneal. El hidrogel tradicional es más económico y suficiente para uso ocasional (pocas horas/día). Para uso diario intensivo, la silicona hidrogel es superior.' },
@@ -103,7 +103,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'garantias', emoji: '✅', titulo: 'Garantías y Autenticidad',
+    id: 'garantias', emoji: '', titulo: 'Garantías y Autenticidad',
     color: 'bg-green-50 border-green-100', badge: 'bg-green-100 text-green-700',
     items: [
       { q: '¿Son certificados los productos?', a: 'Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque original, con garantía de autenticidad.' },
@@ -112,7 +112,7 @@ const SECCIONES = [
     ],
   },
   {
-    id: 'pagos', emoji: '💳', titulo: 'Pagos y Seguridad',
+    id: 'pagos', emoji: '', titulo: 'Pagos y Seguridad',
     color: 'bg-indigo-50 border-indigo-100', badge: 'bg-indigo-100 text-indigo-700',
     items: [
       { q: '¿Qué métodos de pago aceptan?', a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa a través de AZUL.' },
@@ -191,7 +191,7 @@ export default function AyudaPage() {
 
         {/* CTA WhatsApp */}
         <div className="mt-10 bg-green-50 border border-green-100 rounded-2xl p-6 text-center">
-          <p className="text-2xl mb-2">💬</p>
+          <p className="text-2xl mb-2"></p>
           <h3 className="font-black text-gray-900 text-lg mb-1">¿No encontraste tu respuesta?</h3>
           <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 9:00 p. m. · Sábados · 9:00 a. m. – 6:00 p. m. · Domingos cerrado</p>
           <a href="https://wa.me/18096942268?text=Hola%20ContactGo%2C%20tengo%20una%20pregunta"

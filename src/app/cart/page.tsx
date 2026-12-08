@@ -158,7 +158,7 @@ export default function CartPage() {
       setCupon(code, result.descuento)  // persistir en store → checkout lo leerá
       setCuponOk(true)
       setCuponErr('')
-      toast.success(result.mensaje ?? 'Cupón aplicado ✓')
+      toast.success(result.mensaje ?? 'Cupón aplicado ')
     } catch {
       setCuponErr('Error al validar')
     }
@@ -279,7 +279,7 @@ export default function CartPage() {
                             mode === 'AMBOS' ? 'bg-teal-50 text-primary-700' :
                             mode === 'OD'    ? 'bg-blue-100 text-blue-700' : 'bg-green-100 text-green-700'
                           }`}>
-                            {mode === 'AMBOS' ? '👀 Ambos ojos' : mode === 'OD' ? '👁 Ojo derecho' : '👁 Ojo izquierdo'}
+                            {mode === 'AMBOS' ? ' Ambos ojos' : mode === 'OD' ? ' Ojo derecho' : ' Ojo izquierdo'}
                           </span>
                           {/* Receta */}
                           {mode === 'AMBOS' && !misma ? (
@@ -318,7 +318,7 @@ export default function CartPage() {
                     {(item as any).suscripcion && (
                       <div className="mt-1.5 space-y-0.5">
                         <span className="inline-flex items-center gap-1 text-[10px] font-bold text-green-700 bg-green-50 border border-green-100 px-2 py-0.5 rounded-full">
-                          🔄 Suscripción · {labelFrecuencia((item as any).suscripcion)}
+                           Suscripción · {labelFrecuencia((item as any).suscripcion)}
                         </span>
                         <p className="text-[10px] text-green-600 font-semibold">
                           {labelDescuento((item as any).suscripcion)} aplicado · Cancela cuando quieras
@@ -409,7 +409,7 @@ export default function CartPage() {
                     Usar
                   </button>
                 </div>
-                {cuponOk && <p className="text-green-600 text-xs mt-1.5 font-semibold">✅ Cupón aplicado</p>}
+                {cuponOk && <p className="text-green-600 text-xs mt-1.5 font-semibold"> Cupón aplicado</p>}
                 {cuponErr && <p className="text-red-500 text-xs mt-1.5">{cuponErr}</p>}
               </div>
 
@@ -453,7 +453,7 @@ export default function CartPage() {
               {false && solucionSugerida && (
                 <div className="bg-gradient-to-br from-blue-50 to-teal-50 border border-primary-100 rounded-2xl p-3">
                   <p className="text-[10px] font-black text-primary-700 uppercase tracking-wide mb-1.5">
-                    💧 Agrega tu solución de limpieza
+                     Agrega tu solución de limpieza
                   </p>
                   <p className="text-[10px] text-gray-500 mb-2">Los lentes quincenales y mensuales requieren solución cada uso.</p>
                   <div className="flex items-center gap-3">
@@ -472,7 +472,7 @@ export default function CartPage() {
                       onClick={() => {
                         addItem(solucionSugerida)
                         setSolucionSugerida(null)
-                        toast.success('Solución añadida ✓')
+                        toast.success('Solución añadida ')
                       }}
                       className="shrink-0 bg-teal-500 hover:bg-teal-600 text-white text-[10px] font-black px-3 py-2 rounded-xl transition-colors active:scale-95">
                       + Agregar

@@ -43,8 +43,8 @@ export default function Page() {
       <h2>La prueba del “tazón” (la más fácil)</h2>
       <p>Coloca el lente sobre la punta de tu dedo índice limpio y obsérvalo de perfil, a la altura de los ojos, con buena luz:</p>
       <ul>
-        <li>✅ <strong>Bien orientado:</strong> forma un tazón perfecto, como una “U” — los bordes suben hacia arriba de forma uniforme y suave.</li>
-        <li>❌ <strong>Al revés:</strong> los bordes se abren hacia afuera, como un plato — parece que tiene un pequeño “labio” que sobresale hacia los lados, o la forma general se ve más aplanada.</li>
+        <li> <strong>Bien orientado:</strong> forma un tazón perfecto, como una “U” — los bordes suben hacia arriba de forma uniforme y suave.</li>
+        <li> <strong>Al revés:</strong> los bordes se abren hacia afuera, como un plato — parece que tiene un pequeño “labio” que sobresale hacia los lados, o la forma general se ve más aplanada.</li>
       </ul>
 
       <h2>Otras señales útiles</h2>

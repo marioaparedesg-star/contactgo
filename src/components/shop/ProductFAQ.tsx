@@ -352,7 +352,7 @@ export default function ProductFAQ({ tipo, nombre }: { tipo: string; nombre: str
     <section className="max-w-6xl mx-auto px-4 pb-10 border-t border-gray-100 pt-10">
       <div className="flex items-center gap-3 mb-6">
         <div className="w-8 h-8 rounded-xl bg-teal-50 flex items-center justify-center shrink-0">
-          <span className="text-sm">❓</span>
+          <span className="text-sm"></span>
         </div>
         <div>
           <h3 className="font-bold text-gray-900 text-lg">Preguntas frecuentes</h3>

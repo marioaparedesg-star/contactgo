@@ -54,26 +54,26 @@ function cuerpoLegible(templateName: string, params: string[], tipo: string): st
   const p = params ?? []
   switch (templateName) {
     case 'confirmacion_pedido':
-      return `✅ Confirmación de pedido enviada — ${p[1] ?? ''} · ${p[2] ?? ''} · Total ${p[3] ?? ''}`
+      return ` Confirmación de pedido enviada — ${p[1] ?? ''} · ${p[2] ?? ''} · Total ${p[3] ?? ''}`
     case 'cg_estado_pedido':
     case 'cg_estado_pedido_v2':
-      return `📦 Actualización de estado — pedido ${p[1] ?? ''}: ${p[2] ?? ''}`
+      return ` Actualización de estado — pedido ${p[1] ?? ''}: ${p[2] ?? ''}`
     case 'cg_envio':
-      return `🚚 Aviso de envío enviado — pedido ${p[1] ?? ''}`
+      return ` Aviso de envío enviado — pedido ${p[1] ?? ''}`
     case 'cg_entregado':
-      return `📬 Confirmación de entrega enviada — pedido ${p[0] ?? ''}`
+      return ` Confirmación de entrega enviada — pedido ${p[0] ?? ''}`
     case 'cg_cancelado':
-      return `❌ Aviso de cancelación enviado — pedido ${p[1] ?? ''} (${p[2] ?? ''})`
+      return ` Aviso de cancelación enviado — pedido ${p[1] ?? ''} (${p[2] ?? ''})`
     case 'cg_bienvenida':
-      return `👋 Mensaje de bienvenida enviado a ${p[0] ?? 'cliente'}`
+      return ` Mensaje de bienvenida enviado a ${p[0] ?? 'cliente'}`
     case 'carrito_abandonado':
-      return `🛒 Recordatorio de carrito enviado — ${p[1] ?? ''}`
+      return ` Recordatorio de carrito enviado — ${p[1] ?? ''}`
     case 'renovacion_lentes':
-      return `🔄 Recordatorio de renovación enviado — ${p[1] ?? ''}`
+      return ` Recordatorio de renovación enviado — ${p[1] ?? ''}`
     case 'solicitar_resena_v2':
-      return `⭐ Solicitud de reseña enviada a ${p[0] ?? 'cliente'}`
+      return ` Solicitud de reseña enviada a ${p[0] ?? 'cliente'}`
     default:
-      return `📤 Mensaje automático enviado (${templateName})`
+      return ` Mensaje automático enviado (${templateName})`
   }
 }
 
@@ -176,17 +176,17 @@ export async function notificarEstado(order: any, estado: string) {
   const num = order.numero_orden ?? String(order.id).slice(0, 8)
 
   // FIX (2026-08-10): antes decían solo "Estado actualizado: X" pegado a un
-  // prefijo repetitivo ("📦 Actualización de estado — pedido X:") — se veía
+  // prefijo repetitivo (" Actualización de estado — pedido X:") — se veía
   // robótico y frío, siempre la misma frase cambiando solo el final. Ahora
   // cada mensaje se siente como si alguien real te estuviera avisando, con
   // calidez y sin sonar a plantilla genérica.
   const mensajes: Record<string, string> = {
-    recibido:      '🎉 ¡Ya recibimos tu pedido! Lo tenemos en nuestro sistema y en breve empezamos a prepararlo con todo el cuidado.',
-    pago_aprobado: '✅ ¡Tu pago quedó aprobado! Ya estamos alistando todo para que tus lentes lleguen lo antes posible.',
-    confirmado:    '👍 Tu pedido está confirmado — nuestro equipo ya está trabajando en él, un paso más cerca de tus lentes nuevos.',
-    preparando:    '🔬 Estamos preparando tus lentes con mucho cuidado, verificando cada detalle antes de enviarlos.',
-    fabricante:    '🏭 Tu pedido está en fabricación a tu medida exacta — por eso toma un poco más de tiempo, pero vale la pena.',
-    transito:      '🚛 ¡Tus lentes ya van en camino! Muy pronto los vas a tener en tus manos.',
+    recibido:      ' ¡Ya recibimos tu pedido! Lo tenemos en nuestro sistema y en breve empezamos a prepararlo con todo el cuidado.',
+    pago_aprobado: ' ¡Tu pago quedó aprobado! Ya estamos alistando todo para que tus lentes lleguen lo antes posible.',
+    confirmado:    ' Tu pedido está confirmado — nuestro equipo ya está trabajando en él, un paso más cerca de tus lentes nuevos.',
+    preparando:    ' Estamos preparando tus lentes con mucho cuidado, verificando cada detalle antes de enviarlos.',
+    fabricante:    ' Tu pedido está en fabricación a tu medida exacta — por eso toma un poco más de tiempo, pero vale la pena.',
+    transito:      ' ¡Tus lentes ya van en camino! Muy pronto los vas a tener en tus manos.',
   }
   const desc = mensajes[estado] ?? `Estado actualizado: ${estado}`
 

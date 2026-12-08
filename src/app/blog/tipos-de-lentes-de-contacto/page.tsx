@@ -44,15 +44,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 5 min lectura</span>
+          <span> 5 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#blandos" className="text-primary-600 hover:underline text-sm">Lentes blandos</a></li>
             <li key="1"><a href="#diarios" className="text-primary-600 hover:underline text-sm">Lentes diarios</a></li>
@@ -80,7 +80,7 @@ export default function Page() {
             },
             {
               tipo: 'Lentes Tóricos',
-              emoji: '🔵',
+              emoji: '',
               para: 'Astigmatismo',
               descripcion: 'Diseñados específicamente para corregir el astigmatismo. Tienen un diseño especial que los mantiene estables en el ojo. Si tu receta tiene CYL y EJE, necesitas tóricos.',
               ejemplos: ['Acuvue Oasys for Astigmatism', '1-Day Acuvue Moist for Astigmatism', 'Air Optix for Astigmatism', 'Biofinity Toric'],
@@ -88,7 +88,7 @@ export default function Page() {
             },
             {
               tipo: 'Lentes Multifocales',
-              emoji: '🎯',
+              emoji: '',
               para: 'Presbicia (vista cansada)',
               descripcion: 'Para personas mayores de 40 años que necesitan corregir tanto la visión de lejos como la de cerca. Si tu receta tiene ADD, necesitas multifocales.',
               ejemplos: ['Acuvue Oasys for Multifocal'],
@@ -96,7 +96,7 @@ export default function Page() {
             },
             {
               tipo: 'Lentes de Color',
-              emoji: '🌈',
+              emoji: '',
               para: 'Cambio estético de color de ojos',
               descripcion: 'Disponibles con y sin graduación. Cambian o realzan el color natural de tus ojos. Perfectos si quieres un cambio de look.',
               ejemplos: ['AIR OPTIX Colors'],
@@ -170,7 +170,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
 
         <section id="faq">

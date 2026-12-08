@@ -58,16 +58,16 @@ export default function Page() {
 
       <h2>Estado actual de Proclear Sphere</h2>
       <ul>
-        <li>✅ Sientes resequedad hacia el final del día</li>
-        <li>✅ Buscas el precio más bajo entre las dos opciones</li>
-        <li>✅ Pasas muchas horas frente a pantallas o con A/C</li>
+        <li> Sientes resequedad hacia el final del día</li>
+        <li> Buscas el precio más bajo entre las dos opciones</li>
+        <li> Pasas muchas horas frente a pantallas o con A/C</li>
       </ul>
 
       <h2>¿Cuándo elegir Air Optix HydraGlyde?</h2>
       <ul>
-        <li>✅ Usas maquillaje o vives en ambiente con polvo</li>
-        <li>✅ No tienes problemas particulares de sequedad</li>
-        <li>✅ Te interesa la línea Air Optix Colors dentro de la misma familia</li>
+        <li> Usas maquillaje o vives en ambiente con polvo</li>
+        <li> No tienes problemas particulares de sequedad</li>
+        <li> Te interesa la línea Air Optix Colors dentro de la misma familia</li>
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>

@@ -1,6 +1,6 @@
 // ============================================================
 // AzulLogo — logo de AZUL, plataforma de pagos
-// Reemplaza los emojis 💳 / 🔒 en contextos donde se menciona AZUL
+// Reemplaza los emojis  /  en contextos donde se menciona AZUL
 // Uso: <AzulLogo size="sm" /> · <AzulLogo size="md" className="mr-2" />
 // ============================================================
 import NextImage from 'next/image'

@@ -66,7 +66,7 @@ function ResetContent() {
         body: JSON.stringify({ email: email.trim() })
       })
       if (res.ok) {
-        setMsg({ type: 'ok', text: `✅ Te enviamos un correo a ${email}. Revisa tu bandeja de entrada y también el spam.` })
+        setMsg({ type: 'ok', text: ` Te enviamos un correo a ${email}. Revisa tu bandeja de entrada y también el spam.` })
       } else {
         // Fallback: usar Supabase directo
         const sb = createClient()

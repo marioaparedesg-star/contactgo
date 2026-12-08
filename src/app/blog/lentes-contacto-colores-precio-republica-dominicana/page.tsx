@@ -47,7 +47,7 @@ export default function Page() {
           <span className="text-gray-600">Lentes de color precio RD</span>
         </div>
 
-        <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full">🎨 Precios · Color</span>
+        <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full"> Precios · Color</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">
           AIR OPTIX COLORS — Precio en República Dominicana 2026
         </h1>
@@ -107,7 +107,7 @@ export default function Page() {
             <p>Los Air Optix COLORS están disponibles en dos versiones:</p>
             <div className="grid md:grid-cols-2 gap-3 mt-3">
               <div className="border border-green-100 rounded-xl p-4 bg-green-50/30">
-                <h3 className="font-bold text-gray-900 mb-2 text-sm">✅ Plano (sin graduación)</h3>
+                <h3 className="font-bold text-gray-900 mb-2 text-sm"> Plano (sin graduación)</h3>
                 <ul className="text-sm space-y-1 text-gray-600">
                   <li>→ No necesitas receta médica</li>
                   <li>→ SPH = 0.00 (plano)</li>
@@ -116,7 +116,7 @@ export default function Page() {
                 </ul>
               </div>
               <div className="border border-blue-100 rounded-xl p-4 bg-blue-50/30">
-                <h3 className="font-bold text-gray-900 mb-2 text-sm">👓 Graduado (con corrección)</h3>
+                <h3 className="font-bold text-gray-900 mb-2 text-sm"> Graduado (con corrección)</h3>
                 <ul className="text-sm space-y-1 text-gray-600">
                   <li>→ Requiere receta vigente</li>
                   <li>→ Corrige miopía o hipermetropía</li>

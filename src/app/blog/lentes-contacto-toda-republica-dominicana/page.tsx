@@ -61,11 +61,11 @@ export default function Page() {
           <span className="text-gray-600">Lentes en República Dominicana</span>
         </div>
 
-        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full">📍 Entrega en República Dominicana</span>
+        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full"> Entrega en República Dominicana</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto con entrega en toda República Dominicana — 2026</h1>
 
         <div className="flex items-center gap-3 mb-5 p-4 bg-green-50 border border-green-100 rounded-2xl">
-          <span className="text-2xl">🚀</span>
+          <span className="text-2xl"></span>
           <div>
             <p className="text-sm font-bold text-green-800">Entrega de esféricos: 1 a 3 días laborables en todo el país</p>
             <p className="text-xs text-green-600">Canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>

@@ -80,7 +80,7 @@ function EyeSelector({ eye, onChange }: { eye: string; onChange: (v: string) => 
   const opts = [
     { val:'OD',    label:'Solo ojo\nderecho',  sub:'1 caja',  badge:''               },
     { val:'OI',    label:'Solo ojo\nizquierdo', sub:'1 caja',  badge:''               },
-    { val:'AMBOS', label:'Ambos\nojos',         sub:'2 cajas', badge:'✓ Más común'    },
+    { val:'AMBOS', label:'Ambos\nojos',         sub:'2 cajas', badge:' Más común'    },
   ]
   return (
     <div>
@@ -166,7 +166,7 @@ function ModalidadSelector({
               style={{ minHeight: '104px' }}
             >
               {activo && (
-                <span className="absolute top-2 right-2 text-primary-600 text-sm font-black">✓</span>
+                <span className="absolute top-2 right-2 text-primary-600 text-sm font-black"></span>
               )}
               
               <span className="block text-[13px] font-black text-gray-900 leading-tight">{o.titulo}</span>
@@ -278,7 +278,7 @@ function WhyBlock({ tipo, proteccion_uv }: { tipo: string; proteccion_uv?: boole
       <ul className="space-y-1.5">
         {bullets.map(bullet => (
           <li key={bullet} className="flex items-start gap-2 text-sm text-gray-700">
-            <span className="text-green-500 shrink-0 mt-0.5 font-bold">✓</span>
+            <span className="text-green-500 shrink-0 mt-0.5 font-bold"></span>
             <span className="font-medium">{bullet}</span>
           </li>
         ))}
@@ -581,7 +581,7 @@ export default function ProductoClient({ product, variants }: Props) {
       // cyl/axis ya pre-llenados arriba en setEyeFlow
 
       import('react-hot-toast').then(({ default: t }) =>
-        t.success('✓ Receta de tu calculadora aplicada', { duration: 3000, icon: '' })
+        t.success(' Receta de tu calculadora aplicada', { duration: 3000, icon: '' })
       )
     } catch { /* sessionStorage no disponible */ }
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
@@ -877,7 +877,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 <div className="flex items-center gap-2 mt-1.5 flex-wrap">
                   <div className="flex items-center gap-0.5">
                     {[1,2,3,4,5].map(i => (
-                      <span key={i} className={`text-sm ${i <= Math.round(Number((product as any).avg_rating)) ? 'text-amber-400' : 'text-gray-200'}`}>★</span>
+                      <span key={i} className={`text-sm ${i <= Math.round(Number((product as any).avg_rating)) ? 'text-amber-400' : 'text-gray-200'}`}></span>
                     ))}
                     <span className="text-xs font-bold text-gray-800 ml-1">{Number((product as any).avg_rating).toFixed(1)}</span>
                   </div>
@@ -1092,7 +1092,7 @@ export default function ProductoClient({ product, variants }: Props) {
               {(product as any).avg_rating && (
                 <div className="flex flex-wrap items-center gap-2 text-sm">
                   <div className="flex items-center gap-0.5">
-                    {[1,2,3,4,5].map(i => <span key={i} className={`text-base ${i<=Math.round(Number((product as any).avg_rating))?'text-amber-400':'text-gray-200'}`}>★</span>)}
+                    {[1,2,3,4,5].map(i => <span key={i} className={`text-base ${i<=Math.round(Number((product as any).avg_rating))?'text-amber-400':'text-gray-200'}`}></span>)}
                     <span className="font-black text-gray-900 ml-1">{Number((product as any).avg_rating).toFixed(1)}</span>
                   </div>
                   <span className="text-gray-400 text-xs">{(product as any).review_count??0} reseñas</span>
@@ -1283,8 +1283,8 @@ export default function ProductoClient({ product, variants }: Props) {
               {([
                 {icon:'',t:'Envío gratis',d:'Desde RD$8,000', azul:false},
                 {icon:null,t:'Pago AZUL',d:'100% protegido', azul:true},
-                {icon:'↩️',t:'7 días',d:'Solo cajas selladas', azul:false},
-                {icon:'✅',t:'Originales',d:'Dist. oficial', azul:false},
+                {icon:'↩',t:'7 días',d:'Solo cajas selladas', azul:false},
+                {icon:'',t:'Originales',d:'Dist. oficial', azul:false},
               ] as any[]).map(b => (
                 <div key={b.t} className="flex items-center gap-2.5">
                   {b.azul ? <AzulLogo size="md" /> : <span className="text-2xl shrink-0">{b.icon}</span>}

@@ -95,13 +95,13 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 Actualizado: 5 de diciembre de 2026</span>
+          <span> Actualizado: 5 de diciembre de 2026</span>
           <span>·</span>
-          <span>⏱ 6 min lectura</span>
+          <span> 6 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#precios" className="text-primary-600 hover:underline">Precios de toda la línea ACUVUE Oasys</a></li>
             <li key="1"><a href="#que-es" className="text-primary-600 hover:underline">¿Qué es ACUVUE Oasys?</a></li>
@@ -169,11 +169,11 @@ export default function Page() {
             <p>Los <strong>ACUVUE Oasys</strong> son los lentes de contacto quincenales más recomendados por optometristas a nivel mundial, y en República Dominicana no es diferente. Hay razones concretas para esa popularidad:</p>
             <ul className="mt-4 space-y-3 text-sm">
               {[
-                { icono: '💧', titulo: 'Tecnología HYDRACLEAR® Plus', desc: 'El agente humectante está integrado directamente en el material del lente, no solo en la superficie. Esto significa hidratación constante durante las 14 horas típicas de uso, sin que el lente se reseque.' },
-                { icono: '🌬️', titulo: 'Silicona hidrogel de alta permeabilidad', desc: 'Con un Dk/t de 147, ACUVUE Oasys permite casi 5 veces más oxígeno a la córnea que los lentes de hidrogel convencionales. Resultado: ojos más saludables y menos rojez.' },
-                { icono: '🛡️', titulo: 'Protección UV Clase 1', desc: 'La más alta protección UV disponible en lentes de contacto. Bloquea más del 90% de los rayos UVA y más del 99% de los UVB.' },
-                { icono: '💻', titulo: 'Ideal para pantallas', desc: 'Especialmente recomendados para personas que trabajan frente a computadoras o teléfonos. La tecnología HYDRACLEAR Plus reduce la fatiga ocular digital.' },
-                { icono: '📊', titulo: '29 estudios clínicos', desc: 'Según Johnson & Johnson, ACUVUE Oasys no ha sido superado en comodidad en 29 estudios clínicos comparativos con otros lentes del mercado.' },
+                { icono: '', titulo: 'Tecnología HYDRACLEAR® Plus', desc: 'El agente humectante está integrado directamente en el material del lente, no solo en la superficie. Esto significa hidratación constante durante las 14 horas típicas de uso, sin que el lente se reseque.' },
+                { icono: '', titulo: 'Silicona hidrogel de alta permeabilidad', desc: 'Con un Dk/t de 147, ACUVUE Oasys permite casi 5 veces más oxígeno a la córnea que los lentes de hidrogel convencionales. Resultado: ojos más saludables y menos rojez.' },
+                { icono: '', titulo: 'Protección UV Clase 1', desc: 'La más alta protección UV disponible en lentes de contacto. Bloquea más del 90% de los rayos UVA y más del 99% de los UVB.' },
+                { icono: '', titulo: 'Ideal para pantallas', desc: 'Especialmente recomendados para personas que trabajan frente a computadoras o teléfonos. La tecnología HYDRACLEAR Plus reduce la fatiga ocular digital.' },
+                { icono: '', titulo: '29 estudios clínicos', desc: 'Según Johnson & Johnson, ACUVUE Oasys no ha sido superado en comodidad en 29 estudios clínicos comparativos con otros lentes del mercado.' },
               ].map(({ icono, titulo, desc }, i) => (
                 <li key={i} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <span className="text-xl">{icono}</span>
@@ -264,7 +264,7 @@ export default function Page() {
                     ['Tecnología hidratación', 'HYDRACLEAR Plus', 'Aquaform', 'HydraGlyde'],
                     ['Precio en ContactGo', 'RD$3,500', 'RD$3,650', 'RD$3,818'],
                     ['Precio de caja', 'RD$3,500', 'RD$3,650', 'RD$3,818'],
-                    ['Protección UV', '✅ Clase 1', '❌', '❌'],
+                    ['Protección UV', ' Clase 1', '', ''],
                     ['Mejor para', 'Pantallas + comodidad', 'Precio/mes bajo', 'Ojos secos'],
                   ].map(([car, acu, bio, air], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>

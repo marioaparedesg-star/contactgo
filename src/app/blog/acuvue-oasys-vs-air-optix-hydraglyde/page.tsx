@@ -29,9 +29,9 @@ export default function Page() {
     ['Tecnología hidrat.', 'HYDRACLEAR® Plus', 'HydraGlyde® + SmartShield®'],
     ['Precio en RD (6u)', 'RD$3,500', 'RD$3,818'],
     ['Frecuencia de reemplazo', 'Quincenal', 'Mensual'],
-    ['Disponible tórico', '✅ Oasys Astig', '❌ No disponible'],
-    ['Disponible multi', '✅ Oasys Multi', '✅ Air Optix Multi'],
-    ['Disponible color', '❌ No', '✅ Air Optix Colors'],
+    ['Disponible tórico', ' Oasys Astig', ' No disponible'],
+    ['Disponible multi', ' Oasys Multi', ' Air Optix Multi'],
+    ['Disponible color', ' No', ' Air Optix Colors'],
   ]
 
   return (
@@ -62,15 +62,15 @@ export default function Page() {
           <span className="text-gray-600">ACUVUE Oasys vs Air Optix</span>
         </div>
 
-        <span className="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">⚖️ Comparativa 2026</span>
+        <span className="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full"> Comparativa 2026</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">ACUVUE® Oasys® vs Air Optix® HydraGlyde® — ¿Cuál elegir en RD?</h1>
 
         <div className="flex items-center gap-3 mb-5 p-4 bg-indigo-50 border border-indigo-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Comparativa técnica actualizada junio 2026 · ⏱ 8 min</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Comparativa técnica actualizada junio 2026 ·  8 min</p></div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#comparativa" className="text-primary-600 hover:underline">Comparativa técnica completa</a></li>
             <li key="1"><a href="#precios" className="text-primary-600 hover:underline">Precios en RD 2026</a></li>
@@ -82,7 +82,7 @@ export default function Page() {
         </div>
 
         <div className="bg-indigo-50 border border-indigo-200 rounded-2xl p-4 mb-6">
-          <p className="text-sm font-bold text-indigo-800 mb-2">⚡ Veredicto rápido</p>
+          <p className="text-sm font-bold text-indigo-800 mb-2"> Veredicto rápido</p>
           <p className="text-sm text-indigo-700"><strong>Elige ACUVUE Oasys</strong> si usas pantallas intensivamente, prefieres cambiar cada 2 semanas, o tu optometrista lo recomienda específicamente.</p>
           <p className="text-sm text-indigo-700 mt-2"><strong>Elige Air Optix HydraGlyde</strong> si tu profesional indica un lente mensual y buscas un ciclo de reemplazo más largo.</p>
         </div>
@@ -142,13 +142,13 @@ export default function Page() {
               <div className="border border-red-100 rounded-xl p-4 bg-red-50/30">
                 <h3 className="font-bold text-gray-900 mb-2">Elige ACUVUE Oasys si...</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
-                  {['Trabajas muchas horas con pantallas (Dk/t 147)','Tu optometrista lo recomendó específicamente','Prefieres cambiar el lente cada 2 semanas','Tienes astigmatismo (hay versión Oasys Astig)','Tienes presbicia (hay versión Oasys Multi)'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-red-500">✓</span>{item}</li>)}
+                  {['Trabajas muchas horas con pantallas (Dk/t 147)','Tu optometrista lo recomendó específicamente','Prefieres cambiar el lente cada 2 semanas','Tienes astigmatismo (hay versión Oasys Astig)','Tienes presbicia (hay versión Oasys Multi)'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-red-500"></span>{item}</li>)}
                 </ul>
               </div>
               <div className="border border-teal-100 rounded-xl p-4 bg-teal-50/30">
                 <h3 className="font-bold text-gray-900 mb-2">Elige Air Optix HydraGlyde si...</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
-                  {['Prefieres un lente mensual','Prefieres lente mensual (menos cambios)','Tienes ojos secos moderados','Quieres lentes de color (hay Air Optix Colors)','Usas los lentes hasta 16 horas diarias'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-teal-500">✓</span>{item}</li>)}
+                  {['Prefieres un lente mensual','Prefieres lente mensual (menos cambios)','Tienes ojos secos moderados','Quieres lentes de color (hay Air Optix Colors)','Usas los lentes hasta 16 horas diarias'].map((item,i) => <li key={i} className="flex items-start gap-1.5"><span className="text-teal-500"></span>{item}</li>)}
                 </ul>
               </div>
             </div>

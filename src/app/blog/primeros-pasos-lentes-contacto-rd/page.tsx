@@ -44,15 +44,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 7 min lectura</span>
+          <span> 7 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#receta" className="text-primary-600 hover:underline text-sm">Cómo obtener tu receta</a></li>
             <li key="1"><a href="#elegir" className="text-primary-600 hover:underline text-sm">Elegir tus primeros lentes</a></li>
@@ -102,8 +102,8 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Paso 3: Elige el tipo de lente correcto</h2>
             <div className="space-y-3">
               {[
-                { tipo: 'Lentes diarios — recomendados para principiantes', desc: 'Sin mantenimiento, sin riesgo de errores de limpieza. Los mejores para empezar.', href: '/catalogo?tipo=esferico', badge: '⭐ Mejor para empezar' },
-                { tipo: 'Lentes mensuales — si usarás lentes todos los días', desc: 'Más económicos a largo plazo. Requieren disciplina en la limpieza.', href: '/catalogo?tipo=esferico', badge: '💰 Más económico' },
+                { tipo: 'Lentes diarios — recomendados para principiantes', desc: 'Sin mantenimiento, sin riesgo de errores de limpieza. Los mejores para empezar.', href: '/catalogo?tipo=esferico', badge: ' Mejor para empezar' },
+                { tipo: 'Lentes mensuales — si usarás lentes todos los días', desc: 'Más económicos a largo plazo. Requieren disciplina en la limpieza.', href: '/catalogo?tipo=esferico', badge: ' Más económico' },
               ].map(t => (
                 <div key={t.tipo} className="bg-white border border-gray-100 rounded-2xl p-4">
                   <div className="flex items-start justify-between gap-2 mb-1">
@@ -121,8 +121,8 @@ export default function Page() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-3">Paso 4: Qué comprar además de los lentes</h2>
             <div className="grid grid-cols-2 gap-3">
               {[
-                { item: 'Solución multipropósito', desc: 'Para limpiar y almacenar', href: '/catalogo?tipo=solucion', emoji: '🧴' },
-                { item: 'Gotas lubricantes', desc: 'Para cuando sientas sequedad', href: '/catalogo?tipo=gota', emoji: '💧' },
+                { item: 'Solución multipropósito', desc: 'Para limpiar y almacenar', href: '/catalogo?tipo=solucion', emoji: '' },
+                { item: 'Gotas lubricantes', desc: 'Para cuando sientas sequedad', href: '/catalogo?tipo=gota', emoji: '' },
               ].map(i => (
                 <Link key={i.item} href={i.href} className="bg-gray-50 rounded-2xl p-4 text-center hover:bg-teal-50 transition-all">
                   <span className="text-2xl block mb-1">{i.emoji}</span>
@@ -156,7 +156,7 @@ export default function Page() {
               <a href="https://wa.me/18096942268?text=Hola%2C%20soy%20nuevo%20usando%20lentes%20y%20necesito%20ayuda%20para%20elegir"
                 target="_blank" rel="noopener noreferrer"
                 className="border-2 border-white/50 text-white font-bold px-4 py-2.5 rounded-2xl text-sm text-center hover:bg-white/10 transition-all">
-                💬 Hablar con asesor
+                 Hablar con asesor
               </a>
             </div>
           </div>
@@ -199,7 +199,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
 
         <section id="faq">

@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Avaira Vitality?</h2>
       <ul>
-        <li>✅ Buscas una alternativa quincenal de CooperVision</li>
-        <li>✅ Tu profesional de salud visual ha indicado este diseño y sus parámetros</li>
-        <li>✅ La diferencia de RD$300 por caja es relevante para tu presupuesto, teniendo en cuenta que su frecuencia de reemplazo es distinta a Biofinity</li>
+        <li> Buscas una alternativa quincenal de CooperVision</li>
+        <li> Tu profesional de salud visual ha indicado este diseño y sus parámetros</li>
+        <li> La diferencia de RD$300 por caja es relevante para tu presupuesto, teniendo en cuenta que su frecuencia de reemplazo es distinta a Biofinity</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
       <ul>
-        <li>✅ Tu receta indica un lente mensual compatible con Biofinity</li>
-        <li>✅ Priorizas la tecnología y el material de esta línea</li>
-        <li>✅ Buscas la opción con más historial y reputación (Biofinity es uno de los lentes de reemplazo más recetados a nivel mundial)</li>
+        <li> Tu receta indica un lente mensual compatible con Biofinity</li>
+        <li> Priorizas la tecnología y el material de esta línea</li>
+        <li> Buscas la opción con más historial y reputación (Biofinity es uno de los lentes de reemplazo más recetados a nivel mundial)</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo?</h2>

@@ -92,16 +92,16 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 1 de junio, 2026</span>
+          <span> 1 de junio, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 12 min lectura</span>
+          <span> 12 min lectura</span>
         </div>
 
         {/* Tabla de contenido */}
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[
               ['que-son', '¿Qué son exactamente los lentes de contacto?'],
@@ -131,7 +131,7 @@ export default function Page() {
             <p>Los lentes de contacto son <strong>dispositivos médicos ópticos</strong> de forma circular y muy delgada que se colocan directamente sobre la superficie del ojo — específicamente sobre la córnea — para corregir defectos visuales o cambiar la apariencia del color de los ojos.</p>
             <p className="mt-3">A diferencia de las gafas, que corrigen la visión desde una distancia de varios centímetros del ojo, los lentes de contacto trabajan en contacto directo con la córnea. Esto los convierte en una alternativa más natural visualmente, con un campo de visión más amplio y sin los reflejos o distorsiones que a veces producen las gafas.</p>
             <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4">
-              <p className="text-sm font-semibold text-blue-800">📌 Dato importante</p>
+              <p className="text-sm font-semibold text-blue-800"> Dato importante</p>
               <p className="text-sm text-blue-700 mt-1">Los lentes de contacto son dispositivos médicos regulados. En muchos países, incluida República Dominicana, los lentes graduados requieren prescripción médica emitida por un optometrista u oftalmólogo.</p>
             </div>
             <p className="mt-4">Los lentes de contacto pueden corregir:</p>
@@ -232,7 +232,7 @@ export default function Page() {
 
             <div className="grid md:grid-cols-2 gap-4 mt-4">
               <div className="border border-gray-100 rounded-xl p-4">
-                <h3 className="font-bold text-gray-900 mb-2">💧 Hidrogel</h3>
+                <h3 className="font-bold text-gray-900 mb-2"> Hidrogel</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
                   <li>→ Alta retención de agua (45-80%)</li>
                   <li>→ Sensación de humedad inicial excelente</li>
@@ -242,7 +242,7 @@ export default function Page() {
                 </ul>
               </div>
               <div className="border border-primary-100 rounded-xl p-4 bg-teal-50/30">
-                <h3 className="font-bold text-gray-900 mb-2">⭐ Silicona hidrogel</h3>
+                <h3 className="font-bold text-gray-900 mb-2"> Silicona hidrogel</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
                   <li>→ Transmisión de oxígeno 5x superior</li>
                   <li>→ Mayor comodidad en uso prolongado</li>
@@ -261,7 +261,7 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Quién puede usar lentes de contacto?</h2>
             <p>La gran mayoría de personas con defectos visuales pueden usar lentes de contacto. Sin embargo, existen algunos factores que pueden afectar la idoneidad:</p>
 
-            <h3 className="font-bold text-gray-900 mt-4 mb-2">✅ Pueden usar lentes de contacto:</h3>
+            <h3 className="font-bold text-gray-900 mt-4 mb-2"> Pueden usar lentes de contacto:</h3>
             <ul className="space-y-1.5 text-sm">
               {[
                 'Personas con miopía, hipermetropía, astigmatismo o presbicia',
@@ -269,10 +269,10 @@ export default function Page() {
                 'Personas activas que practican deporte',
                 'Trabajadores con pantallas (con lentes específicos para uso digital)',
                 'Personas que prefieren evitar la apariencia de las gafas',
-              ].map((item, i) => <li key={i} className="flex items-start gap-2"><span className="text-green-500">✓</span>{item}</li>)}
+              ].map((item, i) => <li key={i} className="flex items-start gap-2"><span className="text-green-500"></span>{item}</li>)}
             </ul>
 
-            <h3 className="font-bold text-gray-900 mt-4 mb-2">⚠️ Casos que requieren evaluación especial:</h3>
+            <h3 className="font-bold text-gray-900 mt-4 mb-2"> Casos que requieren evaluación especial:</h3>
             <ul className="space-y-1.5 text-sm">
               {[
                 'Síndrome de ojo seco severo',
@@ -293,12 +293,12 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mb-3">Ventajas</h3>
             <ul className="space-y-2 text-sm">
               {[
-                { icon: '👁️', titulo: 'Campo visual completo', desc: 'Sin el marco de las gafas que limita la visión periférica. Ves exactamente como si no tuvieras ningún problema visual.' },
-                { icon: '🏃', titulo: 'Libertad de movimiento', desc: 'Perfectos para deportes, actividades físicas, o cualquier situación donde las gafas sean incómodas o un riesgo.' },
-                { icon: '🪞', titulo: 'Apariencia natural', desc: 'No alteran el aspecto físico. Para muchas personas, la comodidad estética es uno de los principales beneficios.' },
-                { icon: '☔', titulo: 'No se empañan', desc: 'Nada de gafas que se empañan con el calor, la lluvia o al entrar en espacios con temperatura diferente.' },
-                { icon: '🎨', titulo: 'Opción de color', desc: 'Disponibles en versiones que cambian o intensifican el color de los ojos, algo que las gafas no pueden ofrecer.' },
-                { icon: '💻', titulo: 'Compatibles con pantallas', desc: 'Los lentes específicos para uso digital reducen la fatiga ocular frente a computadoras y dispositivos.' },
+                { icon: '', titulo: 'Campo visual completo', desc: 'Sin el marco de las gafas que limita la visión periférica. Ves exactamente como si no tuvieras ningún problema visual.' },
+                { icon: '', titulo: 'Libertad de movimiento', desc: 'Perfectos para deportes, actividades físicas, o cualquier situación donde las gafas sean incómodas o un riesgo.' },
+                { icon: '', titulo: 'Apariencia natural', desc: 'No alteran el aspecto físico. Para muchas personas, la comodidad estética es uno de los principales beneficios.' },
+                { icon: '', titulo: 'No se empañan', desc: 'Nada de gafas que se empañan con el calor, la lluvia o al entrar en espacios con temperatura diferente.' },
+                { icon: '', titulo: 'Opción de color', desc: 'Disponibles en versiones que cambian o intensifican el color de los ojos, algo que las gafas no pueden ofrecer.' },
+                { icon: '', titulo: 'Compatibles con pantallas', desc: 'Los lentes específicos para uso digital reducen la fatiga ocular frente a computadoras y dispositivos.' },
               ].map(({ icon, titulo, desc }, i) => (
                 <li key={i} className="flex items-start gap-3 p-3 bg-green-50 rounded-xl">
                   <span className="text-lg">{icon}</span>
@@ -310,11 +310,11 @@ export default function Page() {
             <h3 className="font-bold text-gray-900 mt-6 mb-3">Desventajas y consideraciones</h3>
             <ul className="space-y-2 text-sm">
               {[
-                { icon: '💧', titulo: 'Requieren cuidado diario', desc: 'Los lentes mensuales y quincenales necesitan limpieza y almacenamiento correctos. Los diarios eliminan este inconveniente.' },
-                { icon: '⏰', titulo: 'Tiempo de adaptación', desc: 'Puede tomar unos días acostumbrarse a la sensación de tener un lente en el ojo.' },
-                { icon: '💰', titulo: 'Costo recurrente', desc: 'A diferencia de las gafas, los lentes de contacto son un gasto mensual. Aunque los precios en ContactGo son muy competitivos.' },
-                { icon: '🚫', titulo: 'No se pueden usar 24/7', desc: 'Deben retirarse para dormir (salvo indicación médica expresa de lentes de uso prolongado).' },
-                { icon: '🦠', titulo: 'Riesgo de infección si no se cuidan', desc: 'El no seguir las normas de higiene puede llevar a infecciones. Por eso la limpieza correcta es fundamental.' },
+                { icon: '', titulo: 'Requieren cuidado diario', desc: 'Los lentes mensuales y quincenales necesitan limpieza y almacenamiento correctos. Los diarios eliminan este inconveniente.' },
+                { icon: '', titulo: 'Tiempo de adaptación', desc: 'Puede tomar unos días acostumbrarse a la sensación de tener un lente en el ojo.' },
+                { icon: '', titulo: 'Costo recurrente', desc: 'A diferencia de las gafas, los lentes de contacto son un gasto mensual. Aunque los precios en ContactGo son muy competitivos.' },
+                { icon: '', titulo: 'No se pueden usar 24/7', desc: 'Deben retirarse para dormir (salvo indicación médica expresa de lentes de uso prolongado).' },
+                { icon: '', titulo: 'Riesgo de infección si no se cuidan', desc: 'El no seguir las normas de higiene puede llevar a infecciones. Por eso la limpieza correcta es fundamental.' },
               ].map(({ icon, titulo, desc }, i) => (
                 <li key={i} className="flex items-start gap-3 p-3 bg-amber-50 rounded-xl">
                   <span className="text-lg">{icon}</span>
@@ -351,7 +351,7 @@ export default function Page() {
                 <Link key={i} href={link} className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:shadow-sm transition-all">
                   <p className="font-bold text-gray-900 text-sm">{marca}</p>
                   <p className="text-[11px] text-gray-500">{fab}</p>
-                  <p className="text-xs text-primary-600 mt-1">★ {estrella}</p>
+                  <p className="text-xs text-primary-600 mt-1"> {estrella}</p>
                 </Link>
               ))}
             </div>
@@ -369,7 +369,7 @@ export default function Page() {
                 { error: 'Compartir lentes de contacto', consecuencia: 'Los lentes están adaptados a la curvatura específica de cada ojo. Compartirlos puede causar daños y transmitir infecciones.' },
               ].map(({ error, consecuencia }, i) => (
                 <li key={i} className="border-l-4 border-red-300 pl-4 py-2">
-                  <p className="font-bold text-gray-900">❌ {error}</p>
+                  <p className="font-bold text-gray-900"> {error}</p>
                   <p className="text-gray-600 mt-0.5">{consecuencia}</p>
                 </li>
               ))}
@@ -378,7 +378,7 @@ export default function Page() {
 
           {/* Resumen */}
           <section className="bg-teal-50 border border-primary-100 rounded-2xl p-5">
-            <h2 className="font-bold text-gray-900 mb-3">📝 Resumen — Lo más importante</h2>
+            <h2 className="font-bold text-gray-900 mb-3"> Resumen — Lo más importante</h2>
             <ul className="space-y-1.5 text-sm">
               {[
                 'Los lentes de contacto son dispositivos médicos que corrigen la visión directamente sobre la córnea.',
@@ -389,7 +389,7 @@ export default function Page() {
                 'La mayoría de personas con defectos visuales pueden usar lentes de contacto.',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2">
-                  <span className="text-primary-600 font-bold">✓</span>
+                  <span className="text-primary-600 font-bold"></span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -465,7 +465,7 @@ export default function Page() {
 
         {/* Medical disclaimer */}
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900">
-          <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son dispositivos médicos que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+          <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son dispositivos médicos que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
         </div>
 
         {/* CTA */}

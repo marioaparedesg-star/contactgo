@@ -69,7 +69,7 @@ export default function Page() {
           <span className="text-gray-600">Lentes en Santo Domingo</span>
         </div>
 
-        <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full">📍 Guía local</span>
+        <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full"> Guía local</span>
 
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">
           Dónde comprar lentes de contacto en Santo Domingo — Guía 2026
@@ -86,9 +86,9 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 Actualizado: junio 2026</span>
+          <span> Actualizado: junio 2026</span>
           <span>·</span>
-          <span>⏱ 8 min lectura</span>
+          <span> 8 min lectura</span>
         </div>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">
@@ -97,7 +97,7 @@ export default function Page() {
 
           {/* Quick answer box */}
           <div className="bg-teal-50 border-2 border-primary-200 rounded-2xl p-5">
-            <p className="text-sm font-bold text-primary-800 mb-2">⚡ Respuesta rápida</p>
+            <p className="text-sm font-bold text-primary-800 mb-2"> Respuesta rápida</p>
             <p className="text-sm text-primary-700">La forma más rápida de comprar lentes de contacto certificados en Santo Domingo en 2026 es a través de <strong>ContactGo</strong>: entrega según el tipo de lente y su disponibilidad, más de 30 productos disponibles, directo del fabricante. Sin necesidad de desplazarte a ningún lugar.</p>
             <Link href="/catalogo" className="mt-3 inline-block bg-teal-500 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-teal-600 transition-colors">
               Ver catálogo completo →
@@ -114,7 +114,7 @@ export default function Page() {
               <div className="border-2 border-primary-200 rounded-2xl p-5 bg-teal-50/30">
                 <div className="flex items-center justify-between mb-3">
                   <h3 className="font-bold text-gray-900">1. Compra online con entrega a domicilio</h3>
-                  <span className="text-xs bg-teal-500 text-white font-bold px-2 py-0.5 rounded-full">⭐ Recomendado</span>
+                  <span className="text-xs bg-teal-500 text-white font-bold px-2 py-0.5 rounded-full"> Recomendado</span>
                 </div>
                 <p className="text-sm text-gray-600 mb-3">La opción más conveniente para la mayoría de habitantes de Santo Domingo. Compras desde el teléfono o computadora y recibes los lentes en tu casa u oficina según el tipo de lente y su disponibilidad.</p>
                 <div className="overflow-x-auto">
@@ -134,7 +134,7 @@ export default function Page() {
                         ['Precios', 'Desde RD$1,990'],
                         ['Pago', 'Tarjeta VISA/Mastercard (AZUL/Banco Popular)'],
                         ['Asesoría', 'WhatsApp + email'],
-                        ['Calculadora de receta', '✅ Gratuita'],
+                        ['Calculadora de receta', ' Gratuita'],
                       ].map(([car, val], i) => (
                         <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-teal-50/20'}>
                           <td className="p-2 border border-primary-100 font-medium">{car}</td>
@@ -151,7 +151,7 @@ export default function Page() {
                 <h3 className="font-bold text-gray-900 mb-3">2. Clínicas oftalmológicas y centros ópticos</h3>
                 <p className="text-sm text-gray-600 mb-3">Las clínicas y centros ópticos en Santo Domingo ofrecen la ventaja de la evaluación médica presencial. Son la opción ideal si es tu primera vez usando lentes o si tienes alguna condición ocular especial que requiera evaluación.</p>
                 <div className="bg-amber-50 border border-amber-100 rounded-xl p-3 text-sm">
-                  <p className="font-bold text-amber-800 mb-1">⚠️ Considera</p>
+                  <p className="font-bold text-amber-800 mb-1"> Considera</p>
                   <ul className="text-amber-700 space-y-1">
                     <li>• Generalmente requieren cita previa</li>
                     <li>• El stock puede ser limitado</li>
@@ -159,7 +159,7 @@ export default function Page() {
                     <li>• El proceso puede tomar varias horas</li>
                   </ul>
                 </div>
-                <p className="text-sm text-gray-600 mt-3">💡 <strong>Sugerencia:</strong> Visita la clínica para obtener tu prescripción y luego compra tus lentes en ContactGo para mayor comodidad y precio competitivo.</p>
+                <p className="text-sm text-gray-600 mt-3"> <strong>Sugerencia:</strong> Visita la clínica para obtener tu prescripción y luego compra tus lentes en ContactGo para mayor comodidad y precio competitivo.</p>
               </div>
 
               {/* Opción 3: Farmacias */}
@@ -167,7 +167,7 @@ export default function Page() {
                 <h3 className="font-bold text-gray-900 mb-3">3. Farmacias y tiendas generales</h3>
                 <p className="text-sm text-gray-600">Algunas grandes cadenas de farmacias en Santo Domingo venden lentes de contacto básicos. La selección es muy limitada y generalmente no incluyen los modelos de silicona hidrogel premium.</p>
                 <div className="bg-red-50 border border-red-100 rounded-xl p-3 text-sm mt-3">
-                  <p className="font-bold text-red-700 mb-1">❌ Limitaciones importantes</p>
+                  <p className="font-bold text-red-700 mb-1"> Limitaciones importantes</p>
                   <ul className="text-red-600 space-y-1">
                     <li>• Stock muy limitado — solo marcas básicas</li>
                     <li>• No siempre tienen tu graduación específica</li>
@@ -194,7 +194,7 @@ export default function Page() {
                   <ul className="space-y-0.5">
                     {productos.map(p => (
                       <li key={p} className="text-xs text-gray-500 flex items-center gap-1">
-                        <span className="text-green-500">✓</span> {p}
+                        <span className="text-green-500"></span> {p}
                       </li>
                     ))}
                   </ul>
@@ -266,9 +266,9 @@ export default function Page() {
             <p>Si tienes una prescripción actualizada de tu optometrista u oftalmólogo, puedes comprar directamente. Si no estás seguro de qué lente necesitas, ContactGo ofrece herramientas gratuitas:</p>
             <div className="grid gap-3 mt-4">
               {[
-                { titulo: '🧮 Calculadora de receta gratuita', desc: 'Ingresa los valores de tu receta y te mostramos los lentes más compatibles.', link: '/receta', cta: 'Usar calculadora' },
-                { titulo: '📖 Guía para leer tu receta', desc: 'Aprende qué significa cada valor: SPH, CYL, AXIS, BC, DIA.', link: '/blog/como-leer-receta-optica-rd', cta: 'Leer guía' },
-                { titulo: '💬 Asesoría por WhatsApp', desc: 'Escríbenos y te ayudamos a encontrar el lente correcto.', link: '/contacto', cta: 'Escribir ahora' },
+                { titulo: ' Calculadora de receta gratuita', desc: 'Ingresa los valores de tu receta y te mostramos los lentes más compatibles.', link: '/receta', cta: 'Usar calculadora' },
+                { titulo: ' Guía para leer tu receta', desc: 'Aprende qué significa cada valor: SPH, CYL, AXIS, BC, DIA.', link: '/blog/como-leer-receta-optica-rd', cta: 'Leer guía' },
+                { titulo: ' Asesoría por WhatsApp', desc: 'Escríbenos y te ayudamos a encontrar el lente correcto.', link: '/contacto', cta: 'Escribir ahora' },
               ].map(({ titulo, desc, link, cta }) => (
                 <Link key={link} href={link} className="flex items-center justify-between p-4 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all">
                   <div>

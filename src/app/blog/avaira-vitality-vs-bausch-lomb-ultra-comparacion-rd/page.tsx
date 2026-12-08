@@ -58,16 +58,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Avaira Vitality?</h2>
       <ul>
-        <li>✅ Buscas el menor costo posible sin sacrificar marca reconocida</li>
-        <li>✅ No tienes problemas particulares de sequedad ocular</li>
-        <li>✅ Es tu primera vez probando lente quincenal y lente mensual</li>
+        <li> Buscas el menor costo posible sin sacrificar marca reconocida</li>
+        <li> No tienes problemas particulares de sequedad ocular</li>
+        <li> Es tu primera vez probando lente quincenal y lente mensual</li>
       </ul>
 
       <h2>¿Cuándo elegir Bausch+Lomb ULTRA?</h2>
       <ul>
-        <li>✅ Ya probaste opciones económicas y sentiste resequedad</li>
-        <li>✅ Pasas muchas horas frente a pantallas o con A/C</li>
-        <li>✅ El presupuesto no es la limitante principal</li>
+        <li> Ya probaste opciones económicas y sentiste resequedad</li>
+        <li> Pasas muchas horas frente a pantallas o con A/C</li>
+        <li> El presupuesto no es la limitante principal</li>
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>

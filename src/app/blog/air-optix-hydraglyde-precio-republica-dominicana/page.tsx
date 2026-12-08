@@ -70,7 +70,7 @@ export default function Page() {
           <span className="text-gray-600">Air Optix HydraGlyde precio RD</span>
         </div>
 
-        <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full">💰 Guía de precios</span>
+        <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full"> Guía de precios</span>
 
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">
           Air Optix® plus HydraGlyde® — Precio en República Dominicana 2026
@@ -103,11 +103,11 @@ export default function Page() {
               Pedir por WhatsApp
             </a>
           </div>
-          <p className="text-[11px] text-center text-gray-400 mt-2">✅ Originales de Alcon · Entrega según categoría · Pago con AZUL/Banco Popular</p>
+          <p className="text-[11px] text-center text-gray-400 mt-2"> Originales de Alcon · Entrega según categoría · Pago con AZUL/Banco Popular</p>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[['precios','Precios actualizados de Air Optix en RD'],['que-es','Qué son los Air Optix HydraGlyde'],['tecnologia','Tecnología HydraGlyde — por qué importa'],['para-quien','¿Para quién son ideales?'],['vs','Air Optix vs ACUVUE Oasys — comparativa'],['como-comprar','Cómo comprar en RD con entrega a domicilio'],['faq','Preguntas frecuentes']].map(([id, label]) => (
               <li key={id}><a href={`#${id}`} className="text-primary-600 hover:underline">{label}</a></li>
@@ -145,7 +145,7 @@ export default function Page() {
             <p className="text-xs text-gray-400 mt-2">Los precios corresponden al producto; el envío se calcula aparte: RD$250 en Santo Domingo y RD$350 en el interior. Gratis desde RD$8,000.</p>
 
             <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4 text-sm">
-              <p className="font-bold text-green-800 mb-1">🚀 Entrega según tipo de lente y destino</p>
+              <p className="font-bold text-green-800 mb-1"> Entrega según tipo de lente y destino</p>
               <p className="text-green-700">Entrega: esféricos, según el tipo de lente y su disponibilidad; multifocales, 1 a 5 días; tóricos, 25 a 45 días.</p>
             </div>
           </section>
@@ -175,10 +175,10 @@ export default function Page() {
             <p>La razón principal por la que tantas personas eligen los Air Optix HydraGlyde sobre otras marcas es su tecnología exclusiva de hidratación. El <strong>recubrimiento HydraGlyde®</strong> es una capa molecular de polimerización controlada que se une permanentemente a la superficie del lente — no es solo un lubricante que se va lavando durante el día.</p>
             <div className="space-y-3 mt-4">
               {[
-                { icono: '💧', titulo: 'Hidratación que dura todo el día', desc: 'El recubrimiento HydraGlyde retiene el agua en la superficie del lente durante hasta 16 horas de uso continuo, incluso en ambientes secos o con aire acondicionado.' },
-                { icono: '🌬️', titulo: 'Alta transmisión de oxígeno', desc: 'Con un Dk/t de 138, los Air Optix HydraGlyde dejan pasar una cantidad importante de oxígeno a la córnea, esencial para la salud ocular en uso prolongado.' },
-                { icono: '🛡️', titulo: 'Resistencia a depósitos', desc: 'La tecnología SmartShield® protege la superficie del lente contra la acumulación de depósitos lipídicos y proteicos, manteniendo la visión nítida más tiempo.' },
-                { icono: '👁️', titulo: 'Compatible con muchas graduaciones', desc: 'Disponible en un amplio rango de poderes esféricos, desde +6.00 hasta -10.00, cubriendo la mayoría de graduaciones de miopía e hipermetropía.' },
+                { icono: '', titulo: 'Hidratación que dura todo el día', desc: 'El recubrimiento HydraGlyde retiene el agua en la superficie del lente durante hasta 16 horas de uso continuo, incluso en ambientes secos o con aire acondicionado.' },
+                { icono: '', titulo: 'Alta transmisión de oxígeno', desc: 'Con un Dk/t de 138, los Air Optix HydraGlyde dejan pasar una cantidad importante de oxígeno a la córnea, esencial para la salud ocular en uso prolongado.' },
+                { icono: '', titulo: 'Resistencia a depósitos', desc: 'La tecnología SmartShield® protege la superficie del lente contra la acumulación de depósitos lipídicos y proteicos, manteniendo la visión nítida más tiempo.' },
+                { icono: '', titulo: 'Compatible con muchas graduaciones', desc: 'Disponible en un amplio rango de poderes esféricos, desde +6.00 hasta -10.00, cubriendo la mayoría de graduaciones de miopía e hipermetropía.' },
               ].map(({ icono, titulo, desc }, i) => (
                 <div key={i} className="flex items-start gap-3 p-4 bg-gray-50 rounded-xl">
                   <span className="text-xl shrink-0">{icono}</span>
@@ -192,15 +192,15 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Para quién son ideales los Air Optix HydraGlyde?</h2>
             <div className="grid md:grid-cols-2 gap-3">
               <div className="border border-green-100 rounded-xl p-4 bg-green-50/30">
-                <h3 className="font-bold text-gray-900 mb-2 text-sm">✅ Son ideales si...</h3>
+                <h3 className="font-bold text-gray-900 mb-2 text-sm"> Son ideales si...</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
                   {['Usas lentes 8+ horas al día','Trabajas frente a pantallas (computadora, celular)','Tienes tendencia a ojos secos moderados','Prefieres un lente mensual (más económico)','Estás en entornos con aire acondicionado','Tienes miopía o hipermetropía sin astigmatismo'].map((item, i) => (
-                    <li key={i} className="flex items-start gap-1.5"><span className="text-green-500">✓</span>{item}</li>
+                    <li key={i} className="flex items-start gap-1.5"><span className="text-green-500"></span>{item}</li>
                   ))}
                 </ul>
               </div>
               <div className="border border-amber-100 rounded-xl p-4 bg-amber-50/30">
-                <h3 className="font-bold text-gray-900 mb-2 text-sm">⚠️ Considera otra opción si...</h3>
+                <h3 className="font-bold text-gray-900 mb-2 text-sm"> Considera otra opción si...</h3>
                 <ul className="text-sm space-y-1.5 text-gray-600">
                   {['Tienes astigmatismo (necesitas lente tórico)','Tienes presbicia (necesitas lente multifocal)','Prefieres descartar lentes cada día (opta por diarios)','Tu ojos secos son severos (consulta tu optometrista)'].map((item, i) => (
                     <li key={i} className="flex items-start gap-1.5"><span className="text-amber-500">→</span>{item}</li>
@@ -243,7 +243,7 @@ export default function Page() {
               </table>
             </div>
             <div className="bg-gray-50 rounded-xl p-4 mt-4 text-sm">
-              <p className="font-bold text-gray-900 mb-1">💡 Veredicto rápido</p>
+              <p className="font-bold text-gray-900 mb-1"> Veredicto rápido</p>
               <p><strong>Elige Air Optix HydraGlyde</strong> si usas los lentes todo el día, trabajas con pantallas o prefieres el menor costo por día de uso con un lente mensual.</p>
               <p className="mt-2"><strong>Elige ACUVUE Oasys</strong> si prefieres cambiar el lente más frecuentemente (cada 2 semanas) o si tu optometrista específicamente lo ha recomendado.</p>
             </div>

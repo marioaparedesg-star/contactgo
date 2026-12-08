@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>Estado actual de Proclear Sphere</h2>
       <ul>
-        <li>✅ Sientes los ojos resecos hacia el final del día, especialmente con A/C o pantallas</li>
-        <li>✅ Ya probaste otras marcas mensuales y no te resultaron cómodas por sequedad</li>
-        <li>✅ Buscas el precio más bajo entre las dos opciones de CooperVision</li>
+        <li> Sientes los ojos resecos hacia el final del día, especialmente con A/C o pantallas</li>
+        <li> Ya probaste otras marcas mensuales y no te resultaron cómodas por sequedad</li>
+        <li> Buscas el precio más bajo entre las dos opciones de CooperVision</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
       <ul>
-        <li>✅ No tienes problemas particulares de sequedad — buscas la opción más “todo terreno”</li>
-        <li>✅ Priorizas la marca con más historial y disponibilidad de versiones (Toric, XR, Multifocal)</li>
-        <li>✅ Pasas muchas horas con los lentes puestos y priorizas alta transmisión de oxígeno</li>
+        <li> No tienes problemas particulares de sequedad — buscas la opción más “todo terreno”</li>
+        <li> Priorizas la marca con más historial y disponibilidad de versiones (Toric, XR, Multifocal)</li>
+        <li> Pasas muchas horas con los lentes puestos y priorizas alta transmisión de oxígeno</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>

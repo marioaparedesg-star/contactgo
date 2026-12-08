@@ -17,7 +17,7 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"Biofinity® XR precio en República Dominicana 2026 ","item":"https://www.contactgo.net/blog/biofinity-xr-precio-republica-dominicana"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Biofinity® XR precio en República Domini</span></div>
-    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">💰 Alta graduación · Precios</span>
+    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full"> Alta graduación · Precios</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Biofinity® XR precio en República Dominicana 2026 — Lentes para alta graduación</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
@@ -47,7 +47,7 @@ export default function Page() {
         ].map((item, i) => <li key={i} className="flex items-start gap-2"><span className="text-blue-500">→</span>{item}</li>)}
       </ul>
       <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
-        <p className="font-bold text-blue-800 mb-1">💡 Caso real: el cliente de Constanza</p>
+        <p className="font-bold text-blue-800 mb-1"> Caso real: el cliente de Constanza</p>
         <p className="text-blue-700">Un usuario con SPH -12 puede usar Biofinity esférico estándar (hasta -12) o Biofinity XR. Para SPH -13 o mayor, el XR es la única opción en lentes mensuales de silicona hidrogel disponibles en ContactGo.</p>
       </div>
     </section>

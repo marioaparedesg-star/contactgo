@@ -43,15 +43,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 5 min lectura</span>
+          <span> 5 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#tipos" className="text-primary-600 hover:underline text-sm">Tipos de soluciones disponibles</a></li>
             <li key="1"><a href="#opti-free" className="text-primary-600 hover:underline text-sm">Opti-Free Puremoist</a></li>
@@ -106,14 +106,14 @@ export default function Page() {
           </div>
 
           <div className="bg-red-50 border border-red-100 rounded-2xl p-5">
-            <h3 className="font-bold text-red-900 mb-2">🚫 Lo que NUNCA debes hacer</h3>
+            <h3 className="font-bold text-red-900 mb-2"> Lo que NUNCA debes hacer</h3>
             <ul className="text-sm text-red-800 space-y-1">
               {[
                 'Nunca uses agua del grifo para enjuagar — puede causar acanthamoeba, una infección ocular grave',
                 'Nunca mezcles soluciones de marcas diferentes en el mismo estuche',
                 'Nunca uses solución vencida — revisa la fecha en el frasco',
                 'Nunca uses solución salina (suero fisiológico) para almacenar lentes',
-              ].map((r, i) => <li key={i}>✕ {r}</li>)}
+              ].map((r, i) => <li key={i}> {r}</li>)}
             </ul>
           </div>
 
@@ -160,7 +160,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
 
         <section id="faq">

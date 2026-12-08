@@ -6,6 +6,7 @@ import AzulLogo from '@/components/ui/AzulLogo'
 import { ShieldCheck } from 'lucide-react'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import { IconoEntrega } from '@/components/ui/IconosTienda'
 
 // canonical agregado
 export const metadata: Metadata = {
@@ -28,7 +29,7 @@ export default function EnviosPage() {
 
           {/* Tiempos */}
           <div>
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">⏱️ Tiempos de entrega por tipo de lente</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4 flex items-center gap-2"><IconoEntrega className="w-5 h-5" />Tiempos de entrega por tipo de lente</h2>
             <p className="text-gray-500 text-sm mb-4">Los plazos dependen del tipo de lente y del destino. Son estimaciones sujetas al horario de corte, fines de semana y feriados.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
               <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
@@ -37,22 +38,22 @@ export default function EnviosPage() {
                 <p className="text-gray-600 text-sm">Lentes esféricos: entrega en 24 a 72 horas en todo el país.</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-                <p className="font-bold text-amber-800 text-lg mb-1">📦 1 a 5 días</p>
+                <p className="font-bold text-amber-800 text-lg mb-1"> 1 a 5 días</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes multifocales</p>
                 <p className="text-gray-600 text-sm">Presbicia / vista cansada. Entrega de 1 a 5 días.</p>
               </div>
               <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-                <p className="font-bold text-amber-800 text-lg mb-1">⏱️ 25 a 45 días</p>
+                <p className="font-bold text-amber-800 text-lg mb-1">25 a 45 días</p>
                 <p className="text-amber-700 text-sm font-semibold mb-2">Lentes tóricos</p>
                 <p className="text-gray-600 text-sm">Astigmatismo. Elaboración de 25 a 45 días.</p>
               </div>
               <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
-                <p className="font-bold text-pink-800 text-lg mb-1">🚀 24 a 48 horas</p>
+                <p className="font-bold text-pink-800 text-lg mb-1"> 24 a 48 horas</p>
                 <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
                 <p className="text-gray-600 text-sm">Entrega estimada en 24 a 48 horas.</p>
               </div>
               <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
-                <p className="font-bold text-teal-800 text-lg mb-1">🚀 1 día laborable</p>
+                <p className="font-bold text-teal-800 text-lg mb-1"> 1 día laborable</p>
                 <p className="text-teal-700 text-sm font-semibold mb-2">Soluciones y gotas</p>
                 <p className="text-gray-600 text-sm">soluciones y gotas: 24 a 48 horas.</p>
               </div>
@@ -61,7 +62,7 @@ export default function EnviosPage() {
 
           {/* Zonas */}
           <div>
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">📍 Costo de envío por zona</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4"> Costo de envío por zona</h2>
             <p className="text-gray-500 text-sm mb-4">El costo se calcula por zona. El plazo depende del tipo de producto y se aplica en todo el país. Los pedidos recibidos en fines de semana o feriados comienzan a procesarse el próximo día laborable.</p>
             <div className="bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-sm">
               {[
@@ -83,7 +84,7 @@ export default function EnviosPage() {
 
           {/* Proceso */}
           <div>
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">📦 ¿Cómo funciona?</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4"> ¿Cómo funciona?</h2>
             <div className="space-y-3">
               {[
                 { paso: '1', titulo: 'Haces tu pedido', desc: 'Seleccionas tus lentes, tu graduación y completas el checkout.' },

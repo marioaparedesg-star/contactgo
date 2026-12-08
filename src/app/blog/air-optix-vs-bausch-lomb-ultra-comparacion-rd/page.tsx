@@ -58,16 +58,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Air Optix HydraGlyde?</h2>
       <ul>
-        <li>✅ Usas maquillaje con frecuencia</li>
-        <li>✅ Vives o trabajas en ambiente con polvo o contaminación</li>
-        <li>✅ Te interesa también probar Air Optix Colors — misma familia de material</li>
+        <li> Usas maquillaje con frecuencia</li>
+        <li> Vives o trabajas en ambiente con polvo o contaminación</li>
+        <li> Te interesa también probar Air Optix Colors — misma familia de material</li>
       </ul>
 
       <h2>¿Cuándo elegir Bausch+Lomb ULTRA?</h2>
       <ul>
-        <li>✅ Priorizas sensación de hidratación constante todo el día</li>
-        <li>✅ Tienes tendencia a resequedad por pantallas o A/C</li>
-        <li>✅ Buscas la marca con más de 165 años de trayectoria en salud visual</li>
+        <li> Priorizas sensación de hidratación constante todo el día</li>
+        <li> Tienes tendencia a resequedad por pantallas o A/C</li>
+        <li> Buscas la marca con más de 165 años de trayectoria en salud visual</li>
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>

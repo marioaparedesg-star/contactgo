@@ -47,15 +47,15 @@ export default function Page() {
           <span className="text-gray-600">Lentes de contacto para astigmatismo — P</span>
         </div>
 
-        <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full">💰 Precios 2026</span>
+        <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full"> Precios 2026</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto para astigmatismo — Precios en RD 2026</h1>
 
         <div className="flex items-center gap-3 mb-5 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios consultados el 24 de noviembre de 2026 · Entrega en toda RD · ⏱ 6 min</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios consultados el 24 de noviembre de 2026 · Entrega en toda RD ·  6 min</p></div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#precios" className="text-primary-600 hover:underline">Todos los precios tóricos en RD</a></li>
             <li key="1"><a href="#que-es" className="text-primary-600 hover:underline">¿Qué son los lentes tóricos?</a></li>
@@ -69,7 +69,7 @@ export default function Page() {
         <div className="space-y-3 mb-6">
           <p className="text-xs font-bold text-gray-500 uppercase tracking-wide">Precios actuales en ContactGo</p>
             <Link href="/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" className="flex items-center justify-between p-4 border-2 border-red-100 rounded-2xl hover:border-red-300 hover:shadow-sm transition-all group bg-red-50/20">
-              <div><p className="font-bold text-gray-900 text-sm">ACUVUE® OASYS® for Astigmatism 6u</p><p className="text-xs text-gray-500">⭐ Más recomendado</p></div>
+              <div><p className="font-bold text-gray-900 text-sm">ACUVUE® OASYS® for Astigmatism 6u</p><p className="text-xs text-gray-500"> Más recomendado</p></div>
               <div className="text-right shrink-0 ml-3"><p className="font-black text-gray-900"><PrecioVivo slug="acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" /></p><p className="text-[11px] text-primary-600 font-semibold group-hover:underline">Ver →</p></div>
             </Link>
             <Link href="/producto/acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana" className="flex items-center justify-between p-4 border-2 border-red-100 rounded-2xl hover:border-red-300 hover:shadow-sm transition-all group bg-red-50/20">
@@ -110,7 +110,7 @@ export default function Page() {
                 <thead><tr className="bg-gray-50"><th className="p-3 text-left border border-gray-100 font-bold">Producto</th><th className="p-3 text-right border border-gray-100 font-bold">Precio RD$</th></tr></thead>
                 <tbody>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="py-3 pr-3"><Link href="/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">ACUVUE® OASYS® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold">⭐ Más recomendado</span></td>
+                <td className="py-3 pr-3"><Link href="/producto/acuvue-oasys-for-astigmatism-lentes-toricos-dominicana" className="font-medium text-primary-600 hover:underline text-sm">ACUVUE® OASYS® for Astigmatism 6u</Link><span className="ml-2 text-[10px] bg-red-50 text-red-600 px-1.5 py-0.5 rounded-full font-bold"> Más recomendado</span></td>
                 <td className="py-3 text-right font-black text-gray-900">Ver precio en el catálogo</td>
               </tr>
               <tr className="border-b border-gray-50 hover:bg-gray-50 transition-colors">

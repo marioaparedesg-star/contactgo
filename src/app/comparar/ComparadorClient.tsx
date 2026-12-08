@@ -282,7 +282,7 @@ export default function ComparadorClient({ productos }: { productos: Producto[] 
             <div style={{ padding: '24px 28px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
               <h3 style={{ fontSize: 19, fontWeight: 600, color: '#1D1D1F', letterSpacing: '-0.3px', margin: 0 }}>Comparación detallada</h3>
               <span style={{ fontSize: 12, fontWeight: 600, color: '#1E7A34', background: 'rgba(52,199,89,0.12)', padding: '5px 12px', borderRadius: 980 }}>
-                ✓ Datos del fabricante
+                 Datos del fabricante
               </span>
             </div>
 

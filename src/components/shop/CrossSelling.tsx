@@ -32,7 +32,7 @@ export default function CrossSelling({ tipo, currentId }: { tipo: string; curren
 
   const titulo = tipo === 'gota' ? 'Completa tu rutina ocular'
     : tipo === 'solucion' ? 'Añade lubricación extra'
-    : tipo === 'color' ? '🎨 Más lentes de color disponibles'
+    : tipo === 'color' ? ' Más lentes de color disponibles'
     : 'Completa tu kit de lentes'
 
   if (!products.length) return null
@@ -56,7 +56,7 @@ export default function CrossSelling({ tipo, currentId }: { tipo: string; curren
               <div className="relative aspect-square rounded-xl overflow-hidden bg-gray-50 mb-2 group">
                 {p.imagen_url
                   ? <Image src={p.imagen_url} alt={p.nombre} fill className="object-contain p-2 group-hover:scale-105 transition-transform duration-300" sizes="160px" unoptimized />
-                  : <div className="w-full h-full flex items-center justify-center text-3xl">💧</div>
+                  : <div className="w-full h-full flex items-center justify-center text-3xl"></div>
                 }
               </div>
               <p className="text-xs font-bold text-gray-800 line-clamp-2 leading-snug">{p.nombre}</p>

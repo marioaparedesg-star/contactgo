@@ -274,7 +274,7 @@ export default async function LentesRDPage() {
             </div>
             <div className="flex items-center gap-1.5 bg-amber-50 border border-amber-200 rounded-full px-3 py-1.5">
               <Star className="w-4 h-4 text-amber-500 fill-amber-500" />
-              <span className="text-xs font-semibold text-amber-700">{reseñasAvg.toFixed(1)}★ · {reseñasCount} reseñas</span>
+              <span className="text-xs font-semibold text-amber-700">{reseñasAvg.toFixed(1)} · {reseñasCount} reseñas</span>
             </div>
             <div className="flex items-center gap-1.5 bg-green-50 border border-green-200 rounded-full px-3 py-1.5">
               <Truck className="w-4 h-4 text-green-600" />

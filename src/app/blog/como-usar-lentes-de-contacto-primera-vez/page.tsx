@@ -93,16 +93,16 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 1 de junio, 2026</span>
+          <span> 1 de junio, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 10 min lectura</span>
+          <span> 10 min lectura</span>
         </div>
 
         {/* TOC */}
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[
               ['antes', 'Antes de comenzar'],
@@ -129,11 +129,11 @@ export default function Page() {
             <p>Antes de tu primera experiencia con lentes de contacto, asegúrate de tener lo siguiente:</p>
             <ul className="mt-3 space-y-3 text-sm">
               {[
-                { icono: '👁️', item: 'Prescripción óptica específica para lentes de contacto', desc: 'Distinta a la receta de gafas. Incluye BC (radio de curvatura), DIA (diámetro) y SPH/CYL.' },
-                { icono: '💧', item: 'Solución multipropósito', desc: 'Para limpiar y almacenar lentes quincenales y mensuales. Marcas como Opti-Free Puremoist o Dream Eye. Los lentes diarios no la necesitan.' },
-                { icono: '🫙', item: 'Estuche para lentes', desc: 'Generalmente viene incluido con la solución. Limpiarlo y cambiarlo regularmente es fundamental.' },
-                { icono: '🪞', item: 'Espejo a nivel de los ojos', desc: 'Al principio es mucho más fácil con un espejo que se pueda colocar de frente, no inclinado.' },
-                { icono: '💡', item: 'Buena iluminación', desc: 'Asegúrate de tener luz suficiente para ver bien lo que estás haciendo.' },
+                { icono: '', item: 'Prescripción óptica específica para lentes de contacto', desc: 'Distinta a la receta de gafas. Incluye BC (radio de curvatura), DIA (diámetro) y SPH/CYL.' },
+                { icono: '', item: 'Solución multipropósito', desc: 'Para limpiar y almacenar lentes quincenales y mensuales. Marcas como Opti-Free Puremoist o Dream Eye. Los lentes diarios no la necesitan.' },
+                { icono: '', item: 'Estuche para lentes', desc: 'Generalmente viene incluido con la solución. Limpiarlo y cambiarlo regularmente es fundamental.' },
+                { icono: '', item: 'Espejo a nivel de los ojos', desc: 'Al principio es mucho más fácil con un espejo que se pueda colocar de frente, no inclinado.' },
+                { icono: '', item: 'Buena iluminación', desc: 'Asegúrate de tener luz suficiente para ver bien lo que estás haciendo.' },
               ].map(({ icono, item, desc }, i) => (
                 <li key={i} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <span className="text-lg shrink-0">{icono}</span>
@@ -205,7 +205,7 @@ export default function Page() {
             </div>
 
             <div className="mt-4 bg-teal-50 border border-primary-100 rounded-xl p-4 text-sm">
-              <p className="font-bold text-primary-800 mb-1">💡 Truco para principiantes</p>
+              <p className="font-bold text-primary-800 mb-1"> Truco para principiantes</p>
               <p className="text-primary-700">Si llevas 5 minutos intentándolo y el lente no entra, respira, pon el lente de vuelta en la solución y descansa 30 segundos. El estrés hace que el ojo parpadee más y sea más difícil. La calma es tu mejor aliada.</p>
             </div>
           </section>
@@ -227,7 +227,7 @@ export default function Page() {
                 </div>
               ))}
             </div>
-            <p className="mt-3 text-sm bg-red-50 border border-red-100 rounded-xl p-3"><strong>⚠️ Nunca</strong> intentes pellizcar el lente directamente sobre la córnea. Siempre deslízalo primero hacia la parte blanca del ojo.</p>
+            <p className="mt-3 text-sm bg-red-50 border border-red-100 rounded-xl p-3"><strong> Nunca</strong> intentes pellizcar el lente directamente sobre la córnea. Siempre deslízalo primero hacia la parte blanca del ojo.</p>
           </section>
 
           {/* Sección: Cuidado */}
@@ -308,12 +308,12 @@ export default function Page() {
               ].map(({ error, riesgo, solucion }, i) => (
                 <div key={i} className="border border-gray-100 rounded-xl p-3">
                   <div className="flex items-center gap-2 mb-1.5">
-                    <p className="font-bold text-gray-900 text-sm">❌ {error}</p>
+                    <p className="font-bold text-gray-900 text-sm"> {error}</p>
                     <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full ${riesgo === 'ALTO' ? 'bg-red-100 text-red-700' : riesgo === 'MEDIO' ? 'bg-amber-100 text-amber-700' : 'bg-green-100 text-green-700'}`}>
                       Riesgo {riesgo}
                     </span>
                   </div>
-                  <p className="text-xs text-gray-600">✅ <strong>Solución:</strong> {solucion}</p>
+                  <p className="text-xs text-gray-600"> <strong>Solución:</strong> {solucion}</p>
                 </div>
               ))}
             </div>
@@ -333,7 +333,7 @@ export default function Page() {
                 'Sensibilidad extrema a la luz',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">⚠️</span>
+                  <span className="text-red-500 font-bold"></span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -343,7 +343,7 @@ export default function Page() {
 
           {/* Resumen */}
           <section className="bg-teal-50 border border-primary-100 rounded-2xl p-5">
-            <h2 className="font-bold text-gray-900 mb-3">📝 Resumen para principiantes</h2>
+            <h2 className="font-bold text-gray-900 mb-3"> Resumen para principiantes</h2>
             <ul className="space-y-1.5 text-sm">
               {[
                 'Siempre lavarse las manos antes de tocar los lentes.',
@@ -354,7 +354,7 @@ export default function Page() {
                 'Si hay dolor o visión borrosa persistente, retirar y consultar al especialista.',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2">
-                  <span className="text-primary-600 font-bold">✓</span>
+                  <span className="text-primary-600 font-bold"></span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -428,7 +428,7 @@ export default function Page() {
 
         {/* Medical disclaimer */}
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900">
-          <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un optometrista u oftalmólogo. Los lentes de contacto son dispositivos médicos que requieren adaptación profesional. Consulta siempre a tu especialista antes de comenzar.
+          <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un optometrista u oftalmólogo. Los lentes de contacto son dispositivos médicos que requieren adaptación profesional. Consulta siempre a tu especialista antes de comenzar.
         </div>
 
         {/* CTA */}

@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Bausch+Lomb ULTRA?</h2>
       <ul>
-        <li>✅ Prefieres reponer una sola vez al mes y no llevar cuenta cada dos semanas</li>
-        <li>✅ Tienes tendencia a resequedad ocular por pantallas o A/C todo el día</li>
-        <li>✅ Buscas el precio más bajo por caja entre las dos opciones</li>
+        <li> Prefieres reponer una sola vez al mes y no llevar cuenta cada dos semanas</li>
+        <li> Tienes tendencia a resequedad ocular por pantallas o A/C todo el día</li>
+        <li> Buscas el precio más bajo por caja entre las dos opciones</li>
       </ul>
 
       <h2>¿Cuándo elegir ACUVUE Oasys?</h2>
       <ul>
-        <li>✅ Priorizas que el lente esté siempre “fresco” — el reemplazo más frecuente ayuda con eso</li>
-        <li>✅ Tienes ojos sensibles a los depósitos de proteína acumulados</li>
-        <li>✅ Ya usas otros productos ACUVUE y quieres mantener consistencia de marca</li>
+        <li> Priorizas que el lente esté siempre “fresco” — el reemplazo más frecuente ayuda con eso</li>
+        <li> Tienes ojos sensibles a los depósitos de proteína acumulados</li>
+        <li> Ya usas otros productos ACUVUE y quieres mantener consistencia de marca</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>

@@ -24,27 +24,27 @@ export interface EntregaInfo {
 const T_24H: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 48 horas',
   detalle: 'Entrega estimada de 24 a 48 horas.',
-  dias_min: 1, dias_max: 2, especial: false, icono: '📦',
+  dias_min: 1, dias_max: 2, especial: false, icono: '',
 }
 const T_COLOR: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 48 horas',
   detalle: 'Entrega estimada de 24 a 48 horas.',
-  dias_min: 1, dias_max: 2, especial: false, icono: '📦',
+  dias_min: 1, dias_max: 2, especial: false, icono: '',
 }
 const T_24_72H: EntregaInfo = {
   etiqueta: 'Entrega de 24 a 72 horas',
   detalle: 'Entrega estimada de 24 a 72 horas. El plazo comienza según el horario de corte y los días laborables.',
-  dias_min: 1, dias_max: 3, especial: false, icono: '📦',
+  dias_min: 1, dias_max: 3, especial: false, icono: '',
 }
 const T_MULTIFOCAL: EntregaInfo = {
   etiqueta: 'Entrega de 1 a 5 días',
   detalle: 'Entrega estimada de 1 a 5 días.',
-  dias_min: 1, dias_max: 5, especial: true, icono: '📦',
+  dias_min: 1, dias_max: 5, especial: true, icono: '',
 }
 const T_TORICO: EntregaInfo = {
   etiqueta: 'Elaboración de 25 a 45 días',
   detalle: 'Elaboración en un plazo de 25 a 45 días.',
-  dias_min: 25, dias_max: 45, especial: true, icono: '⏱️',
+  dias_min: 25, dias_max: 45, especial: true, icono: '',
 }
 
 export function getEntrega(tipo: string, nombre = '', _sph?: string | number | null): EntregaInfo {
@@ -58,7 +58,7 @@ export function getEntrega(tipo: string, nombre = '', _sph?: string | number | n
   return {
     etiqueta: 'Consultar disponibilidad',
     detalle: 'Consultar tiempo de entrega.',
-    dias_min: 1, dias_max: 7, especial: false, icono: '📦',
+    dias_min: 1, dias_max: 7, especial: false, icono: '',
   }
 }
 

@@ -42,15 +42,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 5 min lectura</span>
+          <span> 5 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#tipos" className="text-primary-600 hover:underline text-sm">Duración por tipo de lente</a></li>
             <li key="1"><a href="#diarios" className="text-primary-600 hover:underline text-sm">Lentes diarios</a></li>
@@ -70,7 +70,7 @@ export default function Page() {
               {
                 tipo: 'Lentes diarios',
                 duracion: '1 día',
-                emoji: '📅',
+                emoji: '',
                 color: 'bg-blue-50 border-blue-200',
                 titulo_color: 'text-blue-900',
                 desc: 'Se usan una vez y se descartan. No requieren limpieza ni estuche. La opción más higiénica y conveniente.',
@@ -82,7 +82,7 @@ export default function Page() {
               {
                 tipo: 'Lentes quincenales',
                 duracion: '14 días',
-                emoji: '🗓️',
+                emoji: '',
                 color: 'bg-purple-50 border-purple-200',
                 titulo_color: 'text-purple-900',
                 desc: 'Se cambian cada 2 semanas. Requieren limpieza diaria con solución multipropósito.',
@@ -94,7 +94,7 @@ export default function Page() {
               {
                 tipo: 'Lentes mensuales',
                 duracion: '30 días',
-                emoji: '📆',
+                emoji: '',
                 color: 'bg-green-50 border-green-200',
                 titulo_color: 'text-green-900',
                 desc: 'Se cambian cada mes. El tipo con menor costo por día de uso. Requieren limpieza y almacenamiento diarios.',
@@ -114,11 +114,11 @@ export default function Page() {
                 </div>
                 <p className="text-sm text-gray-700 mb-3">{t.desc}</p>
                 <ul className="text-xs space-y-1 mb-3">
-                  {t.ventajas.map(v => <li key={v} className="flex items-center gap-1"><span className="text-green-500">✓</span>{v}</li>)}
+                  {t.ventajas.map(v => <li key={v} className="flex items-center gap-1"><span className="text-green-500"></span>{v}</li>)}
                 </ul>
                 <p className="text-xs text-gray-500 mb-2">Ejemplos: {t.ejemplos.join(', ')}</p>
                 <div className="bg-white/60 rounded-xl p-3 mb-3">
-                  <p className="text-xs text-gray-600">⚠️ {t.nota}</p>
+                  <p className="text-xs text-gray-600"> {t.nota}</p>
                 </div>
                 <Link href={t.href} className="text-sm font-semibold text-primary-600 hover:text-primary-700">Ver productos →</Link>
               </div>
@@ -134,7 +134,7 @@ export default function Page() {
                 'Si se rasgó o tiene algún defecto físico',
                 'Si estuviste enfermo con infección ocular',
                 'Si pasó más de 3 meses desde que abriste el estuche (aunque no los hayas usado todos los días)',
-              ].map((s, i) => <li key={i} className="flex items-start gap-2"><span className="text-red-500 shrink-0">✕</span>{s}</li>)}
+              ].map((s, i) => <li key={i} className="flex items-start gap-2"><span className="text-red-500 shrink-0"></span>{s}</li>)}
             </ul>
           </div>
 
@@ -186,7 +186,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
 
         <section id="faq">

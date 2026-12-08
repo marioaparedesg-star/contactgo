@@ -61,7 +61,7 @@ export default function Page() {
           <p>Bausch+Lomb ULTRA for Presbyopia es de reemplazo <strong>mensual</strong>. Cada noche, límpialos con solución multipropósito como Opti-Free Puremoist y guárdalos en su estuche. Nunca duermas con ellos puestos salvo indicación médica.</p>
 
           <div className="bg-teal-50 border border-primary-100 rounded-2xl p-5 my-8">
-            <p className="font-bold text-gray-900 mb-2">💧 Complementa tu experiencia</p>
+            <p className="font-bold text-gray-900 mb-2"> Complementa tu experiencia</p>
             <p className="text-sm text-gray-600 mb-3">Mantén tus lentes frescos e hidratados todo el día con <Link href="/producto/opti-free-puremoist-solucion-multiproposito-dominicana" className="text-primary-600 font-semibold hover:underline">Opti-Free Puremoist</Link>.</p>
           </div>
 
@@ -72,7 +72,7 @@ export default function Page() {
             <p className="font-bold text-gray-900 mb-1">¿Preguntas sobre tus lentes?</p>
             <p className="text-sm text-gray-600 mb-4">Nuestro equipo te ayuda personalmente</p>
             <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-colors">
-              💬 Escríbenos por WhatsApp
+               Escríbenos por WhatsApp
             </a>
           </div>
         </div>
