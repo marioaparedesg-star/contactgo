@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_DO',
-    title: 'ContactGo — Tus lentes. En tu puerta.',
+    title: 'ContactGo | Tus lentes. En tu puerta.',
     description: 'Compra lentes de contacto en línea de forma fácil y segura. Encuentra opciones para tu receta y recibe tus productos en toda República Dominicana.',
     url: 'https://www.contactgo.net',
     siteName: 'ContactGo',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'ContactGo — Tus lentes. En tu puerta.',
-    description: 'La forma más fácil de comprar lentes de contacto en RD. Rápidos y directo a tu puerta.',
+    description: 'Compra lentes de contacto en línea de forma fácil y segura. Encuentra opciones para tu receta y recibe tus productos en toda República Dominicana.',
     images: ['/og-1200x630.jpg'],
   },
 }
