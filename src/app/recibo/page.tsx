@@ -226,199 +226,99 @@ function ReciboContent() {
     ? pagos.map((p:any) => new Date(p.created_at))
     : (order.pago_estado === 'pagado' ? [fecha] : [])
 
+  const rd = (n: number) => 'RD$' + Number(n || 0).toLocaleString('es-DO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+  const AZUL = '#002455', TURQ = '#01B2B7', TEXTO = '#172033', GRIS = '#64748B', BORDE = '#E5EAF0'
+  const estadoOk = order.pago_estado === 'pagado'
+  const fechaTexto = fecha.toLocaleDateString('es-DO', { day: '2-digit', month: 'long', year: 'numeric' })
   return (
     <>
       <style>{`
-        @keyframes spin { to { transform: rotate(360deg); } }
-        @media print {
-          @page { margin: 1.5cm; size: A4 portrait; }
-          body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-          .no-print { display: none !important; }
-          * { box-sizing: border-box; }
+        @media print { .no-print { display: none !important; } body { background: #fff !important; } .recibo-card { box-shadow: none !important; border: 0 !important; } }
+        .recibo-wrap { padding: 28px 14px; background: #F5F7FA; min-height: 100vh; font-family: Arial, Helvetica, sans-serif; color: ${TEXTO}; }
+        .recibo-card { max-width: 760px; margin: 0 auto; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,36,85,.08); border: 1px solid ${BORDE}; }
+        .recibo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+        .recibo-item { display: grid; grid-template-columns: 78px 1fr auto; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid ${BORDE}; }
+        .recibo-foto { width: 78px; height: 78px; border-radius: 12px; background: #F4F8FA; border: 1px solid ${BORDE}; object-fit: contain; }
+        @media (max-width: 560px) {
+          .recibo-grid { grid-template-columns: 1fr; }
+          .recibo-item { grid-template-columns: 64px 1fr; }
+          .recibo-item .recibo-precio { grid-column: 2; text-align: left !important; }
+          .recibo-foto { width: 64px; height: 64px; }
+          .recibo-head { flex-direction: column; align-items: flex-start !important; gap: 12px; }
         }
-        body { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #1a1a1a; margin: 0; padding: 0; background: #f5f5f5; }
       `}</style>
-
-      <div style={{maxWidth:'720px',margin:'0 auto',background:'white',padding:'32px',minHeight:'100vh',fontFamily:'Arial,sans-serif'}}>
-
-        {/* Botones pantalla */}
-        <div className="no-print" style={{display:'flex',gap:'10px',marginBottom:'20px',justifyContent:'flex-end'}}>
-          <button onClick={() => window.print()}
-            style={{background:'#0d6efd',color:'white',border:'none',padding:'10px 20px',borderRadius:'8px',cursor:'pointer',fontWeight:'bold',fontSize:'14px'}}>
-            🖨️ Imprimir / Guardar PDF
-          </button>
-          <button onClick={() => window.close()}
-            style={{background:'white',color:'#555',border:'1px solid #ddd',padding:'10px 20px',borderRadius:'8px',cursor:'pointer'}}>
-            Cerrar
-          </button>
-        </div>
-
-        {/* ENCABEZADO */}
-        <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-start',borderBottom:'3px solid #0d6efd',paddingBottom:'16px',marginBottom:'16px'}}>
-          <div>
-            <div style={{fontSize:'28px',fontWeight:'900',color:'#0d6efd',letterSpacing:'-1px'}}>ContactGo</div>
-            <div style={{fontSize:'11px',color:'#888',marginTop:'2px'}}>Lentes de Contacto República Dominicana</div>
-            <div style={{fontSize:'11px',color:'#888'}}>contactgo.net · info@contactgo.net</div>
-            <div style={{fontSize:'11px',color:'#888'}}>(809) 694-2268 · Santo Domingo, RD</div>
-          </div>
-          <div style={{textAlign:'right'}}>
-            <div style={{fontSize:'16px',fontWeight:'900',color:'#1a1a1a',textTransform:'uppercase'}}>Comprobante de Pago</div>
-            <div style={{fontSize:'11px',color:'#0d6efd',fontWeight:'700',marginTop:'4px'}}>
-              #{order.numero_orden ?? order.id.slice(-8).toUpperCase()}
-            </div>
-            <div style={{fontSize:'11px',color:'#888',marginTop:'2px'}}>
-              {fecha.toLocaleDateString('es-DO',{day:'2-digit',month:'long',year:'numeric'})}
-            </div>
-            <div style={{fontSize:'11px',color:'#888'}}>
-              {fecha.toLocaleTimeString('es-DO',{hour:'2-digit',minute:'2-digit'})}
+      <div className="recibo-wrap">
+        <div className="recibo-card">
+          <div style={{ padding: '26px 30px 20px', borderBottom: `3px solid ${TURQ}` }} className="recibo-head">
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16 }} className="recibo-head">
+              <img src="/logo.png" alt="ContactGo" width={180} height={30} style={{ display: 'block', width: 180, height: 'auto' }} />
+              <div style={{ textAlign: 'right' }}>
+                <div style={{ fontSize: 11, letterSpacing: 1.5, fontWeight: 800, color: AZUL }}>COMPROBANTE DE COMPRA</div>
+                <div style={{ marginTop: 4, fontSize: 13, color: GRIS }}>Pedido <strong style={{ color: AZUL }}>{order.numero_orden}</strong></div>
+                <div style={{ marginTop: 2, fontSize: 12, color: GRIS }}>{fechaTexto}</div>
+              </div>
             </div>
           </div>
-        </div>
 
-        {/* CLIENTE + ENTREGA */}
-        <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'12px',marginBottom:'16px'}}>
-          <div style={{background:'#f0f7ff',border:'1px solid #dbeafe',borderRadius:'8px',padding:'12px'}}>
-            <div style={{fontSize:'9px',fontWeight:'700',color:'#6b7280',textTransform:'uppercase',letterSpacing:'0.5px',marginBottom:'6px'}}>Cliente</div>
-            <div style={{fontWeight:'700',fontSize:'13px'}}>{order.cliente_nombre}</div>
-            <div style={{color:'#666',fontSize:'11px'}}>{order.cliente_email}</div>
-            <div style={{color:'#666',fontSize:'11px'}}>{order.cliente_telefono}</div>
+          <div style={{ padding: '18px 30px 6px' }}>
+            <span style={{ display: 'inline-block', padding: '6px 12px', borderRadius: 999, fontSize: 11, fontWeight: 800, letterSpacing: 0.8, background: estadoOk ? '#E7F8F1' : '#FEF3C7', color: estadoOk ? '#087F5B' : '#92400E' }}>
+              {estadoOk ? 'PAGO APROBADO' : 'PAGO PENDIENTE'}
+            </span>
           </div>
-          <div style={{background:'#f0f7ff',border:'1px solid #dbeafe',borderRadius:'8px',padding:'12px'}}>
-            <div style={{fontSize:'9px',fontWeight:'700',color:'#6b7280',textTransform:'uppercase',letterSpacing:'0.5px',marginBottom:'6px'}}>Dirección de entrega</div>
-            <div style={{fontWeight:'700',fontSize:'13px'}}>{order.cliente_nombre}</div>
-            <div style={{color:'#666',fontSize:'11px'}}>{order.direccion_texto}</div>
-            <div style={{color:'#666',fontSize:'11px'}}>República Dominicana</div>
+
+          <div style={{ padding: '14px 30px 4px' }} className="recibo-grid">
+            <div>
+              <div style={{ fontSize: 10, letterSpacing: 1.2, fontWeight: 800, color: GRIS }}>CLIENTE</div>
+              <div style={{ marginTop: 6, fontSize: 15, fontWeight: 700, color: AZUL }}>{order.cliente_nombre}</div>
+              {order.direccion_texto && <div style={{ marginTop: 4, fontSize: 13, lineHeight: 1.5 }}>{order.direccion_texto}</div>}
+              <div style={{ marginTop: 4, fontSize: 12, color: GRIS }}>{order.cliente_email}{order.cliente_telefono ? ' · ' + order.cliente_telefono : ''}</div>
+            </div>
+            <div>
+              <div style={{ fontSize: 10, letterSpacing: 1.2, fontWeight: 800, color: GRIS }}>PAGO</div>
+              <div style={{ marginTop: 6, fontSize: 13 }}>Método: <strong>{order.metodo_pago === 'tarjeta' ? 'Tarjeta' : order.metodo_pago}</strong></div>
+              {order.pagado_en && <div style={{ marginTop: 4, fontSize: 12, color: GRIS }}>Pagado el {new Date(order.pagado_en).toLocaleString('es-DO', { dateStyle: 'medium', timeStyle: 'short' })}</div>}
+              {saldoPendiente > 0 && <div style={{ marginTop: 4, fontSize: 12, color: '#B45309', fontWeight: 700 }}>Saldo pendiente: {rd(saldoPendiente)}</div>}
+            </div>
           </div>
-        </div>
 
-        {/* PRODUCTOS */}
-        <table style={{width:'100%',borderCollapse:'collapse',marginBottom:'16px'}}>
-          <thead>
-            <tr>
-              {['Producto / Descripción','Prescripción','Cant.','Precio','Subtotal'].map((h,i) => (
-                <th key={h} style={{background:'#0d6efd',color:'white',padding:'8px 10px',textAlign:i>=2?'right':'left',fontSize:'11px',fontWeight:'700'}}>
-                  {h}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {items.map((item:any, i:number) => (
-              <tr key={i} style={{background: i%2===1 ? '#f9fafb' : 'white'}}>
-                <td style={{padding:'7px 10px',fontSize:'12px',fontWeight:'600',borderBottom:'1px solid #f0f0f0'}}>{item.nombre}</td>
-                <td style={{padding:'7px 10px',fontFamily:'monospace',fontSize:'11px',color:'#2563eb',borderBottom:'1px solid #f0f0f0'}}>
-                  {[
-                    item.sph != null ? `SPH ${fmtSph(item.sph)}` : null,
-                    item.cyl != null && item.cyl !== 0 ? `CYL ${Number(item.cyl).toFixed(2)}` : null,
-                    item.axis ? `${item.axis}°` : null,
-                    item.add_power ? `ADD ${item.add_power}` : null,
-                    item.color ?? null,
-                    item.ojo ? `(${item.ojo})` : null,
-                  ].filter(Boolean).join(' ') || '—'}
-                </td>
-                <td style={{padding:'7px 10px',textAlign:'right',borderBottom:'1px solid #f0f0f0'}}>{item.cantidad}</td>
-                <td style={{padding:'7px 10px',textAlign:'right',borderBottom:'1px solid #f0f0f0'}}>RD${Number(item.precio ?? 0).toLocaleString()}</td>
-                <td style={{padding:'7px 10px',textAlign:'right',fontWeight:'700',borderBottom:'1px solid #f0f0f0'}}>RD${(Number(item.precio ?? 0)*Number(item.cantidad ?? 1)).toLocaleString()}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-
-        {/* TOTALES */}
-        <div style={{display:'flex',justifyContent:'flex-end',marginBottom:'16px'}}>
-          <div style={{width:'260px'}}>
-            {[
-              ...(descuento > 0 ? [{label:'Descuento', val:`-RD$${descuento.toLocaleString()}`, color:'#16a34a'}] : []),
-              {label:'Envío',                val: envio > 0 ? `RD$${envio.toLocaleString()}` : 'Gratis'},
-            ].map((row:any, i:number) => (
-              <div key={i} style={{display:'flex',justifyContent:'space-between',padding:'4px 0',borderBottom:'1px solid #f0f0f0',fontSize:'12px',color:row.color??'#555'}}>
-                <span>{row.label}</span><span>{row.val}</span>
+          <div style={{ padding: '22px 30px 0' }}>
+            <div style={{ fontSize: 10, letterSpacing: 1.2, fontWeight: 800, color: GRIS, marginBottom: 4 }}>DETALLE DEL PEDIDO</div>
+            {items.map((it: any, i: number) => (
+              <div key={i} className="recibo-item">
+                {it.imagen_url ? <img className="recibo-foto" src={it.imagen_url} alt={it.nombre} /> : <div className="recibo-foto" />}
+                <div>
+                  <div style={{ fontSize: 14, fontWeight: 700, color: AZUL }}>{it.nombre}</div>
+                  {(it.sph_od || it.sph_oi) && <div style={{ marginTop: 4, fontSize: 12, color: GRIS }}>OD {fmtSph(it.sph_od)} · OI {fmtSph(it.sph_oi)}</div>}
+                  <div style={{ marginTop: 3, fontSize: 12, color: GRIS }}>Cantidad: {it.cantidad}</div>
+                </div>
+                <div className="recibo-precio" style={{ textAlign: 'right', fontSize: 14, fontWeight: 800, color: AZUL, whiteSpace: 'nowrap' }}>{rd(Number(it.precio) * Number(it.cantidad || 1))}</div>
               </div>
             ))}
-            <div style={{display:'flex',justifyContent:'space-between',padding:'10px 0',fontSize:'18px',fontWeight:'900',color:'#0d6efd',borderTop:'2px solid #0d6efd',marginTop:'4px'}}>
-              <span>TOTAL</span><span>RD${totalReal.toLocaleString()}</span>
+          </div>
+
+          <div style={{ padding: '16px 30px 4px' }}>
+            <div style={{ marginLeft: 'auto', maxWidth: 320 }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', padding: '5px 0', fontSize: 13 }}><span>Envío</span><span>{rd(envio)}</span></div>
+              {descuento > 0 && <div style={{ display: 'flex', justifyContent: 'space-between', padding: '5px 0', fontSize: 13, color: '#087F5B' }}><span>Descuento</span><span>-{rd(descuento)}</span></div>}
+              <div style={{ height: 1, background: BORDE, margin: '6px 0' }} />
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '6px 0' }}>
+                <span style={{ fontSize: 15, fontWeight: 800, color: AZUL }}>Total</span>
+                <span style={{ fontSize: 18, fontWeight: 800, color: AZUL }}>{rd(totalReal)}</span>
+              </div>
+              {montoPagado > 0 && <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, color: '#087F5B' }}><span>Pagado</span><span>{rd(montoPagado)}</span></div>}
             </div>
           </div>
-        </div>
 
-        {/* PAGO + ESTADO */}
-        <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'12px',marginBottom:'16px'}}>
-          <div style={{background:'#f9fafb',border:'1px solid #e5e7eb',borderRadius:'8px',padding:'12px'}}>
-            <div style={{fontSize:'9px',fontWeight:'700',color:'#6b7280',textTransform:'uppercase',marginBottom:'6px'}}>Método de pago</div>
-            <div style={{fontWeight:'700'}}>
-              {'💳 Tarjeta AZUL (Banco Popular)'}
-            </div>
-            <div style={{fontSize:'10px',color:'#888',marginTop:'4px'}}>Moneda: Peso Dominicano (RD$)</div>
+          <div className="no-print" style={{ textAlign: 'center', padding: '20px 30px 4px' }}>
+            <button onClick={() => window.print()} style={{ padding: '11px 20px', borderRadius: 10, border: `1px solid ${TURQ}`, background: '#fff', color: AZUL, fontWeight: 700, fontSize: 13, cursor: 'pointer' }}>Imprimir o guardar en PDF</button>
           </div>
-          <div style={{
-            background:  order.pago_estado === 'pagado' ? '#f0fdf4' : '#fffbeb',
-            border:     `1px solid ${order.pago_estado === 'pagado' ? '#86efac' : '#fcd34d'}`,
-            borderRadius:'8px', padding:'12px',
-          }}>
-            <div style={{fontSize:'9px',fontWeight:'700',color:'#6b7280',textTransform:'uppercase',marginBottom:'6px'}}>Estado del pago</div>
-            <div style={{fontWeight:'900',fontSize:'18px',color: order.pago_estado === 'pagado' ? '#16a34a' : '#d97706'}}>
-              {order.pago_estado === 'pagado' ? '✅ PAGO APLICADO' :
-               saldoPendiente > 0 && montoPagado > 0 ? '⏳ PAGO PARCIAL' :
-               order.pago_estado === 'pendiente' ? '⏳ PENDIENTE' :
-               '📋 ' + (order.pago_estado ?? 'Pendiente').toUpperCase()}
-            </div>
 
-            {order.pago_estado === 'pagado' ? (
-              <>
-                <div style={{fontSize:'13px',fontWeight:'700',color:'#16a34a',marginTop:'6px'}}>
-                  RD${totalReal.toLocaleString()} — total pagado
-                </div>
-                {fechasDePago.length > 0 && (
-                  <div style={{fontSize:'10px',color:'#666',marginTop:'4px'}}>
-                    {fechasDePago.length === 1
-                      ? <>Pagado el {fechasDePago[0].toLocaleDateString('es-DO',{day:'2-digit',month:'short',year:'numeric'})}</>
-                      : <>Pagado en {fechasDePago.length} abonos: {fechasDePago.map((f,i) => (
-                          <span key={i}>{i>0 && ', '}{f.toLocaleDateString('es-DO',{day:'2-digit',month:'short'})}</span>
-                        ))}</>
-                    }
-                  </div>
-                )}
-              </>
-            ) : (
-              <>
-                <div style={{fontSize:'11px',color:'#555',marginTop:'6px',display:'flex',justifyContent:'space-between'}}>
-                  <span>Pagado:</span><strong>RD${montoPagado.toLocaleString()}</strong>
-                </div>
-                <div style={{fontSize:'11px',color:'#d97706',display:'flex',justifyContent:'space-between',fontWeight:'700'}}>
-                  <span>Pendiente:</span><strong>RD${saldoPendiente.toLocaleString()}</strong>
-                </div>
-                {fechasDePago.length > 0 && (
-                  <div style={{fontSize:'10px',color:'#666',marginTop:'4px'}}>
-                    Último abono: {fechasDePago[fechasDePago.length-1].toLocaleDateString('es-DO',{day:'2-digit',month:'short',year:'numeric'})}
-                  </div>
-                )}
-              </>
-            )}
+          <div style={{ padding: '18px 30px 24px', marginTop: 14, borderTop: `1px solid ${BORDE}`, fontSize: 11, lineHeight: 1.6, color: GRIS, textAlign: 'center' }}>
+            <strong style={{ color: AZUL }}>ContactGo</strong> · contactgo.net · info@contactgo.net · WhatsApp +1 (809) 694-2268<br />
+            Este comprobante es prueba de pago. Moneda: peso dominicano (RD$).<br />
+            Cajas selladas y sin abrir: cambio o devolución dentro de 7 días de la entrega. Tóricos: corrección o cancelación dentro de 48 horas desde la confirmación.<br />
+            Los lentes de contacto son dispositivos médicos: úselos según la prescripción y las instrucciones del fabricante.
           </div>
-        </div>
-
-        {/* LOGOS SEGURIDAD */}
-        <div style={{display:'flex',alignItems:'center',gap:'8px',padding:'8px 12px',background:'#f9fafb',border:'1px solid #e5e7eb',borderRadius:'8px',marginBottom:'16px',flexWrap:'wrap'}}>
-          <span style={{fontSize:'9px',color:'#9ca3af',fontWeight:'600'}}>Transacción procesada de forma segura:</span>
-          {[
-            {text:'VISA', bg:'#1a1f71', color:'white'},
-            {text:'Mastercard', bg:'#EB001B', color:'white'},
-            {text:'Verified by VISA', bg:'transparent', color:'#1a1f71', border:'1px solid #1a1f71'},
-            {text:'Mastercard ID Check', bg:'transparent', color:'#EB001B', border:'1px solid #EB001B'},
-            {text:'🔒 SSL Seguro', bg:'#0d6efd', color:'white'},
-          ].map(b => (
-            <span key={b.text} style={{fontSize:'9px',background:b.bg,color:b.color,padding:'2px 6px',borderRadius:'3px',fontWeight:'700',border:b.border}}>
-              {b.text}
-            </span>
-          ))}
-        </div>
-
-        {/* PIE */}
-        <div style={{borderTop:'1px solid #e5e7eb',paddingTop:'12px',textAlign:'center',fontSize:'10px',color:'#9ca3af',lineHeight:'1.8'}}>
-          <strong style={{color:'#1a1a1a'}}>ContactGo — Lentes de Contacto República Dominicana</strong><br/>
-          contactgo.net · info@contactgo.net · (809) 694-2268 · Santo Domingo, República Dominicana<br/>
-          Este comprobante es válido como prueba de pago. Moneda: Peso Dominicano (RD$).<br/>
-          No se aceptan devoluciones después de 30 días. ¿Dudas? Contáctenos al (809) 694-2268
         </div>
       </div>
     </>
