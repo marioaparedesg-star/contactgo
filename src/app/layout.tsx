@@ -13,7 +13,7 @@ import PWARegister from '@/components/ui/PWARegister'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.contactgo.net'),
-  title: 'ContactGo — Tus lentes. En tu puerta.',
+  title: 'ContactGo | Tus lentes. En tu puerta.',
   manifest: '/manifest.json',
 
 
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
     title: 'ContactGo',
   },
-  description: 'ContactGo, óptica en línea de lentes de contacto en República Dominicana. ACUVUE, Air Optix, Biofinity y más. Entrega según tipo de lente y destino.',
+  description: 'Compra lentes de contacto en línea de forma fácil y segura. Encuentra opciones para tu receta y recibe tus productos en toda República Dominicana.',
   authors: [{ name: 'ContactGo', url: 'https://www.contactgo.net' }],
   creator: 'ContactGo',
   publisher: 'ContactGo',
@@ -32,16 +32,16 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_DO',
     title: 'ContactGo — Tus lentes. En tu puerta.',
-    description: 'La forma más fácil de comprar lentes de contacto en RD. Rápidos y directo a tu puerta.',
+    description: 'Compra lentes de contacto en línea de forma fácil y segura. Encuentra opciones para tu receta y recibe tus productos en toda República Dominicana.',
     url: 'https://www.contactgo.net',
     siteName: 'ContactGo',
-    images: [{ url: '/og-1200x630.jpg', width: 1200, height: 630, alt: 'ContactGo — Lentes de Contacto RD' }],
+    images: [{ url: '/og-1200x630.jpg', width: 1200, height: 630, type: 'image/jpeg', alt: 'ContactGo — Compra lentes de contacto en línea y recibe en tu puerta.' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ContactGo — Tus lentes. En tu puerta.',
     description: 'La forma más fácil de comprar lentes de contacto en RD. Rápidos y directo a tu puerta.',
-    images: ['https://www.contactgo.net/og-1200x630.jpg'],
+    images: ['/og-1200x630.jpg'],
   },
 }
 
