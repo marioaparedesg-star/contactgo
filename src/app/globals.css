@@ -413,3 +413,19 @@ html {
 .bottom-nav-safe {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
+
+
+/* Sistema visual secundario ContactGo — páginas informativas y de soporte */
+.cg-secondary-page { color: #334155; }
+.cg-secondary-page h1 { color: #002455; font-weight: 800; letter-spacing: -.045em; }
+.cg-secondary-page h2 { color: #002455; font-weight: 750; letter-spacing: -.03em; }
+.cg-secondary-page h3 { color: #002455; font-weight: 700; }
+.cg-secondary-page > :first-child { scroll-margin-top: 6rem; }
+.cg-secondary-page a:not([class*="bg-"]) { transition: color .18s ease, border-color .18s ease; }
+.cg-secondary-page .cg-page-hero { position: relative; overflow: hidden; border-radius: 1.75rem; background: linear-gradient(125deg,#002455 0%,#07396b 68%,#087f86 100%); color: white; padding: clamp(1.5rem,4vw,3rem); margin-bottom: 2rem; box-shadow: 0 18px 45px rgba(0,36,85,.12); }
+.cg-secondary-page .cg-page-hero h1,.cg-secondary-page .cg-page-hero p { color: white; }
+.cg-secondary-page .cg-info-card { border: 1px solid #dce8f0; border-radius: 1.25rem; background: white; padding: 1.25rem; box-shadow: 0 5px 18px rgba(0,36,85,.045); }
+.cg-secondary-page details[open] { background: #f4fbfc; }
+.cg-secondary-page details summary { min-height: 2.5rem; }
+.cg-secondary-page section { scroll-margin-top: 6rem; }
+@media (min-width:768px) { .cg-secondary-page { padding-top: 3rem; padding-bottom: 5rem; } }
