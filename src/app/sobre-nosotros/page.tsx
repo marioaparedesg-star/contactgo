@@ -61,7 +61,7 @@ export default function SobreNosotrosPage() {
         ]
       })}} />
       <Navbar />
-      <main id="main-content" className="pb-20">
+      <main id="main-content" className="pb-20 cg-secondary-page">
 
         {/* Hero */}
         <section className="bg-[#F3F6F8] border-b border-slate-200 text-[#002455] py-16 md:py-20 px-4 text-center">
