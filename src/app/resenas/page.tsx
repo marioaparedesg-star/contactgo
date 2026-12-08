@@ -51,7 +51,7 @@ export default async function ResenasPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="max-w-4xl mx-auto px-4 py-10 pb-32">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-10 pb-32 cg-secondary-page">
       <div className="text-center mb-8">
         <h1 className="font-display text-2xl md:text-3xl font-black text-gray-900 mb-2">
           Reseñas de clientes
