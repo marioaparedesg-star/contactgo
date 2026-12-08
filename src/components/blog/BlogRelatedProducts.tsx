@@ -92,14 +92,14 @@ export default function BlogRelatedProducts({ products }: { products: BlogProduc
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }} />
       <div className="border-t border-slate-200 pt-8">
         <div className="mb-5">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700">Catálogo ContactGo</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#016A6D]">Catálogo ContactGo</p>
           <h2 id="blog-related-products-title" className="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-[#002455]">Productos mencionados en esta guía</h2>
           <p className="mt-1 text-sm text-slate-500">Consulta las fichas de los productos que se relacionan con este tema.</p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {related.map((product) => (
             <Link key={product.id} href={'/producto/' + product.slug}
-              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
+              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all hover:-translate-y-0.5 hover:border-[#01B2B7] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01B2B7] focus-visible:ring-offset-2"
               aria-label={'Ver ' + product.nombre + ' en ContactGo'}>
               <div className="relative aspect-square bg-slate-50 p-3">
                 <Image src={imageUrl(product.imagen_url)}
@@ -108,12 +108,12 @@ export default function BlogRelatedProducts({ products }: { products: BlogProduc
                   className="object-contain p-2 transition-transform duration-300 group-hover:scale-[1.04]" />
               </div>
               <div className="flex flex-1 flex-col p-3">
-                {product.marca && <span className="text-[10px] font-semibold uppercase tracking-wider text-teal-700">{product.marca}</span>}
-                <h3 className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-slate-900 group-hover:text-teal-800">{product.nombre}</h3>
+                {product.marca && <span className="text-[10px] font-semibold uppercase tracking-wider text-[#016A6D]">{product.marca}</span>}
+                <h3 className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-slate-900 group-hover:text-[#002455]">{product.nombre}</h3>
                 <p className="mt-auto pt-3 text-sm font-bold text-[#002455]">
                   {Number(product.precio) > 0 ? 'RD$' + Number(product.precio).toLocaleString('es-DO', { maximumFractionDigits: 0 }) : 'Consultar disponibilidad'}
                 </p>
-                <span className="mt-2 text-xs font-semibold text-teal-700">Ver producto <span aria-hidden="true">→</span></span>
+                <span className="mt-2 text-xs font-semibold text-[#016A6D]">Ver producto <span aria-hidden="true">→</span></span>
               </div>
             </Link>
           ))}

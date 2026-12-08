@@ -11,10 +11,10 @@ type LoyaltyData = {
 }
 
 const LEVELS = {
-  bronze: { label: 'Bronze',   icon: Star,  color: 'text-amber-600',  bg: 'bg-amber-50',  border: 'border-amber-200', next: 3000,  discount: 5  },
+  bronze: { label: 'Bronze',   icon: Star,  color: 'text-[#002455]',  bg: 'bg-[#F7F9FC]',  border: 'border-[#D8E1EE]', next: 3000,  discount: 5  },
   silver: { label: 'Silver',   icon: Award, color: 'text-gray-500',   bg: 'bg-gray-50',   border: 'border-gray-200',  next: 8000,  discount: 10 },
-  gold:   { label: 'Gold',     icon: Crown, color: 'text-yellow-500', bg: 'bg-yellow-50', border: 'border-yellow-200',next: 15000, discount: 15 },
-  vip:    { label: 'VIP',      icon: Gem,   color: 'text-purple-600', bg: 'bg-purple-50', border: 'border-purple-200', next: null,  discount: 20 },
+  gold:   { label: 'Gold',     icon: Crown, color: 'text-[#002455]', bg: 'bg-[#F7F9FC]', border: 'border-[#D8E1EE]',next: 15000, discount: 15 },
+  vip:    { label: 'VIP',      icon: Gem,   color: 'text-[#002455]', bg: 'bg-[#F7F9FC]', border: 'border-[#D8E1EE]', next: null,  discount: 20 },
 }
 
 export function LoyaltySection({ userId }: { userId: string }) {
@@ -59,9 +59,9 @@ export function LoyaltySection({ userId }: { userId: string }) {
         </div>
         <div className="w-full bg-white/70 rounded-full h-2 border border-white">
           <div className={`h-2 rounded-full transition-all duration-500 ${
-            data.level === 'vip' ? 'bg-purple-500' :
-            data.level === 'gold' ? 'bg-yellow-400' :
-            data.level === 'silver' ? 'bg-gray-400' : 'bg-amber-500'
+            data.level === 'vip' ? 'bg-[#F7F9FC]0' :
+            data.level === 'gold' ? 'bg-[#01B2B7]' :
+            data.level === 'silver' ? 'bg-gray-400' : 'bg-[#F7F9FC]0'
           }`} style={{ width: `${progress}%` }} />
         </div>
         {level.next && faltante > 0 && (
@@ -70,7 +70,7 @@ export function LoyaltySection({ userId }: { userId: string }) {
           }</p>
         )}
         {data.level === 'vip' && (
-          <p className="text-xs text-purple-600 font-semibold">¡Máximo nivel! Disfruta 20% de descuento permanente</p>
+          <p className="text-xs text-[#002455] font-semibold">¡Máximo nivel! Disfruta 20% de descuento permanente</p>
         )}
       </div>
 

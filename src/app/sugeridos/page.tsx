@@ -68,8 +68,8 @@ export default function SugeridosPage() {
       <div className="max-w-2xl mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-8">
-          <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-            <ShoppingCart className="w-8 h-8 text-green-600" />
+          <div className="w-16 h-16 bg-[#E6FBFB] rounded-full flex items-center justify-center mx-auto mb-4">
+            <ShoppingCart className="w-8 h-8 text-[#016A6D]" />
           </div>
           <h1 className="text-2xl font-bold text-gray-900">Agregado al carrito</h1>
           <p className="text-gray-500 mt-1 text-sm">
@@ -81,8 +81,8 @@ export default function SugeridosPage() {
         {rule && (
           <div className="mb-8">
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-8 h-8 bg-teal-100 rounded-xl flex items-center justify-center">
-                <Icon className="w-4 h-4 text-teal-600" />
+              <div className="w-8 h-8 bg-[#E6FBFB] rounded-xl flex items-center justify-center">
+                <Icon className="w-4 h-4 text-[#016A6D]" />
               </div>
               <div>
                 <p className="font-bold text-gray-900 text-sm">{rule.titulo}</p>
@@ -105,7 +105,7 @@ export default function SugeridosPage() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-1.5 mb-0.5">
-                        <span className={"text-xs px-1.5 py-0.5 rounded-md font-semibold " + (p.tipo === 'solucion' ? 'bg-blue-50 text-blue-700' : 'bg-purple-50 text-purple-700')}>
+                        <span className={"text-xs px-1.5 py-0.5 rounded-md font-semibold " + (p.tipo === 'solucion' ? 'bg-[#F3F5F8] text-[#002455]' : 'bg-[#F3F5F8] text-[#002455]')}>
                           {p.tipo === 'solucion' ? 'Solución' : 'Gotas'}
                         </span>
                       </div>
@@ -114,10 +114,10 @@ export default function SugeridosPage() {
                       <p className="text-primary-600 font-bold mt-0.5">RD${p.precio?.toLocaleString()}</p>
                     </div>
                     {agregados.includes(p.id) ? (
-                      <span className="text-green-600 text-xs font-semibold bg-green-50 px-3 py-1.5 rounded-xl shrink-0"> Agregado</span>
+                      <span className="text-[#016A6D] text-xs font-semibold bg-[#E6FBFB] px-3 py-1.5 rounded-xl shrink-0"> Agregado</span>
                     ) : (
                       <button onClick={() => agregar(p)}
-                        className="bg-teal-500 text-white text-xs font-semibold px-3 py-2 rounded-xl hover:bg-teal-600 transition-colors shrink-0">
+                        className="bg-[#01B2B7] text-white text-xs font-semibold px-3 py-2 rounded-xl hover:bg-[#018E92] transition-colors shrink-0">
                         + Agregar
                       </button>
                     )}

@@ -12,7 +12,6 @@ type Slide = {
   subtitle:   string
   cta:        { label: string; href: string }
   cta2:       { label: string; href: string } | null
-  glow:       string
   accent:     string   // color sólido de marca para el CTA y el acento del título
   image:      string
   imageMobile: string  // versión recortada 1000x560 para mobile/tablet — si no existe, cae a `image`
@@ -31,7 +30,6 @@ const SLIDES: Slide[] = [
     subtitle:   'ACUVUE® OASYS con tecnología HYDRACLEAR® Plus. Comodidad todo el día, uso quincenal.',
     cta:        { label: 'Pedir ACUVUE OASYS', href: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana' },
     cta2:       { label: 'Ver toda ACUVUE', href: '/catalogo?marca=acuvue' },
-    glow:       'rgba(37,99,235,0.25)',
     accent:     '#01B2B7',
     image:      '/hero-oasys-v4.jpg',
     imageMobile: '/hero-oasys-v4.jpg', // misma imagen completa — object-contain se adapta sin recortar
@@ -46,7 +44,6 @@ const SLIDES: Slide[] = [
     subtitle:   'AIR OPTIX® COLORS en 12 tonos únicos. Cambia tu mirada cuando quieras.',
     cta:        { label: 'Pedir AIR OPTIX Colors', href: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
     cta2:       { label: 'Ver todos los colores', href: '/catalogo?tipo=color' },
-    glow:       'rgba(147,51,234,0.25)',
     accent:     '#01B2B7',
     image:      '/hero-air-optix-colors-v4.jpg',
     imageMobile: '/hero-air-optix-colors-v4.jpg', // misma imagen completa — object-contain se adapta sin recortar
@@ -61,7 +58,6 @@ const SLIDES: Slide[] = [
     subtitle:   'Biofinity® Multifocal. Visión nítida a todas las distancias, sin lentes de armazón.',
     cta:        { label: 'Pedir Biofinity Multifocal', href: '/producto/biofinity-multifocal-lentes-presbicia-coopervision-dominicana' },
     cta2:       { label: 'Ver multifocales', href: '/catalogo?tipo=multifocal' },
-    glow:       'rgba(124,58,237,0.22)',
     accent:     '#01B2B7',
     image:      '/hero-multifocal-v4.jpg',
     imageMobile: '/hero-multifocal-v4.jpg', // misma imagen completa — object-contain se adapta sin recortar
@@ -76,7 +72,6 @@ const SLIDES: Slide[] = [
     subtitle:   'Soluciones y gotas de las mejores marcas: OPTI-FREE, Biotrue, renu, Boston y Clear Care. Limpieza y comodidad todos los días.',
     cta:        { label: 'Pedir soluciones', href: '/soluciones' },
     cta2:       { label: 'Ver soluciones', href: '/soluciones' },
-    glow:       'rgba(37,99,235,0.22)',
     accent:     '#01B2B7',
     image:      '/hero-soluciones-v4.jpg',
     imageMobile: '/hero-soluciones-v4.jpg', // misma imagen completa — object-contain se adapta sin recortar
@@ -196,8 +191,7 @@ export default function HeroSlider({
           AMBAS imágenes apiladas (una visible a la vez) + el texto/controles compartidos,
           que se posicionan relativos a este contenedor sin importar cuál imagen se ve. */}
       <div
-        className="relative w-full h-[220px] sm:h-[300px] md:h-[360px] lg:h-[400px] xl:h-[430px] transition-all duration-500"
-        style={{ background: `linear-gradient(100deg, ${s.glow.replace(/[\d.]+\)$/, '0.14)')} 0%, #fbfcfe 42%, #ffffff 68%)` }}
+        className="relative w-full h-[220px] sm:h-[300px] md:h-[360px] lg:h-[400px] xl:h-[430px] bg-white transition-opacity duration-300"
       >
 
         {/* Imagen MOBILE/TABLET — proporción 1000x560 (1.8:1), pegada a la derecha */}
@@ -228,14 +222,6 @@ export default function HeroSlider({
           onError={(e) => { (e.target as HTMLImageElement).src = '/hero-lens-1.png' }}
         />
 
-        {/* Scrim de legibilidad — degradado suave detrás del texto, se adapta a cada foto */}
-        <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
-          <div
-            className="absolute top-0 left-0 w-[45%] h-full opacity-40 transition-colors duration-500"
-            style={{ background: `radial-gradient(ellipse at 15% 40%, ${s.glow} 0%, transparent 68%)` }}
-          />
-        </div>
-
         {/* ── Texto + CTAs — flotando en el espacio libre de la imagen, NUNCA en una caja ── */}
         <div
           className="absolute inset-y-0 left-0 flex flex-col justify-center transition-opacity duration-300"
@@ -260,8 +246,8 @@ export default function HeroSlider({
                 fontSize: 'clamp(0.55rem, 0.8vw, 0.68rem)',
                 padding: '0.3em 0.8em',
                 marginBottom: 'clamp(0.35rem, 1vw, 0.6rem)',
-                background: '#fbbf24',
-                color: '#451a03',
+                background: '#E6FBFB',
+                color: '#002455',
               }}
             >
               {s.tag}
@@ -349,7 +335,7 @@ export default function HeroSlider({
             Mobile: solo puntos, chip chico (ya existe swipe para deslizar).
             Desktop: puntos + flechas, chip normal. */}
         <div className="absolute bottom-2 right-2 sm:bottom-5 sm:right-5 flex items-center gap-2 z-10">
-          <div className="flex items-center gap-1.5 bg-black/25 backdrop-blur-sm rounded-full px-2 py-1 sm:gap-2 sm:pl-4 sm:pr-2 sm:py-2">
+          <div className="flex items-center gap-1.5 bg-black/25  rounded-full px-2 py-1 sm:gap-2 sm:pl-4 sm:pr-2 sm:py-2">
             <Dots />
             <div className="hidden sm:flex gap-1">
               {[

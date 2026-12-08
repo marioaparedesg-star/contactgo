@@ -56,7 +56,7 @@ export default async function LentesContactoPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar />
       <main>
-        <section className="bg-gradient-to-b from-blue-50 to-white py-12 px-4">
+        <section className="bg-white py-12 px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="font-display text-3xl md:text-5xl font-black text-gray-900 mb-4">
               Lentes de Contacto en<br />República Dominicana
@@ -65,8 +65,8 @@ export default async function LentesContactoPage() {
               Tienda especializada en lentes de contacto en RD. ACUVUE, Air Optix, Biofinity y más marcas. Esféricos: 24 a 72 horas en todo el país. Los demás tipos tienen plazos según su preparación y disponibilidad.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/catalogo" className="bg-teal-500 text-white font-bold px-6 py-3 rounded-2xl hover:bg-teal-600 transition-all">Ver catálogo completo</Link>
-              <Link href="/receta" className="border-2 border-primary-600 text-primary-600 font-bold px-6 py-3 rounded-2xl hover:bg-teal-50 transition-all">Buscar con mi receta</Link>
+              <Link href="/catalogo" className="bg-[#E6FBFB]0 text-white font-bold px-6 py-3 rounded-2xl hover:bg-[#018E92] transition-all">Ver catálogo completo</Link>
+              <Link href="/receta" className="border-2 border-primary-600 text-primary-600 font-bold px-6 py-3 rounded-2xl hover:bg-[#E6FBFB] transition-all">Buscar con mi receta</Link>
             </div>
           </div>
         </section>
@@ -92,7 +92,7 @@ export default async function LentesContactoPage() {
           <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Explora por tipo de lente</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
             {SEO_LINKS.map(l => (
-              <Link key={l.href} href={l.href} className="text-primary-600 hover:text-primary-700 text-sm font-medium py-2 px-3 rounded-xl hover:bg-teal-50 transition-all">
+              <Link key={l.href} href={l.href} className="text-primary-600 hover:text-primary-700 text-sm font-medium py-2 px-3 rounded-xl hover:bg-[#E6FBFB] transition-all">
                 → {l.label}
               </Link>
             ))}

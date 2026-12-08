@@ -50,7 +50,7 @@ export default function InlineCrossSell({ tipo, currentId }: { tipo: string; cur
   const titleMsg = msgs[tipo] ?? '+ Agrega tu solución'
 
   return (
-    <div className="rounded-2xl border border-dashed border-primary-200 bg-teal-50/50 p-3">
+    <div className="rounded-2xl border border-dashed border-primary-200 bg-[#E6FBFB]/50 p-3">
       <p className="text-[10px] font-black text-primary-600 uppercase tracking-wide mb-2">{titleMsg}</p>
       <div className="flex items-center gap-3">
         <Link href={`/producto/${product.slug}`} className="shrink-0">
@@ -64,16 +64,16 @@ export default function InlineCrossSell({ tipo, currentId }: { tipo: string; cur
           <p className="text-xs font-semibold text-gray-800 truncate">{product.nombre}</p>
           <div className="flex items-center gap-1.5 mt-0.5">
             <p className="text-sm font-black text-gray-900">RD${Number(product.precio).toLocaleString()}</p>
-            <span className="text-[9px] text-teal-800 font-bold bg-teal-50 px-1 py-0.5 rounded">Envío gratis con tu pedido</span>
+            <span className="text-[9px] text-[#002455] font-bold bg-[#E6FBFB] px-1 py-0.5 rounded">Envío gratis con tu pedido</span>
           </div>
         </div>
         {added ? (
-          <span className="text-[11px] font-bold text-teal-800 bg-teal-50 px-2 py-1 rounded-xl border border-teal-200 shrink-0 flex items-center gap-1">
+          <span className="text-[11px] font-bold text-[#002455] bg-[#E6FBFB] px-2 py-1 rounded-xl border border-[#CCF7F8] shrink-0 flex items-center gap-1">
             <Check className="w-3 h-3" /> Añadido
           </span>
         ) : (
           <button onClick={handleAdd}
-            className="shrink-0 bg-teal-500 hover:bg-teal-600 text-white rounded-xl p-2.5 transition-colors active:scale-95"
+            className="shrink-0 bg-[#E6FBFB]0 hover:bg-[#018E92] text-white rounded-xl p-2.5 transition-colors active:scale-95"
             aria-label={`Agregar ${product.nombre} al carrito`}>
             <Plus className="w-4 h-4" />
           </button>

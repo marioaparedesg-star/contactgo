@@ -15,7 +15,7 @@ export default function RecetaGuiaTorico() {
     <>
       <button
         onClick={() => setOpen(true)}
-        className="inline-flex items-center gap-1.5 text-[11px] text-blue-600 hover:text-blue-800 font-semibold underline underline-offset-2 transition-colors"
+        className="inline-flex items-center gap-1.5 text-[11px] text-[#002455] hover:text-[#018E92] font-semibold underline underline-offset-2 transition-colors"
         aria-label="Ver guía para leer tu receta tórica"
       >
         <HelpCircle className="w-3.5 h-3.5 shrink-0" />
@@ -24,15 +24,15 @@ export default function RecetaGuiaTorico() {
 
       {open && (
         <div
-          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-4 bg-black/50 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-4 bg-[#001F4A]/70"
           onClick={e => { if (e.target === e.currentTarget) setOpen(false) }}
           role="dialog"
           aria-modal="true"
           aria-label="Guía para leer tu receta tórica"
         >
-          <div className="bg-white rounded-2xl w-full max-w-sm shadow-2xl overflow-hidden">
+          <div className="bg-white rounded-2xl w-full max-w-sm shadow-lg overflow-hidden">
             {/* Header */}
-            <div className="flex items-center justify-between px-4 py-3 bg-blue-600">
+            <div className="flex items-center justify-between px-4 py-3 bg-[#002455]">
               <p className="font-bold text-white text-sm">¿Cómo leer tu receta tórica?</p>
               <button onClick={() => setOpen(false)} className="text-white/80 hover:text-white p-1 rounded-lg transition-colors">
                 <X className="w-4 h-4" />
@@ -51,13 +51,13 @@ export default function RecetaGuiaTorico() {
                       <tr className="text-gray-400 text-[10px] uppercase">
                         <th className="text-left py-1 pr-2 font-semibold">Ojo</th>
                         <th className="py-1 px-2 font-semibold text-center">
-                          <span className="bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded font-bold">Esfera</span>
+                          <span className="bg-[#E6FBFB] text-[#016A6D] px-1.5 py-0.5 rounded font-bold">Esfera</span>
                         </th>
                         <th className="py-1 px-2 font-semibold text-center">
-                          <span className="bg-purple-100 text-purple-700 px-1.5 py-0.5 rounded font-bold">Cilindro</span>
+                          <span className="bg-[#E6FBFB] text-[#016A6D] px-1.5 py-0.5 rounded font-bold">Cilindro</span>
                         </th>
                         <th className="py-1 px-2 font-semibold text-center">
-                          <span className="bg-orange-100 text-orange-700 px-1.5 py-0.5 rounded font-bold">Eje</span>
+                          <span className="bg-[#E6FBFB] text-[#016A6D] px-1.5 py-0.5 rounded font-bold">Eje</span>
                         </th>
                       </tr>
                     </thead>
@@ -65,25 +65,25 @@ export default function RecetaGuiaTorico() {
                       <tr className="border-t border-gray-200">
                         <td className="py-2 pr-2 font-bold text-gray-700">OD</td>
                         <td className="py-2 px-2 text-center">
-                          <span className="bg-blue-50 border border-blue-200 text-blue-800 font-black px-2 py-1 rounded-lg inline-block">-3.25</span>
+                          <span className="bg-white border border-[#D8E1EE] text-[#002455] font-black px-2 py-1 rounded-lg inline-block">-3.25</span>
                         </td>
                         <td className="py-2 px-2 text-center">
-                          <span className="bg-purple-50 border border-purple-200 text-purple-800 font-black px-2 py-1 rounded-lg inline-block">-1.25</span>
+                          <span className="bg-white border border-[#D8E1EE] text-[#002455] font-black px-2 py-1 rounded-lg inline-block">-1.25</span>
                         </td>
                         <td className="py-2 px-2 text-center">
-                          <span className="bg-orange-50 border border-orange-200 text-orange-800 font-black px-2 py-1 rounded-lg inline-block">180</span>
+                          <span className="bg-white border border-[#D8E1EE] text-[#002455] font-black px-2 py-1 rounded-lg inline-block">180</span>
                         </td>
                       </tr>
                       <tr className="border-t border-gray-200">
                         <td className="py-2 pr-2 font-bold text-gray-700">OI</td>
                         <td className="py-2 px-2 text-center">
-                          <span className="bg-blue-50 border border-blue-200 text-blue-800 font-black px-2 py-1 rounded-lg inline-block">-2.75</span>
+                          <span className="bg-white border border-[#D8E1EE] text-[#002455] font-black px-2 py-1 rounded-lg inline-block">-2.75</span>
                         </td>
                         <td className="py-2 px-2 text-center">
-                          <span className="bg-purple-50 border border-purple-200 text-purple-800 font-black px-2 py-1 rounded-lg inline-block">-0.75</span>
+                          <span className="bg-white border border-[#D8E1EE] text-[#002455] font-black px-2 py-1 rounded-lg inline-block">-0.75</span>
                         </td>
                         <td className="py-2 px-2 text-center">
-                          <span className="bg-orange-50 border border-orange-200 text-orange-800 font-black px-2 py-1 rounded-lg inline-block">90</span>
+                          <span className="bg-white border border-[#D8E1EE] text-[#002455] font-black px-2 py-1 rounded-lg inline-block">90</span>
                         </td>
                       </tr>
                     </tbody>
@@ -95,21 +95,21 @@ export default function RecetaGuiaTorico() {
               <div className="space-y-2.5">
                 {[
                   {
-                    color: 'bg-blue-500',
+                    color: 'bg-[#01B2B7]',
                     nombre: 'Esfera (SPH)',
                     siglas: 'Esf. / SPH / Sph / S',
                     desc: 'Tu graduación principal. Número negativo = miopía. Positivo = hipermetropía.',
                     ejemplo: 'Ej: -3.25 o +1.50',
                   },
                   {
-                    color: 'bg-purple-500',
+                    color: 'bg-[#01B2B7]',
                     nombre: 'Cilindro (CYL)',
                     siglas: 'Cil. / CYL / C',
                     desc: 'Corrección para el astigmatismo. Siempre es un número negativo.',
                     ejemplo: 'Ej: -0.75 o -1.25',
                   },
                   {
-                    color: 'bg-orange-500',
+                    color: 'bg-[#01B2B7]',
                     nombre: 'Eje (AXIS)',
                     siglas: 'Eje / AXIS / Ax',
                     desc: 'Orientación del astigmatismo. Número entre 1 y 180.',
@@ -129,9 +129,9 @@ export default function RecetaGuiaTorico() {
               </div>
 
               {/* OD / OI */}
-              <div className="bg-amber-50 border border-amber-200 rounded-xl p-3">
-                <p className="text-xs font-bold text-amber-800 mb-1">OD y OI — ¿Qué significa?</p>
-                <div className="flex gap-3 text-[11px] text-amber-700">
+              <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-xl p-3">
+                <p className="text-xs font-bold text-[#002455] mb-1">OD y OI — ¿Qué significa?</p>
+                <div className="flex gap-3 text-[11px] text-[#526174]">
                   <span><strong>OD</strong> = Ojo Derecho (Oculus Dexter)</span>
                   <span><strong>OI</strong> = Ojo Izquierdo (Oculus Sinister)</span>
                 </div>

@@ -21,7 +21,7 @@ export default function AutorPage() {
         </div>
 
         <div className="flex items-center gap-4 mb-8">
-          <div className="w-20 h-20 rounded-2xl bg-teal-500 flex items-center justify-center shrink-0">
+          <div className="w-20 h-20 rounded-2xl bg-[#01B2B7] flex items-center justify-center shrink-0">
             <span className="text-white font-black text-2xl">CG</span>
           </div>
           <div>
@@ -35,7 +35,7 @@ export default function AutorPage() {
 
           <p>Al desarrollar contenidos de salud visual, priorizamos documentación de fabricantes, organismos profesionales y fuentes regulatorias. La información específica de cada artículo debe distinguir entre datos del fabricante, orientación general y valoración clínica.</p>
 
-          <div className="bg-teal-50 border border-primary-100 rounded-2xl p-5 mt-6">
+          <div className="bg-[#E6FBFB] border border-primary-100 rounded-2xl p-5 mt-6">
             <h2 className="font-bold text-primary-900 mb-3">Proceso editorial</h2>
             <ol className="space-y-2 text-sm text-primary-800 list-decimal list-inside">
               <li>Investigación basada en evidencia científica actualizada</li>
@@ -45,7 +45,7 @@ export default function AutorPage() {
             </ol>
           </div>
 
-          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mt-4 text-sm text-amber-900">
+          <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-5 mt-4 text-sm text-[#002455]">
             <strong> Aviso importante:</strong> Todo el contenido de ContactGo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción vigente de un profesional certificado.
           </div>
         </div>

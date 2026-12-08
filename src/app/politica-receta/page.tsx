@@ -18,7 +18,7 @@ export default function PoliticaRecetaPage() {
 
           {/* Header */}
           <div className="mb-10">
-            <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1.5 rounded-full mb-4">
+            <div className="inline-flex items-center gap-2 bg-[#E6FBFB] text-[#016A6D] text-xs font-bold px-3 py-1.5 rounded-full mb-4">
                Marco Legal · DIGEMAPS · RD
             </div>
             <h1 className="font-display text-3xl md:text-4xl font-black text-gray-900 mb-3">
@@ -30,7 +30,7 @@ export default function PoliticaRecetaPage() {
           <div className="prose prose-gray max-w-none space-y-8 text-sm leading-relaxed text-gray-700">
 
             {/* Marco regulatorio */}
-            <section className="bg-blue-50 border border-blue-100 rounded-2xl p-6">
+            <section className="bg-[#F7F9FC] border border-[#E5EAF0] rounded-2xl p-6">
               <h2 className="font-bold text-gray-900 text-base mb-3 flex items-center gap-2">
                  Marco regulatorio aplicable
               </h2>
@@ -49,8 +49,8 @@ export default function PoliticaRecetaPage() {
               <h2 className="font-bold text-gray-900 text-base mb-4">¿Cuándo se requiere receta médica?</h2>
 
               <div className="space-y-3">
-                <div className="flex items-start gap-3 bg-red-50 border border-red-100 rounded-xl p-4">
-                  <span className="text-lg shrink-0"></span>
+                <div className="flex items-start gap-3 bg-[#F7F9FC] border border-[#D8E1EE] rounded-xl p-4">
+                  <span className="shrink-0 text-[#01B2B7]" aria-hidden="true"><svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8 12 2.5 2.5L16 9" /></svg></span>
                   <div>
                     <p className="font-bold text-gray-900 text-sm mb-1">Lentes correctivos (graduados) — Receta obligatoria</p>
                     <p className="text-xs text-gray-600">
@@ -60,8 +60,8 @@ export default function PoliticaRecetaPage() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 bg-green-50 border border-green-100 rounded-xl p-4">
-                  <span className="text-lg shrink-0"></span>
+                <div className="flex items-start gap-3 bg-[#F7F9FC] border border-[#D8E1EE] rounded-xl p-4">
+                  <span className="shrink-0 text-[#01B2B7]" aria-hidden="true"><svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8 12 2.5 2.5L16 9" /></svg></span>
                   <div>
                     <p className="font-bold text-gray-900 text-sm mb-1">Lentes de color sin graduación (plano 0.00) — Sin receta</p>
                     <p className="text-xs text-gray-600">
@@ -85,7 +85,7 @@ export default function PoliticaRecetaPage() {
                   { icon: '', text: 'ContactGo no emite diagnósticos visuales ni reemplaza la consulta con un profesional de la salud.' },
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <span className="shrink-0 text-base">{item.icon}</span>
+                    <span className="shrink-0 text-[#01B2B7]" aria-hidden="true"><svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8 12 2.5 2.5L16 9" /></svg></span>
                     <span className="text-gray-700">{item.text}</span>
                   </li>
                 ))}
@@ -93,7 +93,7 @@ export default function PoliticaRecetaPage() {
             </section>
 
             {/* Responsabilidad del cliente */}
-            <section className="bg-amber-50 border border-amber-100 rounded-2xl p-6">
+            <section className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-6">
               <h2 className="font-bold text-gray-900 text-base mb-3"> Responsabilidad del cliente</h2>
               <p className="mb-3">
                 Al realizar una compra de lentes correctivos en ContactGo, el cliente declara:

@@ -71,7 +71,7 @@ export default function FrequentlyBoughtTogether({ productId, tipo, precio }: Pr
           <div>
             <p className="text-xs text-gray-500">Precio del paquete</p>
             <p className="font-black text-lg text-gray-900">RD${totalBundle.toLocaleString()}</p>
-            <p className="text-[10px] text-green-600 font-semibold">Envío gratis en pedidos +RD$8,000</p>
+            <p className="text-[10px] text-[#016A6D] font-semibold">Envío gratis en pedidos +RD$8,000</p>
           </div>
           <button
             onClick={() => {
@@ -84,7 +84,7 @@ export default function FrequentlyBoughtTogether({ productId, tipo, precio }: Pr
               })
               toast.success(`${sugeridos.length} productos agregados al carrito`, { duration: 3000 })
             }}
-            className="bg-teal-500 hover:bg-teal-600 text-white font-bold text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 transition-colors shadow-sm shadow-teal-100/60"
+            className="bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 transition-colors shadow-sm shadow-teal-100/60"
           >
             <ShoppingCart className="w-4 h-4" />
             Agregar todo al carrito

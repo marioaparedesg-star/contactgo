@@ -195,10 +195,10 @@ export default function LocationPicker({ initialLat, initialLng, initialAddress,
 
   if (!process.env.NEXT_PUBLIC_GOOGLE_MAPS_KEY) {
     return (
-      <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 text-center">
-        <MapPin className="w-8 h-8 text-amber-500 mx-auto mb-2" />
-        <p className="text-sm font-semibold text-amber-800">Mapa no disponible</p>
-        <p className="text-xs text-amber-600 mt-1">
+      <div className="bg-[#F7F9FC] border border-[#D8E1EE] rounded-2xl p-5 text-center">
+        <MapPin className="w-8 h-8 text-[#01B2B7] mx-auto mb-2" />
+        <p className="text-sm font-semibold text-[#002455]">Mapa no disponible</p>
+        <p className="text-xs text-[#526174] mt-1">
           Configura <code>NEXT_PUBLIC_GOOGLE_MAPS_KEY</code> en Vercel.
         </p>
       </div>
@@ -217,7 +217,7 @@ export default function LocationPicker({ initialLat, initialLng, initialAddress,
             onChange={e => setSearch(e.target.value)}
             onKeyDown={e => e.key === 'Enter' && searchAddress()}
             placeholder="Buscar calle, sector, lugar..."
-            className="w-full pl-9 pr-3 py-2.5 text-base border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-300 bg-white"
+            className="w-full pl-9 pr-3 py-2.5 text-base border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#01B2B7] bg-white"
           />
         </div>
         <button onClick={searchAddress}
@@ -225,7 +225,7 @@ export default function LocationPicker({ initialLat, initialLng, initialAddress,
           Ir
         </button>
         <button onClick={getMyLocation} disabled={locating} title="Usar mi ubicación"
-          className="px-3 py-2.5 bg-teal-500 text-white rounded-xl hover:bg-teal-600 disabled:opacity-50 transition-colors">
+          className="px-3 py-2.5 bg-[#01B2B7] text-white rounded-xl hover:bg-[#018E92] disabled:opacity-50 transition-colors">
           {locating
             ? <Loader2 className="w-4 h-4 animate-spin" />
             : <Locate className="w-4 h-4" />}
@@ -251,9 +251,9 @@ export default function LocationPicker({ initialLat, initialLng, initialAddress,
 
       {/* Dirección detectada */}
       {address && !loading && (
-        <div className="flex items-start gap-2 bg-green-50 border border-green-200 rounded-xl px-4 py-3">
-          <MapPin className="w-4 h-4 text-green-600 mt-0.5 shrink-0" />
-          <p className="text-sm text-green-800 leading-snug">{address}</p>
+        <div className="flex items-start gap-2 bg-[#E6FBFB] border border-[#CCF7F8] rounded-xl px-4 py-3">
+          <MapPin className="w-4 h-4 text-[#016A6D] mt-0.5 shrink-0" />
+          <p className="text-sm text-[#002455] leading-snug">{address}</p>
         </div>
       )}
 
@@ -269,8 +269,8 @@ export default function LocationPicker({ initialLat, initialLng, initialAddress,
         <button onClick={handleSave} disabled={loading}
           className={`flex-1 flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-bold transition-all disabled:opacity-40 ${
             saved
-              ? 'bg-green-600 text-white'
-              : 'bg-teal-500 hover:bg-teal-600 text-white'
+              ? 'bg-[#002455] text-white'
+              : 'bg-[#01B2B7] hover:bg-[#018E92] text-white'
           }`}>
           {saved
             ? <><Check className="w-4 h-4" /> ¡Guardado!</>

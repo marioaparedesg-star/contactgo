@@ -39,11 +39,11 @@ export default async function Page() {
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span>
           <span className="text-gray-700 font-medium">Lentes Tóricos</span>
         </nav>
-        <section className="bg-gradient-to-br from-purple-700 via-teal-500 to-teal-600 text-white py-14 px-4 text-center mt-2">
+        <section className="bg-[#002455] text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">Para astigmatismo</span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes Tóricos para Astigmatismo en RD</h1>
-          <p className="text-purple-100 text-lg max-w-xl mx-auto">Para tu graduación SPH, CYL y AXIS. Elaboración de 25 a 45 días en República Dominicana.</p>
-          <div className="mt-4 inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/30 text-amber-100 text-xs px-4 py-2 rounded-full">
+          <p className="text-white/80 text-lg max-w-xl mx-auto">Para tu graduación SPH, CYL y AXIS. Elaboración de 25 a 45 días en República Dominicana.</p>
+          <div className="mt-4 inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white/80 text-xs px-4 py-2 rounded-full">
              Elaboración de 25 a 45 días
           </div>
         </section>

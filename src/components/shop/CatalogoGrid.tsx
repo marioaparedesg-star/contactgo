@@ -38,7 +38,7 @@ export default function CatalogoGrid({ products }: Props) {
       <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-100 text-slate-400"><span className="text-2xl">⌕</span></div>
       <p className="text-gray-600 font-semibold text-lg">No encontramos productos</p>
       <p className="text-gray-400 text-sm mt-1">Intenta con otros filtros</p>
-      <a href="/catalogo" className="mt-4 bg-teal-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold">Ver todos los productos</a>
+      <a href="/catalogo" className="mt-4 bg-[#01B2B7] text-white px-5 py-2.5 rounded-xl text-sm font-semibold">Ver todos los productos</a>
     </div>
   )
 

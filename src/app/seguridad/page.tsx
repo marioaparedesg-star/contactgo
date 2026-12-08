@@ -26,15 +26,15 @@ export default function SeguridadPage() {
           <span className="text-xs font-bold text-gray-500 uppercase tracking-wide">Pagos seguros con:</span>
           <Image src="/visa-blue.png" alt="Visa" width={60} height={20} className="object-contain h-5 w-auto" />
           <Image src="/mastercard.png" alt="Mastercard" width={32} height={24} className="object-contain h-6 w-auto" />
-          <div className="flex items-center gap-1 border border-blue-200 rounded px-2 py-0.5">
-            <span className="text-[10px] font-bold text-blue-800">Verified by</span>
+          <div className="flex items-center gap-1 border border-[#D8E1EE] rounded px-2 py-0.5">
+            <span className="text-[10px] font-bold text-[#002455]">Verified by</span>
             <Image src="/visa-secure.png" alt="Visa Secure" width={28} height={10} className="object-contain h-3 w-auto" />
           </div>
-          <div className="flex items-center gap-1 border border-orange-200 rounded px-2 py-0.5">
+          <div className="flex items-center gap-1 border border-[#D8E1EE] rounded px-2 py-0.5">
             <Image src="/mastercard-id-check.png" alt="Mastercard ID Check" width={32} height={25} className="object-contain h-6 w-auto" />
             <span className="text-[10px] font-bold text-gray-700">ID Check</span>
           </div>
-          <span className="text-xs bg-green-100 text-green-700 font-bold px-2 py-0.5 rounded-full"> SSL Seguro</span>
+          <span className="text-xs bg-[#E6FBFB] text-[#016A6D] font-bold px-2 py-0.5 rounded-full"> SSL Seguro</span>
         </div>
 
         <div className="space-y-8 text-gray-700">
@@ -48,9 +48,9 @@ export default function SeguridadPage() {
             <p className="text-sm leading-relaxed mb-3">
               El sitio utiliza HTTPS con cifrado TLS para proteger la transmisión de información. Los datos de la tarjeta se introducen y procesan directamente en la plataforma de pago de AZUL; ContactGo no recibe ni almacena números de tarjeta ni códigos de seguridad. La validación de cumplimiento PCI-DSS corresponde al proveedor de pagos y al alcance aplicable a la integración.
             </p>
-            <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-sm">
-              <p className="font-semibold text-blue-900 mb-1"> Importante</p>
-              <p className="text-blue-800">El correo electrónico <strong>no es un método de comunicación seguro</strong> y nunca debe utilizarse para enviar números de tarjeta ni otras informaciones sensibles. Nunca te solicitaremos esta información por correo.</p>
+            <div className="bg-[#F7F9FC] border border-[#E5EAF0] rounded-xl p-4 text-sm">
+              <p className="font-semibold text-[#002455] mb-1"> Importante</p>
+              <p className="text-[#002455]">El correo electrónico <strong>no es un método de comunicación seguro</strong> y nunca debe utilizarse para enviar números de tarjeta ni otras informaciones sensibles. Nunca te solicitaremos esta información por correo.</p>
             </div>
           </section>
 
@@ -69,11 +69,11 @@ export default function SeguridadPage() {
           <section>
             <h2 className="font-bold text-gray-900 text-lg mb-3 pb-2 border-b border-gray-100">Verified by Visa y Mastercard ID Check</h2>
             <div className="flex items-center gap-4 mb-4">
-              <div className="flex items-center gap-1.5 border border-blue-200 bg-blue-50 rounded-lg px-3 py-2">
+              <div className="flex items-center gap-1.5 border border-[#D8E1EE] bg-[#F7F9FC] rounded-lg px-3 py-2">
                 <Image src="/visa-blue.png" alt="Visa" width={40} height={14} className="object-contain h-4 w-auto" />
-                <span className="text-xs font-bold text-blue-800">Verified by VISA</span>
+                <span className="text-xs font-bold text-[#002455]">Verified by VISA</span>
               </div>
-              <div className="flex items-center gap-1.5 border border-orange-200 bg-orange-50 rounded-lg px-3 py-2">
+              <div className="flex items-center gap-1.5 border border-[#D8E1EE] bg-[#F7F9FC] rounded-lg px-3 py-2">
                 <Image src="/mastercard.png" alt="Mastercard" width={24} height={18} className="object-contain h-5 w-auto" />
                 <span className="text-xs font-bold text-gray-800">Mastercard ID Check</span>
               </div>
@@ -84,8 +84,8 @@ export default function SeguridadPage() {
             <p className="text-sm leading-relaxed mb-3">
               <strong>¿Cómo funciona?</strong> Cuando un tarjetahabiente procesa su pago, si su tarjeta está enrolada al programa, será dirigido a la página de Visa o Mastercard (según corresponda), en la que deberá autenticarse según el método definido por su banco emisor. Una vez el cliente es autenticado, se completa la transacción de la forma habitual.
             </p>
-            <div className="bg-green-50 border border-green-100 rounded-xl p-4 text-sm">
-              <p className="text-green-800"> Este proceso adicional protege al tarjetahabiente contra el uso no autorizado de su tarjeta de crédito o débito en compras en línea.</p>
+            <div className="bg-[#F7F9FC] border border-[#E5EAF0] rounded-xl p-4 text-sm">
+              <p className="text-[#002455]"> Este proceso adicional protege al tarjetahabiente contra el uso no autorizado de su tarjeta de crédito o débito en compras en línea.</p>
             </div>
           </section>
 
@@ -100,7 +100,7 @@ export default function SeguridadPage() {
                 'Nunca compartiremos tu información de pago con terceros no autorizados',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2">
-                  <span className="text-green-500 shrink-0"></span>
+                  <span className="shrink-0 text-[#01B2B7]" aria-hidden="true"><svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12 4 4L19 6" /></svg></span>
                   <span>{item}</span>
                 </li>
               ))}

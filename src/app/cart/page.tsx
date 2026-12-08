@@ -169,7 +169,7 @@ export default function CartPage() {
       <Navbar />
       <main className="min-h-[calc(100svh-5rem)] bg-gray-50 px-4">
         <div className="mx-auto flex min-h-[calc(100svh-9rem)] max-w-md flex-col items-center justify-center py-12 text-center">
-          <div className="relative mb-6 flex h-24 w-24 items-center justify-center rounded-[1.75rem] bg-teal-50 ring-1 ring-teal-100">
+          <div className="relative mb-6 flex h-24 w-24 items-center justify-center rounded-[1.75rem] bg-[#E6FBFB] ring-1 ring-[#CCF7F8]">
             <ShoppingBag className="h-12 w-12 text-[#008F98]" strokeWidth={1.7} />
           </div>
           <h1 className="mb-2 text-2xl font-black tracking-tight text-[#002455]">Tu próxima compra comienza aquí</h1>
@@ -181,11 +181,11 @@ export default function CartPage() {
               Ver catálogo de lentes
               <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/esfericos" className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 text-sm font-semibold text-[#002455] transition-colors hover:border-teal-300 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01B2B7]">
+            <Link href="/esfericos" className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 text-sm font-semibold text-[#002455] transition-colors hover:border-[#01B2B7] hover:bg-[#E6FBFB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01B2B7]">
               <Eye className="h-4 w-4 text-[#008F98]" />
               Lentes para mi receta
             </Link>
-            <Link href="/color" className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 text-sm font-semibold text-[#002455] transition-colors hover:border-teal-300 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01B2B7]">
+            <Link href="/color" className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 text-sm font-semibold text-[#002455] transition-colors hover:border-[#01B2B7] hover:bg-[#E6FBFB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01B2B7]">
               <span className="flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#01B2B7]"><span className="h-1.5 w-1.5 rounded-full bg-[#01B2B7]" /></span>
               Lentes de color
             </Link>
@@ -244,8 +244,8 @@ export default function CartPage() {
                         {(item.product as any).marca && (
                           <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wide mb-0.5">{(item.product as any).marca}</p>
                         )}
-                        <Link href={`/producto/${item.product.slug}?editarCarrito=${idx}`} className="font-bold text-gray-900 text-sm leading-snug hover:text-teal-700 focus-visible:outline-none focus-visible:underline">{item.product.nombre}</Link>
-                        {(item as any).color && <span className="inline-flex mt-1 items-center rounded-full bg-teal-50 border border-teal-100 px-2.5 py-1 text-[10px] font-bold text-teal-800">Color: {(item as any).color}</span>}
+                        <Link href={`/producto/${item.product.slug}?editarCarrito=${idx}`} className="font-bold text-gray-900 text-sm leading-snug hover:text-[#016A6D] focus-visible:outline-none focus-visible:underline">{item.product.nombre}</Link>
+                        {(item as any).color && <span className="inline-flex mt-1 items-center rounded-full bg-[#E6FBFB] border border-[#CCF7F8] px-2.5 py-1 text-[10px] font-bold text-[#002455]">Color: {(item as any).color}</span>}
                         <div className="mt-1">
                           <EntregaBadge tipo={(item.product as any).tipo ?? 'esferico'} nombre={item.product.nombre} sph={item.sph} variant="cart" />
                         </div>
@@ -265,7 +265,7 @@ export default function CartPage() {
                     {/* Los lentes de color se venden como par: no se dividen por ojo ni muestran receta plana. */}
                     {(item.product as any).tipo === 'color' ? (
                       <div className="mt-1.5">
-                        <span className="inline-flex items-center rounded-full bg-teal-50 px-2.5 py-1 text-[11px] font-semibold text-teal-800">
+                        <span className="inline-flex items-center rounded-full bg-[#E6FBFB] px-2.5 py-1 text-[11px] font-semibold text-[#002455]">
                           Para ambos ojos · mismo color
                         </span>
                       </div>
@@ -276,8 +276,8 @@ export default function CartPage() {
                         <div className="mt-1.5 space-y-1">
                           {/* Badge de ojo */}
                           <span className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                            mode === 'AMBOS' ? 'bg-teal-50 text-primary-700' :
-                            mode === 'OD'    ? 'bg-blue-100 text-blue-700' : 'bg-green-100 text-green-700'
+                            mode === 'AMBOS' ? 'bg-[#E6FBFB] text-primary-700' :
+                            mode === 'OD'    ? 'bg-[#EEF2F8] text-[#002455]' : 'bg-[#E6FBFB] text-[#016A6D]'
                           }`}>
                             {mode === 'AMBOS' ? ' Ambos ojos' : mode === 'OD' ? ' Ojo derecho' : ' Ojo izquierdo'}
                           </span>
@@ -288,8 +288,8 @@ export default function CartPage() {
                               {(item as any).sph_oi != null && <p>OI: SPH {(item as any).sph_oi}{(item as any).cyl_oi != null ? ` / CYL ${(item as any).cyl_oi}` : ''}{(item as any).axis_oi != null ? ` / AXIS ${(item as any).axis_oi}°` : ''}</p>}
                             </div>
                           ) : item.sph != null ? (
-                            <div className="bg-blue-50 border border-blue-100 rounded-lg px-2.5 py-1.5">
-                              <p className="text-[10px] font-mono font-bold text-blue-800">
+                            <div className="bg-[#F7F9FC] border border-[#E5EAF0] rounded-lg px-2.5 py-1.5">
+                              <p className="text-[10px] font-mono font-bold text-[#002455]">
                                 SPH {Number(item.sph) > 0 ? '+' : ''}{Number(item.sph).toFixed(2)}
                                 {item.cyl  != null ? ` / CYL ${Number(item.cyl).toFixed(2)}`  : ''}
                                 {(item as any).axis != null ? ` / AXIS ${(item as any).axis}°` : ''}
@@ -317,10 +317,10 @@ export default function CartPage() {
                     {/* Suscripción */}
                     {(item as any).suscripcion && (
                       <div className="mt-1.5 space-y-0.5">
-                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-green-700 bg-green-50 border border-green-100 px-2 py-0.5 rounded-full">
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#016A6D] bg-[#E6FBFB] border border-[#CCF7F8] px-2 py-0.5 rounded-full">
                            Suscripción · {labelFrecuencia((item as any).suscripcion)}
                         </span>
-                        <p className="text-[10px] text-green-600 font-semibold">
+                        <p className="text-[10px] text-[#016A6D] font-semibold">
                           {labelDescuento((item as any).suscripcion)} aplicado · Cancela cuando quieras
                         </p>
                       </div>
@@ -382,7 +382,7 @@ export default function CartPage() {
                 ]
               })().map(b => (
                 <div key={b.text} className="flex items-center gap-1.5 bg-gray-50 rounded-xl px-3 py-2 border border-gray-100">
-                  <b.icon className="w-3.5 h-3.5 text-green-500 shrink-0" />
+                  <b.icon className="w-3.5 h-3.5 text-[#01B2B7] shrink-0" />
                   <span className="text-[11px] text-gray-500 font-medium">{b.text}</span>
                 </div>
               ))}
@@ -409,7 +409,7 @@ export default function CartPage() {
                     Usar
                   </button>
                 </div>
-                {cuponOk && <p className="text-green-600 text-xs mt-1.5 font-semibold"> Cupón aplicado</p>}
+                {cuponOk && <p className="text-[#016A6D] text-xs mt-1.5 font-semibold"> Cupón aplicado</p>}
                 {cuponErr && <p className="text-red-500 text-xs mt-1.5">{cuponErr}</p>}
               </div>
 
@@ -420,7 +420,7 @@ export default function CartPage() {
                   <span className="font-semibold text-slate-800">{formatoPrecio(sub)}</span>
                 </div>
                 {descuento > 0 && (
-                  <div className="flex justify-between text-emerald-700 font-semibold">
+                  <div className="flex justify-between text-[#016A6D] font-semibold">
                     <span>Descuento</span>
                     <span>−{formatoPrecio(descuento)}</span>
                   </div>
@@ -438,7 +438,7 @@ export default function CartPage() {
                   <div className="flex items-center gap-2.5">
                     {solucionSugerida.imagen_url ? <img src={solucionSugerida.imagen_url} alt={solucionSugerida.nombre} className="w-12 h-12 object-contain rounded-lg bg-white border border-gray-100 shrink-0" /> : null}
                     <div className="min-w-0 flex-1"><p className="text-xs font-semibold text-gray-900 line-clamp-2">{solucionSugerida.nombre}</p><p className="text-sm font-bold text-primary-700">{formatoPrecio(Number(solucionSugerida.precio))}</p></div>
-                    <button type="button" onClick={() => { addItem({ id: solucionSugerida.id, nombre: solucionSugerida.nombre, slug: solucionSugerida.slug, precio: Number(solucionSugerida.precio), imagen_url: solucionSugerida.imagen_url, tipo: solucionSugerida.tipo } as any); setSolucionSugerida(null); toast.success('Producto añadido al carrito') }} className="shrink-0 rounded-lg bg-white border border-teal-200 px-3 py-2 text-xs font-bold text-teal-700 hover:bg-teal-50">+ Agregar</button>
+                    <button type="button" onClick={() => { addItem({ id: solucionSugerida.id, nombre: solucionSugerida.nombre, slug: solucionSugerida.slug, precio: Number(solucionSugerida.precio), imagen_url: solucionSugerida.imagen_url, tipo: solucionSugerida.tipo } as any); setSolucionSugerida(null); toast.success('Producto añadido al carrito') }} className="shrink-0 rounded-lg bg-white border border-[#CCF7F8] px-3 py-2 text-xs font-bold text-[#016A6D] hover:bg-[#E6FBFB]">+ Agregar</button>
                   </div>
                 </div>
               )}
@@ -451,7 +451,7 @@ export default function CartPage() {
 
               {/* Cross-sell: solución si no la tienen — Bundle destacado */}
               {false && solucionSugerida && (
-                <div className="bg-gradient-to-br from-blue-50 to-teal-50 border border-primary-100 rounded-2xl p-3">
+                <div className="bg-[#F7F9FC] border border-primary-100 rounded-2xl p-3">
                   <p className="text-[10px] font-black text-primary-700 uppercase tracking-wide mb-1.5">
                      Agrega tu solución de limpieza
                   </p>
@@ -459,13 +459,13 @@ export default function CartPage() {
                   <div className="flex items-center gap-3">
                     {solucionSugerida.imagen_url && (
                       <img src={solucionSugerida.imagen_url} alt={solucionSugerida.nombre}
-                        className="w-10 h-10 object-contain rounded-lg bg-white border border-blue-100 shrink-0" />
+                        className="w-10 h-10 object-contain rounded-lg bg-white border border-[#E5EAF0] shrink-0" />
                     )}
                     <div className="flex-1 min-w-0">
                       <p className="text-xs font-bold text-gray-900 truncate">{solucionSugerida.nombre}</p>
                       <div className="flex items-center gap-1.5">
                         <p className="text-sm font-black text-primary-600">RD${Number(solucionSugerida.precio).toLocaleString()}</p>
-                        <span className="text-[9px] text-green-600 font-bold bg-green-50 px-1 py-0.5 rounded">Envío gratis</span>
+                        <span className="text-[9px] text-[#016A6D] font-bold bg-[#E6FBFB] px-1 py-0.5 rounded">Envío gratis</span>
                       </div>
                     </div>
                     <button
@@ -474,7 +474,7 @@ export default function CartPage() {
                         setSolucionSugerida(null)
                         toast.success('Solución añadida ')
                       }}
-                      className="shrink-0 bg-teal-500 hover:bg-teal-600 text-white text-[10px] font-black px-3 py-2 rounded-xl transition-colors active:scale-95">
+                      className="shrink-0 bg-[#E6FBFB]0 hover:bg-[#018E92] text-white text-[10px] font-black px-3 py-2 rounded-xl transition-colors active:scale-95">
                       + Agregar
                     </button>
                   </div>

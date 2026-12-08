@@ -20,7 +20,7 @@ export default function EnviosPage() {
     <>
       <Navbar />
       <main className="pb-20">
-        <section className="bg-gradient-to-br from-teal-600 to-teal-600 text-white py-14 px-4 text-center">
+        <section className="bg-[#002455] text-white py-14 px-4 text-center">
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Envíos y Entregas</h1>
           <p className="text-primary-100 max-w-xl mx-auto">Entregamos tus lentes de contacto en toda la República Dominicana de forma rápida y segura.</p>
         </section>
@@ -32,29 +32,29 @@ export default function EnviosPage() {
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4 flex items-center gap-2"><IconoEntrega className="w-5 h-5" />Tiempos de entrega por tipo de lente</h2>
             <p className="text-gray-500 text-sm mb-4">Los plazos dependen del tipo de lente y del destino. Son estimaciones sujetas al horario de corte, fines de semana y feriados.</p>
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
-              <div className="bg-green-50 border border-green-200 rounded-2xl p-5">
-                <p className="font-bold text-green-800 text-lg mb-1">Esféricos: 24 a 72 horas en todo el país</p>
-                <p className="text-green-700 text-sm font-semibold mb-2">Lentes esféricos</p>
+              <div className="bg-white border border-[#E5EAF0] rounded-2xl p-5">
+                <p className="font-bold text-[#002455] text-lg mb-1">Esféricos: 24 a 72 horas en todo el país</p>
+                <p className="text-[#002455] text-sm font-semibold mb-2">Lentes esféricos</p>
                 <p className="text-gray-600 text-sm">Lentes esféricos: entrega en 24 a 72 horas en todo el país.</p>
               </div>
-              <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-                <p className="font-bold text-amber-800 text-lg mb-1"> 1 a 5 días</p>
-                <p className="text-amber-700 text-sm font-semibold mb-2">Lentes multifocales</p>
+              <div className="bg-gray-50 border border-gray-200 rounded-2xl p-5">
+                <p className="font-bold text-[#002455] text-lg mb-1"> 1 a 5 días</p>
+                <p className="text-gray-700 text-sm font-semibold mb-2">Lentes multifocales</p>
                 <p className="text-gray-600 text-sm">Presbicia / vista cansada. Entrega de 1 a 5 días.</p>
               </div>
-              <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-                <p className="font-bold text-amber-800 text-lg mb-1">25 a 45 días</p>
-                <p className="text-amber-700 text-sm font-semibold mb-2">Lentes tóricos</p>
+              <div className="bg-gray-50 border border-gray-200 rounded-2xl p-5">
+                <p className="font-bold text-[#002455] text-lg mb-1">25 a 45 días</p>
+                <p className="text-gray-700 text-sm font-semibold mb-2">Lentes tóricos</p>
                 <p className="text-gray-600 text-sm">Astigmatismo. Elaboración de 25 a 45 días.</p>
               </div>
-              <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5">
-                <p className="font-bold text-pink-800 text-lg mb-1"> 24 a 48 horas</p>
-                <p className="text-pink-700 text-sm font-semibold mb-2">Lentes de color</p>
+              <div className="bg-white border border-[#E5EAF0] rounded-2xl p-5">
+                <p className="font-bold text-[#002455] text-lg mb-1"> 24 a 48 horas</p>
+                <p className="text-[#002455] text-sm font-semibold mb-2">Lentes de color</p>
                 <p className="text-gray-600 text-sm">Entrega estimada en 24 a 48 horas.</p>
               </div>
-              <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5">
-                <p className="font-bold text-teal-800 text-lg mb-1"> 1 día laborable</p>
-                <p className="text-teal-700 text-sm font-semibold mb-2">Soluciones y gotas</p>
+              <div className="bg-white border border-[#E5EAF0] rounded-2xl p-5">
+                <p className="font-bold text-[#002455] text-lg mb-1"> 1 día laborable</p>
+                <p className="text-[#002455] text-sm font-semibold mb-2">Soluciones y gotas</p>
                 <p className="text-gray-600 text-sm">soluciones y gotas: 24 a 48 horas.</p>
               </div>
             </div>
@@ -94,7 +94,7 @@ export default function EnviosPage() {
                 { paso: '5', titulo: 'Recibes', desc: 'Tu pedido llega a la dirección indicada en el plazo de entrega.' },
               ].map((s, i) => (
                 <div key={i} className="flex gap-4 items-start">
-                  <div className="w-8 h-8 bg-teal-500 text-white rounded-full flex items-center justify-center text-sm font-bold shrink-0">{s.paso}</div>
+                  <div className="w-8 h-8 bg-[#01B2B7] text-white rounded-full flex items-center justify-center text-sm font-bold shrink-0">{s.paso}</div>
                   <div>
                     <p className="font-semibold text-gray-900 text-sm">{s.titulo}</p>
                     <p className="text-gray-500 text-sm">{s.desc}</p>
@@ -124,15 +124,15 @@ export default function EnviosPage() {
           </div>
 
           {/* CTA */}
-          <div className="bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
+          <div className="bg-white border border-[#E5EAF0] rounded-2xl p-6 text-center">
             <p className="font-bold text-gray-900 mb-2">¿Tienes alguna pregunta?</p>
             <p className="text-gray-500 text-sm mb-4">Nuestro equipo está disponible por WhatsApp para ayudarte.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer"
-                className="bg-green-500 text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-green-600 transition-colors">
+                className="bg-[#01B2B7] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#018E92] transition-colors">
                 WhatsApp
               </a>
-              <Link href="/catalogo" className="bg-teal-500 text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-teal-600 transition-colors">
+              <Link href="/catalogo" className="bg-[#01B2B7] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#018E92] transition-colors">
                 Ver catálogo
               </Link>
             </div>

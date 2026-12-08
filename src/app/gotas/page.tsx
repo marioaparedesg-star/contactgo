@@ -65,14 +65,14 @@ export default async function Page() {
         </nav>
 
         {/* Hero */}
-        <section className="bg-gradient-to-br from-sky-600 via-blue-600 to-teal-600 text-white py-14 px-4 text-center mt-2">
+        <section className="bg-[#002455] text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">
              Lubricación ocular
           </span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">
             Gotas para Ojos en República Dominicana
           </h1>
-          <p className="text-sky-100 text-lg max-w-xl mx-auto">
+          <p className="text-white/80 text-lg max-w-xl mx-auto">
             Actualmente no hay gotas lubricantes activas en el catálogo. Consulta disponibilidad y verifica la compatibilidad del producto con tus lentes de contacto.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
@@ -118,13 +118,13 @@ export default async function Page() {
 
         {/* Cross-sell a soluciones */}
         <section className="max-w-7xl mx-auto px-4 pb-6">
-          <div className="bg-gradient-to-r from-teal-50 to-blue-50 border border-teal-100 rounded-2xl p-5 flex items-center justify-between gap-4">
+          <div className="bg-white border border-teal-100 rounded-2xl p-5 flex items-center justify-between gap-4">
             <div>
               <p className="font-black text-gray-900 text-sm">¿También necesitas solución multipropósito?</p>
               <p className="text-xs text-gray-500 mt-0.5">Para limpiar y guardar tus lentes de contacto</p>
             </div>
             <Link href="/soluciones"
-              className="shrink-0 bg-teal-500 hover:bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl text-xs transition-colors">
+              className="shrink-0 bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold px-4 py-2.5 rounded-xl text-xs transition-colors">
               Ver soluciones →
             </Link>
           </div>
@@ -158,7 +158,7 @@ export default async function Page() {
               { href: '/soluciones',  label: ' Soluciones'         },
             ].map(c => (
               <Link key={c.href} href={c.href}
-                className="text-xs font-semibold bg-gray-50 hover:bg-teal-50 border border-gray-200 hover:border-primary-200 text-gray-600 hover:text-primary-700 px-3 py-2 rounded-xl transition-colors">
+                className="text-xs font-semibold bg-gray-50 hover:bg-[#E6FBFB] border border-gray-200 hover:border-primary-200 text-gray-600 hover:text-primary-700 px-3 py-2 rounded-xl transition-colors">
                 {c.label}
               </Link>
             ))}
