@@ -201,7 +201,7 @@ export default function AyudaPage() {
         <div className="mt-10 bg-[#E6FBFB] border border-[#CCF7F8] rounded-2xl p-6 text-center">
           <span className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-[#E6FBFB] text-[#002455]"><CategoryIcon name="shield" /></span>
           <h3 className="font-black text-gray-900 text-lg mb-1">¿No encontraste tu respuesta?</h3>
-          <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 9:00 p. m. · Sábados · 9:00 a. m. – 6:00 p. m. · Domingos cerrado</p>
+          <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 8:00 p. m. · Sábados · 9:00 a. m. – 7:00 p. m. · Domingos cerrado</p>
           <a href="https://wa.me/18096942268?text=Hola%20ContactGo%2C%20tengo%20una%20pregunta"
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl transition-colors">
