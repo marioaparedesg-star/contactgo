@@ -25,8 +25,8 @@ const OASYS_SLUG = 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-domin
 
 const SLIDES: Slide[] = [
   {
-    badge:      '⭐ El más pedido en RD',
-    tag:        '🔥 Más popular',
+    badge:      ' El más pedido en RD',
+    tag:        ' Más popular',
     title:      'Ponte tus lentes\ny sal volando',
     subtitle:   'ACUVUE® OASYS con tecnología HYDRACLEAR® Plus. Comodidad todo el día, uso quincenal.',
     cta:        { label: 'Pedir ACUVUE OASYS', href: '/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana' },
@@ -40,8 +40,8 @@ const SLIDES: Slide[] = [
     textColor:  'dark',
   },
   {
-    badge:      '🎨 +12 tonos disponibles',
-    tag:        '✨ Sin graduación disponible',
+    badge:      ' +12 tonos disponibles',
+    tag:        ' Sin graduación disponible',
     title:      'Otro color,\notra tú',
     subtitle:   'AIR OPTIX® COLORS en 12 tonos únicos. Cambia tu mirada cuando quieras.',
     cta:        { label: 'Pedir AIR OPTIX Colors', href: '/producto/air-optix-colors-lentes-contacto-color-dominicana' },
@@ -55,7 +55,7 @@ const SLIDES: Slide[] = [
     textColor:  'dark',
   },
   {
-    badge:      '👓 Para ver de cerca y de lejos',
+    badge:      ' Para ver de cerca y de lejos',
     tag:        null,
     title:      'Lee, maneja y vive\nsin cambiar de lente',
     subtitle:   'Biofinity® Multifocal. Visión nítida a todas las distancias, sin lentes de armazón.',
@@ -70,7 +70,7 @@ const SLIDES: Slide[] = [
     textColor:  'dark',
   },
   {
-    badge:      '💧 Cuidado completo para tus lentes',
+    badge:      ' Cuidado completo para tus lentes',
     tag:        null,
     title:      'Tus lentes duran\nmás y se sienten mejor',
     subtitle:   'Soluciones y gotas de las mejores marcas: OPTI-FREE, Biotrue, renu, Boston y Clear Care. Limpieza y comodidad todos los días.',

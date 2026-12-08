@@ -21,11 +21,11 @@ export default function Page() {
         <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4">
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">¿Puedo usar lentes de contacto durante e</span>
         </div>
-        <span className="text-xs font-semibold text-pink-600 bg-pink-50 px-2 py-0.5 rounded-full">🤰 Embarazo · Salud ocular</span>
+        <span className="text-xs font-semibold text-pink-600 bg-pink-50 px-2 py-0.5 rounded-full"> Embarazo · Salud ocular</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Puedo usar lentes de contacto durante el embarazo? Guía completa</h1>
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 8 min · Junio 2026</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  8 min · Junio 2026</p></div>
         </div>
         <div className="space-y-8 text-gray-700 leading-relaxed">
           <p>El embarazo produce cambios significativos en el cuerpo — incluyendo los ojos. Muchas embarazadas notan que sus lentes de contacto se sienten menos cómodos durante la gestación. En esta guía te explicamos qué ocurre, cuándo consultar al especialista y qué lentes son más cómodos durante el embarazo.</p>
@@ -50,10 +50,10 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Es seguro usar lentes de contacto en el embarazo?</h2>
           <p>Sí, en la mayoría de los casos es seguro seguir usando lentes de contacto durante el embarazo. Sin embargo, es posible que necesites hacer algunos ajustes para mayor comodidad. Las principales recomendaciones son:</p>
           <ul className="space-y-2 mt-3 text-sm">
-            {['Reducir las horas de uso si sientes incomodidad','Usar gotas lubricantes compatibles con lentes para compensar el ojo seco','Considerar lentes diarios si usas mensuales — menor acumulación de depósitos','Consultar a tu oftalmólogo si notas cambios significativos en la visión','No realizar ajustes permanentes de graduación hasta después del parto'].map((r, i) => <li key={i} className="flex items-start gap-2"><span className="text-pink-500">✓</span>{r}</li>)}
+            {['Reducir las horas de uso si sientes incomodidad','Usar gotas lubricantes compatibles con lentes para compensar el ojo seco','Considerar lentes diarios si usas mensuales — menor acumulación de depósitos','Consultar a tu oftalmólogo si notas cambios significativos en la visión','No realizar ajustes permanentes de graduación hasta después del parto'].map((r, i) => <li key={i} className="flex items-start gap-2"><span className="text-pink-500"></span>{r}</li>)}
           </ul>
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 mt-4 text-sm">
-            <p className="font-bold text-amber-800 mb-1">⚠️ Cuándo ir al oftalmólogo</p>
+            <p className="font-bold text-amber-800 mb-1"> Cuándo ir al oftalmólogo</p>
             <p className="text-amber-700">Consulta a tu especialista si tienes visión borrosa persistente, dolor ocular, cambios repentinos en la visión, halos o sensibilidad extrema a la luz — pueden indicar condiciones como preeclampsia que requieren atención médica.</p>
           </div>
         </section>
@@ -87,7 +87,7 @@ export default function Page() {
             <Link href="/blog/lentes-contacto-ojos-secos-republica-dominicana" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Mejores lentes para ojos secos</p><p className="text-xs text-gray-500 mt-0.5">Los más cómodos para sequedad</p></Link></div>
         </div>
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Información verificada · Equipo ContactGo · Junio 2026</p></div>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista ante cualquier duda médica.</div>
+        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista ante cualquier duda médica.</div>
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Plazos de entrega según el tipo de lente y el destino</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>

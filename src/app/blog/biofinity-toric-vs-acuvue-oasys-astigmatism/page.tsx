@@ -21,11 +21,11 @@ export default function Page() {
         <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4">
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Biofinity® Toric vs ACUVUE® Oasys® for A</span>
         </div>
-        <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full">⚖️ Comparativa · Astigmatismo</span>
+        <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full"> Comparativa · Astigmatismo</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Biofinity® Toric vs ACUVUE® Oasys® for Astigmatism — ¿Cuál elegir en RD?</h1>
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 9 min · Junio 2026</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  9 min · Junio 2026</p></div>
         </div>
         <div className="space-y-8 text-gray-700 leading-relaxed">
           <p>Si tienes astigmatismo y buscas el mejor lente de contacto tórico, probablemente te has preguntado: <strong>¿Biofinity Toric o ACUVUE Oasys for Astigmatism?</strong> Son los dos lentes tóricos más recomendados en República Dominicana. Esta comparativa tiene todos los datos para decidir.</p>
@@ -74,13 +74,13 @@ export default function Page() {
             <div className="border border-blue-100 rounded-xl p-4 bg-blue-50/30">
               <h3 className="font-bold text-gray-900 mb-2">Elige Biofinity Toric si...</h3>
               <ul className="text-sm space-y-1.5 text-gray-600">
-                {['Prefieres cambiar el lente mensualmente','Quieres el menor costo por día (~RD$54)','Tu optometrista lo recomienda para tu ojo','Tienes cilindro entre -0.75 y -2.25'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-blue-500">✓</span>{i}</li>)}
+                {['Prefieres cambiar el lente mensualmente','Quieres el menor costo por día (~RD$54)','Tu optometrista lo recomienda para tu ojo','Tienes cilindro entre -0.75 y -2.25'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-blue-500"></span>{i}</li>)}
               </ul>
             </div>
             <div className="border border-red-100 rounded-xl p-4 bg-red-50/30">
               <h3 className="font-bold text-gray-900 mb-2">Elige ACUVUE Oasys Astig si...</h3>
               <ul className="text-sm space-y-1.5 text-gray-600">
-                {['Prefieres cambiar cada 2 semanas (más higiene)','Haces deporte o movimientos bruscos frecuentes','Priorizas la tecnología más avanzada de estabilización','Tu oftalmólogo lo recomienda específicamente'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-red-500">✓</span>{i}</li>)}
+                {['Prefieres cambiar cada 2 semanas (más higiene)','Haces deporte o movimientos bruscos frecuentes','Priorizas la tecnología más avanzada de estabilización','Tu oftalmólogo lo recomienda específicamente'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-red-500"></span>{i}</li>)}
               </ul>
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function Page() {
             <Link href="/blog/como-leer-receta-optica-rd" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Cómo leer tu receta óptica</p><p className="text-xs text-gray-500 mt-0.5">Qué significa CYL y AXIS</p></Link></div>
         </div>
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Información verificada · Equipo ContactGo · Junio 2026</p></div>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista ante cualquier duda médica.</div>
+        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista ante cualquier duda médica.</div>
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Lentes tóricos: Entrega de 25 a 45 días</h3>
           <p className="text-sm text-gray-500 mb-4">Canales de distribución autorizados · Pago seguro con AZUL/Banco Popular</p>

@@ -18,7 +18,7 @@ export default function Footer() {
             <span className="text-gray-400 text-[10px]">La única tienda 100% especializada en lentes · RD</span>
             {/* WhatsApp clickeable */}
             <a href="https://wa.me/18096942268?text=Hola%20ContactGo%20%F0%9F%91%8B" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')} className="text-teal-300 text-[11px] font-semibold hover:text-white transition-colors">
-              💬 Escríbenos por WhatsApp
+               Escríbenos por WhatsApp
             </a>
           </div>
           <div className="flex items-center gap-2">
@@ -93,7 +93,7 @@ export default function Footer() {
                 <a href="https://wa.me/18096942268?text=Hola%20ContactGo%20%F0%9F%91%8B" target="_blank" rel="noopener noreferrer"
                   aria-label="WhatsApp ContactGo" onClick={() => trackWhatsappHelp('footer')}
                   className="text-gray-400 hover:text-white transition-colors">
-                  💬 WhatsApp
+                   WhatsApp
                 </a>
               </li>
               <li>
@@ -119,7 +119,7 @@ export default function Footer() {
               {[
                 ['Nosotros', '/sobre-nosotros'],
                 ['Reseñas en Google', 'https://g.page/r/Cb-RwE6S9vzgECE/review'],
-              ['Referidos 🎁', '/referidos'],
+              ['Referidos ', '/referidos'],
                 ['Seguridad', '/seguridad'],
                 ['Privacidad', '/privacidad'],
                 ['Términos', '/terminos'],
@@ -153,7 +153,7 @@ export default function Footer() {
           <div className="flex items-center gap-2 order-1 sm:order-2">
             <img src="/visa-blue.png" alt="Visa" width="38" height="12" className="h-4 opacity-50 object-contain" />
             <img src="/mastercard.png" alt="Mastercard" width="24" height="19" className="h-4 opacity-60 object-contain" />
-            <span className="text-[10px] text-gray-300 border border-gray-600 px-1.5 py-0.5 rounded">🔒 SSL</span>
+            <span className="text-[10px] text-gray-300 border border-gray-600 px-1.5 py-0.5 rounded"> SSL</span>
             <img src="/azul-badge.png" alt="Pago seguro AZUL" width="28" height="28" className="h-7 w-7 opacity-80 object-contain rounded" />
           </div>
         </div>

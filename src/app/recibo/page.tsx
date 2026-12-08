@@ -160,7 +160,7 @@ function ReciboContent() {
     return (
       <div style={{display:'flex',alignItems:'center',justifyContent:'center',minHeight:'100vh',fontFamily:'Arial,sans-serif',background:'#f9fafb',padding:'20px'}}>
         <div style={{background:'white',borderRadius:'16px',padding:'40px 32px',maxWidth:'420px',width:'100%',textAlign:'center',boxShadow:'0 4px 24px rgba(0,0,0,0.06)'}}>
-          <div style={{fontSize:'48px',marginBottom:'16px'}}>{isLegacyLink ? '🔗' : '⏳'}</div>
+          <div style={{fontSize:'48px',marginBottom:'16px'}}>{isLegacyLink ? '' : ''}</div>
           <h2 style={{color:'#1a1a1a',marginBottom:'8px',fontSize:'20px',fontWeight:'800'}}>
             {isLegacyLink ? 'Enlace expirado o inválido' : 'Estamos verificando tu pedido'}
           </h2>
@@ -175,7 +175,7 @@ function ReciboContent() {
                 onClick={() => { setLoading(true); setError(null); setRetry(r => r + 1) }}
                 style={{background:'#0d6efd',color:'white',border:'none',padding:'12px 20px',borderRadius:'10px',cursor:'pointer',fontWeight:'700',fontSize:'14px'}}
               >
-                🔄 Reintentar
+                 Reintentar
               </button>
             )}
             <a
@@ -183,13 +183,13 @@ function ReciboContent() {
               target="_blank" rel="noopener noreferrer"
               style={{display:'block',background:'#16a34a',color:'white',textDecoration:'none',padding:'12px 20px',borderRadius:'10px',fontWeight:'700',fontSize:'14px'}}
             >
-              💬 Contactar soporte por WhatsApp
+               Contactar soporte por WhatsApp
             </a>
             <Link
               href="/cuenta"
               style={{display:'block',background:'#f3f4f6',color:'#374151',textDecoration:'none',padding:'12px 20px',borderRadius:'10px',fontSize:'14px',fontWeight:'600'}}
             >
-              📦 Ir a Mis Pedidos
+               Ir a Mis Pedidos
             </Link>
             <Link
               href="/"

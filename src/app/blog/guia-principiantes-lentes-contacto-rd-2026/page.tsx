@@ -17,7 +17,7 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"¿Qué necesito para usar lentes de contacto por pri","item":"https://www.contactgo.net/blog/lentes-contacto-primera-vez-que-necesito"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">¿Qué necesito para usar lentes de contac</span></div>
-    <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full">🌟 Principiantes · Guía</span>
+    <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full"> Principiantes · Guía</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Qué necesito para usar lentes de contacto por primera vez? Guía completa</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
@@ -74,14 +74,14 @@ export default function Page() {
           ['No llevar gafas de respaldo', 'Siempre ten unas gafas disponibles por si necesitas descansar los ojos un día.'],
         ].map(([err, sol], i) => (
           <li key={i} className="p-3 bg-red-50 rounded-xl">
-            <p className="font-bold text-red-800 text-sm">❌ {err}</p>
+            <p className="font-bold text-red-800 text-sm"> {err}</p>
             <p className="text-xs text-red-700 mt-0.5">→ {sol}</p>
           </li>
         ))}
       </ul>
     </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega 24-72h en toda RD</h2>
-        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE Oasys 6u</p><p className="text-xs text-gray-500">⭐ Ideal para principiantes — quincenal</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
+        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE Oasys 6u</p><p className="text-xs text-gray-500"> Ideal para principiantes — quincenal</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
             <Link href="/producto/1-day-acuvue-moist-lentes-contacto-diarios-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">1-DAY ACUVUE MOIST 30u</p><p className="text-xs text-gray-500">Diarios — sin solución necesaria</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></span></Link>
             <Link href="/producto/opti-free-puremoist-solucion-multiproposito-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Opti-Free Puremoist</p><p className="text-xs text-gray-500">Solución para mensuales/quincenales</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="opti-free-puremoist-solucion-multiproposito-dominicana" /></span></Link></div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>

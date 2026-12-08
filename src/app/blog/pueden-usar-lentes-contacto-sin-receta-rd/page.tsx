@@ -17,7 +17,7 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"¿Se pueden comprar lentes de contacto sin receta e","item":"https://www.contactgo.net/blog/pueden-usar-lentes-contacto-sin-receta-rd"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">¿Se pueden comprar lentes de contacto si</span></div>
-    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">📋 Compra · Legal</span>
+    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full"> Compra · Legal</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Se pueden comprar lentes de contacto sin receta en República Dominicana?</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
@@ -29,11 +29,11 @@ export default function Page() {
       <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">La regla general</h2>
       <div className="grid gap-3">
         <div className="bg-green-50 border border-green-200 rounded-2xl p-4">
-          <p className="font-bold text-green-800 mb-1">✅ Sin receta — Lentes de color SIN graduación (plano/0.00)</p>
+          <p className="font-bold text-green-800 mb-1"> Sin receta — Lentes de color SIN graduación (plano/0.00)</p>
           <p className="text-sm text-green-700">AIR OPTIX COLORS plano no requiere prescripción. Es un lente cosmético de color.</p>
         </div>
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4">
-          <p className="font-bold text-amber-800 mb-1">⚠️ Con receta — Todos los lentes graduados</p>
+          <p className="font-bold text-amber-800 mb-1"> Con receta — Todos los lentes graduados</p>
           <p className="text-sm text-amber-700">Cualquier lente con SPH distinto de 0.00, o con CYL/ADD, requiere prescripción óptica válida. Esto incluye esféricos, tóricos y multifocales.</p>
         </div>
       </div>

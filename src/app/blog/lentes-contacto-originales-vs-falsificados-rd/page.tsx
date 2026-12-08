@@ -37,12 +37,12 @@ export default function Page() {
       <section id="como-identificar">
         <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Como identificar lentes certificados vs falsificados</h2>
         <div className="space-y-2">
-          <div className="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100"><span className="text-lg text-green-500">✅</span><p className="text-xs font-medium text-green-800">Caja con numero de lote y fecha de caducidad valida</p></div>
-          <div className="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100"><span className="text-lg text-green-500">✅</span><p className="text-xs font-medium text-green-800">Logo y tipografia identica a la marca oficial</p></div>
-          <div className="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100"><span className="text-lg text-green-500">✅</span><p className="text-xs font-medium text-green-800">Blister sellado al vacio — no suena al agitar</p></div>
-          <div className="flex items-center gap-3 p-3 rounded-xl bg-red-50 border border-red-100"><span className="text-lg text-red-500">❌</span><p className="text-xs font-medium text-red-800">Precio muy por debajo del mercado</p></div>
-          <div className="flex items-center gap-3 p-3 rounded-xl bg-red-50 border border-red-100"><span className="text-lg text-red-500">❌</span><p className="text-xs font-medium text-red-800">Vendido solo por WhatsApp sin tienda verificable</p></div>
-          <div className="flex items-center gap-3 p-3 rounded-xl bg-red-50 border border-red-100"><span className="text-lg text-red-500">❌</span><p className="text-xs font-medium text-red-800">Sin fecha de caducidad o con datos incorrectos</p></div>
+          <div className="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100"><span className="text-lg text-green-500"></span><p className="text-xs font-medium text-green-800">Caja con numero de lote y fecha de caducidad valida</p></div>
+          <div className="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100"><span className="text-lg text-green-500"></span><p className="text-xs font-medium text-green-800">Logo y tipografia identica a la marca oficial</p></div>
+          <div className="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100"><span className="text-lg text-green-500"></span><p className="text-xs font-medium text-green-800">Blister sellado al vacio — no suena al agitar</p></div>
+          <div className="flex items-center gap-3 p-3 rounded-xl bg-red-50 border border-red-100"><span className="text-lg text-red-500"></span><p className="text-xs font-medium text-red-800">Precio muy por debajo del mercado</p></div>
+          <div className="flex items-center gap-3 p-3 rounded-xl bg-red-50 border border-red-100"><span className="text-lg text-red-500"></span><p className="text-xs font-medium text-red-800">Vendido solo por WhatsApp sin tienda verificable</p></div>
+          <div className="flex items-center gap-3 p-3 rounded-xl bg-red-50 border border-red-100"><span className="text-lg text-red-500"></span><p className="text-xs font-medium text-red-800">Sin fecha de caducidad o con datos incorrectos</p></div>
         </div>
       </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega según tipo de lente</h2>

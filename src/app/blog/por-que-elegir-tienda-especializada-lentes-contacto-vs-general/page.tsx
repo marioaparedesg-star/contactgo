@@ -65,11 +65,11 @@ export default function Page() {
       <h2>Cómo verificar si una tienda es realmente especializada (no solo lo dice)</h2>
 
       <ul>
-        <li>✅ Su catálogo cubre varias categorías reales, no solo 2-3 productos</li>
-        <li>✅ Te piden receta antes de confirmar tu pedido</li>
-        <li>✅ Tienen contenido educativo real (blog, guías) que demuestra conocimiento de la categoría</li>
-        <li>✅ Mencionan explícitamente con qué marcas/distribuidores trabajan</li>
-        <li>✅ Tienen reseñas o historial verificable de clientes reales</li>
+        <li> Su catálogo cubre varias categorías reales, no solo 2-3 productos</li>
+        <li> Te piden receta antes de confirmar tu pedido</li>
+        <li> Tienen contenido educativo real (blog, guías) que demuestra conocimiento de la categoría</li>
+        <li> Mencionan explícitamente con qué marcas/distribuidores trabajan</li>
+        <li> Tienen reseñas o historial verificable de clientes reales</li>
       </ul>
 
       <h2>Nuestra perspectiva, con honestidad</h2>

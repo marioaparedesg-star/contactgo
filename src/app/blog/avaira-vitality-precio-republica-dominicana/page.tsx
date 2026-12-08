@@ -47,17 +47,17 @@ export default function Page() {
           <span className="text-gray-600 truncate">Avaira Vitality® precio en República Dominica</span>
         </div>
 
-        <span className="text-xs font-semibold text-green-600 bg-green-50 px-2 py-0.5 rounded-full">💰 Precios 2026</span>
+        <span className="text-xs font-semibold text-green-600 bg-green-50 px-2 py-0.5 rounded-full"> Precios 2026</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Avaira Vitality® precio en República Dominicana 2026</h1>
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
           <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-          <p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 6 min · Actualizado diciembre 2026</p></div>
+          <p className="text-xs text-gray-500">Especialistas en salud visual ·  6 min · Actualizado diciembre 2026</p></div>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#precios" className="text-primary-600 hover:underline">Precios en RD</a></li>
             <li key="1"><a href="#que-es" className="text-primary-600 hover:underline">¿Qué son los Avaira Vitality?</a></li>
@@ -110,11 +110,11 @@ export default function Page() {
               <tbody>
                 {[
                   ['Material', 'Enfilcon A', 'Comfilcon A'],
-                  ['Dk/t (oxígeno)', '110', '160 ⭐'],
+                  ['Dk/t (oxígeno)', '110', '160 '],
                   ['Precio en RD (6u)', 'RD$3,350', 'RD$3,650'],
                   ['Frecuencia de reemplazo', 'Quincenal', 'Mensual'],
                   ['Reemplazo', 'Quincenal', 'Mensual'],
-                  ['Disponible tórico', '✅ Avaira Toric', '✅ Biofinity Toric'],
+                  ['Disponible tórico', ' Avaira Toric', ' Biofinity Toric'],
                 ].map(([c, v1, v2], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="p-3 border border-gray-100 font-medium">{c}</td>
@@ -175,7 +175,7 @@ export default function Page() {
         </div>
 
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900">
-          <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta profesional. Ante molestias oculares, consulta a tu especialista.
+          <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta profesional. Ante molestias oculares, consulta a tu especialista.
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">

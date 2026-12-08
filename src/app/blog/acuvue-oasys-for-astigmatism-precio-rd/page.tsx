@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const PRODUCTOS = [
-    { nombre: 'ACUVUE® OASYS® for Astigmatism 6u', precio: 6250, tipo: 'Quincenal tórico', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', tag: '⭐ Más recomendado' },
+    { nombre: 'ACUVUE® OASYS® for Astigmatism 6u', precio: 6250, tipo: 'Quincenal tórico', slug: 'acuvue-oasys-for-astigmatism-lentes-toricos-dominicana', tag: ' Más recomendado' },
     { nombre: '1-DAY ACUVUE® MOIST® for Astigmatism 30u', precio: 5800, tipo: 'Diario tórico', slug: 'acuvue-moist-for-astigmatism-lentes-toricos-diarios-dominicana', tag: 'Máxima higiene' },
   ]
 
@@ -61,7 +61,7 @@ export default function Page() {
           <span className="text-gray-600">ACUVUE Oasys Astigmatism precio</span>
         </div>
 
-        <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full">💰 Precios · Astigmatismo</span>
+        <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full"> Precios · Astigmatismo</span>
 
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">
           ACUVUE® Oasys® for Astigmatism — Precio en RD 2026
@@ -99,7 +99,7 @@ export default function Page() {
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[['que-es','Qué es el ACUVUE Oasys for Astigmatism'],['oasys-vs-1day','¿Quincenal o diario? Las dos opciones'],['tecnologia','Tecnología BLINK STABILISED®'],['receta','Cómo saber si lo necesitas'],['comparativa','Vs otras marcas tóricas en RD'],['faq','Preguntas frecuentes']].map(([id, label]) => (
               <li key={id}><a href={`#${id}`} className="text-primary-600 hover:underline">{label}</a></li>
@@ -111,7 +111,7 @@ export default function Page() {
           <p>Si tu receta tiene valores de <strong>CYL (cilindro) y AXIS (eje)</strong>, tienes astigmatismo — y necesitas un lente de contacto tórico. El <strong>ACUVUE® Oasys® for Astigmatism</strong> de Johnson & Johnson es uno de los más recomendados a nivel mundial para esta condición. En este artículo encontrarás el precio actual en República Dominicana, las opciones disponibles y todo lo que necesitas para tomar la mejor decisión.</p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm">
-            <p className="font-bold text-amber-800 mb-1">💡 ¿Tienes astigmatismo?</p>
+            <p className="font-bold text-amber-800 mb-1"> ¿Tienes astigmatismo?</p>
             <p className="text-amber-700">Si tu receta tiene los valores <strong>CYL</strong> y <strong>AXIS</strong>, necesitas lentes <strong>tóricos</strong>. Los lentes esféricos normales no corregirán tu visión correctamente. Los lentes tóricos están diseñados para mantenerse estables y orientados correctamente en el ojo.</p>
           </div>
 
@@ -167,7 +167,7 @@ export default function Page() {
               </table>
             </div>
             <div className="bg-gray-50 rounded-xl p-4 mt-4 text-sm">
-              <p className="font-bold text-gray-900 mb-1">💡 ¿Cuál elegir?</p>
+              <p className="font-bold text-gray-900 mb-1"> ¿Cuál elegir?</p>
               <p>Si usas lentes todos los días y quieres un menor costo por día: <strong>ACUVUE Oasys for Astigmatism</strong>. Si usas lentes ocasionalmente o tienes alergias y prefieres máxima higiene: <strong>1-DAY ACUVUE Moist for Astigmatism</strong>.</p>
             </div>
           </section>
@@ -182,7 +182,7 @@ export default function Page() {
                 { titulo: 'Más cómodo que el diseño tradicional', desc: 'Al no requerir zonas gruesas de lastre (balasto), el lente BLINK STABILISED es más delgado y cómodo en zonas clave del párpado.' },
               ].map(({ titulo, desc }, i) => (
                 <div key={i} className="p-4 bg-red-50/30 border border-red-100 rounded-xl">
-                  <p className="font-bold text-gray-900 text-sm mb-1">✓ {titulo}</p>
+                  <p className="font-bold text-gray-900 text-sm mb-1"> {titulo}</p>
                   <p className="text-xs text-gray-600">{desc}</p>
                 </div>
               ))}
@@ -272,7 +272,7 @@ export default function Page() {
         </div>
 
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900">
-          <strong>⚠️ Aviso médico:</strong> Los lentes de contacto tóricos requieren prescripción específica de un optometrista u oftalmólogo. Asegúrate de tener tu receta actualizada antes de comprar.
+          <strong> Aviso médico:</strong> Los lentes de contacto tóricos requieren prescripción específica de un optometrista u oftalmólogo. Asegúrate de tener tu receta actualizada antes de comprar.
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-red-50 to-orange-50 border border-red-100 rounded-2xl p-6 text-center">

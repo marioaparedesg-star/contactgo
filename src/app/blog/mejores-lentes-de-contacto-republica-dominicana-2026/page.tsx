@@ -54,23 +54,23 @@ export default function Page() {
 
       <h2>Los mejores lentes de contacto por categoría (2026)</h2>
 
-      <h3>🥇 Mejor lente diario: 1-DAY ACUVUE Moist</h3>
+      <h3> Mejor lente diario: 1-DAY ACUVUE Moist</h3>
       <p>Ganador indiscutible en la categoría &quot;diarios&quot; para uso general. La tecnología LACREON® ayuda a mantener la comodidad durante el uso diario. Cajas de 30 lentes desde <strong><PrecioVivo slug="1-day-acuvue-moist-lentes-contacto-diarios-dominicana" /></strong>. Ideal si tienes ojos ligeramente sensibles o si viajas mucho — no necesitas cargar solución.</p>
       <p><em>Alternativa premium:</em> Precision1 de Alcon, con tecnología SmartSurface que retiene humedad. Un poco más caro (RD$3,390) pero excelente para uso en aire acondicionado o pantallas.</p>
 
-      <h3>🥇 Mejor lente mensual: Biofinity de CooperVision</h3>
+      <h3> Mejor lente mensual: Biofinity de CooperVision</h3>
       <p>El más recomendado por optómetras dominicanos hace más de 5 años. Material Comfilm (hidrogel de silicona) permite alta transmisión de oxígeno. Duran las 4 semanas completas sin sensación de sequedad. Caja de 6 lentes desde <strong><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></strong>. Muy buen ratio calidad/precio.</p>
       <p><em>Alternativa premium:</em> ACUVUE Oasys, con tecnología HydraLuxe y filtro UV. Un poco más caro (RD$3,500) pero superior en confort para usuarios de pantallas o entornos secos.</p>
 
-      <h3>🥇 Mejor lente para astigmatismo: Biofinity Toric</h3>
+      <h3> Mejor lente para astigmatismo: Biofinity Toric</h3>
       <p>Estabilización óptica excelente gracias a su diseño &quot;Optimized Toric Lens Design&quot;. Cubre graduaciones hasta CYL -2.25 y prácticamente todos los ejes. Mensual, cómodo, se mantiene estable incluso al parpadear o mirar hacia arriba. Caja de 6 desde <strong><PrecioVivo slug="biofinity-toric-lentes-astigmatismo-coopervision-dominicana" /></strong>.</p>
       <p><em>Alternativa premium:</em> ACUVUE Oasys for Astigmatism, con tecnología Blink Stabilized. Superior en actividades dinámicas (correr, deportes).</p>
 
-      <h3>🥇 Mejor lente multifocal (presbicia): Biofinity Multifocal</h3>
+      <h3> Mejor lente multifocal (presbicia): Biofinity Multifocal</h3>
       <p>Diseño de anillos concéntricos con zonas D (dominante) y N (no dominante) que se adapta a distintos estilos visuales. Excelente para presbicia moderada (ADD +1.00 a +2.50). Caja de 6 desde <strong><PrecioVivo slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></strong>.</p>
       <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
 
-      <h3>🥇 Mejor lente de color: AIR OPTIX COLORS</h3>
+      <h3> Mejor lente de color: AIR OPTIX COLORS</h3>
       <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Disponible en versión plano (sin graduación, <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>) o graduado (<strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>). Mensual.</p>
 
       <h2>Ranking según tu tipo de usuario</h2>

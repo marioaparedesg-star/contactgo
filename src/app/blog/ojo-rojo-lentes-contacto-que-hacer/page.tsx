@@ -17,7 +17,7 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"Ojo rojo con lentes de contacto — Causas y qué hac","item":"https://www.contactgo.net/blog/ojo-rojo-lentes-contacto-que-hacer"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Ojo rojo con lentes de contacto — Causas</span></div>
-    <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full">🔴 Salud ocular · Urgencia</span>
+    <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full"> Salud ocular · Urgencia</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Ojo rojo con lentes de contacto — Causas y qué hacer ahora</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
@@ -66,7 +66,7 @@ export default function Page() {
           'Lávate las manos siempre antes de manipular los lentes',
           'Usa gotas lubricantes durante el día si trabajas con pantallas',
           'Nunca uses agua del grifo para limpiar los lentes',
-          'Si tienes alergia estacional, considera pausar los lentes en esa temporada'].map((c,i) => <li key={i} className="flex items-start gap-2"><span className="text-red-400">✓</span>{c}</li>)}
+          'Si tienes alergia estacional, considera pausar los lentes en esa temporada'].map((c,i) => <li key={i} className="flex items-start gap-2"><span className="text-red-400"></span>{c}</li>)}
       </ul>
     </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega 24-72h</h2>

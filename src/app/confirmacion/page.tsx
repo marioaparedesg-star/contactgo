@@ -12,11 +12,11 @@ import GoogleCustomerReviewsOptIn from '@/components/trust/GoogleCustomerReviews
 import { useCartStore } from '@/lib/cart-store'
 
 const PASOS = [
-  { key: 'pendiente',  label: 'Recibido',   icon: '📋' },
-  { key: 'confirmado', label: 'Confirmado', icon: '✅' },
-  { key: 'preparando', label: 'Preparando', icon: '📦' },
-  { key: 'enviado',    label: 'En camino',  icon: '🚚' },
-  { key: 'entregado',  label: 'Entregado',  icon: '🎉' },
+  { key: 'pendiente',  label: 'Recibido',   icon: '' },
+  { key: 'confirmado', label: 'Confirmado', icon: '' },
+  { key: 'preparando', label: 'Preparando', icon: '' },
+  { key: 'enviado',    label: 'En camino',  icon: '' },
+  { key: 'entregado',  label: 'Entregado',  icon: '' },
 ]
 
 function formatRecetaItem(item: any): string {
@@ -32,8 +32,8 @@ function formatRecetaItem(item: any): string {
 
 function ojoLabel(ojo: string | null): string | null {
   if (!ojo) return null
-  if (ojo === 'OD') return '👁 Ojo Derecho'
-  if (ojo === 'OI') return '👁 Ojo Izquierdo'
+  if (ojo === 'OD') return ' Ojo Derecho'
+  if (ojo === 'OI') return ' Ojo Izquierdo'
   return null
 }
 
@@ -193,7 +193,7 @@ function ConfirmacionContent() {
   const tipoDominante = itemDominante ? tipoDeItem(itemDominante) : 'esferico'
   const nombreDominante = itemDominante?.nombre ?? ''
   const entregaInfo = getEntrega(tipoDominante, nombreDominante)
-  const waMsg      = encodeURIComponent(`Hola ContactGo 👋 quiero consultar sobre mi pedido #${pedidoId}`)
+  const waMsg      = encodeURIComponent(`Hola ContactGo  quiero consultar sobre mi pedido #${pedidoId}`)
   const waNumber   = '18096942268'
 
   // ── PAGO DECLINADO ─────────────────────────────────────────────────────────
@@ -210,7 +210,7 @@ function ConfirmacionContent() {
         <div className="space-y-3">
           <Link href={orderId ? `/checkout?reintento=${orderId}` : '/checkout'}
             className="w-full btn-primary flex items-center justify-center gap-2 py-3.5 font-bold">
-            🔄 Reintentar pago
+             Reintentar pago
           </Link>
           <a href={`https://wa.me/${waNumber}?text=${waMsg}`} target="_blank" rel="noopener noreferrer"
             className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl border border-gray-200 text-sm text-gray-600 font-medium hover:bg-gray-50 transition-colors">
@@ -283,7 +283,7 @@ function ConfirmacionContent() {
                 <div key={paso.key} className="flex flex-col items-center gap-2 z-10 flex-1">
                   <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm transition-all shadow-sm
                     ${done ? 'bg-green-500 text-white' : current ? 'bg-white border-2 border-green-500 shadow-green-100' : 'bg-gray-100 text-gray-400'}`}>
-                    {done ? '✓' : paso.icon}
+                    {done ? '' : paso.icon}
                   </div>
                   <p className={`text-[9px] font-bold text-center leading-tight
                     ${current ? 'text-green-600' : done ? 'text-green-400' : 'text-gray-400'}`}>
@@ -308,7 +308,7 @@ function ConfirmacionContent() {
                 const ojolbl = ojoLabel(item.ojo)
                 return (
                   <div key={i} className="flex items-start gap-3 pb-4 border-b border-gray-50 last:border-0 last:pb-0">
-                    <div className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center shrink-0 text-base">👁</div>
+                    <div className="w-10 h-10 bg-teal-50 rounded-xl flex items-center justify-center shrink-0 text-base"></div>
                     <div className="flex-1 min-w-0">
                       <p className="font-bold text-gray-900 text-sm leading-snug">{item.nombre}</p>
                       {ojolbl && (
@@ -345,7 +345,7 @@ function ConfirmacionContent() {
               )}
               <div className="flex justify-between text-sm text-gray-500">
                 <span>Envío</span>
-                <span>{order.envio > 0 ? `RD$${order.envio?.toLocaleString()}` : '🎁 Gratis'}</span>
+                <span>{order.envio > 0 ? `RD$${order.envio?.toLocaleString()}` : ' Gratis'}</span>
               </div>
               <div className="flex justify-between font-black text-gray-900 text-base border-t border-gray-100 pt-2">
                 <span>Total pagado</span>
@@ -376,7 +376,7 @@ function ConfirmacionContent() {
                 ? 'bg-green-100 text-green-700'
                 : 'bg-amber-100 text-amber-700'
             }`}>
-              {order.pago_estado === 'pagado' ? '✓ Aprobado' : '⏳ Procesando...'}
+              {order.pago_estado === 'pagado' ? ' Aprobado' : ' Procesando...'}
             </span>
           </div>
         </div>
@@ -384,7 +384,7 @@ function ConfirmacionContent() {
         {/* Email */}
         {order.cliente_email && (
           <div className="bg-blue-50 border border-blue-100 rounded-2xl p-4 flex items-start gap-3">
-            <span className="text-xl shrink-0">📧</span>
+            <span className="text-xl shrink-0"></span>
             <div>
               <p className="font-bold text-blue-900 text-sm">Confirmación enviada por email</p>
               <p className="text-blue-600 text-xs mt-0.5">
@@ -433,18 +433,18 @@ function ConfirmacionContent() {
           {orderId && (
             <a href={order?.public_token ? `/recibo?token=${order.public_token}` : `/recibo?orden=${orderId}`} target="_blank" rel="noopener noreferrer"
               className="w-full bg-white border-2 border-gray-200 hover:border-gray-300 text-gray-700 font-bold py-3.5 rounded-2xl flex items-center justify-center gap-2 transition-all text-sm">
-              🖨️ Ver comprobante de pago
+               Ver comprobante de pago
             </a>
           )}
           <a href={`https://wa.me/${waNumber}?text=${waMsg}`} target="_blank" rel="noopener noreferrer"
             className="w-full bg-white border-2 border-gray-200 hover:border-gray-300 text-gray-700 font-semibold py-3.5 rounded-2xl flex items-center justify-center gap-2 transition-all text-sm">
             <WhatsAppIcon className="w-4 h-4 text-green-500" /> ¿Preguntas? Escríbenos por WhatsApp
           </a>
-          {/* ⭐ Reseña Google — justo cuando el cliente está más feliz */}
+          {/*  Reseña Google — justo cuando el cliente está más feliz */}
           {order.pago_estado === 'pagado' && (
             <a href="https://g.page/r/Cb-RwE6S9vzgECE/review" target="_blank" rel="noopener noreferrer"
               className="w-full bg-white border-2 border-yellow-300 hover:border-yellow-400 text-gray-800 font-bold py-3.5 rounded-2xl flex items-center justify-center gap-2.5 transition-all text-sm shadow-sm">
-              <span className="text-xl">⭐</span>
+              <span className="text-xl"></span>
               <span>¿Te gustó la experiencia? Déjanos una reseña</span>
             </a>
           )}
@@ -458,7 +458,7 @@ function ConfirmacionContent() {
         {!items.some((i:any) => /soluc/i.test(i.nombre ?? '') || /renu/i.test(i.nombre ?? '') || /opti.free/i.test(i.nombre ?? '') || /prolub/i.test(i.nombre ?? '')) &&
          items.some((i:any) => /acuvue|air optix|biofinity|clariti|proclear|bausch/i.test(i.nombre ?? '')) && (
           <div className="bg-blue-50 border border-blue-200 rounded-2xl p-4">
-            <p className="font-bold text-blue-800 text-sm mb-1">💧 ¿Ya tienes tu solución?</p>
+            <p className="font-bold text-blue-800 text-sm mb-1"> ¿Ya tienes tu solución?</p>
             <p className="text-xs text-blue-600 mb-3">
               Tus lentes necesitan solución multipropósito para limpieza diaria y almacenamiento.
             </p>

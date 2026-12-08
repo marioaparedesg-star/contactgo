@@ -115,7 +115,7 @@ export default function WelcomePopup() {
     if (!codigo) return
     navigator.clipboard.writeText(codigo)
     setCopied(true)
-    toast.success('Código copiado ✓')
+    toast.success('Código copiado ')
     setTimeout(() => setCopied(false), 2000)
   }
 
@@ -198,7 +198,7 @@ export default function WelcomePopup() {
               <Check className="w-8 h-8 text-green-600" strokeWidth={3} />
             </div>
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-1.5">
-              ¡Listo! 🎉
+              ¡Listo! 
             </h2>
             <p className="text-sm text-gray-600 mb-5">
               Te enviamos el código a tu correo. Aquí lo tienes también:

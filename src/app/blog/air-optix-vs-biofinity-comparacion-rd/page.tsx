@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Air Optix plus HydraGlyde?</h2>
       <ul>
-        <li>✅ Usas maquillaje con frecuencia y te preocupa que se adhiera al lente</li>
-        <li>✅ Vives en un ambiente con mucho polvo o contaminación</li>
-        <li>✅ Además te interesa la línea Air Optix Colors — misma familia, fácil de comparar experiencia</li>
+        <li> Usas maquillaje con frecuencia y te preocupa que se adhiera al lente</li>
+        <li> Vives en un ambiente con mucho polvo o contaminación</li>
+        <li> Además te interesa la línea Air Optix Colors — misma familia, fácil de comparar experiencia</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
       <ul>
-        <li>✅ Buscas el lente mensual con más historial y reputación a nivel mundial</li>
-        <li>✅ Priorizas máxima transmisión de oxígeno para uso prolongado (más de 12 horas al día)</li>
-        <li>✅ Te interesa la gama más amplia de versiones (Toric, XR, XR Toric, Multifocal)</li>
+        <li> Buscas el lente mensual con más historial y reputación a nivel mundial</li>
+        <li> Priorizas máxima transmisión de oxígeno para uso prolongado (más de 12 horas al día)</li>
+        <li> Te interesa la gama más amplia de versiones (Toric, XR, XR Toric, Multifocal)</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>

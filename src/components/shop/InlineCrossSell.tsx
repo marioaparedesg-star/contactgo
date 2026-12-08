@@ -37,7 +37,7 @@ export default function InlineCrossSell({ tipo, currentId }: { tipo: string; cur
   const handleAdd = () => {
     addItem(product as any, { cantidad: 1, precio_override: product.precio } as any)
     setAdded(true)
-    toast.success('Solución añadida al carrito ✓')
+    toast.success('Solución añadida al carrito ')
   }
 
   // Mensaje contextual según el tipo de lente
@@ -57,7 +57,7 @@ export default function InlineCrossSell({ tipo, currentId }: { tipo: string; cur
           {product.imagen_url
             ? <Image src={product.imagen_url} alt={product.nombre} width={44} height={44}
                 className="object-contain rounded-xl bg-white border border-gray-100" sizes="44px" unoptimized />
-            : <div className="w-11 h-11 bg-white rounded-xl border border-gray-100 flex items-center justify-center text-lg">💧</div>
+            : <div className="w-11 h-11 bg-white rounded-xl border border-gray-100 flex items-center justify-center text-lg"></div>
           }
         </Link>
         <div className="flex-1 min-w-0">

@@ -7,7 +7,7 @@
 
 /**
  * true si el nombre trae al menos 2 palabras, cada una con 2+ letras.
- * Ej: "María Rodríguez" ✅ · "María" ❌ · "María R" ❌ (apellido de 1 letra) · "Ana María Pérez" ✅
+ * Ej: "María Rodríguez"  · "María"  · "María R"  (apellido de 1 letra) · "Ana María Pérez" 
  */
 export function tieneNombreYApellido(nombre: string | null | undefined): boolean {
   if (!nombre) return false

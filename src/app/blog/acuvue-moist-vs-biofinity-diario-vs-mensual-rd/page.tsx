@@ -68,17 +68,17 @@ export default function Page() {
 
       <h2>¿Cuándo elegir 1-DAY ACUVUE Moist?</h2>
       <ul>
-        <li>✅ Uso ocasional o irregular (no todos los días)</li>
-        <li>✅ Sensibilidad ocular o alergias — el reemplazo diario elimina depósitos y alérgenos acumulados</li>
-        <li>✅ Priorizas simplicidad total: sin limpieza, sin estuche, sin solución</li>
-        <li>✅ Viajas con frecuencia y quieres llevar solo lo necesario</li>
+        <li> Uso ocasional o irregular (no todos los días)</li>
+        <li> Sensibilidad ocular o alergias — el reemplazo diario elimina depósitos y alérgenos acumulados</li>
+        <li> Priorizas simplicidad total: sin limpieza, sin estuche, sin solución</li>
+        <li> Viajas con frecuencia y quieres llevar solo lo necesario</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
       <ul>
-        <li>✅ Usas lentes todos los días, todo el año</li>
-        <li>✅ Buscas el menor costo por mes de uso constante</li>
-        <li>✅ No te molesta la rutina de limpieza nocturna</li>
+        <li> Usas lentes todos los días, todo el año</li>
+        <li> Buscas el menor costo por mes de uso constante</li>
+        <li> No te molesta la rutina de limpieza nocturna</li>
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>

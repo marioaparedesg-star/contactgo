@@ -68,9 +68,9 @@ export default function Page() {
       <h2>Ventajas reales de comprar por WhatsApp en vez de la web</h2>
 
       <ul>
-        <li>✅ <strong>Asesoría humana en tiempo real</strong> — si tienes dudas sobre tu graduación o qué marca elegir, alguien te responde directo</li>
-        <li>✅ <strong>Útil si tu receta es complicada</strong> — graduaciones muy altas, astigmatismo con presbicia, o casos que no encajan claro en el catálogo estándar</li>
-        <li>✅ <strong>No necesitas navegar un catálogo completo</strong> — solo describes lo que necesitas</li>
+        <li> <strong>Asesoría humana en tiempo real</strong> — si tienes dudas sobre tu graduación o qué marca elegir, alguien te responde directo</li>
+        <li> <strong>Útil si tu receta es complicada</strong> — graduaciones muy altas, astigmatismo con presbicia, o casos que no encajan claro en el catálogo estándar</li>
+        <li> <strong>No necesitas navegar un catálogo completo</strong> — solo describes lo que necesitas</li>
       </ul>
 
       <h2>¿Cómo saber si es una tienda confiable?</h2>

@@ -114,7 +114,7 @@ export default function SugeridosPage() {
                       <p className="text-primary-600 font-bold mt-0.5">RD${p.precio?.toLocaleString()}</p>
                     </div>
                     {agregados.includes(p.id) ? (
-                      <span className="text-green-600 text-xs font-semibold bg-green-50 px-3 py-1.5 rounded-xl shrink-0">✓ Agregado</span>
+                      <span className="text-green-600 text-xs font-semibold bg-green-50 px-3 py-1.5 rounded-xl shrink-0"> Agregado</span>
                     ) : (
                       <button onClick={() => agregar(p)}
                         className="bg-teal-500 text-white text-xs font-semibold px-3 py-2 rounded-xl hover:bg-teal-600 transition-colors shrink-0">

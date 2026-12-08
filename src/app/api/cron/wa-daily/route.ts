@@ -278,17 +278,17 @@ export async function GET(req: NextRequest) {
           sugerenciaHtml = `
             <p style="color:#374151;font-size:14px">Complementa tus lentes con:</p>
             <ul style="color:#374151;font-size:14px;padding-left:20px">
-              <li>💧 <strong>Opti-Free Puremoist</strong> (solución) — RD$650</li>
-              <li>👁️ <strong>Refresh Tears</strong> (gotas) — RD$800</li>
+              <li> <strong>Opti-Free Puremoist</strong> (solución) — RD$650</li>
+              <li> <strong>Refresh Tears</strong> (gotas) — RD$800</li>
             </ul>
             <p style="color:#374151;font-size:14px">Mantén tus lentes limpios y tus ojos frescos todo el día.</p>`
         } else if (!tieneSolucion) {
           sugerenciaHtml = `
-            <p style="color:#374151;font-size:14px">💧 Notamos que no llevaste solución de limpieza.</p>
+            <p style="color:#374151;font-size:14px"> Notamos que no llevaste solución de limpieza.</p>
             <p style="color:#374151;font-size:14px"><strong>Opti-Free Puremoist</strong> (RD$650) protege tus lentes y prolonga su vida útil.</p>`
         } else {
           sugerenciaHtml = `
-            <p style="color:#374151;font-size:14px">👁️ Notamos que no llevaste gotas lubricantes.</p>
+            <p style="color:#374151;font-size:14px"> Notamos que no llevaste gotas lubricantes.</p>
             <p style="color:#374151;font-size:14px"><strong>Refresh Tears</strong> (RD$800) alivia la sequedad al usar lentes todo el día.</p>`
         }
 
@@ -302,7 +302,7 @@ export async function GET(req: NextRequest) {
     <p style="color:white;font-weight:900;font-size:20px;margin:0">ContactGo</p>
   </div>
   <div style="background:#f9fafb;padding:24px;border-radius:0 0 12px 12px">
-    <h2 style="color:#111;font-size:18px">¡Hola, ${nombre}! 👋</h2>
+    <h2 style="color:#111;font-size:18px">¡Hola, ${nombre}! </h2>
     <p style="color:#374151;font-size:14px">
       Ya pasaron 2 semanas desde tu pedido <strong>${o.numero_orden}</strong>.
       Esperamos que estés disfrutando tus lentes.
@@ -310,7 +310,7 @@ export async function GET(req: NextRequest) {
     ${sugerenciaHtml}
     <a href="https://www.contactgo.net?cupon=COMPLETO10"
       style="display:block;background:#01B2B7;color:white;font-weight:700;padding:14px 24px;border-radius:10px;text-align:center;text-decoration:none;font-size:15px;margin:20px 0">
-      🎁 10% OFF con el código COMPLETO10
+       10% OFF con el código COMPLETO10
     </a>
     <p style="color:#9ca3af;font-size:12px;text-align:center">
       ¿Alguna pregunta? Escríbenos por WhatsApp: +1 809 694-2268<br>
@@ -410,9 +410,9 @@ export async function GET(req: NextRequest) {
     type TipoPrincipal = 'torico' | 'multifocal' | 'color' | 'esferico'
 
     function notaAplicacion(tipo: TipoPrincipal): string {
-      if (tipo === 'torico') return `<li>🔄 Si tu lente es tórico, puede experimentar pequeños movimientos al parpadear los primeros días. Si la visión permanece borrosa o inestable más allá de la adaptación inicial, retira el lente y escríbenos para orientarte.</li>`
-      if (tipo === 'multifocal') return `<li>👓 Los multifocales necesitan un poco más de paciencia: tu cerebro tarda entre unos días y 2 semanas en acostumbrarse a ver de cerca y lejos con el mismo lente.</li>`
-      if (tipo === 'color') return `<li>🎨 Nunca compartas tus lentes de color con nadie, aunque sean "de un solo uso estético" — es la misma regla de higiene que un lente graduado.</li>`
+      if (tipo === 'torico') return `<li> Si tu lente es tórico, puede experimentar pequeños movimientos al parpadear los primeros días. Si la visión permanece borrosa o inestable más allá de la adaptación inicial, retira el lente y escríbenos para orientarte.</li>`
+      if (tipo === 'multifocal') return `<li> Los multifocales necesitan un poco más de paciencia: tu cerebro tarda entre unos días y 2 semanas en acostumbrarse a ver de cerca y lejos con el mismo lente.</li>`
+      if (tipo === 'color') return `<li> Nunca compartas tus lentes de color con nadie, aunque sean "de un solo uso estético" — es la misma regla de higiene que un lente graduado.</li>`
       return ''
     }
     function notaAlerta(tipo: TipoPrincipal): string {
@@ -426,15 +426,15 @@ export async function GET(req: NextRequest) {
         dias: 3, campo: 'educativo_dia3_enviado' as const,
         asunto: 'Cómo poner y quitar tus lentes correctamente',
         contenido: (nombre: string, tipo: TipoPrincipal) => `
-          <h2 style="color:#111;font-size:18px">¡Hola, ${nombre}! 👋</h2>
+          <h2 style="color:#111;font-size:18px">¡Hola, ${nombre}! </h2>
           <p style="color:#374151;font-size:14px">Aquí tienes lo básico para empezar bien con tus lentes de contacto:</p>
           <ul style="color:#374151;font-size:14px;padding-left:20px;line-height:1.8">
-            <li>✅ Lávate y sécate bien las manos antes de tocarlos</li>
-            <li>✅ Revisa que el lente no esté al revés — el borde debe verse liso, no volteado</li>
-            <li>✅ Colócatelo mirando hacia arriba, apoyando el párpado inferior</li>
-            <li>✅ Si sientes molestia los primeros 1-2 días, es normal (período de adaptación)</li>
+            <li> Lávate y sécate bien las manos antes de tocarlos</li>
+            <li> Revisa que el lente no esté al revés — el borde debe verse liso, no volteado</li>
+            <li> Colócatelo mirando hacia arriba, apoyando el párpado inferior</li>
+            <li> Si sientes molestia los primeros 1-2 días, es normal (período de adaptación)</li>
             ${notaAplicacion(tipo)}
-            <li>⚠️ Nunca uses agua del grifo ni saliva — solo solución para lentes de contacto</li>
+            <li> Nunca uses agua del grifo ni saliva — solo solución para lentes de contacto</li>
           </ul>
           <p style="color:#374151;font-size:14px">Si algo no se siente bien, no fuerces el lente — quítatelo y escríbenos por WhatsApp.</p>`,
       },
@@ -442,32 +442,32 @@ export async function GET(req: NextRequest) {
         dias: 7, campo: 'educativo_dia7_enviado' as const,
         asunto: (esDiario: boolean) => esDiario ? 'Un tip importante sobre tus lentes diarios' : 'El error más común con el estuche de tus lentes',
         contenido: (nombre: string, _tipo: TipoPrincipal, esDiario: boolean) => esDiario ? `
-          <h2 style="color:#111;font-size:18px">${nombre}, un recordatorio rápido 🗓️</h2>
+          <h2 style="color:#111;font-size:18px">${nombre}, un recordatorio rápido </h2>
           <p style="color:#374151;font-size:14px">Tus lentes son de reemplazo diario — eso significa:</p>
           <ul style="color:#374151;font-size:14px;padding-left:20px;line-height:1.8">
-            <li>✅ Se usan una sola vez y se descartan al final del día — no los reutilices ni los guardes en solución para el día siguiente</li>
-            <li>✅ No necesitas estuche ni solución de limpieza para este producto</li>
-            <li>⚠️ Reusar un lente diario aumenta muchísimo el riesgo de infección — el material no está diseñado para limpiarse y durar más de un día</li>
+            <li> Se usan una sola vez y se descartan al final del día — no los reutilices ni los guardes en solución para el día siguiente</li>
+            <li> No necesitas estuche ni solución de limpieza para este producto</li>
+            <li> Reusar un lente diario aumenta muchísimo el riesgo de infección — el material no está diseñado para limpiarse y durar más de un día</li>
           </ul>` : `
-          <h2 style="color:#111;font-size:18px">${nombre}, hablemos de tu estuche 🧴</h2>
+          <h2 style="color:#111;font-size:18px">${nombre}, hablemos de tu estuche </h2>
           <p style="color:#374151;font-size:14px">Un estuche mal cuidado puede aumentar el riesgo de infecciones oculares. La recomendación es reemplazarlo cada 3-6 meses:</p>
           <ul style="color:#374151;font-size:14px;padding-left:20px;line-height:1.8">
-            <li>✅ Cambia la solución del estuche cada vez que lo uses — nunca "rellenes" la de ayer</li>
-            <li>✅ Enjuaga el estuche con solución (no agua) y déjalo secar boca abajo al aire</li>
-            <li>✅ Cambia el estuche completo cada 3-6 meses</li>
+            <li> Cambia la solución del estuche cada vez que lo uses — nunca "rellenes" la de ayer</li>
+            <li> Enjuaga el estuche con solución (no agua) y déjalo secar boca abajo al aire</li>
+            <li> Cambia el estuche completo cada 3-6 meses</li>
           </ul>`,
       },
       {
         dias: 14, campo: 'educativo_dia14_enviado' as const,
         asunto: '¿Cuándo debes ver a un optometrista?',
         contenido: (nombre: string, tipo: TipoPrincipal) => `
-          <h2 style="color:#111;font-size:18px">${nombre}, esto es importante 👀</h2>
+          <h2 style="color:#111;font-size:18px">${nombre}, esto es importante </h2>
           <p style="color:#374151;font-size:14px">ContactGo no reemplaza a tu optometrista. Consulta a un profesional si notas:</p>
           <ul style="color:#374151;font-size:14px;padding-left:20px;line-height:1.8">
-            <li>🔴 Ojo rojo que no mejora en 24 horas</li>
-            <li>🔴 Dolor (no solo molestia leve de adaptación)</li>
-            <li>🔴 Visión borrosa que no se corrige parpadeando</li>
-            <li>🔴 Sensibilidad fuerte a la luz o secreción inusual</li>
+            <li> Ojo rojo que no mejora en 24 horas</li>
+            <li> Dolor (no solo molestia leve de adaptación)</li>
+            <li> Visión borrosa que no se corrige parpadeando</li>
+            <li> Sensibilidad fuerte a la luz o secreción inusual</li>
           </ul>
           ${notaAlerta(tipo)}
           <p style="color:#374151;font-size:14px">Ante cualquiera de estas señales, quítate el lente y acude a un oftalmólogo u optometrista — no esperes a que pase solo.</p>`,
@@ -476,10 +476,10 @@ export async function GET(req: NextRequest) {
         dias: 25, campo: 'educativo_dia25_enviado' as const,
         asunto: '¿Cómo va tu adaptación?',
         contenido: (nombre: string, tipo: TipoPrincipal) => `
-          <h2 style="color:#111;font-size:18px">${nombre}, ya llevas un tiempo con tus lentes 👁️</h2>
+          <h2 style="color:#111;font-size:18px">${nombre}, ya llevas un tiempo con tus lentes </h2>
           <p style="color:#374151;font-size:14px">La comodidad y la calidad visual deben mantenerse dentro de lo esperado para tu adaptación. No ignores molestias persistentes ni intentes acostumbrarte al dolor.</p>
           <p style="color:#374151;font-size:14px">Si notas molestias persistentes, enrojecimiento o cambios en la visión, retira los lentes y consulta con tu profesional de salud visual. ContactGo puede ayudarte con dudas sobre tu pedido, pero no sustituye una evaluación clínica.</p>
-          <p style="color:#374151;font-size:14px">Si todo va bien, ¡nos alegra mucho! Solo queríamos saber cómo te ha ido. 😊</p>`,
+          <p style="color:#374151;font-size:14px">Si todo va bien, ¡nos alegra mucho! Solo queríamos saber cómo te ha ido. </p>`,
       },
     ]
 

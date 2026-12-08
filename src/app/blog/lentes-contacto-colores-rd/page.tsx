@@ -42,15 +42,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 5 min lectura</span>
+          <span> 5 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#marcas" className="text-primary-600 hover:underline text-sm">Marcas disponibles en RD</a></li>
             <li key="1"><a href="#sin-graduacion" className="text-primary-600 hover:underline text-sm">Lentes de color sin graduación</a></li>
@@ -106,7 +106,7 @@ export default function Page() {
               { piel: 'Piel clara', colores: 'Amethyst, Brilliant Blue, True Sapphire — colores más dramáticos y vibrantes' },
             ].map(p => (
               <div key={p.piel} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl mb-2">
-                <span className="text-xl">🎨</span>
+                <span className="text-xl"></span>
                 <div>
                   <p className="font-semibold text-sm text-gray-900">{p.piel}</p>
                   <p className="text-xs text-gray-600">{p.colores}</p>
@@ -116,7 +116,7 @@ export default function Page() {
           </div>
 
           <div className="bg-amber-50 border border-amber-100 rounded-2xl p-5">
-            <h3 className="font-bold text-amber-900 mb-2">⚠️ Importante sobre seguridad</h3>
+            <h3 className="font-bold text-amber-900 mb-2"> Importante sobre seguridad</h3>
             <p className="text-sm text-amber-800">Nunca compres lentes de colores en farmacias, accesorios o vendedores ambulantes. Los lentes sin certificación médica pueden causar infecciones graves o daño corneal permanente. En ContactGo todos los lentes son certificados y certificados.</p>
           </div>
 
@@ -163,7 +163,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
 
         <section id="faq">

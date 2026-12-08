@@ -284,7 +284,7 @@ export async function POST(
         .join('\n')
       await enviarWAManual(
         ADMIN_PHONE,
-        { type: 'text', text: { body: `🛒 *Venta WhatsApp completada*\n\nPedido: *${orderNum}*\nCliente: ${nombre}\nTel: ${tel}\n\n${resumen}\n\nTotal: *RD${Number(link.total).toLocaleString('es-DO')}*\n\n🔗 Ya puedes enviarle el link de pago AZUL.` } }
+        { type: 'text', text: { body: ` *Venta WhatsApp completada*\n\nPedido: *${orderNum}*\nCliente: ${nombre}\nTel: ${tel}\n\n${resumen}\n\nTotal: *RD${Number(link.total).toLocaleString('es-DO')}*\n\n Ya puedes enviarle el link de pago AZUL.` } }
       )
     } catch (waErr: any) {
       console.error('[venta-wa] WA admin notify error:', waErr?.message)

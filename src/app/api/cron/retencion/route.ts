@@ -94,7 +94,7 @@ export async function GET(req: NextRequest) {
             from: FROM, to: email,
             subject: `${nombre}, te extrañamos`,
             html: wrap('Te extrañamos', `
-              <h2 style="color:#111827;font-size:18px;margin:0 0 12px">¡Hola, ${nombre}! 👋</h2>
+              <h2 style="color:#111827;font-size:18px;margin:0 0 12px">¡Hola, ${nombre}! </h2>
               <p style="color:#4b5563;font-size:14px;line-height:1.6">Hace un tiempo que no nos visitas. Si ya se te acabaron tus lentes de contacto, o simplemente se te pasó reponerlos, aquí seguimos — con tus marcas certificadas de siempre.</p>
               <p style="color:#4b5563;font-size:14px;line-height:1.6">Como agradecimiento por volver, usa este código en tu próxima compra:</p>
               <div style="background:#f0fdfa;border:2px dashed #01B2B7;border-radius:12px;padding:16px;text-align:center;margin:16px 0">
@@ -139,7 +139,7 @@ export async function GET(req: NextRequest) {
         from: FROM, to: sub.cliente_email,
         subject: dias === 'hoy' ? `${nombre}, es hora de reponer tus lentes` : `${nombre}, en ${dias} días necesitarás tus próximos lentes`,
         html: wrap('Recordatorio de recompra', `
-          <h2 style="color:#111827;font-size:18px;margin:0 0 12px">¡Hola, ${nombre}! 👋</h2>
+          <h2 style="color:#111827;font-size:18px;margin:0 0 12px">¡Hola, ${nombre}! </h2>
           <p style="color:#4b5563;font-size:14px;line-height:1.6">${mensaje}</p>
           <p style="color:#4b5563;font-size:14px;line-height:1.6">Pide ahora y evita quedarte sin ellos justo cuando más los necesitas.</p>`,
           'Reponer mis lentes →', 'https://www.contactgo.net/cuenta', sub.cliente_email),
@@ -228,7 +228,7 @@ export async function GET(req: NextRequest) {
           from: FROM, to: o.cliente_email,
           subject: `${nombre}, ¿tienes dudas sobre tus lentes?`,
           html: wrap('¿Necesitas ayuda?', `
-            <h2 style="color:#111827;font-size:18px;margin:0 0 12px">¡Hola, ${nombre}! 👋</h2>
+            <h2 style="color:#111827;font-size:18px;margin:0 0 12px">¡Hola, ${nombre}! </h2>
             <p style="color:#4b5563;font-size:14px;line-height:1.6">No todo tiene que ser una venta — solo queríamos preguntarte cómo te ha ido:</p>
             <ul style="color:#4b5563;font-size:14px;padding-left:20px;line-height:1.9">
               <li>¿No sabes qué lente comprar la próxima vez?</li>

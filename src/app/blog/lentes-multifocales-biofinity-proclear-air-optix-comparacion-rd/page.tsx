@@ -66,21 +66,21 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Proclear Multifocal Toric?</h2>
       <ul>
-        <li>✅ Tienes presbicia y astigmatismo y necesitas corregir ambas condiciones</li>
-        <li>✅ Además tienes tendencia a resequedad ocular — PC Technology fue diseñada para eso</li>
-        <li>✅ Necesitas corregir astigmatismo Y presbicia a la vez (única con versión tórica)</li>
+        <li> Tienes presbicia y astigmatismo y necesitas corregir ambas condiciones</li>
+        <li> Además tienes tendencia a resequedad ocular — PC Technology fue diseñada para eso</li>
+        <li> Necesitas corregir astigmatismo Y presbicia a la vez (única con versión tórica)</li>
       </ul>
 
       <h2>¿Cuándo elegir Air Optix HydraGlyde Multifocal?</h2>
       <ul>
-        <li>✅ Usas maquillaje con frecuencia o vives en ambiente con polvo — SmartShield ayuda a repeler depósitos</li>
-        <li>✅ Buscas un punto medio de precio entre las otras dos opciones</li>
+        <li> Usas maquillaje con frecuencia o vives en ambiente con polvo — SmartShield ayuda a repeler depósitos</li>
+        <li> Buscas un punto medio de precio entre las otras dos opciones</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity Multifocal?</h2>
       <ul>
-        <li>✅ Pasas muchas horas al día con los lentes puestos y priorizas máxima transmisión de oxígeno</li>
-        <li>✅ Ya usas Biofinity en su versión esférica o tórica y quieres mantener consistencia de marca</li>
+        <li> Pasas muchas horas al día con los lentes puestos y priorizas máxima transmisión de oxígeno</li>
+        <li> Ya usas Biofinity en su versión esférica o tórica y quieres mantener consistencia de marca</li>
       </ul>
 
       <h2>Un dato importante sobre graduaciones altas</h2>

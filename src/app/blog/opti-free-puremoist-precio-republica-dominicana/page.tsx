@@ -47,15 +47,15 @@ export default function Page() {
           <span className="text-gray-600">Opti-Free® Puremoist precio en República</span>
         </div>
 
-        <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">💰 Precios 2026</span>
+        <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full"> Precios 2026</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Opti-Free® Puremoist precio en República Dominicana 2026</h1>
 
         <div className="flex items-center gap-3 mb-5 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios actualizados diciembre 2026 · Entrega en toda RD · ⏱ 6 min</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Precios actualizados diciembre 2026 · Entrega en toda RD ·  6 min</p></div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#precios" className="text-primary-600 hover:underline">Precios en RD</a></li>
             <li key="1"><a href="#que-es" className="text-primary-600 hover:underline">¿Para qué sirve el Opti-Free?</a></li>

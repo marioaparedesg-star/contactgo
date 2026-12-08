@@ -85,14 +85,14 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 Actualizado: diciembre 2026</span>
+          <span> Actualizado: diciembre 2026</span>
           <span>·</span>
-          <span>⏱ 7 min lectura</span>
+          <span> 7 min lectura</span>
         </div>
 
         {/* TOC */}
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[
               ['diferencias', 'Diferencias fundamentales'],
@@ -128,15 +128,15 @@ export default function Page() {
                 <tbody>
                   {[
                     ['Duración', '1 día (se descartan)', '30 días de uso'],
-                    ['Limpieza necesaria', '❌ No', '✅ Sí, cada noche'],
-                    ['Necesita solución', '❌ No', '✅ Sí (costo variable según presentación y uso)'],
-                    ['Necesita estuche', '❌ No', '✅ Sí'],
-                    ['Higiene', '⭐⭐⭐⭐⭐ Máxima', '⭐⭐⭐⭐ Muy buena'],
+                    ['Limpieza necesaria', ' No', ' Sí, cada noche'],
+                    ['Necesita solución', ' No', ' Sí (costo variable según presentación y uso)'],
+                    ['Necesita estuche', ' No', ' Sí'],
+                    ['Higiene', ' Máxima', ' Muy buena'],
                     ['Coste/caja', 'RD$3,390–3,500 (30u)', 'RD$3,650–4,261 (6u esféricos)'],
                     ['Coste anual estimado', 'RD$81,360–84,000', 'RD$14,600–17,044 (sin solución)'],
-                    ['Ideal para alergias', '✅ Muy recomendado', '⚠️ Aceptable'],
-                    ['Para ojos secos', '✅ Buena opción', '✅ Silicona hidrogel buena'],
-                    ['Para uso ocasional', '⭐⭐⭐⭐⭐ Perfecto', '⚠️ Sale más caro por uso'],
+                    ['Ideal para alergias', ' Muy recomendado', ' Aceptable'],
+                    ['Para ojos secos', ' Buena opción', ' Silicona hidrogel buena'],
+                    ['Para uso ocasional', ' Perfecto', ' Sale más caro por uso'],
                   ].map(([car, dia, men], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{car}</td>
@@ -194,7 +194,7 @@ export default function Page() {
             </div>
 
             <div className="mt-5 bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm">
-              <p className="font-bold text-amber-800 mb-2">💰 Coste anual estimado para 2 ojos:</p>
+              <p className="font-bold text-amber-800 mb-2"> Coste anual estimado para 2 ojos:</p>
               <div className="space-y-1.5 text-amber-700">
                 <p><strong>Diarios</strong> (1-DAY ACUVUE Moist): 24 cajas × RD$3,500 = <strong>~RD$84,000/año</strong></p>
                 <p><strong>Mensuales</strong> (Biofinity): unas 4 cajas × RD$3,650 = <strong>~RD$14,600/año en lentes</strong>, más la solución de mantenimiento.</p>
@@ -217,7 +217,7 @@ export default function Page() {
                 'Personas que buscan la máxima comodidad sin mantenimiento',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2">
-                  <span className="text-green-500">✓</span>
+                  <span className="text-green-500"></span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -238,7 +238,7 @@ export default function Page() {
                   'Practicas natación o deportes acuáticos frecuentemente',
                   'Tu presupuesto lo permite y prefieres la opción más higiénica',
                 ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2"><span>✅</span>{item}</li>
+                  <li key={i} className="flex items-start gap-2"><span></span>{item}</li>
                 ))}
               </ul>
               <div className="mt-4 grid gap-2">
@@ -267,7 +267,7 @@ export default function Page() {
                   'Quieres la opción de silicona hidrogel premium (Biofinity, Air Optix, ULTRA)',
                   'Tu gradación es alta o tienes parámetros poco comunes (mayor disponibilidad en mensuales)',
                 ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2"><span>✅</span>{item}</li>
+                  <li key={i} className="flex items-start gap-2"><span></span>{item}</li>
                 ))}
               </ul>
               <div className="mt-4 grid gap-2">

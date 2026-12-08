@@ -17,11 +17,11 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"¿Cuántas horas al día puedo usar lentes de contact","item":"https://www.contactgo.net/blog/cuantas-horas-usar-lentes-contacto"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">¿Cuántas horas al día puedo usar lentes </span></div>
-    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">⏱️ Uso diario · Salud ocular</span>
+    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full"> Uso diario · Salud ocular</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">¿Cuántas horas al día puedo usar lentes de contacto? Guía completa</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 8 min · Junio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  8 min · Junio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>Una de las preguntas más frecuentes entre usuarios de lentes de contacto: <strong>¿cuántas horas al día puedo llevarlos puestos?</strong> La respuesta depende del tipo de lente, del material y de tus ojos. Esta guía te da los límites reales y cómo maximizar la comodidad dentro de ellos.</p>
@@ -46,25 +46,25 @@ export default function Page() {
             </tbody>
           </table></div>
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
-            <p className="font-bold text-blue-800 mb-1">📌 La regla de oro</p>
+            <p className="font-bold text-blue-800 mb-1"> La regla de oro</p>
             <p className="text-blue-700">El máximo no es el objetivo — es el límite. Lo ideal es usar los lentes el tiempo necesario y quitártelos cuando ya no los necesites. Tu córnea agradece el descanso.</p>
           </div>
         </section>
         <section id="señales">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Señales de que debes quitarte los lentes</h2>
           <ul className="space-y-2 text-sm">
-            {['Ojos rojos o enrojecimiento que empeora','Sensación de ardor o picazón','Visión borrosa que no mejora al parpadear','Sensación de cuerpo extraño','Molestia al mirar hacia la luz','Exceso de lagrimeo (el ojo está pidiendo descanso)'].map((s,i) => <li key={i} className="flex items-start gap-2 p-2 bg-red-50 rounded-lg"><span className="text-red-500">⚠️</span>{s}</li>)}
+            {['Ojos rojos o enrojecimiento que empeora','Sensación de ardor o picazón','Visión borrosa que no mejora al parpadear','Sensación de cuerpo extraño','Molestia al mirar hacia la luz','Exceso de lagrimeo (el ojo está pidiendo descanso)'].map((s,i) => <li key={i} className="flex items-start gap-2 p-2 bg-red-50 rounded-lg"><span className="text-red-500"></span>{s}</li>)}
           </ul>
           <p className="mt-3 text-sm">Si experimentas cualquiera de estas señales: <strong>quítate los lentes inmediatamente</strong> y descansa el ojo. Si persisten, consulta a tu optometrista.</p>
         </section>
         <section id="extender">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Cómo extender el tiempo de uso cómodamente</h2>
           <ul className="space-y-2 text-sm">
-            {['Usa lentes de silicona hidrogel premium (mayor oxígeno y hidratación)','Aplica gotas lubricantes compatibles 2-3 veces al día','Reduce el tiempo en ambientes con AC o calefacción muy secos','Descansa al menos 1-2 horas sin lentes al final del día antes de dormir','Mantén los lentes bien limpios — los depósitos reducen la comodidad','Si trabajas con pantallas, aplica la regla 20-20-20'].map((c,i) => <li key={i} className="flex items-start gap-2"><span className="text-blue-500 font-bold">✓</span>{c}</li>)}
+            {['Usa lentes de silicona hidrogel premium (mayor oxígeno y hidratación)','Aplica gotas lubricantes compatibles 2-3 veces al día','Reduce el tiempo en ambientes con AC o calefacción muy secos','Descansa al menos 1-2 horas sin lentes al final del día antes de dormir','Mantén los lentes bien limpios — los depósitos reducen la comodidad','Si trabajas con pantallas, aplica la regla 20-20-20'].map((c,i) => <li key={i} className="flex items-start gap-2"><span className="text-blue-500 font-bold"></span>{c}</li>)}
           </ul>
         </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega según tipo de lente</h2>
-        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE® Oasys® 6u</p><p className="text-xs text-gray-500">⭐ Hasta 16h · HYDRACLEAR Plus</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
+        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE® Oasys® 6u</p><p className="text-xs text-gray-500"> Hasta 16h · HYDRACLEAR Plus</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix® HydraGlyde® 6u</p><p className="text-xs text-gray-500">Hasta 16h · HydraGlyde</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></span></Link>
             <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Advanced</p><p className="text-xs text-gray-500">Gotas para uso prolongado</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="biofinity-lentes-contacto-mensuales-coopervision-dominicana" /></span></Link></div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
@@ -78,7 +78,7 @@ export default function Page() {
             <Link href="/blog/lentes-contacto-computadora-pantallas" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Lentes para trabajar con pantallas</p><p className="text-xs text-gray-500 mt-0.5">Consejos para usuarios intensivos</p></Link></div>
     </div>
     <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Verificado · Equipo ContactGo · Junio 2026</p></div>
-    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Consulta a tu especialista ante cualquier duda sobre salud visual.</div>
+    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Consulta a tu especialista ante cualquier duda sobre salud visual.</div>
     <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
       <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana con entrega según el tipo de lente</h3>
       <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL</p>

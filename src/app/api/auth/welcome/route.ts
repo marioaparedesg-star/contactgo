@@ -21,14 +21,14 @@ export async function POST(req: NextRequest) {
 
   <!-- Header -->
   <tr><td style="background:linear-gradient(135deg,#002455,#001F4A);border-radius:20px 20px 0 0;padding:40px;text-align:center;">
-    <div style="font-size:48px;margin-bottom:16px;">👁️</div>
+    <div style="font-size:48px;margin-bottom:16px;"></div>
     <h1 style="color:white;font-size:26px;font-weight:900;margin:0 0 8px;">¡Bienvenido a ContactGo!</h1>
     <p style="color:rgba(255,255,255,0.85);font-size:14px;margin:0;">La tienda especializada en lentes de contacto de RD</p>
   </td></tr>
 
   <!-- Body -->
   <tr><td style="background:white;padding:36px;">
-    <p style="color:#374151;font-size:16px;margin:0 0 20px;font-weight:600;">Hola ${firstName} 👋</p>
+    <p style="color:#374151;font-size:16px;margin:0 0 20px;font-weight:600;">Hola ${firstName} </p>
     <p style="color:#4b5563;font-size:14px;line-height:1.7;margin:0 0 28px;">
       Tu cuenta está lista. Ahora puedes comprar lentes de contacto de marcas reconocidas a través de canales de distribución autorizados,
       con entrega a domicilio en toda República Dominicana.
@@ -37,10 +37,10 @@ export async function POST(req: NextRequest) {
     <!-- Beneficios -->
     <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:28px;">
       ${[
-        ['🚚','Entrega según producto','Plazo estimado según tipo de lente y destino'],
-        ['🔒','Pago con tarjeta','Tarjetas de crédito y débito procesadas por AZUL'],
-        ['✅','Productos auténticos','Marcas reconocidas y canales autorizados'],
-        ['↩️','7 días para devoluciones','Aplica a productos sellados, sin abrir y en su empaque original'],
+        ['','Entrega según producto','Plazo estimado según tipo de lente y destino'],
+        ['','Pago con tarjeta','Tarjetas de crédito y débito procesadas por AZUL'],
+        ['','Productos auténticos','Marcas reconocidas y canales autorizados'],
+        ['↩','7 días para devoluciones','Aplica a productos sellados, sin abrir y en su empaque original'],
       ].map(([icon, title, desc]) => `
         <tr><td style="padding:10px 0;border-bottom:1px solid #f3f4f6;">
           <table><tr>

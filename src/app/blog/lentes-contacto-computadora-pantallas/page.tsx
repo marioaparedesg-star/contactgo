@@ -17,11 +17,11 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"Lentes de contacto para trabajar con computadora y","item":"https://www.contactgo.net/blog/lentes-contacto-computadora-pantallas"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Lentes de contacto para trabajar con com</span></div>
-    <span className="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">💻 Pantallas · Fatiga ocular</span>
+    <span className="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full"> Pantallas · Fatiga ocular</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto para trabajar con computadora y pantallas — Guía 2026</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 8 min · Junio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  8 min · Junio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>Si trabajas muchas horas frente a una computadora, tablet o celular en República Dominicana, probablemente conoces la sensación: ojos secos, visión borrosa al final del día, fatiga ocular. El <strong>síndrome visual informático</strong> es real — y el lente de contacto correcto hace una diferencia enorme.</p>
@@ -29,7 +29,7 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Por qué las pantallas afectan los ojos con lentes</h2>
           <p>Al mirar pantallas, parpadeamos menos de lo normal: en reposo parpadeamos ~15 veces por minuto, pero frente a pantallas esa cifra cae a 5-7 veces. Cada parpadeo distribuye la película lagrimal. Menos parpadeos = más evaporación de lágrimas = ojo seco. Con lentes de contacto el problema se amplifica.</p>
           <div className="bg-indigo-50 border border-indigo-100 rounded-xl p-4 mt-4 text-sm">
-            <p className="font-bold text-indigo-800 mb-1">📊 La regla 20-20-20</p>
+            <p className="font-bold text-indigo-800 mb-1"> La regla 20-20-20</p>
             <p className="text-indigo-700">Cada 20 minutos, mira algo a 20 pies (~6 metros) de distancia durante 20 segundos. Esto reduce la fatiga ocular digital independientemente del tipo de lente que uses.</p>
           </div>
         </section>
@@ -37,7 +37,7 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Los mejores lentes para trabajo con pantallas en RD</h2>
           <div className="space-y-3">
             {[
-              { pos: 1, nombre: 'ACUVUE® Oasys®', por: 'HYDRACLEAR Plus incorpora un agente humectante que imita las lágrimas. El favorito de quienes trabajan con pantallas 8h+.', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', badge: '⭐ Más recomendado para pantallas' },
+              { pos: 1, nombre: 'ACUVUE® Oasys®', por: 'HYDRACLEAR Plus incorpora un agente humectante que imita las lágrimas. El favorito de quienes trabajan con pantallas 8h+.', precio: 'RD$3,500', slug: 'acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana', badge: ' Más recomendado para pantallas' },
               { pos: 2, nombre: 'Air Optix® plus HydraGlyde®', por: 'HydraGlyde en la superficie mantiene hidratación estable durante 16h de uso. SmartShield evita depósitos.', precio: 'RD$3,818', slug: 'air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana', badge: 'Hidratación prolongada' },
               { pos: 3, nombre: 'Bausch+Lomb ULTRA®', por: 'MoistureSeal retiene el 95% de humedad inicial. Especialmente bueno para ambientes secos con AC.', precio: 'RD$3,750', slug: 'bausch-lomb-ultra-lentes-contacto-mensuales-dominicana', badge: 'Para AC intenso' },
               { pos: 4, nombre: 'Biofinity®', por: 'Aquaform retiene agua naturalmente. Alto Dk/t (160) para uso prolongado sin fatiga ocular.', precio: 'RD$3,650', slug: 'biofinity-lentes-contacto-mensuales-coopervision-dominicana', badge: 'Alto oxígeno' },
@@ -65,7 +65,7 @@ export default function Page() {
           </ol>
         </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega 24-72h</h2>
-        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE® Oasys® 6u</p><p className="text-xs text-gray-500">⭐ El favorito para pantallas</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
+        <div className="space-y-2">            <Link href="/producto/acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">ACUVUE® Oasys® 6u</p><p className="text-xs text-gray-500"> El favorito para pantallas</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="acuvue-oasys-hydraclear-plus-lentes-contacto-quincenal-dominicana" /></span></Link>
             <Link href="/producto/air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Air Optix® HydraGlyde® 6u</p><p className="text-xs text-gray-500">Hidratación 16h</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3"><PrecioVivo slug="air-optix-plus-hydraglyde-lentes-contacto-mensuales-dominicana" /></span></Link>
             <Link href="/catalogo" className="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:border-primary-200 hover:bg-teal-50/20 transition-all group"><div><p className="text-sm font-semibold text-gray-900 group-hover:text-primary-600">Refresh Optive Advanced</p><p className="text-xs text-gray-500">Gotas para uso con pantallas</p></div><span className="font-black text-gray-900 text-sm shrink-0 ml-3">Ver precio en el catálogo</span></Link></div>
         <Link href="/catalogo" className="mt-3 inline-block text-sm text-primary-600 font-semibold hover:underline">Ver catálogo completo →</Link>
@@ -79,7 +79,7 @@ export default function Page() {
             <Link href="/blog/cuantas-horas-usar-lentes-contacto" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ ¿Cuántas horas puedo usar lentes?</p><p className="text-xs text-gray-500 mt-0.5">Límites de uso recomendados</p></Link></div>
     </div>
     <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Verificado · Equipo ContactGo · Junio 2026</p></div>
-    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Consulta a tu especialista ante cualquier duda sobre salud visual.</div>
+    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Consulta a tu especialista ante cualquier duda sobre salud visual.</div>
     <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
       <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana en 24-48h</h3>
       <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL</p>

@@ -78,7 +78,7 @@ export async function POST(req: NextRequest) {
           msgBody = msg.video?.caption ?? ''
           mediaUrl = msg.video?.id ?? null
         } else if (msgType === 'location') {
-          msgBody = `📍 ${msg.location?.latitude}, ${msg.location?.longitude}`
+          msgBody = ` ${msg.location?.latitude}, ${msg.location?.longitude}`
         } else if (msgType === 'reaction') {
           msgBody = msg.reaction?.emoji ?? ''
         } else {
@@ -163,9 +163,9 @@ export async function POST(req: NextRequest) {
           }
 
           if (buttonId === 'btn_receta') {
-            const texto = '📋 ¡Perfecto! Envíanos una foto clara de tu receta y te cotizamos en minutos.\n\n' +
+            const texto = ' ¡Perfecto! Envíanos una foto clara de tu receta y te cotizamos en minutos.\n\n' +
               'Si no tienes la receta a mano, dinos la marca y graduación que usas y te ayudamos.\n\n' +
-              '👨‍⚕️ Nuestro equipo te responde personalmente. Si necesitas ayuda ahora mismo, escríbenos directo al 809-694-2268.'
+              ' Nuestro equipo te responde personalmente. Si necesitas ayuda ahora mismo, escríbenos directo al 809-694-2268.'
             await waSendText(from, texto)
             await logAutoReply(texto)
           } else if (buttonId === 'btn_catalogo') {
@@ -179,9 +179,9 @@ export async function POST(req: NextRequest) {
             const lista = (topProductos ?? [])
               .map((p: any) => `• ${p.nombre} — RD$${Number(p.precio).toLocaleString('es-DO')}`)
               .join('\n')
-            const texto = `🛒 Este es un vistazo de nuestro catálogo (precios reales de hoy):\n\n${lista}\n\n` +
+            const texto = ` Este es un vistazo de nuestro catálogo (precios reales de hoy):\n\n${lista}\n\n` +
               `Ve el catálogo completo con todas las marcas y colores: www.contactgo.net/catalogo\n\n` +
-              `¿Buscas algo en específico? Dime la marca o el tipo de lente y te ayudo directo. 😊`
+              `¿Buscas algo en específico? Dime la marca o el tipo de lente y te ayudo directo. `
             await waSendText(from, texto)
             await logAutoReply(texto)
           } else if (buttonId === 'btn_pedido') {
@@ -192,7 +192,7 @@ export async function POST(req: NextRequest) {
             // teléfono, el bot consulte la orden REAL y responda con el
             // estado verdadero, sin esperar a que alguien lo revise.
             await sb.from('wa_session_state').upsert({ phone: from, esperando: 'numero_pedido', updated_at: new Date().toISOString() })
-            const texto = '📦 Dime tu número de pedido (ej. CG-12345678) o el número de teléfono con el que compraste, y te doy el estado al instante.'
+            const texto = ' Dime tu número de pedido (ej. CG-12345678) o el número de teléfono con el que compraste, y te doy el estado al instante.'
             await waSendText(from, texto)
             await logAutoReply(texto)
           } else if (esperandoNumeroPedido) {
@@ -225,22 +225,22 @@ export async function POST(req: NextRequest) {
                 fabricante: 'En fabricación (pedido especial, puede tardar más)',
                 enviado: 'Enviado — ya va en camino',
                 transito: 'En tránsito — llega pronto',
-                entregado: '✅ Entregado',
+                entregado: ' Entregado',
                 cancelado: 'Cancelado',
               }
 
               if (pedido) {
                 const estadoTexto = pedido.pago_estado !== 'pagado'
-                  ? '⏳ Pendiente de pago'
+                  ? ' Pendiente de pago'
                   : (ESTADO_LABEL[pedido.estado] ?? pedido.estado)
-                const texto = `📦 Encontré tu pedido *${pedido.numero_orden}*\n\n` +
+                const texto = ` Encontré tu pedido *${pedido.numero_orden}*\n\n` +
                   `Estado: ${estadoTexto}\n` +
                   `Total: RD$${Number(pedido.total).toLocaleString('es-DO')}\n\n` +
                   `¿Alguna otra pregunta sobre tu pedido? Escríbenos, o directo al 809-694-2268.`
                 await waSendText(from, texto)
                 await logAutoReply(texto)
               } else {
-                const texto = `No encontré ningún pedido con "${msgBody.trim()}" 🤔\n\n` +
+                const texto = `No encontré ningún pedido con "${msgBody.trim()}" \n\n` +
                   `Verifica el número (formato CG-XXXXXXXX) o escríbenos el teléfono exacto con el que compraste. ` +
                   `Si prefieres, nuestro equipo lo busca por ti — dinos tu nombre completo.`
                 await waSendText(from, texto)
@@ -249,8 +249,8 @@ export async function POST(req: NextRequest) {
           } else if (msgType === 'image' || msgType === 'document') {
             // Envió una foto — puede ser receta, o puede ser otra cosa (ej. screenshot de un error).
             // El texto deja claro que un humano lo revisa, sin asumir que es receta.
-            const texto = '📸 ¡Recibido! Ya nuestro equipo está revisando tu mensaje.\n\n' +
-              'Te responde en minutos. Si es algo urgente, dinos brevemente de qué se trata. ⏱️'
+            const texto = ' ¡Recibido! Ya nuestro equipo está revisando tu mensaje.\n\n' +
+              'Te responde en minutos. Si es algo urgente, dinos brevemente de qué se trata. '
             await waSendText(from, texto)
             await logAutoReply(texto)
           } else if (isFirstMessage || (msgBody.toLowerCase().match(/^(hola|hi|buenos?\s*d[ií]as?|buenas?\s*tardes?|buenas?\s*noches?|hey|ey|saludos?)$/i) && !buttonId)) {
@@ -267,20 +267,20 @@ export async function POST(req: NextRequest) {
               // para no repetir el menú ni interrumpir el hilo real.
             } else {
             const nombre = contactName ? contactName.split(' ')[0] : ''
-            const texto = `👋 ¡Hola${nombre ? ' ' + nombre : ''}! Bienvenido/a a ContactGo 👁️\n\n` +
+            const texto = ` ¡Hola${nombre ? ' ' + nombre : ''}! Bienvenido/a a ContactGo \n\n` +
               `Somos la tienda 100% online especializada exclusivamente en lentes de contacto en RD — ubicados en Av. Winston Churchill, Torre Blue Mall, Santo Domingo, aunque todo el proceso es por aquí y por contactgo.net.\n\n¿En qué te ayudamos hoy?`
             await sendButtons(
               from,
               texto,
               [
-                { id: 'btn_catalogo', title: '🛒 Ver catálogo' },
-                { id: 'btn_receta', title: '👁️ Ayuda con receta' },
-                { id: 'btn_pedido', title: '📦 Rastrear pedido' },
+                { id: 'btn_catalogo', title: ' Ver catálogo' },
+                { id: 'btn_receta', title: ' Ayuda con receta' },
+                { id: 'btn_pedido', title: ' Rastrear pedido' },
               ],
-              'ContactGo 👁️',
+              'ContactGo ',
               'Te contestamos en minutos'
             )
-            await logAutoReply(`${texto}\n\n[Menú: 🛒 Ver catálogo | 👁️ Ayuda con receta | 📦 Rastrear pedido]`)
+            await logAutoReply(`${texto}\n\n[Menú:  Ver catálogo |  Ayuda con receta |  Rastrear pedido]`)
             }
           } else {
             // FIX (2026-09-17): a pedido de Mario, tras el caso real de
@@ -291,9 +291,9 @@ export async function POST(req: NextRequest) {
             // alguien la había leído. Ahora se le confirma que ya llegó y
             // que un representante lo atiende en breve — deja claro que es
             // automático, sin fingir que es una persona respondiendo ya.
-            const texto = '💬 ¡Gracias por escribirnos! Este es un mensaje automático solo para avisarte ' +
-              'que ya recibimos el tuyo — en unos minutos uno de nuestros representantes te responde personalmente. 👁️✨\n\n' +
-              'Gracias por tu paciencia, ¡ya casi te atendemos! 😊'
+            const texto = ' ¡Gracias por escribirnos! Este es un mensaje automático solo para avisarte ' +
+              'que ya recibimos el tuyo — en unos minutos uno de nuestros representantes te responde personalmente. \n\n' +
+              'Gracias por tu paciencia, ¡ya casi te atendemos! '
             await waSendText(from, texto)
             await logAutoReply(texto)
           }

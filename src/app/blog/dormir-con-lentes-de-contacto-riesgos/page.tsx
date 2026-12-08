@@ -86,15 +86,15 @@ export default function Page() {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-6">
-          <span>📅 1 de junio, 2026</span>
+          <span> 1 de junio, 2026</span>
           <span>·</span>
-          <span>⏱ 9 min lectura</span>
+          <span> 9 min lectura</span>
         </div>
 
         {/* Alerta de salud */}
         <div className="bg-red-50 border-2 border-red-200 rounded-2xl p-4 mb-6">
           <div className="flex items-start gap-3">
-            <span className="text-2xl">⚠️</span>
+            <span className="text-2xl"></span>
             <div>
               <p className="font-bold text-red-800 text-sm">Aviso de salud importante</p>
               <p className="text-red-700 text-sm mt-1">Dormir con lentes de contacto convencionales <strong>aumenta el riesgo de infección ocular grave hasta 8 veces</strong> según estudios del CDC de EE.UU. Esta guía te explica exactamente qué sucede y qué hacer.</p>
@@ -104,7 +104,7 @@ export default function Page() {
 
         {/* TOC */}
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[
               ['oxigeno', 'Por qué el oxígeno es crítico para la córnea'],
@@ -200,7 +200,7 @@ export default function Page() {
             </div>
 
             <div className="mt-4 bg-gray-50 rounded-xl p-4 text-sm">
-              <p className="font-bold text-gray-900 mb-1">📊 El dato que lo cambia todo</p>
+              <p className="font-bold text-gray-900 mb-1"> El dato que lo cambia todo</p>
               <p>Según un estudio publicado en la revista <em>Ophthalmology</em>, las personas que duermen con lentes de contacto tienen <strong>6 a 8 veces más probabilidades</strong> de desarrollar queratitis (inflamación de la córnea) que las que se los quitan correctamente cada noche.</p>
             </div>
           </section>
@@ -212,22 +212,22 @@ export default function Page() {
               {[
                 {
                   nombre: 'Queratitis bacteriana',
-                  peligro: '⭐⭐⭐⭐',
+                  peligro: '',
                   desc: 'La infección más común. Causada por bacterias como Staphylococcus o Pseudomonas. Síntomas: ojo rojo intenso, dolor, sensación de cuerpo extraño, secreción. Requiere tratamiento inmediato con antibióticos tópicos.',
                 },
                 {
                   nombre: 'Queratitis por Acanthamoeba',
-                  peligro: '⭐⭐⭐⭐⭐',
+                  peligro: '',
                   desc: 'La más grave. Causada por un microorganismo que vive en agua (piscinas, agua del grifo). Extremadamente difícil de tratar y puede causar pérdida de visión permanente. Especialmente relacionada con uso de agua no estéril en lentes y con dormir con lentes puestos.',
                 },
                 {
                   nombre: 'Úlcera corneal',
-                  peligro: '⭐⭐⭐⭐⭐',
+                  peligro: '',
                   desc: 'Lesión abierta en la superficie de la córnea causada por infección sin tratar. Puede dejar cicatriz permanente afectando la visión. Requiere atención médica urgente.',
                 },
                 {
                   nombre: 'Conjuntivitis infecciosa',
-                  peligro: '⭐⭐⭐',
+                  peligro: '',
                   desc: 'Inflamación de la conjuntiva. Menos grave pero muy contagiosa y molesta. Los lentes aumentan el riesgo al actuar como reservorio de bacterias.',
                 },
               ].map(({ nombre, peligro, desc }, i) => (
@@ -269,7 +269,7 @@ export default function Page() {
             <p>Existe un tipo especial de lentes de contacto diseñados <strong>exclusivamente</strong> para usarse durante la noche: los lentes de ortoqueratología (Ortho-K o OK lens).</p>
             <p className="mt-3">Son lentes rígidos permeables al gas que, al usarse durante el sueño, remodelan suavemente la córnea para corregir temporalmente la miopía. Al retirarlos por la mañana, la persona puede ver con claridad sin ninguna corrección durante el día.</p>
             <div className="bg-green-50 border border-green-200 rounded-xl p-4 mt-3 text-sm">
-              <p className="font-bold text-green-800">✅ Lentes de orto-K — solo con prescripción especializada</p>
+              <p className="font-bold text-green-800"> Lentes de orto-K — solo con prescripción especializada</p>
               <p className="text-green-700 mt-1">Si te interesa esta opción, debes consultar con un especialista en ortoqueratología. Requieren un proceso de adaptación específico y seguimiento profesional. ContactGo actualmente ofrece lentes de contacto blandos para uso diurno.</p>
             </div>
           </section>
@@ -308,7 +308,7 @@ export default function Page() {
                 <div key={i} className={`border rounded-xl p-4 ${verdad ? 'border-green-200 bg-green-50' : 'border-red-100 bg-red-50'}`}>
                   <div className="flex items-center gap-2 mb-2">
                     <span className={`text-xs font-bold px-2 py-0.5 rounded-full ${verdad ? 'bg-green-200 text-green-800' : 'bg-red-200 text-red-800'}`}>
-                      {verdad ? '⚠️ PUEDE SER CIERTO' : '❌ MITO'}
+                      {verdad ? ' PUEDE SER CIERTO' : ' MITO'}
                     </span>
                   </div>
                   <p className="font-semibold text-gray-900 text-sm mb-1">&quot;{mito}&quot;</p>
@@ -331,7 +331,7 @@ export default function Page() {
                 'Si sabes que vas a llegar tarde a casa, lleva el estuche contigo.',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2 p-2 hover:bg-gray-50 rounded-lg">
-                  <span className="text-primary-600">💡</span>
+                  <span className="text-primary-600"></span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -402,7 +402,7 @@ export default function Page() {
         </div>
 
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900">
-          <strong>⚠️ Aviso médico:</strong> Si tienes síntomas de infección ocular (dolor, visión borrosa, enrojecimiento intenso, secreción), consulta a un oftalmólogo inmediatamente. No esperes.
+          <strong> Aviso médico:</strong> Si tienes síntomas de infección ocular (dolor, visión borrosa, enrojecimiento intenso, secreción), consulta a un oftalmólogo inmediatamente. No esperes.
         </div>
 
         {/* CTA */}

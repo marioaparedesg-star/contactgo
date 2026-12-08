@@ -20,7 +20,7 @@ import Footer from '@/components/ui/Footer'
 
 const FAQS = [
   {
-    categoria: '🚚 Envíos',
+    categoria: ' Envíos',
     preguntas: [
       { q: '¿Cuánto tarda el envío?', a: 'Los plazos son: esféricos, 24 a 72 horas en todo el país; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, elaboración de 25 a 45 días; soluciones y gotas, entrega de 24 a 48 horas. ' },
       { q: '¿Cuánto cuesta el envío?', a: 'Santo Domingo y Gran Santo Domingo: RD$250. Interior del país: RD$350. Envío gratis en compras desde RD$8,000.' },
@@ -29,14 +29,14 @@ const FAQS = [
     ]
   },
   {
-    categoria: '💳 Pagos',
+    categoria: ' Pagos',
     preguntas: [
       { q: '¿Qué métodos de pago aceptan?', a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa de forma segura a través de AZUL. ContactGo no almacena los datos de tu tarjeta.' },
       { q: '¿Es seguro pagar con tarjeta?', a: 'El pago se completa en la plataforma de AZUL, con autenticación 3D Secure cuando corresponde. ContactGo no recibe ni almacena los datos de tu tarjeta.' },
     ]
   },
   {
-    categoria: '👁️ Productos',
+    categoria: ' Productos',
     preguntas: [
       { q: '¿Los productos son certificados?', a: 'Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque original; no abrimos ni reempacamos las cajas.' },
       { q: '¿Necesito receta para comprar lentes de contacto?', a: 'Recomendamos tener una receta actualizada de tu oftalmólogo antes de comprar. Contamos con un buscador por receta para ayudarte a elegir el tipo correcto.' },
@@ -45,7 +45,7 @@ const FAQS = [
     ]
   },
   {
-    categoria: '🔄 Devoluciones y Garantía',
+    categoria: ' Devoluciones y Garantía',
     preguntas: [
       { q: '¿Puedo devolver un producto?', a: 'Aceptamos devoluciones dentro de los 7 días calendario posteriores a la entrega para productos sellados, sin abrir y en su empaque original. Los lentes tóricos solo pueden cancelarse durante las primeras 48 horas desde la confirmación; después no admiten cancelación ni devolución.' },
       { q: '¿Qué hago si recibí un producto dañado o incorrecto?', a: 'Contáctanos inmediatamente por WhatsApp con una foto del producto. Lo reemplazamos sin costo adicional.' },
@@ -53,7 +53,7 @@ const FAQS = [
     ]
   },
   {
-    categoria: '📦 Cómo pedir',
+    categoria: ' Cómo pedir',
     preguntas: [
       { q: '¿Cómo hago un pedido?', a: 'Selecciona tus productos, elige tu graduación, agrégalos al carrito y completa el checkout con tu dirección y método de pago. Es rápido y seguro.' },
       { q: '¿Necesito crear una cuenta?', a: 'Sí. Para comprar debes iniciar sesión o crear una cuenta antes de agregar productos al carrito. Desde tu cuenta puedes consultar el estado y el historial de tus pedidos.' },
@@ -104,7 +104,7 @@ export default function FAQPage() {
           <p className="text-gray-500 text-sm mb-4">Escríbenos por WhatsApp y te respondemos en minutos.</p>
           <a href="https://wa.me/18096942268" target="_blank"
             className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm">
-            💬 Abrir WhatsApp
+             Abrir WhatsApp
           </a>
         </div>
       </main>

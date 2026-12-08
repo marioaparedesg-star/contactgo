@@ -44,7 +44,7 @@ export default async function Page() {
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">Lentes Tóricos para Astigmatismo en RD</h1>
           <p className="text-purple-100 text-lg max-w-xl mx-auto">Para tu graduación SPH, CYL y AXIS. Elaboración de 25 a 45 días en República Dominicana.</p>
           <div className="mt-4 inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/30 text-amber-100 text-xs px-4 py-2 rounded-full">
-            ⏱ Elaboración de 25 a 45 días
+             Elaboración de 25 a 45 días
           </div>
         </section>
 

@@ -58,7 +58,7 @@ export default function Page() {
           <span className="text-gray-600">Lista para empacar tus lentes de contacto antes de viajar a República Dominicana</span>
         </div>
 
-        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full">🧳 Checklist de viaje</span>
+        <span className="text-xs font-semibold text-primary-600 bg-teal-50 px-2 py-0.5 rounded-full"> Checklist de viaje</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lista para empacar tus lentes de contacto antes de viajar a República Dominicana</h1>
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
@@ -70,7 +70,7 @@ export default function Page() {
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[['cuantos-pares','¿Cuántos pares de lentes debo llevar?'],
 ['checklist','Checklist completa'],
@@ -91,12 +91,12 @@ export default function Page() {
           <section id="checklist">
             <h2 className="font-display text-xl font-bold text-gray-900 mb-4">Checklist completa</h2>
             <ul className="list-disc list-inside space-y-2 mt-2">
-               <li>✅ Lentes de contacto suficientes para toda la duración del viaje + repuesto</li>
-               <li>✅ Estuche de lentes (idealmente uno nuevo o recién desinfectado)</li>
-               <li>✅ Solución multipropósito en envase de 100ml o menos para el equipaje de mano</li>
-               <li>✅ Gafas graduadas de respaldo (por si tienes que descansar los ojos o pierdes un lente)</li>
-               <li>✅ Copia de tu receta óptica (foto en el celular es suficiente)</li>
-               <li>✅ Gotas lubricantes compatibles con lentes (el aire del avión y el clima tropical resecan más de lo normal)</li>
+               <li> Lentes de contacto suficientes para toda la duración del viaje + repuesto</li>
+               <li> Estuche de lentes (idealmente uno nuevo o recién desinfectado)</li>
+               <li> Solución multipropósito en envase de 100ml o menos para el equipaje de mano</li>
+               <li> Gafas graduadas de respaldo (por si tienes que descansar los ojos o pierdes un lente)</li>
+               <li> Copia de tu receta óptica (foto en el celular es suficiente)</li>
+               <li> Gotas lubricantes compatibles con lentes (el aire del avión y el clima tropical resecan más de lo normal)</li>
              </ul>
           </section>
 

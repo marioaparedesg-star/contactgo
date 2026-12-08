@@ -19,7 +19,7 @@ export default function PoliticaRecetaPage() {
           {/* Header */}
           <div className="mb-10">
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1.5 rounded-full mb-4">
-              🏥 Marco Legal · DIGEMAPS · RD
+               Marco Legal · DIGEMAPS · RD
             </div>
             <h1 className="font-display text-3xl md:text-4xl font-black text-gray-900 mb-3">
               Política de Receta Médica
@@ -32,7 +32,7 @@ export default function PoliticaRecetaPage() {
             {/* Marco regulatorio */}
             <section className="bg-blue-50 border border-blue-100 rounded-2xl p-6">
               <h2 className="font-bold text-gray-900 text-base mb-3 flex items-center gap-2">
-                📋 Marco regulatorio aplicable
+                 Marco regulatorio aplicable
               </h2>
               <p className="mb-3">
                 Los lentes de contacto son dispositivos médicos regulados en la República Dominicana por la{' '}
@@ -50,7 +50,7 @@ export default function PoliticaRecetaPage() {
 
               <div className="space-y-3">
                 <div className="flex items-start gap-3 bg-red-50 border border-red-100 rounded-xl p-4">
-                  <span className="text-lg shrink-0">📌</span>
+                  <span className="text-lg shrink-0"></span>
                   <div>
                     <p className="font-bold text-gray-900 text-sm mb-1">Lentes correctivos (graduados) — Receta obligatoria</p>
                     <p className="text-xs text-gray-600">
@@ -61,7 +61,7 @@ export default function PoliticaRecetaPage() {
                 </div>
 
                 <div className="flex items-start gap-3 bg-green-50 border border-green-100 rounded-xl p-4">
-                  <span className="text-lg shrink-0">✅</span>
+                  <span className="text-lg shrink-0"></span>
                   <div>
                     <p className="font-bold text-gray-900 text-sm mb-1">Lentes de color sin graduación (plano 0.00) — Sin receta</p>
                     <p className="text-xs text-gray-600">
@@ -78,11 +78,11 @@ export default function PoliticaRecetaPage() {
               <h2 className="font-bold text-gray-900 text-base mb-4">¿Qué hace ContactGo?</h2>
               <ul className="space-y-3">
                 {[
-                  { icon: '✅', text: 'Solicitamos confirmación de que el cliente posee una receta válida emitida por profesional de la salud visual antes de procesar pedidos de lentes correctivos.' },
-                  { icon: '✅', text: 'Mostramos claramente los parámetros técnicos de cada producto para que el cliente pueda verificar que coinciden con su prescripción.' },
-                  { icon: '✅', text: 'Ofrecemos orientación gratuita vía WhatsApp con nuestro equipo de soporte para interpretar recetas.' },
-                  { icon: '✅', text: 'Comercializamos productos de J&J Vision, Alcon, CooperVision y Bausch+Lomb a través de canales de distribución autorizados.' },
-                  { icon: '⚠️', text: 'ContactGo no emite diagnósticos visuales ni reemplaza la consulta con un profesional de la salud.' },
+                  { icon: '', text: 'Solicitamos confirmación de que el cliente posee una receta válida emitida por profesional de la salud visual antes de procesar pedidos de lentes correctivos.' },
+                  { icon: '', text: 'Mostramos claramente los parámetros técnicos de cada producto para que el cliente pueda verificar que coinciden con su prescripción.' },
+                  { icon: '', text: 'Ofrecemos orientación gratuita vía WhatsApp con nuestro equipo de soporte para interpretar recetas.' },
+                  { icon: '', text: 'Comercializamos productos de J&J Vision, Alcon, CooperVision y Bausch+Lomb a través de canales de distribución autorizados.' },
+                  { icon: '', text: 'ContactGo no emite diagnósticos visuales ni reemplaza la consulta con un profesional de la salud.' },
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
                     <span className="shrink-0 text-base">{item.icon}</span>
@@ -94,7 +94,7 @@ export default function PoliticaRecetaPage() {
 
             {/* Responsabilidad del cliente */}
             <section className="bg-amber-50 border border-amber-100 rounded-2xl p-6">
-              <h2 className="font-bold text-gray-900 text-base mb-3">📢 Responsabilidad del cliente</h2>
+              <h2 className="font-bold text-gray-900 text-base mb-3"> Responsabilidad del cliente</h2>
               <p className="mb-3">
                 Al realizar una compra de lentes correctivos en ContactGo, el cliente declara:
               </p>
@@ -107,7 +107,7 @@ export default function PoliticaRecetaPage() {
 
             {/* Distribuidores */}
             <section>
-              <h2 className="font-bold text-gray-900 text-base mb-4">🏭 Sobre nuestros productos y fabricantes</h2>
+              <h2 className="font-bold text-gray-900 text-base mb-4"> Sobre nuestros productos y fabricantes</h2>
               <p className="mb-3">
                 Todos los lentes que comercializamos son fabricados directamente por las marcas titulares
                 o sus fabricantes:

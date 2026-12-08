@@ -10,7 +10,7 @@ export default function NotFound() {
   return (
     <main className="min-h-screen flex items-center justify-center px-4 pb-32">
       <div className="text-center max-w-sm">
-        <p className="text-6xl mb-4">👁️</p>
+        <p className="text-6xl mb-4"></p>
         <h1 className="font-display text-2xl font-black text-gray-900 mb-2">
           Página no encontrada
         </h1>
@@ -26,7 +26,7 @@ export default function NotFound() {
           </Link>
           <a href="https://wa.me/18096942268?text=Hola, necesito ayuda" target="_blank" rel="noopener noreferrer"
             className="text-sm text-primary-600 font-semibold">
-            💬 ¿Necesitas ayuda? WhatsApp
+             ¿Necesitas ayuda? WhatsApp
           </a>
         </div>
       </div>

@@ -25,11 +25,11 @@ export default function DevolucionesPage() {
           <div className="bg-teal-50 border border-primary-100 rounded-2xl p-5">
             <h2 className="font-bold text-primary-800 text-lg mb-2">Resumen rápido</h2>
             <ul className="space-y-1 text-sm text-primary-700">
-              <li>⏱ <strong>Plazo general:</strong> 7 días desde la recepción del pedido</li>
-              <li>📦 <strong>Condición obligatoria:</strong> Caja sellada, sin abrir y en empaque original</li>
-              <li>🔶 <strong>Lentes tóricos:</strong> Solo 48 horas para cancelar la orden desde su confirmación</li>
-              <li>💳 <strong>Reembolso:</strong> Por el mismo método de pago en 3-5 días hábiles</li>
-              <li>📞 <strong>Contacto:</strong> WhatsApp (809) 694-2268 o info@contactgo.net</li>
+              <li> <strong>Plazo general:</strong> 7 días desde la recepción del pedido</li>
+              <li> <strong>Condición obligatoria:</strong> Caja sellada, sin abrir y en empaque original</li>
+              <li> <strong>Lentes tóricos:</strong> Solo 48 horas para cancelar la orden desde su confirmación</li>
+              <li> <strong>Reembolso:</strong> Por el mismo método de pago en 3-5 días hábiles</li>
+              <li> <strong>Contacto:</strong> WhatsApp (809) 694-2268 o info@contactgo.net</li>
             </ul>
           </div>
 
@@ -44,7 +44,7 @@ export default function DevolucionesPage() {
           </section>
 
           <section className="bg-amber-50 border border-amber-200 rounded-2xl p-5">
-            <h2 className="font-bold text-amber-900 text-xl mb-3">🔶 Política especial para lentes tóricos (astigmatismo)</h2>
+            <h2 className="font-bold text-amber-900 text-xl mb-3"> Política especial para lentes tóricos (astigmatismo)</h2>
             <p className="text-sm text-amber-900">
               Los lentes de contacto tóricos se fabrican bajo pedido según la graduación específica de cada cliente (esfera, cilindro y eje), con un plazo estimado de 25 a 45 días y <strong>no forman parte de nuestro inventario estándar</strong>. Por esta razón, aplica una política diferenciada:
             </p>

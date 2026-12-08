@@ -44,7 +44,7 @@ export default async function Page() {
         <section className="max-w-7xl mx-auto px-4 pt-10 pb-6">
           <div className="flex items-center gap-3 mb-5">
             <div className="w-9 h-9 rounded-xl bg-blue-100 flex items-center justify-center shrink-0">
-              <span className="text-lg">🧴</span>
+              <span className="text-lg"></span>
             </div>
             <div>
               <h2 className="font-display font-bold text-gray-900 text-lg">Soluciones Multipropósito</h2>
@@ -63,7 +63,7 @@ export default async function Page() {
         <section className="max-w-7xl mx-auto px-4 pt-4 pb-10 border-t border-gray-100">
           <div className="flex items-center gap-3 mb-5 mt-6">
             <div className="w-9 h-9 rounded-xl bg-teal-100 flex items-center justify-center shrink-0">
-              <span className="text-lg">💧</span>
+              <span className="text-lg"></span>
             </div>
             <div>
               <h2 className="font-display font-bold text-gray-900 text-lg">Gotas Lubricantes</h2>

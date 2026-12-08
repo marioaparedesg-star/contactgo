@@ -67,7 +67,7 @@ export default async function Page() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-sky-600 via-blue-600 to-teal-600 text-white py-14 px-4 text-center mt-2">
           <span className="inline-block bg-white/20 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-widest">
-            💧 Lubricación ocular
+             Lubricación ocular
           </span>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">
             Gotas para Ojos en República Dominicana
@@ -85,7 +85,7 @@ export default async function Page() {
         {/* Info banner */}
         <div className="bg-blue-50 border-b border-blue-100 px-4 py-3">
           <p className="text-center text-sm text-blue-800 font-medium max-w-2xl mx-auto">
-            💡 <strong>¿Usas lentes de contacto?</strong> Elige gotas sin conservantes para mayor comodidad durante el día.
+             <strong>¿Usas lentes de contacto?</strong> Elige gotas sin conservantes para mayor comodidad durante el día.
           </p>
         </div>
 
@@ -93,7 +93,7 @@ export default async function Page() {
         <section className="max-w-7xl mx-auto px-4 pt-10 pb-6">
           <div className="flex items-center gap-3 mb-5">
             <div className="w-9 h-9 rounded-xl bg-blue-100 flex items-center justify-center shrink-0">
-              <span className="text-lg">💧</span>
+              <span className="text-lg"></span>
             </div>
             <div>
               <h2 className="font-display font-bold text-gray-900 text-lg">Gotas Lubricantes</h2>
@@ -110,7 +110,7 @@ export default async function Page() {
             </div>
           ) : (
             <div className="text-center py-20 text-gray-400">
-              <span className="text-4xl block mb-3">💧</span>
+              <span className="text-4xl block mb-3"></span>
               <p className="font-semibold">Próximamente disponibles</p>
             </div>
           )}
@@ -151,11 +151,11 @@ export default async function Page() {
           <h2 className="text-base font-bold text-gray-700 mb-4">Explorar más productos</h2>
           <div className="flex flex-wrap gap-2">
             {[
-              { href: '/esfericos',   label: '👁️ Lentes esféricos'   },
-              { href: '/toricos',     label: '🎯 Lentes tóricos'     },
-              { href: '/multifocales',label: '🔭 Lentes multifocales'},
-              { href: '/color',       label: '🎨 Lentes de color'    },
-              { href: '/soluciones',  label: '🧴 Soluciones'         },
+              { href: '/esfericos',   label: ' Lentes esféricos'   },
+              { href: '/toricos',     label: ' Lentes tóricos'     },
+              { href: '/multifocales',label: ' Lentes multifocales'},
+              { href: '/color',       label: ' Lentes de color'    },
+              { href: '/soluciones',  label: ' Soluciones'         },
             ].map(c => (
               <Link key={c.href} href={c.href}
                 className="text-xs font-semibold bg-gray-50 hover:bg-teal-50 border border-gray-200 hover:border-primary-200 text-gray-600 hover:text-primary-700 px-3 py-2 rounded-xl transition-colors">

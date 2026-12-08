@@ -56,7 +56,7 @@ export async function GET(req: NextRequest) {
     <p style="color:white;font-weight:900;font-size:20px;margin:0">ContactGo</p>
   </div>
   <div style="background:#f9fafb;padding:24px;border-radius:0 0 12px 12px">
-    <h2 style="color:#111;font-size:18px">¡Hola, ${nombre}! 👋</h2>
+    <h2 style="color:#111;font-size:18px">¡Hola, ${nombre}! </h2>
     <p style="color:#374151;font-size:14px">
       Han pasado unos días desde tu pedido <strong>${o.numero_orden}</strong>.
       ¿Ya recibiste tus lentes? ¿Qué tal la experiencia?
@@ -67,7 +67,7 @@ export async function GET(req: NextRequest) {
     </p>
     <a href="https://g.page/r/Cb-RwE6S9vzgECE/review"
       style="display:block;background:#facc15;color:#111;font-weight:700;padding:14px 24px;border-radius:10px;text-align:center;text-decoration:none;font-size:15px;margin:20px 0">
-      ⭐ Dejar reseña en Google
+       Dejar reseña en Google
     </a>
     <p style="color:#374151;font-size:13px;text-align:center;margin-top:-10px">
       Solo toma 1 minuto · Tu opinión nos ayuda muchísimo

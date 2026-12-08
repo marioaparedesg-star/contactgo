@@ -73,16 +73,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir clariti 1 day?</h2>
       <ul>
-        <li>✅ Buscas el mejor precio entre los diarios premium</li>
-        <li>✅ Es tu primera vez probando lentes diarios</li>
-        <li>✅ La diferencia de RD$82 por caja puede influir en tu presupuesto; el gasto anual depende de la cantidad de cajas que necesite cada ojo</li>
+        <li> Buscas el mejor precio entre los diarios premium</li>
+        <li> Es tu primera vez probando lentes diarios</li>
+        <li> La diferencia de RD$82 por caja puede influir en tu presupuesto; el gasto anual depende de la cantidad de cajas que necesite cada ojo</li>
       </ul>
 
       <h2>¿Cuándo elegir 1-DAY ACUVUE Moist?</h2>
       <ul>
-        <li>✅ Ya lo usaste antes y sabes que te funciona bien</li>
-        <li>✅ Prefieres la marca más reconocida y con mayor historial mundial en lentes diarios</li>
-        <li>✅ Tus ojos tienden a resecarse hacia el final del día con otras marcas</li>
+        <li> Ya lo usaste antes y sabes que te funciona bien</li>
+        <li> Prefieres la marca más reconocida y con mayor historial mundial en lentes diarios</li>
+        <li> Tus ojos tienden a resecarse hacia el final del día con otras marcas</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>

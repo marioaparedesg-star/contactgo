@@ -106,12 +106,12 @@ export default function Page() {
       <h2>Cuándo consultar con un profesional (urgente)</h2>
       <p>La sensación de arenilla es normal en la mayoría de casos. Pero es señal de alarma si va acompañada de:</p>
       <ul>
-        <li>❌ Dolor real (no molestia)</li>
-        <li>❌ Ojo muy rojo que no se calma en 24 horas</li>
-        <li>❌ Sensibilidad extrema a la luz</li>
-        <li>❌ Visión borrosa que persiste al quitarse el lente</li>
-        <li>❌ Secreción amarilla o verde</li>
-        <li>❌ Sensación de &quot;algo picándome&quot; muy fuerte</li>
+        <li> Dolor real (no molestia)</li>
+        <li> Ojo muy rojo que no se calma en 24 horas</li>
+        <li> Sensibilidad extrema a la luz</li>
+        <li> Visión borrosa que persiste al quitarse el lente</li>
+        <li> Secreción amarilla o verde</li>
+        <li> Sensación de &quot;algo picándome&quot; muy fuerte</li>
       </ul>
       <p>En estos casos: retira el lente inmediatamente, no vuelvas a usarlo, y consulta con un oftalmólogo. Puede ser una úlcera corneal o infección que requiere tratamiento urgente.</p>
 

@@ -203,7 +203,7 @@ export default function CuentaPage() {
     if (error) {
       setPassMsg({ type:'err', text: error.message })
     } else {
-      setPassMsg({ type:'ok', text:'¡Contraseña cambiada exitosamente! ✓' })
+      setPassMsg({ type:'ok', text:'¡Contraseña cambiada exitosamente! ' })
       setPassForm({ actual:'', nueva:'', confirmar:'' })
       setShowPassSection(false)
     }
@@ -372,8 +372,8 @@ export default function CuentaPage() {
         setCancelConfirm(null)
         setMotivoCancel('')
         const msg = data.pedido_id
-          ? '✅ Suscripción cancelada. Tu último pedido fue generado — lo verás en Pedidos.'
-          : '✅ Suscripción cancelada correctamente.'
+          ? ' Suscripción cancelada. Tu último pedido fue generado — lo verás en Pedidos.'
+          : ' Suscripción cancelada correctamente.'
         alert(msg)
       }
     } finally { setCancelLoading(false) }
@@ -708,7 +708,7 @@ export default function CuentaPage() {
       const data = await res.json()
       if (data.items?.length) {
         try { sessionStorage.setItem('reorder_items', JSON.stringify(data.items)) } catch {}
-        toast.success('✅ Llevándote al carrito...')
+        toast.success(' Llevándote al carrito...')
         router.push('/cart?reorder=1')
       }
     } catch { toast.error('Error al repetir el pedido') }
@@ -967,7 +967,7 @@ export default function CuentaPage() {
                     <div className="space-y-2 mb-3">
                       {items.map((item: any, i: number) => (
                         <div key={i} className="flex items-start gap-3">
-                          <div className="w-8 h-8 rounded-lg bg-teal-50 flex items-center justify-center shrink-0 text-sm">👁</div>
+                          <div className="w-8 h-8 rounded-lg bg-teal-50 flex items-center justify-center shrink-0 text-sm"></div>
                           <div className="flex-1 min-w-0">
                             <p className="font-bold text-gray-900 text-sm leading-tight">{item.nombre}{item.size ? ` · ${item.size}` : ''}</p>
                             {(item.sph != null || item.ojo) && (
@@ -1079,7 +1079,7 @@ export default function CuentaPage() {
           <div className="fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-4">
             <div className="bg-white rounded-2xl w-full max-w-sm shadow-2xl">
               <div className="px-5 py-4 border-b border-gray-100">
-                <p className="font-black text-gray-900">⚠️ Pedido pendiente de pago</p>
+                <p className="font-black text-gray-900"> Pedido pendiente de pago</p>
               </div>
               <div className="p-5 space-y-3">
                 <div className="bg-red-50 border border-red-100 rounded-xl p-4">
@@ -1138,7 +1138,7 @@ export default function CuentaPage() {
                   <div className="flex gap-2">
                     <a href={`/receta?od_sph=${r.od_sph ?? ''}&od_cyl=${r.od_cyl ?? ''}&od_axis=${r.od_axis ?? ''}&oi_sph=${r.oi_sph ?? ''}&oi_cyl=${r.oi_cyl ?? ''}&oi_axis=${r.oi_axis ?? ''}&od_add=${r.add_power ?? ''}&oi_add=${r.add_power ?? ''}`}
                       className="flex-1 bg-teal-500 text-white py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-1 hover:bg-teal-600 transition-colors">
-                      🛒 Ver mis lentes
+                       Ver mis lentes
                     </a>
                     <button onClick={() => eliminarReceta(r.id)}
                       className="px-3 py-2.5 bg-red-50 text-red-500 rounded-xl text-xs font-semibold hover:bg-red-100 transition-colors">
@@ -1288,12 +1288,12 @@ export default function CuentaPage() {
 
             {/* Lista de direcciones guardadas */}
             {direcciones.map(d => {
-              const ETIQUETA_ICON: Record<string,string> = { Casa:'🏠', Trabajo:'💼', Otro:'📍' }
+              const ETIQUETA_ICON: Record<string,string> = { Casa:'', Trabajo:'', Otro:'' }
               return (
                 <div key={d.id} className={`bg-white rounded-2xl border shadow-sm overflow-hidden transition-all ${d.principal ? 'border-primary-300' : 'border-gray-100'}`}>
                   <div className="flex items-start gap-3 p-4">
                     <div className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 text-lg ${d.principal ? 'bg-teal-50' : 'bg-gray-100'}`}>
-                      {ETIQUETA_ICON[d.etiqueta ?? 'Casa'] ?? '📍'}
+                      {ETIQUETA_ICON[d.etiqueta ?? 'Casa'] ?? ''}
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
@@ -1310,7 +1310,7 @@ export default function CuentaPage() {
                     <div className="px-4 pb-3">
                       <button onClick={() => marcarPrincipal(d.id)}
                         className="w-full text-xs font-semibold py-1.5 rounded-lg border border-primary-200 text-primary-600 hover:bg-teal-50 transition-colors">
-                        ★ Marcar principal
+                         Marcar principal
                       </button>
                     </div>
                   )}
@@ -1335,7 +1335,7 @@ export default function CuentaPage() {
                       {['Casa','Trabajo','Otro'].map(e => (
                         <button key={e} onClick={() => setNewDirData(d => ({...d, etiqueta:e}))}
                           className={`flex-1 py-2 rounded-xl text-sm font-semibold border transition-all ${newDirData.etiqueta===e ? 'bg-teal-500 text-white border-primary-600' : 'border-gray-200 text-gray-600 hover:border-gray-300'}`}>
-                          {e === 'Casa' ? '🏠' : e === 'Trabajo' ? '💼' : '📍'} {e}
+                          {e === 'Casa' ? '' : e === 'Trabajo' ? '' : ''} {e}
                         </button>
                       ))}
                     </div>
@@ -1457,7 +1457,7 @@ export default function CuentaPage() {
                     <div className="space-y-2">
                       <div className="flex items-center gap-2 bg-green-50 border border-green-200 rounded-xl px-4 py-3">
                         <ShieldCheck className="w-4 h-4 text-green-600 shrink-0" />
-                        <p className="text-sm font-semibold text-green-700">Biometría activada ✓</p>
+                        <p className="text-sm font-semibold text-green-700">Biometría activada </p>
                       </div>
                       <button onClick={handleRemovePasskey}
                         className="w-full bg-red-50 hover:bg-red-100 text-red-600 font-semibold py-2.5 rounded-xl text-sm transition-colors">
@@ -1478,9 +1478,9 @@ export default function CuentaPage() {
             {/* ── Info de sesión ── */}
             <div className="bg-gray-50 border border-gray-200 rounded-2xl p-4 text-xs text-gray-500 space-y-1">
               <p className="font-semibold text-gray-700 mb-2">Sesión actual</p>
-              <p>📧 {user.email}</p>
-              <p>🔑 Autenticado via email/contraseña</p>
-              <p>🌐 Sesión segura con HTTPS + JWT</p>
+              <p> {user.email}</p>
+              <p> Autenticado via email/contraseña</p>
+              <p> Sesión segura con HTTPS + JWT</p>
             </div>
           </div>
         )}

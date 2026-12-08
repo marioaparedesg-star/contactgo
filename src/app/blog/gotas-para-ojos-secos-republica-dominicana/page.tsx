@@ -46,17 +46,17 @@ export default function Page() {
           <span className="text-gray-600 truncate">Las mejores gotas para ojos secos en Repúblic</span>
         </div>
 
-        <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full">💧 Salud ocular</span>
+        <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full"> Salud ocular</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Las mejores gotas para ojos secos en República Dominicana 2026</h1>
 
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
           <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p>
-          <p className="text-xs text-gray-500">Contenido informativo del equipo editorial de ContactGo · ⏱ 9 min · Actualizado diciembre 2026</p></div>
+          <p className="text-xs text-gray-500">Contenido informativo del equipo editorial de ContactGo ·  9 min · Actualizado diciembre 2026</p></div>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             <li key="0"><a href="#tipos" className="text-primary-600 hover:underline">Diferencia entre gotas y solución para lentes</a></li>
             <li key="1"><a href="#cuando-usar" className="text-primary-600 hover:underline">Síntomas del ojo seco</a></li>
@@ -163,7 +163,7 @@ export default function Page() {
         </div>
 
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900">
-          <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta profesional. Ante molestias oculares, consulta a tu especialista.
+          <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta profesional. Ante molestias oculares, consulta a tu especialista.
         </div>
 
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">

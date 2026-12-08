@@ -17,18 +17,18 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"Lentes de contacto para deporte y actividad física","item":"https://www.contactgo.net/blog/lentes-contacto-deporte-actividad-fisica"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Lentes de contacto para deporte y activi</span></div>
-    <span className="text-xs font-semibold text-orange-600 bg-orange-50 px-2 py-0.5 rounded-full">🏃 Deporte · Actividad física</span>
+    <span className="text-xs font-semibold text-orange-600 bg-orange-50 px-2 py-0.5 rounded-full"> Deporte · Actividad física</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto para deporte y actividad física — Guía completa</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 8 min · Junio 2026</p></div>
+      <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  8 min · Junio 2026</p></div>
     </div>
     <div className="space-y-8 text-gray-700 leading-relaxed">
       <p>Los lentes de contacto son la mejor opción óptica para el deporte. Sin el riesgo de que las gafas se caigan, sin restricción del campo visual y con libertad total de movimiento. Pero no todos los lentes son iguales para la actividad física. Esta guía te explica qué tipo elegir según tu deporte en República Dominicana.</p>
         <section id="ventajas">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Por qué los lentes de contacto son superiores a las gafas para el deporte</h2>
           <div className="grid grid-cols-2 gap-3 mt-2">
-            {[['👁️','Campo visual completo','Sin el marco de las gafas limitando la visión periférica — crítico en deportes de equipo'],['🏃','Libertad de movimiento','No se mueven, no se caen, no se empañan con el sudor'],['🌧️','Clima y lluvia','No se mojan ni se empañan como las gafas'],['🥊','Menor riesgo de lesión','Sin cristales ni montura que puedan romperse y causar daño']].map(([e,t,d],i) => (
+            {[['','Campo visual completo','Sin el marco de las gafas limitando la visión periférica — crítico en deportes de equipo'],['','Libertad de movimiento','No se mueven, no se caen, no se empañan con el sudor'],['','Clima y lluvia','No se mojan ni se empañan como las gafas'],['','Menor riesgo de lesión','Sin cristales ni montura que puedan romperse y causar daño']].map(([e,t,d],i) => (
               <div key={i} className="border border-orange-100 rounded-xl p-3 bg-orange-50/30">
                 <span className="text-xl">{e}</span>
                 <p className="font-bold text-gray-900 text-sm mt-1">{t}</p>
@@ -41,17 +41,17 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Qué lente elegir según tu deporte</h2>
           <div className="space-y-3">
             {[
-              { deporte: '🏋️ Gym y CrossFit', recom: 'Cualquier lente mensual de silicona hidrogel (Biofinity, Air Optix, ACUVUE Oasys). El sudor no les afecta.', tip: 'Cuidado al limpiarte el sudor — no toques los ojos con las manos sucias.' },
-              { deporte: '🏊 Natación y aguas abiertas', recom: 'NO se recomienda usar lentes en piscinas o el mar. Usa gafas de natación graduadas.', tip: 'El agua puede contener microorganismos como Acanthamoeba que causan infecciones graves.' },
-              { deporte: '⚽ Fútbol y deportes de equipo', recom: 'Lentes diarios — si el lente cae al suelo no lo reutilices.', tip: 'Los lentes diarios son ideales: si se te cae o te lo sacan accidentalmente, descartas y punto.' },
-              { deporte: '🚴 Ciclismo y running al aire libre', recom: 'Lentes mensuales de silicona hidrogel con buena hidratación (Air Optix HydraGlyde). Considera gafas deportivas encima para proteger del viento.', tip: 'El viento reseca los ojos — lleva gotas lubricantes.' },
-              { deporte: '🎾 Tenis y padel', recom: 'Cualquier lente mensual o quincenal. El ACUVUE Oasys es popular entre tenistas por su HYDRACLEAR Plus.', tip: 'Excelente para este deporte — sin riesgo de que las gafas se muevan al correr.' },
-              { deporte: '🤿 Buceo', recom: 'No se usan lentes de contacto convencionales para buceo. Existen máscaras graduadas especiales.', tip: 'Consulta a un especialista en óptica náutica si practicas buceo habitualmente.' },
+              { deporte: ' Gym y CrossFit', recom: 'Cualquier lente mensual de silicona hidrogel (Biofinity, Air Optix, ACUVUE Oasys). El sudor no les afecta.', tip: 'Cuidado al limpiarte el sudor — no toques los ojos con las manos sucias.' },
+              { deporte: ' Natación y aguas abiertas', recom: 'NO se recomienda usar lentes en piscinas o el mar. Usa gafas de natación graduadas.', tip: 'El agua puede contener microorganismos como Acanthamoeba que causan infecciones graves.' },
+              { deporte: ' Fútbol y deportes de equipo', recom: 'Lentes diarios — si el lente cae al suelo no lo reutilices.', tip: 'Los lentes diarios son ideales: si se te cae o te lo sacan accidentalmente, descartas y punto.' },
+              { deporte: ' Ciclismo y running al aire libre', recom: 'Lentes mensuales de silicona hidrogel con buena hidratación (Air Optix HydraGlyde). Considera gafas deportivas encima para proteger del viento.', tip: 'El viento reseca los ojos — lleva gotas lubricantes.' },
+              { deporte: ' Tenis y padel', recom: 'Cualquier lente mensual o quincenal. El ACUVUE Oasys es popular entre tenistas por su HYDRACLEAR Plus.', tip: 'Excelente para este deporte — sin riesgo de que las gafas se muevan al correr.' },
+              { deporte: ' Buceo', recom: 'No se usan lentes de contacto convencionales para buceo. Existen máscaras graduadas especiales.', tip: 'Consulta a un especialista en óptica náutica si practicas buceo habitualmente.' },
             ].map((d, i) => (
               <div key={i} className="border border-gray-100 rounded-2xl p-4">
                 <h3 className="font-bold text-gray-900 mb-1">{d.deporte}</h3>
-                <p className="text-sm text-gray-700 mb-1.5">✅ {d.recom}</p>
-                <p className="text-xs text-orange-600 bg-orange-50 rounded-lg px-2 py-1">💡 {d.tip}</p>
+                <p className="text-sm text-gray-700 mb-1.5"> {d.recom}</p>
+                <p className="text-xs text-orange-600 bg-orange-50 rounded-lg px-2 py-1"> {d.tip}</p>
               </div>
             ))}
           </div>
@@ -59,7 +59,7 @@ export default function Page() {
         <section id="cuidado">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Cuidados esenciales para deportistas con lentes</h2>
           <ul className="space-y-2 text-sm">
-            {['Lávate las manos antes de manipular los lentes después del deporte','Nunca uses agua del grifo del vestuario para limpiar los lentes','Si se te cae el lente durante el ejercicio, no lo reutilices — usa uno nuevo','Lleva siempre un par de lentes de repuesto en el bolso deportivo','Usa gotas lubricantes antes de la sesión si el ejercicio es de larga duración','Si practicas deportes de contacto, considera gafas protectoras sobre los lentes'].map((c,i) => <li key={i} className="flex items-start gap-2"><span className="text-orange-500 font-bold">✓</span>{c}</li>)}
+            {['Lávate las manos antes de manipular los lentes después del deporte','Nunca uses agua del grifo del vestuario para limpiar los lentes','Si se te cae el lente durante el ejercicio, no lo reutilices — usa uno nuevo','Lleva siempre un par de lentes de repuesto en el bolso deportivo','Usa gotas lubricantes antes de la sesión si el ejercicio es de larga duración','Si practicas deportes de contacto, considera gafas protectoras sobre los lentes'].map((c,i) => <li key={i} className="flex items-start gap-2"><span className="text-orange-500 font-bold"></span>{c}</li>)}
           </ul>
         </section>
       <section id="productos"><h2 className="font-display text-xl font-bold text-gray-900 mb-4">Disponibles en ContactGo — Entrega 24-72h</h2>
@@ -77,7 +77,7 @@ export default function Page() {
             <Link href="/blog/como-usar-lentes-de-contacto-primera-vez" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Guía para principiantes</p><p className="text-xs text-gray-500 mt-0.5">Todo sobre cómo usar lentes</p></Link></div>
     </div>
     <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Verificado · Equipo ContactGo · Junio 2026</p></div>
-    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Consulta a tu especialista ante cualquier duda sobre salud visual.</div>
+    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Consulta a tu especialista ante cualquier duda sobre salud visual.</div>
     <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
       <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana en 24-48h</h3>
       <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL</p>

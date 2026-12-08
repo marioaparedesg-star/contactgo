@@ -162,11 +162,11 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
         <div className="grid md:grid-cols-2 gap-6 mb-10">
           {/* Tecnología */}
           <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
-            <h2 className="font-bold text-gray-900 mb-4">🔬 Tecnología</h2>
+            <h2 className="font-bold text-gray-900 mb-4"> Tecnología</h2>
             <ul className="space-y-2">
               {info.tecnologia.map(t => (
                 <li key={t} className="flex items-start gap-2 text-sm text-gray-600">
-                  <span className="text-primary-500 mt-0.5 shrink-0">✓</span>
+                  <span className="text-primary-500 mt-0.5 shrink-0"></span>
                   {t}
                 </li>
               ))}
@@ -175,11 +175,11 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
 
           {/* Indicaciones */}
           <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
-            <h2 className="font-bold text-gray-900 mb-4">👁 Indicaciones</h2>
+            <h2 className="font-bold text-gray-900 mb-4"> Indicaciones</h2>
             <ul className="space-y-2">
               {info.indicaciones.map(i => (
                 <li key={i} className="flex items-start gap-2 text-sm text-gray-600">
-                  <span className="text-green-500 mt-0.5 shrink-0">✓</span>
+                  <span className="text-green-500 mt-0.5 shrink-0"></span>
                   {i}
                 </li>
               ))}
@@ -189,7 +189,7 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
 
         {/* FAQs */}
         <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 mb-8">
-          <h2 className="font-bold text-gray-900 mb-5">❓ Preguntas frecuentes</h2>
+          <h2 className="font-bold text-gray-900 mb-5"> Preguntas frecuentes</h2>
           <div className="space-y-4">
             {info.faqs.map(faq => (
               <div key={faq.q} className="border-b border-gray-50 pb-4 last:border-0 last:pb-0">
@@ -203,7 +203,7 @@ export default async function MarcaPage({ params }: { params: Promise<{ marca: s
         {/* Advertencia médica */}
         <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mb-8">
           <p className="text-sm text-amber-800 font-medium">
-            ⚕️ Los lentes de contacto son dispositivos médicos. Consulta siempre con un profesional de la salud visual antes de usar lentes de contacto por primera vez.
+             Los lentes de contacto son dispositivos médicos. Consulta siempre con un profesional de la salud visual antes de usar lentes de contacto por primera vez.
           </p>
         </div>
 

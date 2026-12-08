@@ -291,7 +291,7 @@ export default function CheckoutPage() {
       setDescuento(result.descuento)
       setCuponAplicado(true)
       setCuponEnvioGratis(!!result.envio_gratis)
-      toast.success(result.mensaje ?? 'Cupón aplicado ✓')
+      toast.success(result.mensaje ?? 'Cupón aplicado ')
     } catch {
       toast.error('Error al validar cupón')
     }
@@ -640,7 +640,7 @@ export default function CheckoutPage() {
       {typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('reintento') && (
         <div className="bg-amber-50 border-b border-amber-200 px-4 py-3">
           <p className="text-center text-sm text-amber-800 font-semibold">
-            ⚠️ Tu pago anterior fue declinado. Verifica tu tarjeta e intenta de nuevo.
+             Tu pago anterior fue declinado. Verifica tu tarjeta e intenta de nuevo.
           </p>
         </div>
       )}
@@ -693,12 +693,12 @@ export default function CheckoutPage() {
                     })
                     setAuthLoading(false)
                     if (error) { setAuthMsg('Error al enviar el enlace'); return }
-                    setAuthMsg('✅ Enlace enviado a tu email. Ábrelo para entrar sin contraseña.')
+                    setAuthMsg(' Enlace enviado a tu email. Ábrelo para entrar sin contraseña.')
                   }}
                   disabled={authLoading}
                   className="w-full text-xs text-primary-600 hover:text-primary-700 font-semibold py-2 border border-primary-100 rounded-xl hover:bg-teal-50 transition-colors"
                 >
-                  ✉️ Entrar sin contraseña (link al email)
+                   Entrar sin contraseña (link al email)
                 </button>
               )}
               <button onClick={() => setShowAuthModal(false)} className="w-full text-sm text-gray-400 hover:text-gray-600 py-1">Cancelar</button>
@@ -772,10 +772,10 @@ export default function CheckoutPage() {
                       <input id="nombre" {...register('nombre')} placeholder="Nombre y apellido" autoComplete="name"
                         aria-label="Nombre completo"
                         className="w-full pl-11 pr-4 py-3.5 border border-slate-200 rounded-xl text-base focus:outline-none focus:ring-2 focus:ring-teal-100 focus:border-teal-500 transition-colors bg-white" />
-                      {errors.nombre && <p className="text-red-500 text-xs mt-1">⚠️ {errors.nombre.message}</p>}
+                      {errors.nombre && <p className="text-red-500 text-xs mt-1"> {errors.nombre.message}</p>}
                     </div>
                     {(errors.nombre || errors.apellido) && (
-                      <p className="text-red-500 text-xs -mt-1 flex items-center gap-1">⚠️ {errors.nombre?.message ?? errors.apellido?.message}</p>
+                      <p className="text-red-500 text-xs -mt-1 flex items-center gap-1"> {errors.nombre?.message ?? errors.apellido?.message}</p>
                     )}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div className="relative">
@@ -784,7 +784,7 @@ export default function CheckoutPage() {
                         <input id="email" {...register('email')} type="email" placeholder="Email" autoComplete="email"
                           aria-label="Correo electrónico"
                           className="w-full pl-10 pr-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:border-primary-500 transition-colors" />
-                        {errors.email && <p className="text-red-500 text-xs mt-1">⚠️ {errors.email.message}</p>}
+                        {errors.email && <p className="text-red-500 text-xs mt-1"> {errors.email.message}</p>}
                       </div>
                       <div className="relative">
                         <Phone className="absolute left-3.5 top-9 w-4 h-4 text-gray-400" />
@@ -792,7 +792,7 @@ export default function CheckoutPage() {
                         <input id="telefono" {...register('telefono')} type="tel" placeholder="WhatsApp / Teléfono" autoComplete="tel"
                           aria-label="Número de teléfono"
                           className="w-full pl-10 pr-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:border-primary-500 transition-colors" />
-                        {errors.telefono && <p className="text-red-500 text-xs mt-1">⚠️ {errors.telefono.message}</p>}
+                        {errors.telefono && <p className="text-red-500 text-xs mt-1"> {errors.telefono.message}</p>}
                       </div>
                     </div>
                     {step === 1 && <button type="button" onClick={nextStep}
@@ -946,7 +946,7 @@ export default function CheckoutPage() {
 
                     {items.some(i => i.product.tipo === 'torico') && (
                       <div className="bg-amber-50 border border-amber-200 rounded-xl p-3 flex gap-2 items-start">
-                        <span className="text-amber-500 shrink-0">⏱️</span>
+                        <span className="text-amber-500 shrink-0"></span>
                         <p className="text-xs text-amber-700 leading-relaxed"><strong>Tu pedido incluye lentes tóricos.</strong> Elaboración de 25 a 45 días.</p>
                       </div>
                     )}
@@ -1009,7 +1009,7 @@ export default function CheckoutPage() {
                     <div className="rounded-2xl border border-slate-200/80 px-3.5 py-3.5">
                       {cuponAplicado ? (
                         <div className="flex items-center justify-between gap-2 text-xs text-green-700">
-                          <span className="font-semibold">✓ Cupón {cupon.toUpperCase()} aplicado · −RD${descuento.toLocaleString()}</span>
+                          <span className="font-semibold"> Cupón {cupon.toUpperCase()} aplicado · −RD${descuento.toLocaleString()}</span>
                           <button type="button" onClick={() => { setCupon(''); setCuponAplicado(false); setDescuento(0); setCuponEnvioGratis(false); clearCupon() }} className="text-gray-400">Quitar</button>
                         </div>
                       ) : (
@@ -1080,7 +1080,7 @@ export default function CheckoutPage() {
                         </>
                       ) : (
                         <>
-                          <span>💳 Pagar ahora</span>
+                          <span> Pagar ahora</span>
                           <ChevronRight className="w-5 h-5" />
                         </>
                       )}
@@ -1115,7 +1115,7 @@ export default function CheckoutPage() {
                   </div>
                   {items.some(i => (i as any).suscripcion) && (
                     <span className="text-[10px] bg-green-100 text-green-700 px-2 py-1 rounded-full font-bold flex items-center gap-1">
-                      🔄 Con suscripción
+                       Con suscripción
                     </span>
                   )}
                 </div>
@@ -1138,7 +1138,7 @@ export default function CheckoutPage() {
                         <div className="flex flex-wrap gap-1 mt-1">
                           {(item as any).ojo && (item as any).ojo !== 'AMBOS' && (
                             <span className={`text-[9px] font-black px-1.5 py-0.5 rounded ${(item as any).ojo === 'OD' ? 'bg-blue-100 text-blue-700' : 'bg-green-100 text-green-700'}`}>
-                              {(item as any).ojo === 'OD' ? '👁 OD' : '👁 OI'}
+                              {(item as any).ojo === 'OD' ? ' OD' : ' OI'}
                             </span>
                           )}
                           {item.sph != null && <span className="text-[9px] bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono font-bold">Esf. {Number(item.sph)>0?`+${Number(item.sph).toFixed(2)}`:Number(item.sph).toFixed(2)}</span>}
@@ -1149,7 +1149,7 @@ export default function CheckoutPage() {
                           {/* Tamaño / variante */}
                           {(item as any).size && (
                             <span className="text-[9px] bg-gray-100 text-gray-700 px-1.5 py-0.5 rounded font-bold">
-                              📦 {(item as any).size}
+                               {(item as any).size}
                             </span>
                           )}
                         </div>
@@ -1157,7 +1157,7 @@ export default function CheckoutPage() {
                         {(item as any).suscripcion && (
                           <div className="mt-1 bg-green-50 border border-green-100 rounded-lg px-2 py-1">
                             <p className="text-[9px] font-black text-green-700 leading-tight">
-                              🔄 Suscripción · {labelFrecuencia((item as any).suscripcion)}
+                               Suscripción · {labelFrecuencia((item as any).suscripcion)}
                             </p>
                             <p className="text-[9px] text-green-600 leading-tight">
                               {labelDescuento((item as any).suscripcion)} · Cancela cuando quieras
@@ -1204,7 +1204,7 @@ export default function CheckoutPage() {
                       <div className="flex items-center gap-2">
                         <span className="text-sm font-black text-green-700">−RD${descuento.toLocaleString()}</span>
                         <button onClick={() => { setCupon(''); setCuponAplicado(false); setDescuento(0); setCuponEnvioGratis(false); clearCupon() }}
-                          className="text-gray-400 hover:text-red-500 text-xs">✕</button>
+                          className="text-gray-400 hover:text-red-500 text-xs"></button>
                       </div>
                     </div>
                   ) : (
@@ -1238,7 +1238,7 @@ export default function CheckoutPage() {
                     }, 0)
                     return ahorro > 0 ? (
                       <div className="flex justify-between text-xs font-bold mb-2 bg-gradient-to-r from-green-50 to-emerald-50 border border-green-100 rounded-xl px-3 py-2">
-                        <span className="text-green-700 flex items-center gap-1">🔄 Ahorro suscripción</span>
+                        <span className="text-green-700 flex items-center gap-1"> Ahorro suscripción</span>
                         <span className="text-green-700">−RD${Math.round(ahorro).toLocaleString()}</span>
                       </div>
                     ) : null
@@ -1251,7 +1251,7 @@ export default function CheckoutPage() {
                   <div className="flex justify-between text-sm text-gray-500">
                     <span>Envío</span>
                     <span className={envio===0 ? 'text-green-600 font-bold' : 'font-medium text-gray-700'}>
-                      {envio===0 ? '✓ Gratis' : `RD$${envio}`}
+                      {envio===0 ? ' Gratis' : `RD$${envio}`}
                     </span>
                   </div>
                   {/* La fecha por producto se muestra junto a cada artículo mediante EntregaBadge. */}
@@ -1268,22 +1268,22 @@ export default function CheckoutPage() {
 
                   {envio > 0 && sub > 0 && (
                     <div className="bg-green-50 border border-green-200 rounded-xl px-3 py-2.5 text-xs text-green-700 text-center font-semibold flex items-center justify-center gap-1.5">
-                      🚀 Agrega <strong className="font-black">RD${(8000-sub).toLocaleString()}</strong> más y el envío es GRATIS
+                       Agrega <strong className="font-black">RD${(8000-sub).toLocaleString()}</strong> más y el envío es GRATIS
                     </div>
                   )}
                   {envio === 0 && (
                     <div className="bg-green-50 border border-green-200 rounded-xl px-3 py-2 text-xs text-green-700 text-center font-semibold">
-                      ✅ ¡Tu envío es gratis!
+                       ¡Tu envío es gratis!
                     </div>
                   )}
 
                   {/* Trust badges */}
                   <div className="flex items-center justify-center gap-3 pt-2 border-t border-gray-50">
-                    <span className="text-[9px] text-gray-400 flex items-center gap-1">🔒 SSL</span>
+                    <span className="text-[9px] text-gray-400 flex items-center gap-1"> SSL</span>
                     <span className="text-[9px] text-gray-400">·</span>
-                    <span className="text-[9px] text-gray-400 flex items-center gap-1">🏦 AZUL</span>
+                    <span className="text-[9px] text-gray-400 flex items-center gap-1"> AZUL</span>
                     <span className="text-[9px] text-gray-400">·</span>
-                    <span className="text-[9px] text-gray-400 flex items-center gap-1">✓ 3D Secure</span>
+                    <span className="text-[9px] text-gray-400 flex items-center gap-1"> 3D Secure</span>
                   </div>
                 </div>
               </div>

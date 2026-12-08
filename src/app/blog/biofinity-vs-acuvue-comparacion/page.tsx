@@ -42,15 +42,15 @@ export default function Page() {
           </div>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-400 mb-4">
-          <span>📅 10 de mayo, 2026</span>
+          <span> 10 de mayo, 2026</span>
           <span>·</span>
-          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors">✍️ Equipo ContactGo</Link>
+          <Link href="/autor/equipo-contactgo" className="hover:text-primary-600 transition-colors"> Equipo ContactGo</Link>
           <span>·</span>
-          <span>⏱ 7 min lectura</span>
+          <span> 7 min lectura</span>
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 list-decimal list-inside">
             <li key="0"><a href="#oxigeno" className="text-primary-600 hover:underline text-sm">Comparativa técnica</a></li>
             <li key="1"><a href="#precios" className="text-primary-600 hover:underline text-sm">Precios en RD</a></li>
@@ -81,8 +81,8 @@ export default function Page() {
                   ['Reemplazo', 'Mensual', 'Quincenal'],
                   ['Precio en RD', 'RD$3,650', 'RD$3,500'],
                   ['Frecuencia de reemplazo', 'Mensual', 'Quincenal'],
-                  ['Disponible en tórico', '✅ Sí', '✅ Sí'],
-                  ['Disponible en multifocal', '✅ Sí', '✅ Sí'],
+                  ['Disponible en tórico', ' Sí', ' Sí'],
+                  ['Disponible en multifocal', ' Sí', ' Sí'],
                   ['Tecnología hidratación', 'Aquaform®', 'HYDRACLEAR® Plus'],
                 ].map(([cat, bio, acu], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -96,7 +96,7 @@ export default function Page() {
           </div>
 
           <div>
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-3">💙 Biofinity — para quién es mejor</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-3"> Biofinity — para quién es mejor</h2>
             <ul className="space-y-2 text-sm">
               {[
                 'Si prefieres reemplazo mensual frente a quincenal',
@@ -104,7 +104,7 @@ export default function Page() {
                 'Si tienes ojos muy secos — el 48% de agua es mayor',
                 'Si necesitas lentes de alta graduación (XR llega hasta ±20.00)',
                 'Primera opción en CooperVision disponible en RD',
-              ].map((p, i) => <li key={i} className="flex items-start gap-2"><span className="text-blue-500">✓</span>{p}</li>)}
+              ].map((p, i) => <li key={i} className="flex items-start gap-2"><span className="text-blue-500"></span>{p}</li>)}
             </ul>
             <Link href="/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana"
               className="mt-3 inline-block bg-blue-600 text-white font-bold px-5 py-2.5 rounded-2xl text-sm hover:bg-blue-700 transition-all">
@@ -113,7 +113,7 @@ export default function Page() {
           </div>
 
           <div>
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-3">❤️ ACUVUE Oasys — para quién es mejor</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-3"> ACUVUE Oasys — para quién es mejor</h2>
             <ul className="space-y-2 text-sm">
               {[
                 'Si pasas 8+ horas frente a pantallas — HYDRACLEAR Plus es superior en comodidad digital',
@@ -121,7 +121,7 @@ export default function Page() {
                 'Si eres sensible a cambios de temperatura (Senofilcon A es más estable)',
                 'La marca más recomendada por optometristas a nivel mundial',
                 'Mayor disponibilidad de parámetros en el mercado dominicano',
-              ].map((p, i) => <li key={i} className="flex items-start gap-2"><span className="text-red-500">✓</span>{p}</li>)}
+              ].map((p, i) => <li key={i} className="flex items-start gap-2"><span className="text-red-500"></span>{p}</li>)}
             </ul>
             <Link href="/producto/acuvue-oasys-lentes-contacto-silicona-hidrogel-dominicana"
               className="mt-3 inline-block bg-red-600 text-white font-bold px-5 py-2.5 rounded-2xl text-sm hover:bg-red-700 transition-all">
@@ -130,7 +130,7 @@ export default function Page() {
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-5">
-            <h2 className="font-bold text-gray-900 mb-2">🏆 Veredicto final</h2>
+            <h2 className="font-bold text-gray-900 mb-2"> Veredicto final</h2>
             <p className="text-sm"><strong>Si comparas precio por caja:</strong> Biofinity cuesta RD$3,650 y ACUVUE Oasys RD$3,500. La frecuencia de reemplazo es distinta, así que el costo anual depende del número de cajas necesarias.</p>
             <p className="text-sm mt-2"><strong>Si la comodidad es tu prioridad:</strong> ACUVUE Oasys gana — especialmente para trabajo digital intenso.</p>
             <p className="text-sm mt-2"><strong>Si no estás seguro:</strong> Pide una muestra de ambas con tu optometrista y comprueba cuál te sienta mejor. Ambas son excelentes opciones — la diferencia real está en cómo responde <em>tu ojo</em> específicamente.</p>
@@ -174,7 +174,7 @@ export default function Page() {
         </div>
         {/* Disclaimer médico */}
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-8 text-sm text-amber-900">
-            <strong>⚠️ Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
+            <strong> Aviso médico:</strong> Este artículo es informativo y no sustituye la consulta con un profesional óptico u oftalmólogo. Los lentes de contacto son productos sanitarios que requieren prescripción. Si experimentas molestias, suspende su uso y consulta a tu especialista.
           </div>
       
         <div className="mt-10 bg-teal-50 border border-primary-100 rounded-2xl p-6 text-center">

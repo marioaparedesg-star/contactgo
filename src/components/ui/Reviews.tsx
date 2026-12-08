@@ -91,7 +91,7 @@ export default function Reviews({ productId, initialReviews }: {
           </button>
         </div>
         <div className="bg-gray-50 rounded-2xl p-8 text-center border border-dashed border-gray-200">
-          <p className="text-2xl mb-2">⭐</p>
+          <p className="text-2xl mb-2"></p>
           <p className="font-semibold text-gray-700 text-sm">Sé el primero en opinar</p>
           <p className="text-xs text-gray-400 mt-1">Tu reseña ayuda a otros clientes</p>
         </div>
@@ -134,7 +134,7 @@ export default function Reviews({ productId, initialReviews }: {
           <div>
             <h3 className="font-bold text-gray-900 text-lg">Reseñas de clientes</h3>
             <p className="text-xs text-gray-400 mt-0.5">
-              {reviews.length} reseña{reviews.length !== 1 ? 's' : ''}{reviews.filter(r => r.verified).length > 0 ? ` · ${reviews.filter(r => r.verified).length} verificadas ✓` : ''}
+              {reviews.length} reseña{reviews.length !== 1 ? 's' : ''}{reviews.filter(r => r.verified).length > 0 ? ` · ${reviews.filter(r => r.verified).length} verificadas ` : ''}
             </p>
           </div>
           <button onClick={() => setShowForm(s => !s)}
@@ -224,7 +224,7 @@ export default function Reviews({ productId, initialReviews }: {
                       {ciudad && <span className="text-xs text-gray-400">{ciudad}</span>}
                       {verif && (
                         <span className="text-[10px] bg-green-100 text-green-700 px-1.5 py-0.5 rounded-full font-bold">
-                          ✓ Compra verificada
+                           Compra verificada
                         </span>
                       )}
                     </div>

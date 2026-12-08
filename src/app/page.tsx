@@ -339,7 +339,7 @@ export default async function HomePage() {
               <img src="/mastercard.png" alt="Mastercard" width={50} height={20} style={{height:"1.25rem",width:"auto",objectFit:"contain"}} />
               <span className="text-[9px] border border-gray-400 text-gray-600 px-1.5 py-0.5 rounded font-medium">Verified by VISA</span>
               <span className="text-[9px] border border-gray-400 text-gray-600 px-1.5 py-0.5 rounded font-medium">Mastercard ID Check</span>
-              <span className="text-[9px] border border-gray-400 text-gray-600 px-1.5 py-0.5 rounded font-medium">🔒 SSL</span>
+              <span className="text-[9px] border border-gray-400 text-gray-600 px-1.5 py-0.5 rounded font-medium"> SSL</span>
             </div>
           </div>
         </section>

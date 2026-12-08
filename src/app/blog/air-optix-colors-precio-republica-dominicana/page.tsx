@@ -17,7 +17,7 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"Air Optix® COLORS precio en República Dominicana 2","item":"https://www.contactgo.net/blog/air-optix-colors-precio-republica-dominicana"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Air Optix® COLORS precio en República Do</span></div>
-    <span className="text-xs font-semibold text-pink-600 bg-pink-50 px-2 py-0.5 rounded-full">🎨 Colores · Precios 2026</span>
+    <span className="text-xs font-semibold text-pink-600 bg-pink-50 px-2 py-0.5 rounded-full"> Colores · Precios 2026</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Air Optix® COLORS precio en República Dominicana 2026</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>

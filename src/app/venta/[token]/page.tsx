@@ -185,7 +185,7 @@ export default function VentaWhatsAppPage() {
           Tu número de pedido es <span className="font-bold text-[#002455]">{ordenCreada}</span>.
         </p>
         <p className="text-gray-600 mt-3 text-sm">
-          En unos minutos te enviaremos por WhatsApp el <b>link de pago seguro</b> para completar tu compra. 💙
+          En unos minutos te enviaremos por WhatsApp el <b>link de pago seguro</b> para completar tu compra. 
         </p>
       </div>
     </div>
@@ -199,7 +199,7 @@ export default function VentaWhatsAppPage() {
       {/* Header */}
       <div className="bg-[#002455] text-white py-5 px-6 text-center">
         <div className="text-2xl font-extrabold">Contact<span className="text-[#0FB5AE]">Go</span></div>
-        <div className="text-xs text-blue-100 mt-1">📋 Tu cotización — completa tus datos para generar tu orden</div>
+        <div className="text-xs text-blue-100 mt-1"> Tu cotización — completa tus datos para generar tu orden</div>
       </div>
 
       <div className="max-w-lg mx-auto px-4 mt-6 space-y-5">
@@ -221,7 +221,7 @@ export default function VentaWhatsAppPage() {
                     {recetaTexto(i) && <div className="text-xs text-gray-500 mt-0.5">{recetaTexto(i)}</div>}
                     {tieneDescuento && (
                       <span className="inline-block mt-1 text-[10px] font-bold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
-                        🎉 {pctDescuento}% de descuento
+                         {pctDescuento}% de descuento
                       </span>
                     )}
                   </div>

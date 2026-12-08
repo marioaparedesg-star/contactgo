@@ -6,12 +6,12 @@ import Footer from '@/components/ui/Footer'
 import { getRangoEntregaDesdeFecha, getEntrega } from '@/lib/delivery-times'
 
 const ESTADOS = [
-  { key: 'recibido',      label: 'Pedido recibido',          icono: '✅', desc: 'Tu pedido fue recibido exitosamente' },
-  { key: 'pago_aprobado', label: 'Pago aprobado',            icono: '💳', desc: 'Pago procesado por AZUL' },
-  { key: 'preparando',    label: 'Preparando pedido',        icono: '📦', desc: 'Estamos preparando tu pedido' },
-  { key: 'fabricante',    label: 'Pedido especial en proceso', icono: '🏭', desc: 'Tu pedido fue enviado al distribuidor' },
-  { key: 'transito',      label: 'En tránsito',              icono: '🚛', desc: 'Tu pedido está en camino' },
-  { key: 'entregado',     label: 'Entregado',                icono: '🎉', desc: '¡Tu pedido fue entregado!' },
+  { key: 'recibido',      label: 'Pedido recibido',          icono: '', desc: 'Tu pedido fue recibido exitosamente' },
+  { key: 'pago_aprobado', label: 'Pago aprobado',            icono: '', desc: 'Pago procesado por AZUL' },
+  { key: 'preparando',    label: 'Preparando pedido',        icono: '', desc: 'Estamos preparando tu pedido' },
+  { key: 'fabricante',    label: 'Pedido especial en proceso', icono: '', desc: 'Tu pedido fue enviado al distribuidor' },
+  { key: 'transito',      label: 'En tránsito',              icono: '', desc: 'Tu pedido está en camino' },
+  { key: 'entregado',     label: 'Entregado',                icono: '', desc: '¡Tu pedido fue entregado!' },
 ]
 
 export default async function PedidoPage({ params }: { params: Promise<{ numero: string }> }) {
@@ -57,7 +57,7 @@ export default async function PedidoPage({ params }: { params: Promise<{ numero:
               <span className={`text-xs font-black px-2.5 py-1 rounded-full ${
                 order.pago_estado==='pagado' ? 'bg-green-100 text-green-800' :
                 order.pago_estado==='declinado' ? 'bg-red-100 text-red-800' : 'bg-amber-100 text-amber-800'}`}>
-                {order.pago_estado==='pagado' ? '✅ Pago confirmado' : order.pago_estado==='declinado' ? '❌ Pago declinado' : '⏳ Pendiente'}
+                {order.pago_estado==='pagado' ? ' Pago confirmado' : order.pago_estado==='declinado' ? ' Pago declinado' : ' Pendiente'}
               </span>
               <span className="text-sm font-black text-gray-900">RD${order.total?.toLocaleString()}</span>
             </div>
@@ -78,7 +78,7 @@ export default async function PedidoPage({ params }: { params: Promise<{ numero:
                       <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm flex-shrink-0 font-bold ${
                         completado ? 'bg-green-500 text-white' :
                         esActual   ? 'bg-teal-500 text-white' : 'bg-gray-100 text-gray-300'}`}>
-                        {completado ? '✓' : estado.icono}
+                        {completado ? '' : estado.icono}
                       </div>
                       {idx < ESTADOS.length-1 && (
                         <div className={`w-0.5 flex-1 my-1 min-h-[20px] ${completado ? 'bg-green-200' : 'bg-gray-100'}`} />
@@ -136,7 +136,7 @@ export default async function PedidoPage({ params }: { params: Promise<{ numero:
           <a href={`https://wa.me/18096942268?text=Hola, pregunta sobre pedido ${order.numero_orden}`}
             target="_blank" rel="noopener"
             className="flex items-center justify-center gap-2 w-full border border-gray-200 text-gray-600 font-semibold py-3 rounded-2xl text-sm hover:bg-gray-50 transition-colors">
-            💬 Preguntar por WhatsApp
+             Preguntar por WhatsApp
           </a>
         </div>
       </main>

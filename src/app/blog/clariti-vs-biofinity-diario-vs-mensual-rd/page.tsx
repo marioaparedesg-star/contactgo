@@ -56,16 +56,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir clariti 1 day?</h2>
       <ul>
-        <li>✅ Usas lentes de forma ocasional, no todos los días</li>
-        <li>✅ Priorizas máxima higiene sin rutina de limpieza</li>
-        <li>✅ Viajas seguido y quieres simplicidad</li>
+        <li> Usas lentes de forma ocasional, no todos los días</li>
+        <li> Priorizas máxima higiene sin rutina de limpieza</li>
+        <li> Viajas seguido y quieres simplicidad</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
       <ul>
-        <li>✅ Usas lentes todos los días, todo el año</li>
-        <li>✅ Buscas el menor costo por mes de uso constante</li>
-        <li>✅ Priorizas la línea con más historial y variantes (Toric, XR, Multifocal)</li>
+        <li> Usas lentes todos los días, todo el año</li>
+        <li> Buscas el menor costo por mes de uso constante</li>
+        <li> Priorizas la línea con más historial y variantes (Toric, XR, Multifocal)</li>
       </ul>
 
       <h2>Nuestra recomendación honesta</h2>

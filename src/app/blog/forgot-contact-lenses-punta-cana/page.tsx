@@ -21,11 +21,11 @@ export default function Page() {
         <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4">
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Forgot Your Contact Lenses in Punta Cana</span>
         </div>
-        <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full">🚨 Emergency · Tourists</span>
+        <span className="text-xs font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded-full"> Emergency · Tourists</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Forgot Your Contact Lenses in Punta Cana? We Deliver to Your Hotel</h1>
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 6 min · Junio 2026</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  6 min · Junio 2026</p></div>
         </div>
         <div className="space-y-8 text-gray-700 leading-relaxed">
           <p>It happens to everyone — you packed everything for your vacation in Punta Cana and forgot your contact lenses. <strong>Don&apos;t worry</strong>. ContactGo delivers original contact lenses directly to your hotel in Punta Cana, Bávaro, Cap Cana and the entire La Altagracia province in <strong>24-72 hours for spherical lenses</strong>.</p>
@@ -45,7 +45,7 @@ export default function Page() {
             ))}
           </div>
           <div className="mt-4 bg-green-50 border border-green-200 rounded-xl p-4">
-            <p className="font-bold text-green-800 text-sm mb-2">📱 Fastest option: WhatsApp</p>
+            <p className="font-bold text-green-800 text-sm mb-2"> Fastest option: WhatsApp</p>
             <p className="text-green-700 text-sm mb-3">Message us directly with your prescription and hotel name. We respond immediately and coordinate delivery.</p>
             <a href="https://wa.me/18096942268?text=Hello%2C%20I%20forgot%20my%20contact%20lenses%20in%20Punta%20Cana.%20Can%20you%20deliver%20to%20my%20hotel%3F" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:bg-[#20ba58] transition-colors">
               WhatsApp us now →
@@ -56,7 +56,7 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Delivery areas in and around Punta Cana</h2>
           <div className="grid grid-cols-2 gap-2">
             {['Punta Cana','Bávaro','Cap Cana','Arena Gorda','Macao','El Cortecito','Uvero Alto','Bayahibe','La Romana','Higüey','San Pedro de Macorís','All other areas'].map((area, i) => (
-              <div key={i} className="flex items-center gap-2 p-2 bg-gray-50 rounded-xl text-sm"><span className="text-green-500">✓</span>{area}</div>
+              <div key={i} className="flex items-center gap-2 p-2 bg-gray-50 rounded-xl text-sm"><span className="text-green-500"></span>{area}</div>
             ))}
           </div>
         </section>
@@ -78,7 +78,7 @@ export default function Page() {
             <Link href="/blog/comprar-lentes-contacto-online-republica-dominicana" className="border border-gray-100 rounded-xl p-3 hover:border-primary-200 hover:bg-teal-50/20 transition-all"><p className="text-sm font-semibold text-primary-600">→ Cómo comprar lentes online en RD</p><p className="text-xs text-gray-500 mt-0.5">Guía de compra segura</p></Link></div>
         </div>
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6"><p className="font-bold text-gray-900 text-sm">Información verificada · Equipo ContactGo · Junio 2026</p></div>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista ante cualquier duda médica.</div>
+        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista ante cualquier duda médica.</div>
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana en 24-48h</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Pago seguro con AZUL/Banco Popular</p>

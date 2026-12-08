@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir Bausch+Lomb ULTRA?</h2>
       <ul>
-        <li>✅ Ya usas ULTRA en su versión tórica o multifocal y quieres mantener consistencia</li>
-        <li>✅ Buscas una marca con enfoque específico en retención de humedad</li>
-        <li>✅ Te adaptas bien a materiales samfilcon A en general</li>
+        <li> Ya usas ULTRA en su versión tórica o multifocal y quieres mantener consistencia</li>
+        <li> Buscas una marca con enfoque específico en retención de humedad</li>
+        <li> Te adaptas bien a materiales samfilcon A en general</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity?</h2>
       <ul>
-        <li>✅ Buscas el lente mensual más recetado a nivel mundial, con más historial de uso</li>
-        <li>✅ Priorizas transmisión de oxígeno muy alta para uso prolongado</li>
-        <li>✅ El precio ligeramente menor (RD$100 por caja, RD$1,200 al año) es relevante para tu presupuesto</li>
+        <li> Buscas el lente mensual más recetado a nivel mundial, con más historial de uso</li>
+        <li> Priorizas transmisión de oxígeno muy alta para uso prolongado</li>
+        <li> El precio ligeramente menor (RD$100 por caja, RD$1,200 al año) es relevante para tu presupuesto</li>
       </ul>
 
       <h2>¿Y si tengo astigmatismo o presbicia?</h2>

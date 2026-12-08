@@ -34,7 +34,7 @@ export default function SeguridadPage() {
             <Image src="/mastercard-id-check.png" alt="Mastercard ID Check" width={32} height={25} className="object-contain h-6 w-auto" />
             <span className="text-[10px] font-bold text-gray-700">ID Check</span>
           </div>
-          <span className="text-xs bg-green-100 text-green-700 font-bold px-2 py-0.5 rounded-full">🔒 SSL Seguro</span>
+          <span className="text-xs bg-green-100 text-green-700 font-bold px-2 py-0.5 rounded-full"> SSL Seguro</span>
         </div>
 
         <div className="space-y-8 text-gray-700">
@@ -49,7 +49,7 @@ export default function SeguridadPage() {
               El sitio utiliza HTTPS con cifrado TLS para proteger la transmisión de información. Los datos de la tarjeta se introducen y procesan directamente en la plataforma de pago de AZUL; ContactGo no recibe ni almacena números de tarjeta ni códigos de seguridad. La validación de cumplimiento PCI-DSS corresponde al proveedor de pagos y al alcance aplicable a la integración.
             </p>
             <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-sm">
-              <p className="font-semibold text-blue-900 mb-1">🔒 Importante</p>
+              <p className="font-semibold text-blue-900 mb-1"> Importante</p>
               <p className="text-blue-800">El correo electrónico <strong>no es un método de comunicación seguro</strong> y nunca debe utilizarse para enviar números de tarjeta ni otras informaciones sensibles. Nunca te solicitaremos esta información por correo.</p>
             </div>
           </section>
@@ -85,7 +85,7 @@ export default function SeguridadPage() {
               <strong>¿Cómo funciona?</strong> Cuando un tarjetahabiente procesa su pago, si su tarjeta está enrolada al programa, será dirigido a la página de Visa o Mastercard (según corresponda), en la que deberá autenticarse según el método definido por su banco emisor. Una vez el cliente es autenticado, se completa la transacción de la forma habitual.
             </p>
             <div className="bg-green-50 border border-green-100 rounded-xl p-4 text-sm">
-              <p className="text-green-800">✅ Este proceso adicional protege al tarjetahabiente contra el uso no autorizado de su tarjeta de crédito o débito en compras en línea.</p>
+              <p className="text-green-800"> Este proceso adicional protege al tarjetahabiente contra el uso no autorizado de su tarjeta de crédito o débito en compras en línea.</p>
             </div>
           </section>
 
@@ -100,7 +100,7 @@ export default function SeguridadPage() {
                 'Nunca compartiremos tu información de pago con terceros no autorizados',
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2">
-                  <span className="text-green-500 shrink-0">✓</span>
+                  <span className="text-green-500 shrink-0"></span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -112,9 +112,9 @@ export default function SeguridadPage() {
             <h2 className="font-bold text-gray-900 mb-2">¿Tienes dudas de seguridad?</h2>
             <p className="text-sm text-gray-600 mb-3">Si tienes alguna pregunta sobre la seguridad de tus datos o detectas alguna actividad sospechosa, contáctanos de inmediato:</p>
             <div className="flex flex-col gap-1 text-sm">
-              <span>📧 <MailLink className="text-primary-600 font-semibold">info@contactgo.net</MailLink></span>
-              <span>📱 <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold">(809) 694-2268</a></span>
-              <span>🌐 Santo Domingo, República Dominicana</span>
+              <span> <MailLink className="text-primary-600 font-semibold">info@contactgo.net</MailLink></span>
+              <span> <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold">(809) 694-2268</a></span>
+              <span> Santo Domingo, República Dominicana</span>
             </div>
           </section>
 

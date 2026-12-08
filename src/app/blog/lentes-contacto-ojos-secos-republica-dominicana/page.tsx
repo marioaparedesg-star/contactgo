@@ -22,11 +22,11 @@ export default function Page() {
         <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4">
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Los mejores lentes de contacto para ojos</span>
         </div>
-        <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full">💧 Ojos secos · Guía especializada</span>
+        <span className="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-full"> Ojos secos · Guía especializada</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Los mejores lentes de contacto para ojos secos — República Dominicana 2026</h1>
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 9 min · Junio 2026</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  9 min · Junio 2026</p></div>
         </div>
         <div className="space-y-8 text-gray-700 leading-relaxed">
           <p>Usar lentes de contacto con ojos secos puede ser incómodo — pero el lente correcto hace toda la diferencia. En República Dominicana, donde el calor, el aire acondicionado y el uso prolongado de pantallas son parte del día a día, elegir un lente diseñado para la sequedad ocular es fundamental. Esta guía te muestra las mejores opciones disponibles en ContactGo.</p>
@@ -34,7 +34,7 @@ export default function Page() {
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">¿Por qué los lentes de contacto causan sequedad?</h2>
           <p>Los lentes de contacto interrumpen la película lagrimal normal, reduciendo la cantidad de humedad disponible para la superficie del ojo. Algunos materiales absorben más lágrima que otros. Los lentes de silicona hidrogel modernos minimizan este problema gracias a su mayor transmisión de oxígeno y tecnologías de retención de humedad.</p>
           <div className="bg-teal-50 border border-teal-100 rounded-xl p-4 mt-4 text-sm">
-            <p className="font-bold text-teal-800 mb-1">💡 Clave para ojos secos: silicona hidrogel</p>
+            <p className="font-bold text-teal-800 mb-1"> Clave para ojos secos: silicona hidrogel</p>
             <p className="text-teal-700">Los lentes de silicona hidrogel (ACUVUE Oasys, Biofinity, Air Optix HydraGlyde) transmiten hasta 5 veces más oxígeno que el hidrogel tradicional, reduciendo significativamente la sequedad asociada al uso de lentes.</p>
           </div>
         </section>
@@ -73,7 +73,7 @@ export default function Page() {
               'Hidrátate bien — tomar suficiente agua también afecta la producción lagrimal.',
               'Considera pasarte a lentes diarios para ojos muy secos — sin acumulación de depósitos.',
               'Si la sequedad persiste, consulta a tu oftalmólogo — puede indicar síndrome de ojo seco que requiere tratamiento.',
-            ].map((c, i) => <li key={i} className="flex items-start gap-2"><span className="text-teal-500 font-bold">✓</span>{c}</li>)}
+            ].map((c, i) => <li key={i} className="flex items-start gap-2"><span className="text-teal-500 font-bold"></span>{c}</li>)}
           </ul>
         </section>
           <section id="productos">
@@ -117,7 +117,7 @@ export default function Page() {
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <p className="font-bold text-gray-900 text-sm">Información verificada · Equipo ContactGo · Junio 2026</p>
         </div>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista antes de tomar decisiones médicas.</div>
+        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista antes de tomar decisiones médicas.</div>
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana en 24-48h</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL</p>

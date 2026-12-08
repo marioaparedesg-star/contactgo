@@ -435,7 +435,7 @@ export default function EyeFlowSelector({
                     <span className="w-full aspect-[4/3] bg-slate-100 flex items-center justify-center text-sm text-slate-500">Color</span>
                   )}
                   <span className="flex min-h-10 items-center justify-center gap-1 px-1.5 py-2 text-center text-[11px] font-bold leading-tight text-gray-800">
-                    {s.color === col && <span className="text-teal-600">✓</span>}
+                    {s.color === col && <span className="text-teal-600"></span>}
                     {col}
                   </span>
                 </button>
@@ -461,7 +461,7 @@ export default function EyeFlowSelector({
               Revisa tu caja o receta médica. Si el número SPH es el mismo para OD y OI, son iguales.
             </p>
             <p className="text-xs text-gray-500 mt-2">
-              Ejemplo: OD -2.75 · OI -2.75 = <strong>Iguales ✓</strong>
+              Ejemplo: OD -2.75 · OI -2.75 = <strong>Iguales </strong>
             </p>
           </div>
         </div>
@@ -470,7 +470,7 @@ export default function EyeFlowSelector({
             type="button"
             onClick={() => { set({ mismaReceta: true, noEstaSeguro: false }); trackEyeFlow('misma_receta') }}
             className="bg-teal-500 text-white font-bold py-3 rounded-xl text-sm hover:bg-teal-600 transition-colors">
-            ✓ Son iguales
+             Son iguales
           </button>
           <button
             type="button"
@@ -522,7 +522,7 @@ export default function EyeFlowSelector({
             onClick={() => setShowSavedRx(!showSavedRx)}
             className="w-full flex items-center justify-between gap-2 bg-blue-50 border border-blue-200 hover:bg-blue-100 text-blue-800 rounded-xl px-3 py-2.5 text-xs font-bold transition-colors">
             <span className="flex items-center gap-1.5">
-              <span>📋</span> Usar receta guardada ({savedRx.length})
+              <span></span> Usar receta guardada ({savedRx.length})
             </span>
             <span>{showSavedRx ? '▲' : '▼'}</span>
           </button>
@@ -555,7 +555,7 @@ export default function EyeFlowSelector({
                style={{width: `${progressPct}%`}} />
         </div>
         {progressPct === 100 && (
-          <p className="text-[10px] font-black text-green-600">✓ Receta completa</p>
+          <p className="text-[10px] font-black text-green-600"> Receta completa</p>
         )}
       </div>
       {/* Paso 1 de ojo: oculto para lentes de color (auto=ambos) */}

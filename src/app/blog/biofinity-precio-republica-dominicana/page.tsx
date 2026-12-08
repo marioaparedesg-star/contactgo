@@ -73,7 +73,7 @@ export default function Page() {
           <span className="text-gray-600">Biofinity precio RD</span>
         </div>
 
-        <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">💰 Guía de precios</span>
+        <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full"> Guía de precios</span>
 
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">
           Biofinity® precio en República Dominicana — Guía completa 2026
@@ -119,7 +119,7 @@ export default function Page() {
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[['precios','Todos los precios Biofinity'],['que-es','Qué son los lentes Biofinity'],['linea','La línea completa explicada'],['vs','Biofinity vs ACUVUE Oasys'],['aquaform','Tecnología Aquaform® de CooperVision'],['receta','Cómo saber cuál Biofinity necesitas'],['faq','Preguntas frecuentes']].map(([id, label]) => (
               <li key={id}><a href={`#${id}`} className="text-primary-600 hover:underline">{label}</a></li>
@@ -165,7 +165,7 @@ export default function Page() {
                     <h3 className="font-bold text-gray-900">{nombre}</h3>
                     <span className="font-black text-blue-700 shrink-0">RD${precio.toLocaleString()}</span>
                   </div>
-                  <p className="text-xs text-blue-600 font-semibold mb-1">✓ Para: {para}</p>
+                  <p className="text-xs text-blue-600 font-semibold mb-1"> Para: {para}</p>
                   <p className="text-xs text-gray-500 mb-2">Rangos: {rangos}</p>
                   <p className="text-sm text-gray-600 mb-3">{desc}</p>
                   <Link href={link} className="inline-block text-xs bg-blue-600 text-white font-bold px-4 py-1.5 rounded-xl hover:bg-blue-700 transition-colors">Ver {nombre} →</Link>
@@ -199,12 +199,12 @@ export default function Page() {
                     ['Fabricante', 'CooperVision', 'Johnson & Johnson'],
                     ['Reemplazo', 'Mensual (30 días)', 'Quincenal (14 días)'],
                     ['Material', 'Comfilcon A', 'Senofilcon A'],
-                    ['Dk/t (oxígeno)', '160 ⭐', '147'],
+                    ['Dk/t (oxígeno)', '160 ', '147'],
                     ['Agua', '48%', '38%'],
                     ['Precio en RD (6u)', 'RD$3,650', 'RD$3,500'],
-                    ['Precio por día', '~RD$41 ⭐', '~RD$83'],
-                    ['Disponible tórico', '✅ Biofinity Toric', '✅ Oasys Astig'],
-                    ['Disponible multifocal', '✅ Biofinity Multi', '✅ Oasys Multi'],
+                    ['Precio por día', '~RD$41 ', '~RD$83'],
+                    ['Disponible tórico', ' Biofinity Toric', ' Oasys Astig'],
+                    ['Disponible multifocal', ' Biofinity Multi', ' Oasys Multi'],
                   ].map(([c, bio, acu], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                       <td className="p-3 border border-gray-100 font-medium">{c}</td>
@@ -216,7 +216,7 @@ export default function Page() {
               </table>
             </div>
             <div className="bg-gray-50 rounded-xl p-4 mt-4 text-sm">
-              <p className="font-bold text-gray-900 mb-1">💡 Cuándo elegir Biofinity</p>
+              <p className="font-bold text-gray-900 mb-1"> Cuándo elegir Biofinity</p>
               <p>Biofinity gana en <strong>mayor oxígeno (Dk/t 160)</strong> y <strong>menor precio por caja (RD$3,650)</strong>. Es la elección lógica si usas los lentes todo el día y quieres el máximo cuidado corneal al menor costo de uso.</p>
               <p className="mt-2">Elige ACUVUE Oasys si tu optometrista lo ha recomendado específicamente o prefieres el cambio quincenal por mayor higiene.</p>
             </div>

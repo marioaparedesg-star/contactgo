@@ -58,10 +58,10 @@ export default function DormirConLentesPage() {
 
         <header className="mb-8">
           <div className="flex items-center gap-2 mb-3 flex-wrap">
-            <span className="bg-red-100 text-red-700 text-xs font-bold px-2.5 py-1 rounded-full">⚠️ Salud ocular</span>
+            <span className="bg-red-100 text-red-700 text-xs font-bold px-2.5 py-1 rounded-full"> Salud ocular</span>
             <span className="text-xs text-gray-400">28 de mayo, 2026</span>
             <span className="text-xs text-gray-300">·</span>
-            <Link href="/autor/equipo-contactgo" className="text-xs text-gray-400 hover:text-primary-600">✍️ Equipo ContactGo</Link>
+            <Link href="/autor/equipo-contactgo" className="text-xs text-gray-400 hover:text-primary-600"> Equipo ContactGo</Link>
           </div>
           <h1 className="font-display text-3xl md:text-4xl font-black text-gray-900 leading-tight mb-4">
             ¿Puedo Dormir con Lentes de Contacto? Riesgos Reales que Debes Conocer
@@ -109,7 +109,7 @@ export default function DormirConLentesPage() {
             <h2 className="text-2xl font-black text-gray-900 mb-4">Síntomas de Alerta que No Puedes Ignorar</h2>
             <ul className="text-gray-700 space-y-2">
               {['Dolor ocular intenso o que empeora con el tiempo','Enrojecimiento severo que no mejora al retirar el lente','Visión borrosa que no se corrige ni parpadeando','Sensación de cuerpo extraño persistente (más de 1 hora)','Secreción amarilla o verde (señal de infección bacteriana)','Fotofobia (sensibilidad extrema a la luz)'].map(s => (
-                <li key={s} className="flex items-start gap-2"><span className="text-red-500 shrink-0 mt-0.5">⚠</span><span>{s}</span></li>
+                <li key={s} className="flex items-start gap-2"><span className="text-red-500 shrink-0 mt-0.5"></span><span>{s}</span></li>
               ))}
             </ul>
             <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-4">

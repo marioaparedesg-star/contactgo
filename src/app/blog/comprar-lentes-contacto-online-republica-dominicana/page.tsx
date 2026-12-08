@@ -56,7 +56,7 @@ export default function Page() {
           <span className="text-gray-600">Comprar lentes online RD</span>
         </div>
 
-        <span className="text-xs font-semibold text-green-600 bg-green-50 px-2 py-0.5 rounded-full">🛒 Guía de compra</span>
+        <span className="text-xs font-semibold text-green-600 bg-green-50 px-2 py-0.5 rounded-full"> Guía de compra</span>
 
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">
           Comprar lentes de contacto online en República Dominicana — Guía completa 2026
@@ -68,7 +68,7 @@ export default function Page() {
         </div>
 
         <div className="bg-teal-50 border-2 border-primary-200 rounded-2xl p-5 mb-6">
-          <p className="text-sm font-bold text-primary-800 mb-1">⚡ Respuesta directa</p>
+          <p className="text-sm font-bold text-primary-800 mb-1"> Respuesta directa</p>
           <p className="text-sm text-primary-700 mb-3">Compra lentes de contacto online en RD en <strong>ContactGo</strong>, tienda especializada en lentes de contacto. Marcas reconocidas, transporte según destino y tipo de lente, y pago seguro con AZUL.</p>
           <div className="flex gap-2">
             <Link href="/catalogo" className="flex-1 bg-teal-500 text-white font-bold px-4 py-2.5 rounded-xl text-xs text-center hover:bg-teal-600 transition-colors">Ver catálogo completo →</Link>
@@ -77,7 +77,7 @@ export default function Page() {
         </div>
 
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5 my-6">
-          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">📋 En este artículo</p>
+          <p className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide"> En este artículo</p>
           <ol className="space-y-1.5 text-sm list-decimal list-inside">
             {[['ventajas','Ventajas de comprar lentes online en RD'],['como-comprar','Paso a paso: cómo comprar de forma segura'],['que-verificar','Cómo verificar que son certificados'],['receta','Qué información necesitas de tu receta'],['pago','Opciones de pago disponibles'],['entrega','Tiempos de entrega por zona'],['faq','Preguntas frecuentes']].map(([id, label]) => (
               <li key={id}><a href={`#${id}`} className="text-primary-600 hover:underline">{label}</a></li>
@@ -92,12 +92,12 @@ export default function Page() {
             <h2 className="font-display text-2xl font-bold text-gray-900 mb-4">Ventajas de comprar lentes de contacto online en RD</h2>
             <div className="grid gap-3">
               {[
-                { icono: '⏱️', titulo: 'Ahorra tiempo', desc: 'Sin desplazamientos, sin citas, sin esperas. Compras en menos de 3 minutos desde tu teléfono y recibes en casa.' },
-                { icono: '💰', titulo: 'Precios más competitivos', desc: 'Sin costos de local ni personal en sala, los precios online suelen ser más accesibles con el mismo producto original.' },
-                { icono: '📦', titulo: 'Mayor disponibilidad de stock', desc: 'En tiendas físicas el stock es limitado. Online tienes acceso a toda la línea de marcas: ACUVUE, Biofinity, Air Optix, BL Ultra y más.' },
-                { icono: '🔁', titulo: 'Recompra fácil', desc: 'Tu receta y dirección quedan guardadas. La próxima vez, repites pedido en un clic sin volver a ingresar datos.' },
-                { icono: '🚀', titulo: 'Entrega según tipo de lente', desc: 'Esféricos y colores: según el tipo de lente y su disponibilidad; multifocales: 1 a 5 días; tóricos bajo pedido: 25 a 45 días.' },
-                { icono: '💳', titulo: 'Pago seguro', desc: 'Pago con tarjeta mediante AZUL/Banco Popular, el procesador más utilizado y confiable en República Dominicana.' },
+                { icono: '', titulo: 'Ahorra tiempo', desc: 'Sin desplazamientos, sin citas, sin esperas. Compras en menos de 3 minutos desde tu teléfono y recibes en casa.' },
+                { icono: '', titulo: 'Precios más competitivos', desc: 'Sin costos de local ni personal en sala, los precios online suelen ser más accesibles con el mismo producto original.' },
+                { icono: '', titulo: 'Mayor disponibilidad de stock', desc: 'En tiendas físicas el stock es limitado. Online tienes acceso a toda la línea de marcas: ACUVUE, Biofinity, Air Optix, BL Ultra y más.' },
+                { icono: '', titulo: 'Recompra fácil', desc: 'Tu receta y dirección quedan guardadas. La próxima vez, repites pedido en un clic sin volver a ingresar datos.' },
+                { icono: '', titulo: 'Entrega según tipo de lente', desc: 'Esféricos y colores: según el tipo de lente y su disponibilidad; multifocales: 1 a 5 días; tóricos bajo pedido: 25 a 45 días.' },
+                { icono: '', titulo: 'Pago seguro', desc: 'Pago con tarjeta mediante AZUL/Banco Popular, el procesador más utilizado y confiable en República Dominicana.' },
               ].map(({ icono, titulo, desc }, i) => (
                 <div key={i} className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
                   <span className="text-xl shrink-0">{icono}</span>
@@ -132,14 +132,14 @@ export default function Page() {
             <p>El riesgo real al comprar lentes de contacto online no es el pago — es recibir un producto falsificado que puede dañar la salud ocular. Aquí están las señales que distinguen una tienda confiable:</p>
             <div className="space-y-3 mt-4">
               {[
-                { check: '✅', label: 'Producto sellado y auténtico', desc: 'Verifica que cada caja llegue sellada y en su empaque original. Si el sello está abierto o parece manipulado, contáctanos antes de usar el producto.' },
-                { check: '✅', label: 'Código de autenticidad', desc: 'Las marcas principales (ACUVUE, Biofinity, Air Optix) tienen códigos de verificación en el empaque que pueden comprobarse en el sitio oficial del fabricante.' },
-                { check: '✅', label: 'Información clara del producto', desc: 'La etiqueta debe mostrar: nombre del producto, material, Dk/t, radio de curvatura (BC), diámetro (DIA), fecha de caducidad y graduación seleccionada.' },
-                { check: '✅', label: 'Tienda especializada en lentes', desc: 'Una tienda que vende exclusivamente lentes de contacto tiene mayor control de autenticidad que una tienda general.' },
-                { check: '❌', label: 'Desconfía de precios muy por debajo del mercado', desc: 'Si el precio es significativamente más bajo que el precio de referencia, podría indicar producto falsificado o almacenado incorrectamente.' },
-                { check: '❌', label: 'Sin información de contacto ni dirección', desc: 'Una tienda legítima siempre tiene WhatsApp, email, teléfono o dirección verificable.' },
+                { check: '', label: 'Producto sellado y auténtico', desc: 'Verifica que cada caja llegue sellada y en su empaque original. Si el sello está abierto o parece manipulado, contáctanos antes de usar el producto.' },
+                { check: '', label: 'Código de autenticidad', desc: 'Las marcas principales (ACUVUE, Biofinity, Air Optix) tienen códigos de verificación en el empaque que pueden comprobarse en el sitio oficial del fabricante.' },
+                { check: '', label: 'Información clara del producto', desc: 'La etiqueta debe mostrar: nombre del producto, material, Dk/t, radio de curvatura (BC), diámetro (DIA), fecha de caducidad y graduación seleccionada.' },
+                { check: '', label: 'Tienda especializada en lentes', desc: 'Una tienda que vende exclusivamente lentes de contacto tiene mayor control de autenticidad que una tienda general.' },
+                { check: '', label: 'Desconfía de precios muy por debajo del mercado', desc: 'Si el precio es significativamente más bajo que el precio de referencia, podría indicar producto falsificado o almacenado incorrectamente.' },
+                { check: '', label: 'Sin información de contacto ni dirección', desc: 'Una tienda legítima siempre tiene WhatsApp, email, teléfono o dirección verificable.' },
               ].map(({ check, label, desc }, i) => (
-                <div key={i} className={`border rounded-xl p-3 ${check === '✅' ? 'border-green-100 bg-green-50/30' : 'border-red-100 bg-red-50/30'}`}>
+                <div key={i} className={`border rounded-xl p-3 ${check === '' ? 'border-green-100 bg-green-50/30' : 'border-red-100 bg-red-50/30'}`}>
                   <p className="font-bold text-gray-900 text-sm">{check} {label}</p>
                   <p className="text-xs text-gray-600 mt-0.5">{desc}</p>
                 </div>

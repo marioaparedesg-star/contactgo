@@ -21,11 +21,11 @@ export default function Page() {
         <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4">
           <Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Refresh Tears precio en República Domini</span>
         </div>
-        <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">💧 Gotas oculares · Precio</span>
+        <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full"> Gotas oculares · Precio</span>
         <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Refresh Tears: información y disponibilidad en República Dominicana</h1>
         <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
           <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
-          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual · ⏱ 6 min · Junio 2026</p></div>
+          <div><p className="text-sm font-bold text-gray-900">Equipo ContactGo</p><p className="text-xs text-gray-500">Especialistas en salud visual ·  6 min · Junio 2026</p></div>
         </div>
         <div className="space-y-8 text-gray-700 leading-relaxed">
           <p>Refresh Tears es una línea de lágrimas artificiales. No figura actualmente en el catálogo activo de ContactGo; esta página ofrece información general y no publica precio ni disponibilidad de compra.</p>
@@ -34,7 +34,7 @@ export default function Page() {
           <p>Refresh Tears Lubricant Eye Drops son lágrimas artificiales de uso oftálmico indicadas para el alivio del ojo seco leve y la irritación ocular ocasional. Contienen carboximetilcelulosa sódica (CMC) al 0.5%, un agente lubricante que imita las lágrimas naturales.</p>
           <p className="mt-3">Son especialmente útiles para personas que pasan muchas horas frente a pantallas, en ambientes con aire acondicionado, o usuarios de lentes de contacto que sienten sequedad hacia el final del día.</p>
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 mt-4 text-sm">
-            <p className="font-bold text-blue-800 mb-1">✅ Compatibles con lentes de contacto</p>
+            <p className="font-bold text-blue-800 mb-1"> Compatibles con lentes de contacto</p>
             <p className="text-blue-700">Refresh Tears puede aplicarse directamente con los lentes de contacto blandos puestos. Ideal para refrescar durante el día sin necesidad de quitarse los lentes.</p>
           </div>
         </section>
@@ -43,7 +43,7 @@ export default function Page() {
           <div className="overflow-x-auto"><table className="w-full text-sm border-collapse">
             <thead><tr className="bg-gray-50"><th className="p-3 text-left border border-gray-100 font-bold">Característica</th><th className="p-3 text-center border border-gray-100 font-bold">Refresh Tears</th><th className="p-3 text-center border border-gray-100 font-bold">Refresh Optive Advanced</th></tr></thead>
             <tbody>
-              {[['Disponibilidad en ContactGo','No listado en catálogo activo','No listado en catálogo activo'],['Fórmula','CMC 0.5%','CMC + glicerina + aceite castor'],['Capas lacrimales','Acuosa','Las tres capas'],['Ojo seco leve','✅ Ideal','También funciona'],['Ojo seco severo','Insuficiente','✅ Mejor opción'],['Con lentes','✅ Sí','✅ Sí']].map(([c,v1,v2],i) => (
+              {[['Disponibilidad en ContactGo','No listado en catálogo activo','No listado en catálogo activo'],['Fórmula','CMC 0.5%','CMC + glicerina + aceite castor'],['Capas lacrimales','Acuosa','Las tres capas'],['Ojo seco leve',' Ideal','También funciona'],['Ojo seco severo','Insuficiente',' Mejor opción'],['Con lentes',' Sí',' Sí']].map(([c,v1,v2],i) => (
                 <tr key={i} className={i%2===0?'bg-white':'bg-gray-50'}><td className="p-3 border border-gray-100 font-medium">{c}</td><td className="p-3 border border-gray-100 text-center">{v1}</td><td className="p-3 border border-gray-100 text-center">{v2}</td></tr>
               ))}
             </tbody>
@@ -84,7 +84,7 @@ export default function Page() {
         <div className="border-l-4 border-blue-500 bg-blue-50 rounded-r-xl p-4 my-6">
           <p className="font-bold text-gray-900 text-sm">Información verificada · Equipo ContactGo · Junio 2026</p>
         </div>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong>⚠️ Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista antes de tomar decisiones médicas.</div>
+        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mt-6 text-sm text-amber-900"><strong> Aviso médico:</strong> Este artículo es informativo. Consulta a tu especialista antes de tomar decisiones médicas.</div>
         <div className="mt-10 bg-gradient-to-br from-teal-50 to-teal-50 border border-primary-100 rounded-2xl p-6 text-center">
           <h3 className="font-bold text-gray-900 text-lg mb-2">Recibe en toda República Dominicana en 24 horas</h3>
           <p className="text-sm text-gray-500 mb-4">directo del fabricante · Directo del fabricante · Pago seguro con AZUL</p>

@@ -17,7 +17,7 @@ export default function Page() {
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.contactgo.net"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.contactgo.net/blog"},{"@type":"ListItem","position":3,"name":"Lentes de contacto vs gafas — ¿Cuál es mejor para ","item":"https://www.contactgo.net/blog/lentes-contacto-vs-gafas-cual-es-mejor"}]}
     ]) }} />
     <div className="flex items-center gap-1.5 text-xs text-gray-400 mb-4"><Link href="/" className="hover:text-primary-600">Inicio</Link><span>/</span><Link href="/blog" className="hover:text-primary-600">Blog</Link><span>/</span><span className="text-gray-600 truncate">Lentes de contacto vs gafas — ¿Cuál es m</span></div>
-    <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full">⚖️ Comparativa</span>
+    <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-full"> Comparativa</span>
     <h1 className="font-display text-3xl font-bold text-gray-900 mt-3 mb-2">Lentes de contacto vs gafas — ¿Cuál es mejor para ti?</h1>
     <div className="flex items-center gap-3 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-2xl">
       <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center shrink-0"><span className="text-white font-bold text-sm">CG</span></div>
@@ -31,16 +31,16 @@ export default function Page() {
         <thead><tr className="bg-gray-50"><th className="p-3 text-left border border-gray-100 font-bold">Factor</th><th className="p-3 text-center border border-gray-100 font-bold text-purple-700">Lentes de contacto</th><th className="p-3 text-center border border-gray-100 font-bold text-gray-700">Gafas</th></tr></thead>
         <tbody>
           {[
-            ['Campo visual','360° sin marco ⭐','Limitado por el marco'],
-            ['Comodidad inicial','Curva de aprendizaje','Inmediato ⭐'],
-            ['Deporte y actividad','Ideal ⭐','Incómodo, riesgo de caída'],
+            ['Campo visual','360° sin marco ','Limitado por el marco'],
+            ['Comodidad inicial','Curva de aprendizaje','Inmediato '],
+            ['Deporte y actividad','Ideal ','Incómodo, riesgo de caída'],
             ['Costo inicial','RD$1,990–12,213 por caja, según modelo y presentación','RD$3,000-15,000+ (únicas)'],
-            ['Costo largo plazo','Recurrente mensual','Más económico ⭐'],
-            ['Mantenimiento','Limpieza diaria (mensuales)','Mínimo ⭐'],
-            ['Apariencia','Sin cambio visual ⭐','Marco visible'],
-            ['Ojo seco','Puede agravarlo','No afecta ⭐'],
-            ['Lluvia / Vapor','No afecta ⭐','Se mojan y empaña'],
-            ['Viaje y emergencias','Requiere cuidado extra','Simple ⭐'],
+            ['Costo largo plazo','Recurrente mensual','Más económico '],
+            ['Mantenimiento','Limpieza diaria (mensuales)','Mínimo '],
+            ['Apariencia','Sin cambio visual ','Marco visible'],
+            ['Ojo seco','Puede agravarlo','No afecta '],
+            ['Lluvia / Vapor','No afecta ','Se mojan y empaña'],
+            ['Viaje y emergencias','Requiere cuidado extra','Simple '],
           ].map(([f,l,g], i) => (
             <tr key={i} className={i%2===0?'bg-white':'bg-gray-50'}>
               <td className="p-3 border border-gray-100 font-medium">{f}</td>
@@ -57,18 +57,18 @@ export default function Page() {
         <div className="bg-purple-50 border border-purple-100 rounded-2xl p-4">
           <h3 className="font-bold text-gray-900 mb-3">Usa lentes de contacto cuando...</h3>
           <ul className="space-y-1.5 text-sm text-gray-700">
-            {['Haces deporte o ejercicio','Tienes eventos sociales o fotos','Llevas casco, equipo de protección o auriculares','Prefieres no mostrar el marco','Trabajas en exteriores con lluvia o calor'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-purple-500">✓</span>{i}</li>)}
+            {['Haces deporte o ejercicio','Tienes eventos sociales o fotos','Llevas casco, equipo de protección o auriculares','Prefieres no mostrar el marco','Trabajas en exteriores con lluvia o calor'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-purple-500"></span>{i}</li>)}
           </ul>
         </div>
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-4">
           <h3 className="font-bold text-gray-900 mb-3">Usa gafas cuando...</h3>
           <ul className="space-y-1.5 text-sm text-gray-700">
-            {['Tienes ojos secos o alergia activa','Estás en casa o trabajando sin salir','Tienes conjuntivitis o infección ocular','Viajas y necesitas simplicidad','Llegas tarde y ya no quieres manipular los ojos'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-gray-500">✓</span>{i}</li>)}
+            {['Tienes ojos secos o alergia activa','Estás en casa o trabajando sin salir','Tienes conjuntivitis o infección ocular','Viajas y necesitas simplicidad','Llegas tarde y ya no quieres manipular los ojos'].map((i,k) => <li key={k} className="flex items-start gap-1.5"><span className="text-gray-500"></span>{i}</li>)}
           </ul>
         </div>
       </div>
       <div className="mt-4 bg-blue-50 border border-blue-100 rounded-xl p-4 text-sm">
-        <p className="font-bold text-blue-800 mb-1">💡 La estrategia ideal</p>
+        <p className="font-bold text-blue-800 mb-1"> La estrategia ideal</p>
         <p className="text-blue-700">La mayoría de especialistas recomienda combinar ambas: lentes de contacto para el día activo y gafas para la noche, casa y emergencias. Es la combinación más cómoda, saludable y flexible.</p>
       </div>
     </section>

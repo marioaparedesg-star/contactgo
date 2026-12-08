@@ -314,7 +314,7 @@ export default function SPHPicker({
             </p>
             <button type="button" onClick={() => setOpen(false)}
               className="text-[10px] font-bold text-primary-600 hover:text-primary-700">
-              Cerrar ✕
+              Cerrar 
             </button>
           </div>
         </div>

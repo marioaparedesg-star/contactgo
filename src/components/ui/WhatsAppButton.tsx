@@ -14,31 +14,31 @@ function WhatsAppButtonInner() {
     // Página de producto — incluye nombre del producto en la URL
     if (pathname?.includes('/producto/')) {
       const slug = pathname.split('/producto/')[1]?.replace(/-/g, ' ').replace(/lentes.*dominicana/, '').trim()
-      return encodeURIComponent(`Hola ContactGo 👋 quiero información sobre este producto: ${slug || 'un lente de contacto'}`)
+      return encodeURIComponent(`Hola ContactGo  quiero información sobre este producto: ${slug || 'un lente de contacto'}`)
     }
     // Receta
-    if (pathname?.includes('/receta')) return encodeURIComponent('Hola ContactGo 👋 necesito ayuda para encontrar mis lentes según mi receta óptica')
+    if (pathname?.includes('/receta')) return encodeURIComponent('Hola ContactGo  necesito ayuda para encontrar mis lentes según mi receta óptica')
     // Carrito
-    if (pathname?.includes('/cart')) return encodeURIComponent('Hola ContactGo 👋 tengo dudas antes de confirmar mi pedido, ¿pueden ayudarme?')
+    if (pathname?.includes('/cart')) return encodeURIComponent('Hola ContactGo  tengo dudas antes de confirmar mi pedido, ¿pueden ayudarme?')
     // Catálogo con tipo
     const tipo = searchParams?.get('tipo')
-    if (tipo) return encodeURIComponent(`Hola ContactGo 👋 busco lentes de tipo ${tipo} para mi graduación`)
+    if (tipo) return encodeURIComponent(`Hola ContactGo  busco lentes de tipo ${tipo} para mi graduación`)
     // Marca
     if (pathname?.includes('/marca/')) {
       const marca = pathname.split('/marca/')[1]
-      return encodeURIComponent(`Hola ContactGo 👋 busco lentes de la marca ${marca}`)
+      return encodeURIComponent(`Hola ContactGo  busco lentes de la marca ${marca}`)
     }
     // Blog
-    if (pathname?.includes('/blog')) return encodeURIComponent('Hola ContactGo 👋 leí su blog y tengo una pregunta sobre lentes de contacto')
+    if (pathname?.includes('/blog')) return encodeURIComponent('Hola ContactGo  leí su blog y tengo una pregunta sobre lentes de contacto')
     // Default
-    return encodeURIComponent('Hola ContactGo 👋 quiero información sobre lentes de contacto en República Dominicana')
+    return encodeURIComponent('Hola ContactGo  quiero información sobre lentes de contacto en República Dominicana')
   }
 
   const getTooltip = () => {
     if (pathname?.includes('/producto/')) return '¿Dudas sobre este producto?'
     if (pathname?.includes('/receta')) return '¿Necesitas ayuda con tu receta?'
     if (pathname?.includes('/cart')) return '¿Dudas con tu pedido?'
-    return '¿Necesitas ayuda? 💬'
+    return '¿Necesitas ayuda? '
   }
 
   // En el PDP, la sticky bar ocupa ~88px en móvil + BottomNav 64px

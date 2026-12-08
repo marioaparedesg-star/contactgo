@@ -65,11 +65,11 @@ export default function Page() {
       <h2>Señales de que SÍ debes quitártelos y consultar</h2>
 
       <ul>
-        <li>🔴 Dolor real, no solo molestia</li>
-        <li>🔴 Enrojecimiento intenso del ojo</li>
-        <li>🔴 Visión borrosa repentina</li>
-        <li>🔴 Sensibilidad extrema a la luz</li>
-        <li>🔴 Secreción o legañas inusuales</li>
+        <li> Dolor real, no solo molestia</li>
+        <li> Enrojecimiento intenso del ojo</li>
+        <li> Visión borrosa repentina</li>
+        <li> Sensibilidad extrema a la luz</li>
+        <li> Secreción o legañas inusuales</li>
       </ul>
 
       <p>Ante cualquiera de estas señales, quítate el lente de inmediato y consulta a un oftalmólogo — no es normal, y no debe ignorarse ni &quot;aguantarse&quot;.</p>

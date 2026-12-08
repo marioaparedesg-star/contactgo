@@ -68,16 +68,16 @@ export default function Page() {
 
       <h2>¿Cuándo elegir ULTRA for Astigmatism?</h2>
       <ul>
-        <li>✅ Buscas el precio más bajo entre las dos opciones tóricas mensuales</li>
-        <li>✅ Ya usas ULTRA en su versión esférica y quieres mantener consistencia de marca</li>
-        <li>✅ Tienes tendencia a resequedad y priorizas la tecnología MoistureSeal</li>
+        <li> Buscas el precio más bajo entre las dos opciones tóricas mensuales</li>
+        <li> Ya usas ULTRA en su versión esférica y quieres mantener consistencia de marca</li>
+        <li> Tienes tendencia a resequedad y priorizas la tecnología MoistureSeal</li>
       </ul>
 
       <h2>¿Cuándo elegir Biofinity Toric?</h2>
       <ul>
-        <li>✅ Buscas la marca con más historial global en lentes tóricos</li>
-        <li>✅ Ya usas Biofinity esférico o quieres la opción con más variantes relacionadas (XR Toric para graduaciones altas)</li>
-        <li>✅ Priorizas alta transmisión de oxígeno para uso prolongado</li>
+        <li> Buscas la marca con más historial global en lentes tóricos</li>
+        <li> Ya usas Biofinity esférico o quieres la opción con más variantes relacionadas (XR Toric para graduaciones altas)</li>
+        <li> Priorizas alta transmisión de oxígeno para uso prolongado</li>
       </ul>
 
       <h2>¿Y si tu astigmatismo es de graduación muy alta?</h2>
