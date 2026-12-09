@@ -13,11 +13,18 @@ export default function GarantiasPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="max-w-3xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
-        <div className="mb-4"><Link href="/" className="text-sm text-primary-600 font-semibold">← Inicio</Link></div>
-        <h1 className="font-display text-3xl font-bold text-gray-900 mb-2">Política Integral de Garantías</h1>
-        <p className="text-gray-400 text-sm mb-8">Última actualización: 9 de diciembre de 2026</p>
-        <div className="space-y-7 text-gray-700 leading-relaxed">
+      <main id="main-content" className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-14 cg-secondary-page">
+        <section className="cg-page-hero mb-10">
+          <div className="max-w-4xl">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-semibold tracking-wide text-[#BDF8F5]">PROTECCIÓN AL CONSUMIDOR</div>
+            <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">Política Integral de Garantías</h1>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-blue-100 md:text-base">Conoce cómo reportar defectos, daños, faltantes o errores y qué soluciones pueden corresponder en cada caso.</p>
+            <p className="mt-5 text-xs font-medium text-blue-100/80">Última actualización: 9 de diciembre de 2026</p>
+            <Link href="/" className="mt-5 inline-flex text-sm font-semibold text-[#42D6D2] hover:text-white">← Volver al inicio</Link>
+          </div>
+        </section>
+        <div className="cg-legal-content grid gap-4">
+
           <p>ContactGo revisará las incidencias relacionadas con la calidad, integridad y correspondencia de los productos entregados. Esta política complementa la garantía legal y los derechos del consumidor; no los sustituye ni limita.</p>
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">1. Casos cubiertos</h2><ul className="list-disc list-inside space-y-2 text-sm">
             <li>Producto distinto al indicado en la confirmación del pedido.</li><li>Producto incompleto, faltante o con daño atribuible al despacho o transporte.</li><li>Empaque de fábrica comprometido o sello roto antes de la entrega.</li><li>Defecto de fabricación verificable, como rotura, deformación o anomalía no causada por uso o manipulación inadecuados.</li><li>Producto vencido o con información de lote o vencimiento que no corresponda a lo ofrecido o a los requisitos aplicables.</li>
@@ -29,6 +36,7 @@ export default function GarantiasPage() {
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">6. Plazo para reportar</h2><p>Recomendamos reportar daños visibles o faltantes tan pronto se reciba el paquete y comunicar cualquier anomalía apenas se detecte. Esta recomendación facilita la investigación y no debe interpretarse como plazo de caducidad ni renuncia a garantías o acciones reconocidas por la legislación.</p></section>
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">7. Costos de gestión</h2><p>Cuando la incidencia sea atribuible a ContactGo o al transporte coordinado por ContactGo, no trasladaremos al cliente costos de envío o revisión que legalmente no le correspondan. Si se trata de un cambio voluntario sin defecto o incumplimiento, se aplicará la Política de Devoluciones.</p></section>
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">8. Contacto</h2><p>Correo: <a className="text-primary-700 underline" href="mailto:info@contactgo.net">info@contactgo.net</a>. WhatsApp: <a className="text-primary-700 underline" href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>. Consulta el <Link href="/reclamaciones" className="text-primary-700 underline">Procedimiento Formal de Reclamaciones</Link>.</p></section>
+        </div>
         </div>
       </main>
       <Footer />
