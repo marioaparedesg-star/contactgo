@@ -43,6 +43,10 @@ export default async function sitemap() {
     { url: 'https://www.contactgo.net/sobre-nosotros',                              priority: 0.60, changeFrequency: 'monthly' },
     { url: 'https://www.contactgo.net/envios-y-entregas',                           priority: 0.65, changeFrequency: 'monthly' },
     { url: 'https://www.contactgo.net/devoluciones',                                priority: 0.55, changeFrequency: 'monthly' },
+    { url: 'https://www.contactgo.net/garantias',                                   priority: 0.55, changeFrequency: 'monthly' },
+    { url: 'https://www.contactgo.net/reclamaciones',                               priority: 0.50, changeFrequency: 'monthly' },
+    { url: 'https://www.contactgo.net/terminos',                                    priority: 0.40, changeFrequency: 'yearly' },
+    { url: 'https://www.contactgo.net/privacidad',                                  priority: 0.40, changeFrequency: 'yearly' }
     { url: 'https://www.contactgo.net/seguridad',                                   priority: 0.55, changeFrequency: 'monthly' },
     { url: 'https://www.contactgo.net/aviso-legal',                                  priority: 0.40, changeFrequency: 'yearly'  },
   ].map(p => ({
