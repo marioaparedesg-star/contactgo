@@ -1,59 +1,28 @@
-export const revalidate = 86400
-
 import type { Metadata } from 'next'
 import Navbar from '@/components/ui/Navbar'
 import Footer from '@/components/ui/Footer'
-import MailLink from '@/components/ui/MailLink'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Términos y Condiciones — ContactGo',
-  description: 'Términos y condiciones de uso de ContactGo. Plataforma de venta de lentes de contacto en República Dominicana.',
+  title: 'Términos y Condiciones de Compra | ContactGo',
+  description: 'Condiciones de uso, compra, pago, entrega, cancelaciones, garantías y reclamaciones de ContactGo en República Dominicana.',
   alternates: { canonical: 'https://www.contactgo.net/terminos' },
-  robots: { index: false, follow: false },
 }
 
-const secciones = [
-  {
-    title: '1. Aceptación de los términos',
-    body: 'Al acceder y usar ContactGo (contactgo.net) aceptas estos términos en su totalidad. Si no estás de acuerdo con alguna parte, debes abstenerte de usar el sitio.'
-  },
-  {
-    title: '2. Descripción del servicio',
-    body: 'ContactGo es una tienda en línea especializada en lentes de contacto y productos para el cuidado visual. Nuestro catálogo incluye marcas como ACUVUE®, Air Optix®, Biofinity® y Bausch+Lomb®.'
-  },
-  {
-    title: '3. Productos y disponibilidad',
-    body: 'Los productos, precios y disponibilidad se muestran en sus respectivas fichas y pueden cambiar según el inventario y las condiciones de los fabricantes. ContactGo se reserva el derecho de actualizar el catálogo y limitar cantidades cuando corresponda.'
-  },
-  {
-    title: '4. Precios y pagos',
-    body: 'Todos los precios se muestran en pesos dominicanos (RD$). Aceptamos tarjeta de crédito y débito mediante la pasarela de pago indicada durante el checkout. ContactGo no almacena datos de tarjetas.'
-  },
-  {
-    title: '5. Envíos y entregas',
-    body: 'Realizamos entregas en toda la República Dominicana. El envío cuesta RD$250 en Santo Domingo y Gran Santo Domingo y RD$350 en el interior. En compras desde RD$8,000, el envío es gratis. Los plazos estimados son: esféricos, 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior; color, 24 a 48 horas; multifocales, 1 a 5 días; tóricos, elaboración de 25 a 45 días; soluciones y gotas, 24 a 48 horas. Los pedidos confirmados después de las 3:00 p. m., en fines de semana o feriados comienzan a procesarse el siguiente día laborable. Los plazos pueden variar por disponibilidad y factores externos. Los lentes tóricos se fabrican bajo pedido y pueden cancelarse dentro de las primeras 48 horas desde la confirmación.'
-  },
-  {
-    title: '6. Devoluciones y reembolsos',
-    body: 'Aceptamos devoluciones dentro de los 7 días posteriores a la entrega, siempre que el producto esté sellado, sin abrir y en su empaque original. No aceptamos devoluciones de productos abiertos por razones de higiene y seguridad. Los lentes tóricos pueden cancelarse dentro de las primeras 48 horas desde la confirmación; después de ese plazo no admiten cancelación ni devolución. Los reembolsos aprobados se procesan en 3-5 días hábiles por el mismo método de pago original. Para iniciar una solicitud: info@contactgo.net o WhatsApp (809) 694-2268.'
-  },
-  {
-    title: '7. Responsabilidad médica',
-    body: 'Los lentes de contacto son dispositivos médicos. ContactGo no presta servicios de optometría ni oftalmología. La calculadora de receta es informativa y no reemplaza la evaluación de un profesional de la visión certificado. El cliente es responsable de verificar que los parámetros de su receta sean correctos antes de realizar la compra. ContactGo no se responsabiliza por daños derivados del uso incorrecto de los productos.'
-  },
-  {
-    title: '8. Propiedad intelectual',
-    body: 'Todo el contenido de ContactGo (textos, imágenes, logotipos, diseño) es propiedad de ContactGo o está licenciado. Las marcas ACUVUE®, Air Optix®, Biofinity® y Bausch+Lomb® son propiedad de sus respectivos titulares. Queda prohibida la reproducción sin autorización escrita.'
-  },
-  {
-    title: '9. Ley aplicable',
-    body: 'Estos términos se rigen por las leyes de la República Dominicana, incluyendo la Ley 358-05 de Protección al Consumidor y la Ley 172-13 de Protección de Datos Personales. Cualquier disputa se someterá a los tribunales competentes de Santo Domingo.'
-  },
-  {
-    title: '10. Modificaciones',
-    body: 'ContactGo se reserva el derecho de modificar estos términos en cualquier momento. Los cambios entran en vigor al publicarse en el sitio. El uso continuado del sitio implica aceptación de los términos actualizados.'
-  },
+const sections = [
+  { title: '1. Identificación y alcance', body: 'ContactGo es el nombre comercial utilizado para operar este sitio de comercio electrónico, registrado ante ONAPI bajo el núm. 944205. El sitio ofrece lentes de contacto y productos relacionados en República Dominicana. Los datos de identificación fiscal y societaria del titular se incorporarán a los documentos comerciales una vez verificados. Contacto: info@contactgo.net, WhatsApp (809) 694-2268. Domicilio comercial publicado: Av. Winston Churchill No. 95, Torre Empresarial Blue Mall, Piso 23, Ensanche Piantini, Santo Domingo, República Dominicana.' },
+  { title: '2. Aceptación y contratación electrónica', body: 'Al navegar aceptas las reglas de uso del sitio. Al realizar una compra, el cliente debe revisar el producto, parámetros, cantidad, precio, costo de entrega y datos de envío antes de confirmar. La orden queda sujeta a validación de disponibilidad y confirmación del pago. La constancia electrónica del pedido no sustituye los comprobantes fiscales que legalmente correspondan.' },
+  { title: '3. Productos, recetas y disponibilidad', body: 'Las fichas describen las características y parámetros disponibles según la información del fabricante. El cliente debe proporcionar una prescripción vigente y adecuada para lentes de contacto cuando el producto lo requiera. Una receta de gafas no necesariamente equivale a una receta de lentes de contacto. Las herramientas informativas del sitio no diagnostican ni sustituyen la evaluación de un profesional de la salud visual. ContactGo podrá contactar al cliente para aclarar datos incompatibles antes de procesar el pedido.' },
+  { title: '4. Precios y promociones', body: 'Los precios se expresan en pesos dominicanos (RD$). El precio, descuentos aplicables, costo de envío y total a pagar se mostrarán antes de confirmar la compra. Las promociones indican sus condiciones y vigencia. Si se detecta un error manifiesto de precio antes de aceptar la orden, ContactGo contactará al cliente para confirmar si desea continuar al precio correcto o cancelar y recibir el reembolso que corresponda.' },
+  { title: '5. Medios de pago', body: 'Los pagos con tarjeta se procesan mediante la pasarela AZUL. ContactGo no solicita por WhatsApp ni almacena el número completo, código de seguridad o contraseña de la tarjeta. La compra se considera pagada cuando la pasarela confirma la transacción. Cualquier reembolso aprobado se tramitará conforme a la política de devoluciones y a los procedimientos del emisor.' },
+  { title: '6. Envíos y entrega', body: 'La tarifa publicada es RD$250 para Santo Domingo y Gran Santo Domingo y RD$350 para el interior del país. Las compras desde RD$8,000 califican para envío gratuito conforme a las condiciones mostradas en el checkout. Tiempos estimados: esféricos, 24–48 horas en Santo Domingo y 24–72 horas en el interior; color, 24–48 horas según disponibilidad; multifocales, 1–5 días; tóricos, 25–45 días por solicitud especial; soluciones y gotas disponibles, 24–48 horas. Los pedidos confirmados después de las 3:00 p. m., fines de semana o feriados pueden comenzar a procesarse el siguiente día laborable. El plazo estimado se confirma según producto, destino y disponibilidad. Cualquier variación relevante será comunicada al cliente.' },
+  { title: '7. Cancelaciones, devoluciones y reembolsos', body: 'Las solicitudes se rigen por la Política de Devoluciones publicada en /devoluciones. Los productos abiertos o usados pueden estar excluidos de devoluciones por cambio de opinión por razones de higiene y seguridad, pero esta condición no elimina derechos por defectos, errores de preparación, producto distinto al comprado o incumplimiento legal. Para productos especiales o tóricos puede solicitarse cancelación dentro de 48 horas; después se revisará el estado real del pedido y cualquier costo externo justificable, sin renuncia a derechos irrenunciables.' },
+  { title: '8. Garantías y reclamaciones', body: 'Los defectos, daños, faltantes, errores de producto y demás incidencias se tramitan conforme a la Política Integral de Garantías (/garantias) y al Procedimiento de Reclamaciones (/reclamaciones). El cliente debe conservar el producto, empaque y comprobante para facilitar la evaluación. Los plazos de aviso operativo no restringen derechos reconocidos por la ley.' },
+  { title: '9. Uso seguro y responsabilidad', body: 'Los lentes de contacto requieren adaptación, higiene y seguimiento profesional. Suspende el uso y consulta a un profesional de salud visual ante dolor, enrojecimiento importante, secreción, sensibilidad intensa a la luz o cambios repentinos de visión. ContactGo no reemplaza al profesional sanitario. Nada en estos términos excluye responsabilidades que legalmente correspondan al proveedor por sus propios actos, productos o incumplimientos.' },
+  { title: '10. Propiedad intelectual y marcas', body: 'Los contenidos propios del sitio están protegidos por las normas aplicables. Las marcas y nombres de fabricantes pertenecen a sus respectivos titulares y se utilizan para identificar los productos.' },
+  { title: '11. Privacidad y cookies', body: 'El tratamiento de datos se describe en la Política de Privacidad (/privacidad) y las preferencias de cookies pueden gestionarse desde el control disponible en el sitio.' },
+  { title: '12. Ley aplicable y solución de controversias', body: 'Estos términos se interpretan conforme a las leyes de la República Dominicana, incluyendo las normas de protección al consumidor y comercio electrónico que resulten aplicables. El consumidor conserva el derecho de acudir a ProConsumidor y a las autoridades o tribunales competentes.' },
+  { title: '13. Cambios de los términos', body: 'Las modificaciones se publicarán con su fecha de actualización. No se aplicarán retroactivamente para reducir derechos ya adquiridos ni alterarán las condiciones de una orden confirmada, salvo obligación legal o acuerdo válido con el consumidor.' },
 ]
 
 export default function TerminosPage() {
@@ -63,23 +32,13 @@ export default function TerminosPage() {
       <main id="main-content" className="max-w-3xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
         <div className="mb-4"><Link href="/" className="text-sm text-primary-600 font-semibold">← Inicio</Link></div>
         <h1 className="font-display text-3xl font-bold text-gray-900 mb-2">Términos y Condiciones</h1>
-        <p className="text-gray-400 text-sm mb-8">Última actualización: 19 de noviembre de 2026</p>
-
+        <p className="text-gray-400 text-sm mb-8">Última actualización: 9 de diciembre de 2026</p>
         <div className="space-y-6">
-          {secciones.map(s => (
-            <section key={s.title} className="border-b border-gray-100 pb-6">
-              <h2 className="font-bold text-gray-900 text-base mb-2">{s.title}</h2>
-              <p className="text-gray-600 text-sm leading-relaxed">{s.body}</p>
-            </section>
-          ))}
+          {sections.map(section => <section key={section.title} className="border-b border-gray-100 pb-6"><h2 className="font-bold text-gray-900 text-base mb-2">{section.title}</h2><p className="text-gray-600 text-sm leading-relaxed">{section.body}</p></section>)}
         </div>
-
-        <div className="mt-10 bg-gray-50 rounded-2xl p-5 text-sm text-gray-500">
-          <p>¿Preguntas sobre estos términos? Escríbenos a{' '}
-            <MailLink className="text-primary-600 font-semibold">info@contactgo.net</MailLink>
-            {' '}o al WhatsApp{' '}
-            <a href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer" className="text-primary-600 font-semibold">(809) 694-2268</a>
-          </p>
+        <div className="mt-10 rounded-2xl bg-gray-50 p-5 text-sm text-gray-600">
+          <p>Documentos relacionados: <Link className="text-primary-700 underline" href="/envios-y-entregas">Envíos</Link> · <Link className="text-primary-700 underline" href="/devoluciones">Devoluciones</Link> · <Link className="text-primary-700 underline" href="/garantias">Garantías</Link> · <Link className="text-primary-700 underline" href="/reclamaciones">Reclamaciones</Link> · <Link className="text-primary-700 underline" href="/privacidad">Privacidad</Link>.</p>
+          <p className="mt-2">Consultas: <a className="text-primary-700 underline" href="mailto:info@contactgo.net">info@contactgo.net</a> · <a className="text-primary-700 underline" href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>.</p>
         </div>
       </main>
       <Footer />
