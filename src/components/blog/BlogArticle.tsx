@@ -148,7 +148,7 @@ export default function BlogArticle({ meta, children }: { meta: BlogMeta; childr
           <h3 className="font-display text-lg md:text-xl font-black text-gray-900 mb-2">
             ¿Listo para tus lentes de contacto?
           </h3>
-          <p className="text-sm text-gray-600 mb-4">Marcas originales, entrega a domicilio en toda RD y pago seguro con AZUL.</p>
+          <p className="text-sm text-gray-600 mb-4">Marcas reconocidas, entrega a domicilio en República Dominicana y pago seguro con AZUL.</p>
           <div className="flex flex-col sm:flex-row gap-2 justify-center">
             <Link href="/catalogo" className="bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-5 py-2.5 rounded-xl text-sm transition-colors">
               Ver catálogo
