@@ -238,7 +238,7 @@ export default async function HomePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
               {[
                 { icon: Truck,    title: 'Envíos a todo el país',  desc: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior',    color: 'text-[#002455]',   bg: 'bg-slate-100' },
-                { icon: Package,  title: 'Marcas reconocidas',   desc: 'Vendedor oficial de cada marca',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
+                { icon: Package,  title: 'Marcas reconocidas',   desc: 'Productos de marcas reconocidas',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
                 { icon: Shield, title: 'Pago seguro', desc: 'Tarjetas de crédito y débito · AZUL', color: 'text-[#002455]', bg: 'bg-slate-100' },
                 { icon: Clock,    title: 'Atención personalizada', desc: 'WhatsApp · Email · Chat',  color: 'text-[#002455]', bg: 'bg-slate-100' },
               ].map(({ icon: Icon, title, desc, color, bg }) => (
@@ -324,7 +324,7 @@ export default async function HomePage() {
         {/* ── MARCAS ── */}
         <section className="bg-gray-50 border-y border-gray-100 py-8">
           <div className="max-w-7xl mx-auto px-4">
-            <p className="text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-5">Marcas originales y vendedor oficial</p>
+            <p className="text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-5">Marcas disponibles en ContactGo</p>
             <div className="flex flex-wrap justify-center gap-x-10 gap-y-3 mb-5">
               {['ACUVUE®', 'AIR OPTIX®', 'Bausch+Lomb', 'CooperVision®', 'Biofinity®', 'Opti-Free®', 'Prolub®'].map(m => (
                 <span key={m} className="text-gray-700 font-bold text-sm">{m}</span>
