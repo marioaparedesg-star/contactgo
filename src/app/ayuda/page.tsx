@@ -38,11 +38,11 @@ const SECCIONES = [
   {
     id: 'devoluciones', icon: 'refresh', titulo: 'Devoluciones y Cambios',
     items: [
-      { q: '¿Puedo devolver un producto?', a: 'Aceptamos devoluciones dentro de los 7 días calendario posteriores a la entrega para productos sellados, sin abrir y en su empaque original. Los lentes tóricos solo pueden cancelarse durante las primeras 48 horas desde la confirmación; después no admiten cancelación ni devolución.' },
+      { q: '¿Puedo devolver un producto?', a: 'Las solicitudes se rigen por la Política de Devoluciones. Para cambios de opinión, los productos deben conservar sellos y empaques de seguridad intactos. Estas condiciones no eliminan derechos por defectos, errores de preparación o productos no conformes. En pedidos especiales o tóricos puedes solicitar cancelación durante las primeras 48 horas; después revisaremos el estado real del pedido y las alternativas aplicables.' },
       { q: '¿Qué productos NO son devolvibles?', a: 'Por razones de higiene: lentes de contacto abiertos, soluciones y gotas ya usadas. Solo aplica a productos sin abrir.' },
-      { q: '¿Cómo inicio una devolución?', a: 'Escríbenos por WhatsApp con tu número de pedido. El reembolso se procesa en 3-5 días hábiles.' },
-      { q: '¿Me devuelven el dinero completo?', a: 'Sí. El costo de envío de la devolución corre por cuenta del cliente, excepto si el error fue nuestro.' },
-      { q: '¿Qué pasa si recibo un producto incorrecto?', a: 'Hacemos el cambio sin costo y con envío prioritario. Contáctanos dentro de las 48 horas de recibido.' },
+      { q: '¿Cómo inicio una devolución?', a: 'Escríbenos por WhatsApp o correo con tu número de pedido, el motivo y fotografías cuando corresponda. Te indicaremos los pasos de revisión y la solución aplicable.' },
+      { q: '¿Me devuelven el dinero completo?', a: 'En un cambio de opinión elegible, el cliente asume el envío de retorno. Si hubo error de ContactGo, defecto confirmado o daño atribuible al despacho, gestionamos la solución sin trasladarte costos que legalmente no te correspondan.' },
+      { q: '¿Qué pasa si recibo un producto incorrecto?', a: 'Contáctanos tan pronto lo detectes y conserva el producto y su empaque. Revisaremos el caso y coordinaremos la reposición, cambio o reembolso que corresponda, sin imponer un plazo que reduzca tus derechos legales.' },
     ],
   },
   {
@@ -98,9 +98,9 @@ const SECCIONES = [
   {
     id: 'garantias', icon: 'award', titulo: 'Garantías y Autenticidad',
     items: [
-      { q: '¿Son certificados los productos?', a: 'Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque original, con garantía de autenticidad.' },
+      { q: '¿Son certificados los productos?', a: 'Los productos se entregan en el empaque correspondiente y con los sellos de fábrica cuando aplique. Si detectas señales de manipulación o una anomalía, no lo utilices y presenta una reclamación.' },
       { q: '¿Los lentes están dentro de su fecha de vencimiento?', a: 'Sí, todos los productos tienen al menos 18 meses de vida útil desde la fecha de compra.' },
-      { q: '¿Qué garantía tienen los lentes de contacto?', a: 'Si detectas algún defecto de fabricación (rotura, deformación), lo reemplazamos sin costo.' },
+      { q: '¿Qué garantía tienen los lentes de contacto?', a: 'Reporta cualquier defecto, daño, faltante o empaque comprometido. Evaluaremos la evidencia y, según el caso y la normativa, coordinaremos reposición, cambio o reembolso.' },
     ],
   },
   {
@@ -201,7 +201,7 @@ export default function AyudaPage() {
         <div className="mt-10 bg-[#E6FBFB] border border-[#CCF7F8] rounded-2xl p-6 text-center">
           <span className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-[#E6FBFB] text-[#002455]"><CategoryIcon name="shield" /></span>
           <h3 className="font-black text-gray-900 text-lg mb-1">¿No encontraste tu respuesta?</h3>
-          <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 8:00 p. m. · Sábados · 9:00 a. m. – 7:00 p. m. · Domingos cerrado</p>
+          <p className="text-gray-500 text-sm mb-4">Lunes a viernes · 9:00 a. m. – 9:00 p. m. · Sábados · 9:00 a. m. – 6:00 p. m. · Domingos cerrado</p>
           <a href="https://wa.me/18096942268?text=Hola%20ContactGo%2C%20tengo%20una%20pregunta"
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl transition-colors">
@@ -213,6 +213,10 @@ export default function AyudaPage() {
           <Link href="/seguridad" className="text-gray-500 hover:text-primary-600 underline">Seguridad de pagos</Link>
           <span className="text-gray-300">·</span>
           <Link href="/terminos" className="text-gray-500 hover:text-primary-600 underline">Términos</Link>
+          <span className="text-gray-300">·</span>
+          <Link href="/garantias" className="text-gray-500 hover:text-primary-600 underline">Garantías</Link>
+          <span className="text-gray-300">·</span>
+          <Link href="/reclamaciones" className="text-gray-500 hover:text-primary-600 underline">Reclamaciones</Link>
           <span className="text-gray-300">·</span>
           <Link href="/privacidad" className="text-gray-500 hover:text-primary-600 underline">Privacidad</Link>
           <span className="text-gray-300">·</span>
