@@ -147,12 +147,15 @@ export default function AyudaPage() {
         </nav>
       </div>
 
-      <main className="max-w-3xl mx-auto px-4 py-8 pb-24 cg-secondary-page">
+      <main className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-14 cg-secondary-page">
         {/* Header */}
-        <div className="mb-8">
-          <h1 className="text-3xl font-black text-gray-900 mb-2">Centro de Ayuda</h1>
-          <p className="text-gray-500">Todo sobre envíos, uso correcto, cuidado ocular y compras en ContactGo.</p>
-        </div>
+        <section className="cg-page-hero mb-10">
+          <div className="max-w-4xl">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-semibold tracking-wide text-[#BDF8F5]">CENTRO DE ATENCIÓN CONTACTGO</div>
+            <h1 className="text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">Centro de Ayuda</h1>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-blue-100 md:text-base">Todo sobre envíos, uso correcto, cuidado ocular y compras en ContactGo. Encuentra respuestas claras y accede a nuestros canales de atención.</p>
+          </div>
+        </section>
 
         {/* Índice rápido */}
         <div className="grid grid-cols-3 sm:grid-cols-4 gap-2 mb-10">
@@ -166,10 +169,10 @@ export default function AyudaPage() {
         </div>
 
         {/* Secciones */}
-        <div className="space-y-8">
+        <div className="grid gap-6">
           {SECCIONES.map(s => (
             <section key={s.id} id={s.id}>
-              <div className="border border-[#E5EAF0] rounded-2xl overflow-hidden bg-white">
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
                 <div className="px-5 py-4 flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E6FBFB] text-[#002455]"><CategoryIcon name={s.icon} /></span>
                   <h2 className="font-black text-gray-900 text-xl">{s.titulo}</h2>
