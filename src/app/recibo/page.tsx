@@ -253,7 +253,7 @@ function ReciboContent() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16 }} className="recibo-head">
               <img src="/logo.png" alt="ContactGo" width={180} height={30} style={{ display: 'block', width: 180, height: 'auto' }} />
               <div style={{ textAlign: 'right' }}>
-                <div style={{ fontSize: 11, letterSpacing: 1.5, fontWeight: 800, color: AZUL }}>COMPROBANTE DE COMPRA</div>
+                <h1 style={{ margin: 0, fontSize: 11, letterSpacing: 1.5, fontWeight: 800, color: AZUL }}>COMPROBANTE DE COMPRA</h1>
                 <div style={{ marginTop: 4, fontSize: 13, color: GRIS }}>Pedido <strong style={{ color: AZUL }}>{order.numero_orden}</strong></div>
                 <div style={{ marginTop: 2, fontSize: 12, color: GRIS }}>{fechaTexto}</div>
               </div>
