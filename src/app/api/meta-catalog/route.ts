@@ -1,3 +1,4 @@
+import { descripcionSegura } from '@/lib/meta-catalogo'
 import { guardRequest } from '@/lib/api-guard'
 // API: Meta Product Catalog Feed (XML)
 // URL: https://www.contactgo.net/api/meta-catalog
@@ -21,6 +22,7 @@ const BRAND = 'ContactGo'
 const CURRENCY = 'DOP'
 const BASE = 'https://www.contactgo.net'
 
+
 export async function GET(req: NextRequest) {
   const guardErr = guardRequest(req, { limitPerMin: 60, requireOrigin: false })
   if (guardErr) return guardErr
@@ -41,9 +43,7 @@ export async function GET(req: NextRequest) {
     const imageUrl   = p.imagen_url ?? `${BASE}/icon-512.png`
     const precio     = Number(p.precio ?? 0).toFixed(2)
     const categoria  = TIPO_LABEL[p.tipo ?? ''] ?? 'Lentes de Contacto'
-    const desc       = p.descripcion
-      ? p.descripcion.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').slice(0, 500)
-      : `${p.nombre} — disponible en ContactGo República Dominicana con entrega a domicilio.`
+    const desc       = descripcionSegura(p)
     const nombre     = (p.nombre ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
     const marca      = (p.marca ?? BRAND).replace(/&/g,'&amp;')
 
