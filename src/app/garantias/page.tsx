@@ -37,7 +37,6 @@ export default function GarantiasPage() {
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">7. Costos de gestión</h2><p>Cuando la incidencia sea atribuible a ContactGo o al transporte coordinado por ContactGo, no trasladaremos al cliente costos de envío o revisión que legalmente no le correspondan. Si se trata de un cambio voluntario sin defecto o incumplimiento, se aplicará la Política de Devoluciones.</p></section>
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">8. Contacto</h2><p>Correo: <a className="text-primary-700 underline" href="mailto:info@contactgo.net">info@contactgo.net</a>. WhatsApp: <a className="text-primary-700 underline" href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>. Consulta el <Link href="/reclamaciones" className="text-primary-700 underline">Procedimiento Formal de Reclamaciones</Link>.</p></section>
         </div>
-        </div>
       </main>
       <Footer />
     </>
