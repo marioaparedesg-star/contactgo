@@ -41,7 +41,6 @@ export default function AvisoLegalPage() {
             <p>Consulta nuestros <Link className="text-primary-600 underline" href="/terminos">Términos y Condiciones</Link>, <Link className="text-primary-600 underline" href="/privacidad">Política de Privacidad</Link>, <Link className="text-primary-600 underline" href="/devoluciones">Devoluciones</Link>, <Link className="text-primary-600 underline" href="/garantias">Garantías</Link> y <Link className="text-primary-600 underline" href="/reclamaciones">Reclamaciones</Link>.</p>
           </section>
         </div>
-        </div>
       </main>
       <Footer />
     </>
