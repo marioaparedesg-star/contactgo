@@ -75,6 +75,8 @@ export default function Footer() {
                 ['Centro de ayuda', '/ayuda'],
                 ['Envíos', '/envios-y-entregas'],
                 ['Devoluciones', '/devoluciones'],
+                ['Garantías', '/garantias'],
+                ['Reclamaciones', '/reclamaciones'],
                 ['Mi Receta', '/receta'],
                 ['Política de Receta', '/politica-receta'],
                 ['FAQ', '/faq'],
