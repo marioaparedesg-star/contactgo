@@ -513,3 +513,59 @@ body:has(.cg-secondary-page) footer span {
   line-height: 1.5 !important;
   font-stretch: 100%;
 }
+
+
+/* Sistema visual unificado para políticas y páginas informativas de ContactGo.
+   Replica la jerarquía, paleta y tarjetas de la página Envíos y Entregas. */
+.cg-legal-content {
+  color: #334155;
+  font-size: .95rem;
+  line-height: 1.75;
+}
+.cg-legal-content > section,
+.cg-legal-content > div:not(.cg-page-hero) {
+  min-width: 0;
+  border: 1px solid #e5edf4;
+  border-radius: 1.1rem;
+  background: #fff;
+  padding: clamp(1.1rem, 2.5vw, 1.5rem);
+  box-shadow: 0 5px 18px rgba(0,36,85,.045);
+}
+.cg-legal-content > section h2,
+.cg-legal-content > div h2 {
+  color: #002455;
+  font-size: 1.08rem;
+  font-weight: 750;
+  line-height: 1.35;
+  margin-bottom: .65rem;
+}
+.cg-legal-content p,
+.cg-legal-content li {
+  color: #475569;
+  font-size: .925rem;
+  line-height: 1.75;
+}
+.cg-legal-content p + p { margin-top: .8rem; }
+.cg-legal-content a {
+  color: #007f83;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cg-legal-content ul,
+.cg-legal-content ol {
+  padding-left: 1.25rem;
+  margin-block: .65rem;
+}
+.cg-legal-content li + li { margin-top: .45rem; }
+.cg-legal-content .rounded-2xl.bg-gray-50,
+.cg-legal-content .rounded-2xl.bg-\\[\\#F7F9FC\\] {
+  background: #f3f7fb;
+  border-color: #d8e1ee;
+}
+@media (max-width: 640px) {
+  .cg-legal-content > section,
+  .cg-legal-content > div:not(.cg-page-hero) { padding: 1rem; }
+  .cg-legal-content p,
+  .cg-legal-content li { font-size: .9rem; }
+}

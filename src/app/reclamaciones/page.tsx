@@ -13,11 +13,18 @@ export default function ReclamacionesPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="max-w-3xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
-        <div className="mb-4"><Link href="/" className="text-sm text-primary-600 font-semibold">← Inicio</Link></div>
-        <h1 className="font-display text-3xl font-bold text-gray-900 mb-2">Procedimiento Formal de Reclamaciones</h1>
-        <p className="text-gray-400 text-sm mb-8">Última actualización: 9 de diciembre de 2026</p>
-        <div className="space-y-7 text-gray-700 leading-relaxed">
+      <main id="main-content" className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-14 cg-secondary-page">
+        <section className="cg-page-hero mb-10">
+          <div className="max-w-4xl">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-semibold tracking-wide text-[#BDF8F5]">ATENCIÓN AL CLIENTE</div>
+            <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">Procedimiento Formal de Reclamaciones</h1>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-blue-100 md:text-base">Un proceso claro para presentar tu caso, aportar evidencias y recibir seguimiento de ContactGo.</p>
+            <p className="mt-5 text-xs font-medium text-blue-100/80">Última actualización: 9 de diciembre de 2026</p>
+            <Link href="/" className="mt-5 inline-flex text-sm font-semibold text-[#42D6D2] hover:text-white">← Volver al inicio</Link>
+          </div>
+        </section>
+        <div className="cg-legal-content grid gap-4">
+
           <p>Este procedimiento permite registrar y dar seguimiento a incidencias relacionadas con pedidos, pagos, entrega, productos, garantías, devoluciones o atención recibida.</p>
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">1. Canales para presentar una reclamación</h2><ul className="list-disc list-inside space-y-2 text-sm"><li>Correo: <a className="text-primary-700 underline" href="mailto:info@contactgo.net">info@contactgo.net</a>.</li><li>WhatsApp: <a className="text-primary-700 underline" href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>.</li></ul><p className="mt-2 text-sm">Escribe “RECLAMACIÓN” en el asunto del correo o al inicio del mensaje para facilitar su identificación.</p></section>
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">2. Información necesaria</h2><p>Incluye nombre, número de pedido (si existe), teléfono o correo, fecha de compra o recepción, producto relacionado, descripción de lo ocurrido y solución solicitada. Adjunta fotos, comprobante o capturas cuando ayuden a documentar el caso. Nunca envíes contraseñas, códigos de seguridad ni el número completo de tu tarjeta.</p></section>
