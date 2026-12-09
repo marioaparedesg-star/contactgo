@@ -47,7 +47,6 @@ export default function TerminosPage() {
           <p>Documentos relacionados: <Link className="text-primary-700 underline" href="/envios-y-entregas">Envíos</Link> · <Link className="text-primary-700 underline" href="/devoluciones">Devoluciones</Link> · <Link className="text-primary-700 underline" href="/garantias">Garantías</Link> · <Link className="text-primary-700 underline" href="/reclamaciones">Reclamaciones</Link> · <Link className="text-primary-700 underline" href="/privacidad">Privacidad</Link>.</p>
           <p className="mt-2">Consultas: <a className="text-primary-700 underline" href="mailto:info@contactgo.net">info@contactgo.net</a> · <a className="text-primary-700 underline" href="https://wa.me/18096942268" target="_blank" rel="noopener noreferrer">(809) 694-2268</a>.</p>
         </div>
-        </div>
       </main>
       <Footer />
     </>
