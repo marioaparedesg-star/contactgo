@@ -569,3 +569,116 @@ body:has(.cg-secondary-page) footer span {
   .cg-legal-content p,
   .cg-legal-content li { font-size: .9rem; }
 }
+
+
+/* ── Corrección integral de legibilidad: páginas informativas y footer ─────
+   Evita la expansión artificial de espacios y normaliza la lectura en móvil.
+   Alcance deliberado: páginas secundarias y pie de página; no afecta compra.
+*/
+body:has(.cg-secondary-page) .cg-secondary-page,
+body:has(.cg-secondary-page) .cg-secondary-page *,
+body:has(.cg-secondary-page) footer,
+body:has(.cg-secondary-page) footer * {
+  text-align: left !important;
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+  text-justify: auto !important;
+  font-kerning: normal;
+  font-stretch: normal !important;
+}
+
+body:has(.cg-secondary-page) .cg-legal-content {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
+body:has(.cg-secondary-page) .cg-legal-content > section,
+body:has(.cg-secondary-page) .cg-legal-content > div:not(.cg-page-hero) {
+  width: 100%;
+  min-width: 0;
+  padding: clamp(1.15rem, 3vw, 1.65rem);
+}
+
+body:has(.cg-secondary-page) .cg-legal-content h2 {
+  margin: 0 0 .75rem;
+  font-size: clamp(1rem, 1.8vw, 1.125rem);
+  line-height: 1.4 !important;
+  font-weight: 750;
+}
+
+body:has(.cg-secondary-page) .cg-legal-content p,
+body:has(.cg-secondary-page) .cg-legal-content li {
+  font-size: 1rem;
+  line-height: 1.75 !important;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+body:has(.cg-secondary-page) .cg-page-hero {
+  max-width: 100%;
+}
+
+body:has(.cg-secondary-page) footer {
+  color: #cbd5e1;
+}
+
+body:has(.cg-secondary-page) footer p,
+body:has(.cg-secondary-page) footer li,
+body:has(.cg-secondary-page) footer a,
+body:has(.cg-secondary-page) footer button,
+body:has(.cg-secondary-page) footer span {
+  color: #cbd5e1;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere;
+}
+
+body:has(.cg-secondary-page) footer img {
+  content-visibility: visible;
+}
+
+body:has(.cg-secondary-page) footer .text-white,
+body:has(.cg-secondary-page) footer p.text-white {
+  color: #fff !important;
+  font-size: 12px !important;
+  font-weight: 750;
+}
+
+body:has(.cg-secondary-page) footer .text-\\[\\#01B2B7\\] {
+  color: #42d6d2 !important;
+}
+
+@media (max-width: 640px) {
+  body:has(.cg-secondary-page) .cg-secondary-page {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+  }
+  body:has(.cg-secondary-page) .cg-page-hero {
+    padding: 1.4rem;
+    margin-bottom: 1.25rem;
+  }
+  body:has(.cg-secondary-page) .cg-legal-content {
+    gap: .85rem;
+  }
+  body:has(.cg-secondary-page) .cg-legal-content > section,
+  body:has(.cg-secondary-page) .cg-legal-content > div:not(.cg-page-hero) {
+    padding: 1.1rem;
+    border-radius: 1rem;
+  }
+  body:has(.cg-secondary-page) .cg-legal-content p,
+  body:has(.cg-secondary-page) .cg-legal-content li {
+    font-size: .96rem;
+    line-height: 1.7 !important;
+  }
+  body:has(.cg-secondary-page) footer .max-w-6xl > .flex:first-child {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    row-gap: 1rem;
+  }
+  body:has(.cg-secondary-page) footer .grid {
+    column-gap: 1.25rem;
+    row-gap: 1.75rem;
+  }
+}
