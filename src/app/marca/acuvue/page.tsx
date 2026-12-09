@@ -13,7 +13,7 @@ export const metadata = {
   alternates: { canonical: 'https://www.contactgo.net/marca/acuvue' },
   openGraph: {
     title: 'Lentes ACUVUE en RD | ContactGo',
-    description: 'ContactGo — Tu destino para lentes ACUVUE® en República Dominicana. Originales. Rápidos. Garantizados.',
+    description: 'Encuentra lentes de contacto ACUVUE® en República Dominicana. Consulta modelos, disponibilidad y opciones de entrega en ContactGo.',
     url: 'https://www.contactgo.net/marca/acuvue',
     locale: 'es_DO',
     siteName: 'ContactGo',
