@@ -80,8 +80,8 @@ const SCHEMA_ORG = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "¿Cuánto tarda el envío en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Lentes esféricos: 24 a 72 horas en todo el país. Lentes de color: 24 a 48 horas. Multifocales: 1 a 5 días. Tóricos: elaboración de 25 a 45 días. Envío: RD$250 a Santo Domingo y RD$350 al interior." } },
-    { "@type": "Question", "name": "¿Son certificados los lentes de ContactGo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trabajamos con productos de marcas reconocidas y distribuidores autorizados. Nunca vendemos imitaciones." } },
+    { "@type": "Question", "name": "¿Cuánto tarda el envío en República Dominicana?", "acceptedAnswer": { "@type": "Answer", "text": "Lentes esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior. Lentes de color: 24 a 48 horas, según disponibilidad. Multifocales: 1 a 5 días. Tóricos: elaboración de 25 a 45 días. Envío: RD$250 en Santo Domingo y RD$350 en el interior." } },
+    { "@type": "Question", "name": "¿De dónde provienen los lentes que vende ContactGo?", "acceptedAnswer": { "@type": "Answer", "text": "Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque correspondiente." } },
     { "@type": "Question", "name": "¿Necesito receta médica?", "acceptedAnswer": { "@type": "Answer", "text": "Para lentes graduados sí. Para lentes de color sin graduación no es necesaria." } },
     { "@type": "Question", "name": "¿Cómo pago mis lentes?", "acceptedAnswer": { "@type": "Answer", "text": "Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa a través de AZUL, nuestra plataforma de procesamiento de pagos. ContactGo no almacena los datos de tu tarjeta." } }
   ]
@@ -237,8 +237,8 @@ export default async function HomePage() {
           <div className="max-w-7xl mx-auto px-4 py-4 md:py-6">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
               {[
-                { icon: Truck,    title: 'Envíos a todo el país',  desc: 'Esféricos: 24 a 72 horas en todo el país',    color: 'text-[#002455]',   bg: 'bg-slate-100' },
-                { icon: Package,  title: 'Marcas originales',   desc: 'Vendedor oficial de cada marca',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
+                { icon: Truck,    title: 'Envíos a todo el país',  desc: 'Esféricos: 24 a 48 horas en Santo Domingo y 24 a 72 horas en el interior',    color: 'text-[#002455]',   bg: 'bg-slate-100' },
+                { icon: Package,  title: 'Marcas reconocidas',   desc: 'Vendedor oficial de cada marca',        color: 'text-[#002455]',  bg: 'bg-slate-100' },
                 { icon: Shield, title: 'Pago seguro', desc: 'Tarjetas de crédito y débito · AZUL', color: 'text-[#002455]', bg: 'bg-slate-100' },
                 { icon: Clock,    title: 'Atención personalizada', desc: 'WhatsApp · Email · Chat',  color: 'text-[#002455]', bg: 'bg-slate-100' },
               ].map(({ icon: Icon, title, desc, color, bg }) => (
@@ -304,7 +304,7 @@ export default async function HomePage() {
           <div className="space-y-3">
             {[
               { q: '¿Cuánto tarda el envío?', a: 'El tiempo depende de tu ubicación y del tipo de lente. Los productos bajo pedido pueden requerir un plazo de preparación adicional.' },
-              { q: '¿Los productos son originales?', a: 'Somos vendedor oficial de cada marca. Compramos a distribuidores autorizados y vendemos directamente al consumidor. Recibes los productos sellados y en su empaque original.' },
+              { q: '¿De dónde provienen los productos?', a: 'Trabajamos con marcas reconocidas y canales de distribución autorizados. Los productos se entregan sellados y en su empaque correspondiente.' },
               { q: '¿Necesito receta médica?', a: 'Para lentes graduados necesitas conocer los parámetros de tu receta. Si tienes dudas, podemos orientarte antes de comprar. Los lentes de color sin graduación no requieren graduación.' },
               { q: '¿Cómo pago?', a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa de forma segura a través de AZUL. ContactGo no almacena los datos de tu tarjeta.' },
               { q: '¿Qué marcas tienen?', a: 'ACUVUE, Air Optix, Biofinity, Avaira Vitality, CooperVision, Bausch+Lomb ULTRA, clariti y Proclear.' },
