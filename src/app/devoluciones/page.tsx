@@ -69,7 +69,6 @@ export default function DevolucionesPage() {
             <p>Esta política se interpreta junto con nuestros <Link href="/garantias" className="text-primary-700 underline font-semibold">Términos de Garantía</Link>, <Link href="/reclamaciones" className="text-primary-700 underline font-semibold">Procedimiento de Reclamaciones</Link> y <Link href="/terminos" className="text-primary-700 underline font-semibold">Términos y Condiciones</Link>. Ninguna disposición limita los derechos irrenunciables reconocidos por la legislación dominicana de protección al consumidor.</p>
           </section>
         </div>
-        </div>
       </main>
       <Footer />
     </>
