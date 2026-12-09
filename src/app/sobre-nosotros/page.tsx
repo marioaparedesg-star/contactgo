@@ -140,7 +140,7 @@ export default function SobreNosotrosPage() {
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-xs font-bold tracking-wide text-[#002455]">{m.pais}</span>
                   <div>
                     <p className="font-bold text-gray-900 text-sm">{m.nombre}</p>
-                    <p className="text-xs text-[#008F95] font-semibold mb-1">{m.fabricante} · Productos Originales</p>
+                    <p className="text-xs text-[#008F95] font-semibold mb-1">{m.fabricante} · Marcas y fabricantes</p>
                     <p className="text-xs text-gray-500">{m.descripcion}</p>
                   </div>
                 </div>
