@@ -45,7 +45,6 @@ export default function PrivacidadPage() {
         <div className="mt-10 rounded-2xl bg-gray-50 p-5 text-sm text-gray-600">
           <p>Consulta también nuestros <Link href="/terminos" className="text-primary-700 underline">Términos y Condiciones</Link> y el <Link href="/aviso-legal" className="text-primary-700 underline">Aviso Legal</Link>.</p>
         </div>
-        </div>
       </main>
       <Footer />
     </>
