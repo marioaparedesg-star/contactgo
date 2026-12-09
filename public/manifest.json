@@ -1,7 +1,7 @@
 {
   "name": "ContactGo — Lentes de Contacto RD",
   "short_name": "ContactGo",
-  "description": "Compra lentes de contacto originales con entrega a domicilio en República Dominicana",
+  "description": "Compra lentes de contacto en línea con entrega a domicilio en República Dominicana",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
