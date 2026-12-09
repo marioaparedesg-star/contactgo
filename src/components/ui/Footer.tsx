@@ -15,7 +15,7 @@ export default function Footer() {
           <div className="flex flex-col gap-0.5">
             <img src="/logo.png" alt="ContactGo" width="160" height="29" className="h-6 w-auto object-contain object-left" />
             {/* MEJORA-7: Ubicación física visible */}
-            <span className="text-gray-400 text-[10px]">La única tienda 100% especializada en lentes · RD</span>
+            <span className="text-gray-400 text-[10px]">Tienda en línea especializada en lentes de contacto en República Dominicana</span>
             {/* WhatsApp clickeable */}
             <a href="https://wa.me/18096942268?text=Hola%20ContactGo" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsappHelp('footer')} className="text-[#01B2B7] text-[11px] font-semibold hover:text-white transition-colors">
                Escríbenos por WhatsApp
