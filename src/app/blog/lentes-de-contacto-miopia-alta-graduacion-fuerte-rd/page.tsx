@@ -77,7 +77,7 @@ export default function Page() {
       <ul>
         <li><strong>Biofinity</strong> — RD$3,650 (mensual)</li>
         <li><strong>ACUVUE Oasys</strong> — RD$3,500 (quincenal)</li>
-        <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (mensual)</li>
+        <li><strong>Bausch+Lomb ULTRA</strong> — RD$3,750 (mensual)</li>
         <li><strong>1-DAY ACUVUE Moist</strong> — RD$3,500 (diario)</li>
       </ul>
 

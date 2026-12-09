@@ -41,7 +41,7 @@ export default function Page() {
       <p>Si es ocasional (fines de semana, eventos) o todavía no estás seguro de que te vas a acostumbrar, empieza con <strong>diarios</strong> — no hay compromiso de rutina de limpieza ni inversión grande. Si sabes que los usarás todos los días desde ya, los <strong>mensuales</strong> te dan mejor costo por uso.</p>
 
       <h3>2. ¿Tienes tendencia a ojo seco?</h3>
-      <p>Si pasas muchas horas frente a pantallas, en oficina con aire acondicionado, o simplemente sabes que tus ojos se resecan fácil, prioriza materiales con mayor retención de humedad: <strong>Bausch+Lomb Ultra, PRECISION1, ACUVUE Oasys</strong>. Si no tienes ese problema, cualquier marca estándar funciona bien.</p>
+      <p>Si pasas muchas horas frente a pantallas, en oficina con aire acondicionado, o simplemente sabes que tus ojos se resecan fácil, prioriza materiales con mayor retención de humedad: <strong>Bausch+Lomb ULTRA, PRECISION1, ACUVUE Oasys</strong>. Si no tienes ese problema, cualquier marca estándar funciona bien.</p>
 
       <h3>3. ¿Cuál es tu presupuesto mensual?</h3>
       <p>No necesitas empezar con la opción más premium. Marcas como <strong>Avaira Vitality o clariti</strong> ofrecen muy buena calidad a precio más accesible — perfectas para probar si te gusta usar lentes de contacto antes de invertir en algo más costoso.</p>
@@ -50,7 +50,7 @@ export default function Page() {
       <ul>
         <li><strong>Quiero la opción más simple y segura para empezar:</strong> 1-DAY ACUVUE Moist (diario, RD$3,500)</li>
         <li><strong>Quiero ahorrar sin sacrificar calidad:</strong> Avaira Vitality (quincenal, RD$3,350)</li>
-        <li><strong>Tengo tendencia a ojo seco:</strong> Bausch+Lomb Ultra (mensual, RD$3,750)</li>
+        <li><strong>Tengo tendencia a ojo seco:</strong> Bausch+Lomb ULTRA (mensual, RD$3,750)</li>
         <li><strong>Quiero la opción más popular/probada en el mercado:</strong> Biofinity o ACUVUE Oasys</li>
         <li><strong>Tengo astigmatismo:</strong> ve directo a la versión tórica de cualquiera de las anteriores</li>
       </ul>

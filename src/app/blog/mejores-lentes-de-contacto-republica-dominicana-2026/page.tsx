@@ -68,7 +68,7 @@ export default function Page() {
 
       <h3> Mejor lente multifocal (presbicia): Biofinity Multifocal</h3>
       <p>Diseño de anillos concéntricos con zonas D (dominante) y N (no dominante) que se adapta a distintos estilos visuales. Excelente para presbicia moderada (ADD +1.00 a +2.50). Caja de 6 desde <strong><PrecioVivo slug="biofinity-multifocal-lentes-presbicia-coopervision-dominicana" /></strong>.</p>
-      <p><em>Alternativa premium:</em> Bausch+Lomb Ultra for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
+      <p><em>Alternativa premium:</em> Bausch+Lomb ULTRA for Presbyopia con tecnología MoistureSeal. Ideal si además tienes tendencia a ojos secos.</p>
 
       <h3> Mejor lente de color: AIR OPTIX COLORS</h3>
       <p>La única línea profesional de color realmente disponible con distribución oficial en RD. 12 tonos naturales que van desde True Sapphire y Sterling Gray (muy sutiles) hasta Amethyst y Turquoise (más llamativos). Disponible en versión plano (sin graduación, <strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>) o graduado (<strong><PrecioVivo slug="air-optix-colors-lentes-contacto-color-dominicana" /></strong>). Mensual.</p>
@@ -113,7 +113,7 @@ export default function Page() {
         <li><strong>Avaira Vitality esférico</strong> — RD$3,350 (caja 6)</li>
         <li><strong>Biofinity</strong> — RD$3,650 (caja 6)</li>
         <li><strong>ACUVUE Oasys</strong> — RD$3,500 (caja 6)</li>
-        <li><strong>Bausch+Lomb Ultra</strong> — RD$3,750 (caja 6)</li>
+        <li><strong>Bausch+Lomb ULTRA</strong> — RD$3,750 (caja 6)</li>
         <li><strong>Biofinity Toric</strong> — RD$4,871 (caja 6)</li>
         <li><strong>ACUVUE Oasys Astigmatism</strong> — RD$6,505 (caja 6)</li>
         <li><strong>Biofinity Multifocal</strong> — RD$6,125 (caja 6)</li>

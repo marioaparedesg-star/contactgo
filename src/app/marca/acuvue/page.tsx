@@ -31,11 +31,11 @@ export default async function AcuvuePage() {
       <main className="pb-20">
         <section className="bg-[#F7F9FC] text-white py-14 px-4 text-center">
           <p className="text-primary-200 text-sm font-semibold uppercase tracking-wide mb-2">Marca oficial</p>
-          <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Lentes Acuvue en RD</h1>
+          <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Lentes ACUVUE en RD</h1>
           <p className="text-primary-100 max-w-xl mx-auto">La marca #1 de lentes de contacto del mundo. Tecnología HYDRACLEAR y BLINK STABILIZED para máxima comodidad.</p>
         </section>
         <section className="max-w-6xl mx-auto px-4 py-12">
-          <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Productos Acuvue disponibles</h2>
+          <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Productos ACUVUE disponibles</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {(productos??[]).map((p:any) => (
               <Link key={p.id} href={`/producto/${(p as any).slug || p.id}`} className="bg-white border border-gray-100 rounded-2xl p-4 hover:shadow-md transition-shadow">
@@ -49,7 +49,7 @@ export default async function AcuvuePage() {
         </section>
         <section className="bg-[#E6FBFB] border-y border-primary-100 py-12 px-4">
           <div className="max-w-3xl mx-auto">
-            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Por qué elegir Acuvue?</h2>
+            <h2 className="font-display text-xl font-bold text-gray-900 mb-4">¿Por qué elegir ACUVUE?</h2>
             <div className="grid md:grid-cols-2 gap-4">
               {[
                 {t:'Tecnología HYDRACLEAR®',d:'Hidratación superior durante todo el día, incluso con pantallas.'},

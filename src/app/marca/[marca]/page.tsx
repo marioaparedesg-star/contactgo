@@ -46,7 +46,7 @@ const MARCA_INFO: Record<string, {
     color: 'bg-red-600',
     faqs: [
       { q: '¿Cuánto dura el ReNu Advanced?', a: 'Una vez abierto, se recomienda usar en un máximo de 3 meses. Disponible en 60ml, 120ml y 355ml.' },
-      { q: '¿Bausch+Lomb Ultra es buena para ojos secos?', a: 'Sí, la tecnología MoistureSeal mantiene la hidratación hasta 16 horas, ideal para ojos secos.' },
+      { q: '¿Bausch+Lomb ULTRA es buena para ojos secos?', a: 'Sí, la tecnología MoistureSeal mantiene la hidratación hasta 16 horas, ideal para ojos secos.' },
     ],
   },
   coopervision: {

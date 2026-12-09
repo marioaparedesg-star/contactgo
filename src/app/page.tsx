@@ -307,7 +307,7 @@ export default async function HomePage() {
               { q: '¿Los productos son originales?', a: 'Somos vendedor oficial de cada marca. Compramos a distribuidores autorizados y vendemos directamente al consumidor. Recibes los productos sellados y en su empaque original.' },
               { q: '¿Necesito receta médica?', a: 'Para lentes graduados necesitas conocer los parámetros de tu receta. Si tienes dudas, podemos orientarte antes de comprar. Los lentes de color sin graduación no requieren graduación.' },
               { q: '¿Cómo pago?', a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard. El pago se procesa de forma segura a través de AZUL. ContactGo no almacena los datos de tu tarjeta.' },
-              { q: '¿Qué marcas tienen?', a: 'Acuvue, Air Optix, Biofinity, Avaira Vitality, CooperVision, Bausch+Lomb Ultra, clariti y Proclear.' },
+              { q: '¿Qué marcas tienen?', a: 'ACUVUE, Air Optix, Biofinity, Avaira Vitality, CooperVision, Bausch+Lomb ULTRA, clariti y Proclear.' },
               { q: '¿Puedo suscribirme para recompra automática?', a: 'Sí. Te enviamos recordatorio cuando tus lentes estén por terminarse para que puedas recomprar sin complicaciones.' },
             ].map((faq, i) => (
               <details key={i} className="group bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
@@ -324,7 +324,7 @@ export default async function HomePage() {
         {/* ── MARCAS ── */}
         <section className="bg-gray-50 border-y border-gray-100 py-8">
           <div className="max-w-7xl mx-auto px-4">
-            <p className="text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-5">Marcas originales y canales autorizados</p>
+            <p className="text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-5">Marcas originales y vendedor oficial</p>
             <div className="flex flex-wrap justify-center gap-x-10 gap-y-3 mb-5">
               {['ACUVUE®', 'AIR OPTIX®', 'Bausch+Lomb', 'CooperVision®', 'Biofinity®', 'Opti-Free®', 'Prolub®'].map(m => (
                 <span key={m} className="text-gray-700 font-bold text-sm">{m}</span>

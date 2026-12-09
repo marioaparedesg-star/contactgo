@@ -30,7 +30,7 @@ const SEO_LINKS = [
   { href: '/marca/coopervision', label: 'Biofinity dominicana' },
   { href: '/marca/bausch-lomb', label: 'Bausch+Lomb RD' },
   { href: '/producto/biofinity-lentes-contacto-mensuales-coopervision-dominicana', label: 'Biofinity precio RD' },
-  { href: '/producto/acuvue-oasys-lentes-contacto-silicona-hidrogel-dominicana', label: 'Acuvue Oasys dominicana' },
+  { href: '/producto/acuvue-oasys-lentes-contacto-silicona-hidrogel-dominicana', label: 'ACUVUE Oasys dominicana' },
   { href: '/catalogo?tipo=solucion', label: 'Solución para lentes de contacto RD' },
 ]
 
