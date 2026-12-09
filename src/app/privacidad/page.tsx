@@ -28,15 +28,23 @@ export default function PrivacidadPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="max-w-3xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
-        <div className="mb-4"><Link href="/" className="text-sm text-primary-600 font-semibold">← Inicio</Link></div>
-        <h1 className="font-display text-3xl font-bold text-gray-900 mb-2">Política de Privacidad</h1>
-        <p className="text-gray-400 text-sm mb-8">Última actualización: 9 de diciembre de 2026</p>
-        <div className="space-y-6">
+      <main id="main-content" className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-14 cg-secondary-page">
+        <section className="cg-page-hero mb-10">
+          <div className="max-w-4xl">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-semibold tracking-wide text-[#BDF8F5]">DATOS PERSONALES</div>
+            <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">Política de Privacidad</h1>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-blue-100 md:text-base">Conoce qué información tratamos, para qué la utilizamos y cómo puedes ejercer tus derechos.</p>
+            <p className="mt-5 text-xs font-medium text-blue-100/80">Última actualización: 9 de diciembre de 2026</p>
+            <Link href="/" className="mt-5 inline-flex text-sm font-semibold text-[#42D6D2] hover:text-white">← Volver al inicio</Link>
+          </div>
+        </section>
+        <div className="cg-legal-content grid gap-4">
+
           {sections.map(section => <section key={section.title} className="border-b border-gray-100 pb-6"><h2 className="font-bold text-gray-900 text-base mb-2">{section.title}</h2><p className="text-gray-600 text-sm leading-relaxed">{section.body}</p></section>)}
         </div>
         <div className="mt-10 rounded-2xl bg-gray-50 p-5 text-sm text-gray-600">
           <p>Consulta también nuestros <Link href="/terminos" className="text-primary-700 underline">Términos y Condiciones</Link> y el <Link href="/aviso-legal" className="text-primary-700 underline">Aviso Legal</Link>.</p>
+        </div>
         </div>
       </main>
       <Footer />
