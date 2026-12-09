@@ -682,3 +682,62 @@ body:has(.cg-secondary-page) footer .text-\\[\\#01B2B7\\] {
     row-gap: 1.75rem;
   }
 }
+
+
+/* ── Tipografía global de lectura para TODAS las páginas públicas ──────────
+   Normaliza párrafos y listas para evitar bloques justificados con huecos
+   excesivos. Las alineaciones intencionales (text-center/text-right) se
+   conservan mediante sus clases explícitas.
+*/
+main p:not(.text-center):not(.text-right),
+main li:not(.text-center):not(.text-right) {
+  text-align: left;
+  text-justify: auto;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+main .text-center p,
+main p.text-center,
+main li.text-center {
+  text-align: center;
+}
+
+main h1, main h2, main h3, main h4 {
+  text-wrap: balance;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+main h1 { line-height: 1.15; }
+
+main p + p { margin-top: .7rem; }
+
+main ul, main ol {
+  padding-inline-start: 1.35rem;
+}
+
+main li + li { margin-top: .35rem; }
+
+@media (max-width: 640px) {
+  main p:not(.text-center):not(.text-right),
+  main li:not(.text-center):not(.text-right) {
+    line-height: 1.68;
+    overflow-wrap: anywhere;
+  }
+  main h1, main h2, main h3, main h4 {
+    text-wrap: pretty;
+  }
+}
+
+/* Footer consistente en todas las rutas, no solo en páginas legales. */
+footer p, footer li, footer a, footer button, footer span {
+  line-height: 1.55;
+  word-spacing: normal;
+  letter-spacing: normal;
+}
+footer li { overflow-wrap: anywhere; }
+footer a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
