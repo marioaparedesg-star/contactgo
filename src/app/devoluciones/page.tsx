@@ -13,11 +13,18 @@ export default function DevolucionesPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="max-w-3xl mx-auto px-4 py-12 pb-24 cg-secondary-page">
-        <div className="mb-4"><Link href="/" className="text-sm text-primary-600 font-semibold">← Inicio</Link></div>
-        <h1 className="font-display text-3xl font-bold text-gray-900 mb-2">Política de Devoluciones, Cambios y Cancelaciones</h1>
-        <p className="text-gray-400 text-sm mb-8">Última actualización: 9 de diciembre de 2026</p>
-        <div className="space-y-7 text-gray-700 leading-relaxed">
+      <main id="main-content" className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-14 cg-secondary-page">
+        <section className="cg-page-hero mb-10">
+          <div className="max-w-4xl">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-semibold tracking-wide text-[#BDF8F5]">POLÍTICAS DE COMPRA</div>
+            <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">Política de Devoluciones, Cambios y Cancelaciones</h1>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-blue-100 md:text-base">Gestionamos cambios, cancelaciones y devoluciones con criterios claros, cuidando la seguridad de los productos y los derechos del consumidor.</p>
+            <p className="mt-5 text-xs font-medium text-blue-100/80">Última actualización: 9 de diciembre de 2026</p>
+            <Link href="/" className="mt-5 inline-flex text-sm font-semibold text-[#42D6D2] hover:text-white">← Volver al inicio</Link>
+          </div>
+        </section>
+        <div className="cg-legal-content grid gap-4">
+
           <section className="rounded-2xl border border-[#D8E1EE] bg-[#F7F9FC] p-5">
             <h2 className="font-bold text-[#002455] text-lg mb-2">Regla principal</h2>
             <p className="text-sm">La higiene y la seguridad de los productos para los ojos requieren controles especiales. Las condiciones de empaque cerrado que se indican aquí aplican a devoluciones por decisión o error del comprador; <strong>no eliminan los derechos que correspondan cuando exista un defecto, producto equivocado, daño de transporte, incumplimiento de lo ofrecido o cualquier otro supuesto protegido por la legislación de consumo.</strong></p>
@@ -61,6 +68,7 @@ export default function DevolucionesPage() {
           <section className="rounded-2xl bg-gray-50 p-5 text-sm text-gray-600">
             <p>Esta política se interpreta junto con nuestros <Link href="/garantias" className="text-primary-700 underline font-semibold">Términos de Garantía</Link>, <Link href="/reclamaciones" className="text-primary-700 underline font-semibold">Procedimiento de Reclamaciones</Link> y <Link href="/terminos" className="text-primary-700 underline font-semibold">Términos y Condiciones</Link>. Ninguna disposición limita los derechos irrenunciables reconocidos por la legislación dominicana de protección al consumidor.</p>
           </section>
+        </div>
         </div>
       </main>
       <Footer />
