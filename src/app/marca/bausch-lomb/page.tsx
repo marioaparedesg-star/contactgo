@@ -32,7 +32,7 @@ export default async function BauschLombPage() {
         <section className="bg-[#F7F9FC] text-white py-14 px-4 text-center">
           <p className="text-red-200 text-sm font-semibold uppercase tracking-wide mb-2">Marca oficial</p>
           <h1 className="font-display text-3xl md:text-4xl font-bold mb-3">Lentes Bausch+Lomb en RD</h1>
-          <p className="text-red-100 max-w-xl mx-auto">170 años de innovación en salud visual. Bausch+Lomb Ultra y ReNu Advanced disponibles en República Dominicana.</p>
+          <p className="text-red-100 max-w-xl mx-auto">170 años de innovación en salud visual. Bausch+Lomb ULTRA y ReNu Advanced disponibles en República Dominicana.</p>
         </section>
         <section className="max-w-6xl mx-auto px-4 py-12">
           <h2 className="font-display text-2xl font-bold text-gray-900 mb-6">Productos Bausch+Lomb disponibles</h2>

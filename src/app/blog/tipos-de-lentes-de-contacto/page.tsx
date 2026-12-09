@@ -75,7 +75,7 @@ export default function Page() {
               emoji: '⭕',
               para: 'Miopía e Hipermetropía',
               descripcion: 'Son los más comunes. Corrigen la visión borrosa a distancia (miopía) o de cerca (hipermetropía). Si tu receta solo tiene SPH, este es tu lente.',
-              ejemplos: ['Acuvue Oasys', '1-Day Acuvue Moist', 'Air Optix Plus HydraGlyde', 'Biofinity'],
+              ejemplos: ['ACUVUE Oasys', '1-Day ACUVUE Moist', 'Air Optix Plus HydraGlyde', 'Biofinity'],
               href: '/catalogo?tipo=esferico',
             },
             {
@@ -83,7 +83,7 @@ export default function Page() {
               emoji: '',
               para: 'Astigmatismo',
               descripcion: 'Diseñados específicamente para corregir el astigmatismo. Tienen un diseño especial que los mantiene estables en el ojo. Si tu receta tiene CYL y EJE, necesitas tóricos.',
-              ejemplos: ['Acuvue Oasys for Astigmatism', '1-Day Acuvue Moist for Astigmatism', 'Air Optix for Astigmatism', 'Biofinity Toric'],
+              ejemplos: ['ACUVUE Oasys for Astigmatism', '1-Day ACUVUE Moist for Astigmatism', 'Air Optix for Astigmatism', 'Biofinity Toric'],
               href: '/catalogo?tipo=torico',
             },
             {
@@ -91,7 +91,7 @@ export default function Page() {
               emoji: '',
               para: 'Presbicia (vista cansada)',
               descripcion: 'Para personas mayores de 40 años que necesitan corregir tanto la visión de lejos como la de cerca. Si tu receta tiene ADD, necesitas multifocales.',
-              ejemplos: ['Acuvue Oasys for Multifocal'],
+              ejemplos: ['ACUVUE Oasys for Multifocal'],
               href: '/catalogo?tipo=multifocal',
             },
             {

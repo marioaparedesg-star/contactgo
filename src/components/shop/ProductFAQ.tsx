@@ -89,7 +89,7 @@ const FAQS_BY_PRODUCT: Record<string, { q: string; a: string }[]> = {
     { q: '¿Necesito solución de limpieza?', a: 'Sí, es mensual — necesita solución multipropósito para su cuidado diario.' },
   ],
   'Opti-Free Puremoist': [
-    { q: '¿Con qué lentes es compatible?', a: 'Es compatible con lentes blandos de hidrogel y silicona hidrogel — funciona con Acuvue, Air Optix, Biofinity y prácticamente todas las marcas de nuestro catálogo.' },
+    { q: '¿Con qué lentes es compatible?', a: 'Es compatible con lentes blandos de hidrogel y silicona hidrogel — funciona con ACUVUE, Air Optix, Biofinity y prácticamente todas las marcas de nuestro catálogo.' },
     { q: '¿Qué diferencia hay entre la presentación de 90ml y 300ml?', a: 'Es la misma fórmula — 300ml simplemente dura más tiempo (aproximadamente 2-3 meses de uso diario) y suele ser más conveniente en precio por mililitro.' },
     { q: '¿Qué es HydraGlyde Moisture Matrix en una solución?', a: 'La misma tecnología humectante que usan los lentes Air Optix HydraGlyde, aquí aplicada para ayudar a que cualquier lente compatible se sienta más hidratado al insertarlo.' },
     { q: '¿Sirve para limpiar y también para guardar los lentes?', a: 'Sí, es multipropósito — limpia, enjuaga, desinfecta y almacena en un solo paso, dentro del estuche.' },
@@ -264,7 +264,7 @@ const FAQS_BY_PRODUCT: Record<string, { q: string; a: string }[]> = {
     { q: '¿Qué tamaño trae?', a: '80ml por botella.' },
     { q: '¿Cada cuánto debo comprar una botella?', a: 'Depende de tu frecuencia de uso — como referencia, una botella de este tamaño suele durar 2-3 semanas de uso diario.' },
     { q: '¿Sirve para limpiar y guardar los lentes?', a: 'Sí, es multipropósito — limpia, enjuaga y almacena en un solo paso dentro del estuche.' },
-    { q: '¿Puedo usarla con Biofinity o Acuvue?', a: 'Esas marcas son de silicona hidrogel — te recomendamos confirmar compatibilidad con tu optometrista, o usar Opti-Free Puremoist, que sí está confirmada para todas las marcas de nuestro catálogo.' },
+    { q: '¿Puedo usarla con Biofinity o ACUVUE?', a: 'Esas marcas son de silicona hidrogel — te recomendamos confirmar compatibilidad con tu optometrista, o usar Opti-Free Puremoist, que sí está confirmada para todas las marcas de nuestro catálogo.' },
     { q: '¿Puedo reutilizar la solución del día anterior?', a: 'No — siempre vacía el estuche y usa solución nueva cada noche para reducir el riesgo de irritación e infección.' },
     { q: '¿Sirve para lentes diarios?', a: 'No es necesaria — los lentes diarios se desechan cada día y no requieren solución de limpieza.' },
   ],

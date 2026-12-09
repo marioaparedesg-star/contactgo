@@ -13,11 +13,11 @@ const meta: BlogMeta = {
   category: 'Consejos',
   faq: [
     { q: '¿Cómo identifico si mis lentes de contacto son falsificados?',
-      a: 'Revisa: (1) empaque sellado de fábrica sin señales de manipulación, (2) etiqueta con lote, fecha de vencimiento y datos del fabricante impresos claramente, (3) precio no drásticamente menor al mercado (si una caja de Acuvue cuesta la mitad de lo normal, sospecha), (4) blister individual sellado por cada lente, (5) vendedor con distribución autorizada verificable.' },
+      a: 'Revisa: (1) empaque sellado de fábrica sin señales de manipulación, (2) etiqueta con lote, fecha de vencimiento y datos del fabricante impresos claramente, (3) precio no drásticamente menor al mercado (si una caja de ACUVUE cuesta la mitad de lo normal, sospecha), (4) blister individual sellado por cada lente, (5) vendedor con distribución autorizada verificable.' },
     { q: '¿Es peligroso usar lentes de contacto falsificados?',
       a: 'Sí, muy peligroso. Los lentes falsos pueden tener materiales no aprobados, curvatura incorrecta, contaminación bacteriana y falta de esterilización adecuada. Pueden causar desde irritación leve hasta infecciones graves como queratitis o úlceras corneales que amenazan la visión.' },
     { q: '¿Dónde puedo verificar si una tienda vende lentes de contacto originales en RD?',
-      a: 'Las marcas líderes (Acuvue, Biofinity, Air Optix, Bausch+Lomb) tienen distribuidores autorizados específicos en República Dominicana. Pregunta directamente a la tienda quién es su distribuidor y verifica que trabajen con las casas matrices oficiales, no con importadores no autorizados.' },
+      a: 'Las marcas líderes (ACUVUE, Biofinity, Air Optix, Bausch+Lomb) tienen distribuidores autorizados específicos en República Dominicana. Pregunta directamente a la tienda quién es su distribuidor y verifica que trabajen con las casas matrices oficiales, no con importadores no autorizados.' },
   ],
   relatedSlugs: ['lentes-contacto-originales-vs-falsificados-rd', 'mejores-lentes-de-contacto-republica-dominicana-2026', 'cuanto-cuestan-lentes-contacto-rd'],
 }
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <BlogArticle meta={meta}>
-      <p>En redes sociales y marketplaces circulan &quot;lentes de contacto&quot; a precios que parecen demasiado buenos para ser verdad — cajas de Acuvue o Biofinity a la mitad del precio de mercado. La pregunta que deberías hacerte antes de comprar: <strong>¿esto es realmente seguro para mis ojos?</strong></p>
+      <p>En redes sociales y marketplaces circulan &quot;lentes de contacto&quot; a precios que parecen demasiado buenos para ser verdad — cajas de ACUVUE o Biofinity a la mitad del precio de mercado. La pregunta que deberías hacerte antes de comprar: <strong>¿esto es realmente seguro para mis ojos?</strong></p>
 
       <p>Los lentes de contacto son <strong>dispositivos médicos regulados</strong>. Un producto falsificado no es solo &quot;una copia barata&quot; — puede tener consecuencias serias para tu salud visual.</p>
 

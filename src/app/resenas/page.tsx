@@ -9,7 +9,7 @@ import Footer from '@/components/ui/Footer'
 
 export const metadata: Metadata = {
   title: 'Reseñas de Clientes — ContactGo República Dominicana',
-  description: 'Lee opiniones de clientes con compras verificadas de lentes de contacto en ContactGo. Experiencias con Acuvue, Air Optix, Biofinity y otras marcas en RD.',
+  description: 'Lee opiniones de clientes con compras verificadas de lentes de contacto en ContactGo. Experiencias con ACUVUE, Air Optix, Biofinity y otras marcas en RD.',
   alternates: { canonical: 'https://www.contactgo.net/resenas' },
 }
 

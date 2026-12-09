@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
       ${[
         ['','Entrega según producto','Plazo estimado según tipo de lente y destino'],
         ['','Pago con tarjeta','Tarjetas de crédito y débito procesadas por AZUL'],
-        ['','Productos auténticos','Marcas reconocidas y canales autorizados'],
+        ['','Productos auténticos','Marcas reconocidas y vendedor oficial'],
         ['↩','7 días para devoluciones','Aplica a productos sellados, sin abrir y en su empaque original'],
       ].map(([icon, title, desc]) => `
         <tr><td style="padding:10px 0;border-bottom:1px solid #f3f4f6;">

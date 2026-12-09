@@ -200,7 +200,7 @@ const POSTS = [
   { slug: 'se-puede-nadar-con-lentes-contacto', titulo: '¿Se puede nadar con lentes de contacto?', desc: 'Riesgos de nadar o bañarte con lentes puestos y qué hacer en su lugar.', emoji: '', cat: 'Salud', mins: 5, fecha: '2026-05-10' },
   { slug: 'como-conservar-lentes-contacto-calor-rd', titulo: 'Cómo conservar tus lentes de contacto con el calor de RD', desc: 'Cuidados especiales para el clima tropical dominicano.', emoji: '', cat: 'Salud', mins: 5, fecha: '2026-06-10' },
   { slug: 'lentes-de-contacto-y-maquillaje-guia-completa', titulo: 'Lentes de contacto y maquillaje: guía práctica', desc: 'Orden de aplicación, productos seguros y cuáles evitar.', emoji: '', cat: 'Salud', mins: 7, fecha: '2026-07-30' },
-  { slug: 'bausch-lomb-ultra-presbyopia-adaptacion-guia', titulo: 'Guía de adaptación a Bausch+Lomb Ultra for Presbyopia', desc: 'Cómo adaptarte correctamente a tus nuevos multifocales.', emoji: '', cat: 'Salud', mins: 6, fecha: '2026-06-25' },
+  { slug: 'bausch-lomb-ultra-presbyopia-adaptacion-guia', titulo: 'Guía de adaptación a Bausch+Lomb ULTRA for Presbyopia', desc: 'Cómo adaptarte correctamente a tus nuevos multifocales.', emoji: '', cat: 'Salud', mins: 6, fecha: '2026-06-25' },
 
   // ── COMPARATIVAS Y DECISIONES ────────────────────────────────────────────────
   { slug: 'lentes-contacto-vs-gafas-cual-es-mejor', titulo: 'Lentes de contacto vs gafas: ¿cuál es mejor?', desc: 'Comparación honesta de ventajas y desventajas de cada opción.', emoji: '', cat: 'Comparativas', mins: 7, fecha: '2026-04-15' },

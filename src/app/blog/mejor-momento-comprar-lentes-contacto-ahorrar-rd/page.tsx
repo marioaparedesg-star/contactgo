@@ -63,7 +63,7 @@ export default function Page() {
       <ul>
         <li><strong>Avaira Vitality</strong> en vez de Biofinity (mismo fabricante CooperVision) — ahorro de hasta 15%</li>
         <li><strong>Clariti 1 Day</strong> en vez de Precision1 para uso diario — buena alternativa de precio</li>
-        <li><strong>Bausch+Lomb Ultra</strong> en vez de Air Optix HydraGlyde — calidad comparable, precio menor</li>
+        <li><strong>Bausch+Lomb ULTRA</strong> en vez de Air Optix HydraGlyde — calidad comparable, precio menor</li>
       </ul>
       <p>Consulta con tu óptico si un cambio de marca es adecuado para tu ojo específico antes de cambiar por precio.</p>
 
