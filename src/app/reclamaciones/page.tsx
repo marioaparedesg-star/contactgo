@@ -34,7 +34,6 @@ export default function ReclamacionesPage() {
           <section><h2 className="font-bold text-gray-900 text-xl mb-3">6. Escalamiento externo</h2><p>Si no estás conforme con la respuesta o consideras que tus derechos no han sido respetados, puedes acudir a ProConsumidor o a las autoridades competentes de la República Dominicana. Presentar una reclamación a ContactGo no te obliga a renunciar a esos mecanismos.</p></section>
           <section className="rounded-2xl bg-[#F7F9FC] border border-[#D8E1EE] p-5"><h2 className="font-bold text-[#002455] text-lg mb-2">Enviar una reclamación</h2><p className="text-sm mb-4">Incluye los datos indicados en este procedimiento y selecciona el canal que prefieras.</p><div className="flex flex-col sm:flex-row gap-3"><a className="inline-flex justify-center rounded-xl bg-[#002455] px-5 py-3 text-sm font-semibold text-white" href="mailto:info@contactgo.net?subject=RECLAMACI%C3%93N%20-%20ContactGo">Enviar por correo</a><a className="inline-flex justify-center rounded-xl bg-[#01B2B7] px-5 py-3 text-sm font-semibold text-white" href="https://wa.me/18096942268?text=RECLAMACI%C3%93N%3A%20Hola%20ContactGo%2C%20deseo%20presentar%20una%20reclamaci%C3%B3n.">Enviar por WhatsApp</a></div></section>
         </div>
-        </div>
       </main>
       <Footer />
     </>
