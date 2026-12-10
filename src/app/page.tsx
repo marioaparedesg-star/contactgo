@@ -118,7 +118,7 @@ export default async function HomePage() {
           <div className="flex items-center justify-between mb-5">
             <h2 className="font-display text-xl md:text-2xl font-bold text-gray-900">Compra por tipo</h2>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 2xl:grid-cols-5 gap-3">
             {[
               {
                 label: 'Esféricos', slug: 'esferico',
@@ -208,7 +208,7 @@ export default async function HomePage() {
 
         {/* ── Herramienta para revisar la receta ── */}
         <section className="mx-4 md:mx-8 mb-8 rounded-2xl border border-slate-200 bg-slate-50 relative overflow-hidden">
-          <div className="relative max-w-7xl mx-auto px-6 py-8 md:py-10 xl:py-14 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-5 xl:gap-8">
+          <div className="relative max-w-7xl mx-auto px-6 py-8 md:py-10 xl:py-14 flex flex-col 2xl:flex-row items-start 2xl:items-center justify-between gap-5 2xl:gap-8">
             <div>
               <div className="flex items-center gap-2 mb-2">
                 <FileSearch className="h-5 w-5 text-[#002455]" aria-hidden="true" />
@@ -221,7 +221,7 @@ export default async function HomePage() {
                 Introduce los datos de tu receta para revisar qué productos del catálogo pueden coincidir con sus parámetros.
               </p>
             </div>
-            <div className="flex flex-col sm:flex-row flex-wrap gap-3 shrink-0 w-full xl:w-auto">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 shrink-0 w-full 2xl:w-auto">
               <Link href="/receta" className="bg-[#002455] text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#001F4A] transition-colors flex items-center gap-2 justify-center">
                 <FileSearch className="w-4 h-4" /> Revisar mi receta
               </Link>
