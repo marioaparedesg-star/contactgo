@@ -123,7 +123,7 @@ export default async function HomePage() {
               {
                 label: 'Esféricos', slug: 'esferico',
                 desc: 'Miopía e hipermetropía',
-                bg: 'bg-slate-50', fg: 'text-[#002455]',
+                bg: 'bg-sky-50', fg: 'text-sky-700',
                 // LENTE DE CONTACTO simple — disco con anillo interno y highlight de curvatura
                 svg: (
                   <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -136,7 +136,7 @@ export default async function HomePage() {
               {
                 label: 'Tóricos', slug: 'torico',
                 desc: 'Para astigmatismo',
-                bg: 'bg-slate-50', fg: 'text-[#002455]',
+                bg: 'bg-violet-50', fg: 'text-violet-700',
                 // LENTE DE CONTACTO tórico — con marca de eje inclinada + punto de orientación
                 svg: (
                   <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -151,7 +151,7 @@ export default async function HomePage() {
               {
                 label: 'Multifocales', slug: 'multifocal',
                 desc: 'Cerca y lejos a la vez',
-                bg: 'bg-slate-50', fg: 'text-[#002455]',
+                bg: 'bg-indigo-50', fg: 'text-indigo-700',
                 // LENTE DE CONTACTO multifocal — anillos concéntricos (zonas de graduación)
                 svg: (
                   <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -166,7 +166,7 @@ export default async function HomePage() {
               {
                 label: 'Color', slug: 'color',
                 desc: 'Con o sin graduación',
-                bg: 'bg-slate-50', fg: 'text-[#002455]',
+                bg: 'bg-rose-50', fg: 'text-rose-700',
                 // LENTE DE CONTACTO cosmético — disco con iris coloreado y patrón radial
                 svg: (
                   <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -182,7 +182,7 @@ export default async function HomePage() {
               {
                 label: 'Soluciones', slug: 'solucion', href: '/soluciones',
                 desc: 'Limpieza y cuidado',
-                bg: 'bg-slate-50', fg: 'text-[#002455]',
+                bg: 'bg-teal-50', fg: 'text-teal-700',
                 // Frasco de solución para lentes de contacto
                 svg: (
                   <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -195,12 +195,12 @@ export default async function HomePage() {
               },
             ].map(cat => (
               <Link key={cat.slug} href={cat.href ?? `/catalogo?tipo=${cat.slug}`}
-                className="w-[calc((100%-24px)/3)] md:w-[calc((100%-48px)/5)] rounded-xl border border-slate-200 bg-white p-2.5 sm:p-3 md:p-5 text-center flex flex-col items-center justify-start hover:border-slate-400 group transition-colors min-h-[142px] sm:min-h-[150px] md:min-h-[168px]">
-                <div className={`w-10 h-10 sm:w-11 sm:h-11 md:w-16 md:h-16 mx-auto mb-2 rounded-xl border border-slate-200 ${cat.bg} ${cat.fg} flex items-center justify-center`}>
-                  <div className="w-7 h-7 md:w-9 md:h-9">{cat.svg}</div>
+                className="w-[calc((100%-24px)/3)] md:w-[calc((100%-48px)/5)] rounded-2xl border border-slate-200/80 bg-white px-2 py-3 sm:p-3 md:p-5 text-center flex flex-col items-center justify-center gap-1 hover:border-slate-300 hover:shadow-md group transition-all duration-200 min-h-[116px] sm:min-h-[124px] md:min-h-[154px]">
+                <div className={`w-10 h-10 sm:w-11 sm:h-11 md:w-14 md:h-14 mx-auto mb-1 rounded-2xl ${cat.bg} ${cat.fg} flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform`}>
+                  <div className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8">{cat.svg}</div>
                 </div>
-                <p className="font-semibold text-gray-900 text-[11px] sm:text-xs md:text-sm text-center leading-tight">{cat.label}</p>
-                <p className="text-[9px] sm:text-[10px] leading-snug md:text-xs text-slate-500 mt-1 text-center max-w-[13ch] md:max-w-none">{cat.desc}</p>
+                <p className="font-semibold text-slate-900 text-[10px] sm:text-xs md:text-sm text-center leading-tight whitespace-nowrap">{cat.label}</p>
+                <p className="text-[9px] sm:text-[10px] leading-tight md:text-xs text-slate-500 text-center max-w-[13ch] md:max-w-none">{cat.desc}</p>
               </Link>
             ))}
           </div>
