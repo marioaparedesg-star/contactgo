@@ -118,7 +118,7 @@ export default async function HomePage() {
           <div className="flex items-center justify-between mb-5">
             <h2 className="font-display text-xl md:text-2xl font-bold text-gray-900">Compra por tipo</h2>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 max-w-5xl mx-auto">
+          <div className="flex flex-wrap justify-center gap-3 max-w-5xl mx-auto">
             {[
               {
                 label: 'Esféricos', slug: 'esferico',
@@ -195,12 +195,12 @@ export default async function HomePage() {
               },
             ].map(cat => (
               <Link key={cat.slug} href={cat.href ?? `/catalogo?tipo=${cat.slug}`}
-                className="rounded-xl border border-slate-200 bg-white p-3 md:p-5 text-center flex flex-col items-center justify-start hover:border-slate-400 group transition-colors min-h-[156px] md:min-h-[168px]">
-                <div className={`w-11 h-11 md:w-16 md:h-16 mx-auto mb-2 rounded-xl border border-slate-200 ${cat.bg} ${cat.fg} flex items-center justify-center`}>
+                className="w-[calc((100%-24px)/3)] md:w-[calc((100%-48px)/5)] rounded-xl border border-slate-200 bg-white p-2.5 sm:p-3 md:p-5 text-center flex flex-col items-center justify-start hover:border-slate-400 group transition-colors min-h-[142px] sm:min-h-[150px] md:min-h-[168px]">
+                <div className={`w-10 h-10 sm:w-11 sm:h-11 md:w-16 md:h-16 mx-auto mb-2 rounded-xl border border-slate-200 ${cat.bg} ${cat.fg} flex items-center justify-center`}>
                   <div className="w-7 h-7 md:w-9 md:h-9">{cat.svg}</div>
                 </div>
-                <p className="font-semibold text-gray-900 text-xs md:text-sm text-center leading-tight">{cat.label}</p>
-                <p className="text-[10px] leading-snug md:text-xs text-slate-500 mt-1 text-center max-w-[12ch] md:max-w-none">{cat.desc}</p>
+                <p className="font-semibold text-gray-900 text-[11px] sm:text-xs md:text-sm text-center leading-tight">{cat.label}</p>
+                <p className="text-[9px] sm:text-[10px] leading-snug md:text-xs text-slate-500 mt-1 text-center max-w-[13ch] md:max-w-none">{cat.desc}</p>
               </Link>
             ))}
           </div>
