@@ -160,13 +160,19 @@ export default function HeroSlider({
           aria-selected={i === current}
           aria-label={`Slide ${i + 1}`}
           onClick={() => { goTo(i); resetAuto() }}
-          className="rounded-full transition-all duration-300 focus:outline-none"
-          style={{
-            width:      i === current ? 16 : 5,
-            height:     5,
-            background: i === current ? 'rgba(255,255,255,0.95)' : 'rgba(255,255,255,0.35)',
-          }}
-        />
+          className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          style={{ background: 'transparent' }}
+        >
+          <span
+            aria-hidden="true"
+            className="block rounded-full transition-all duration-300"
+            style={{
+              width: i === current ? 16 : 5,
+              height: 5,
+              background: i === current ? 'rgba(255,255,255,0.95)' : 'rgba(255,255,255,0.55)',
+            }}
+          />
+        </button>
       ))}
     </div>
   )
@@ -191,7 +197,7 @@ export default function HeroSlider({
           AMBAS imágenes apiladas (una visible a la vez) + el texto/controles compartidos,
           que se posicionan relativos a este contenedor sin importar cuál imagen se ve. */}
       <div
-        className="relative w-full h-[220px] sm:h-[300px] md:h-[360px] lg:h-[400px] xl:h-[430px] bg-white transition-opacity duration-300"
+        className="relative w-full h-[220px] sm:h-[300px] md:h-[330px] lg:h-[360px] xl:h-[430px] bg-white transition-opacity duration-300"
       >
 
         {/* Imagen MOBILE/TABLET — proporción 1000x560 (1.8:1), pegada a la derecha */}
@@ -199,7 +205,7 @@ export default function HeroSlider({
           src={s.imageMobile}
           alt={s.imageAlt}
           fill
-          className="object-contain transition-opacity duration-300 md:hidden"
+          className="object-contain transition-opacity duration-300 xl:hidden"
           style={{ opacity: transitioning ? 0 : 1, objectPosition: 'right center' }}
           sizes="100vw"
           quality={88}
@@ -213,7 +219,7 @@ export default function HeroSlider({
           src={s.image}
           alt={s.imageAlt}
           fill
-          className="object-contain transition-opacity duration-300 hidden md:block"
+          className="object-contain transition-opacity duration-300 hidden xl:block"
           style={{ opacity: transitioning ? 0 : 1, objectPosition: 'right center' }}
           sizes="100vw"
           quality={88}
