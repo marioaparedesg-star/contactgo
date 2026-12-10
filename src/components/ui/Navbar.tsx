@@ -41,16 +41,16 @@ export default function Navbar() {
 
   return (
     <header className={`sticky top-0 z-50 bg-white border-b border-gray-100 transition-shadow duration-200 ${scrolled ? "shadow-md" : "shadow-sm"}`} role="banner">
-      <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
         {/* Logo */}
-        <Link href="/" className="flex items-center relative" aria-label="ContactGo — Ir al inicio">
+        <Link href="/" className="flex items-center relative shrink-0 max-w-[150px] sm:max-w-[180px] md:max-w-[190px]" aria-label="ContactGo — Ir al inicio">
           <NextImage src="/logo.png" alt="ContactGo" width={200} height={33} className="h-8 sm:h-10 w-auto object-contain" priority />
           <span className="text-[10px] font-semibold text-gray-400 ml-0.5 -mt-4 select-none" aria-hidden="true">®</span>
         </Link>
 
         {/* Nav desktop */}
           {/* Búsqueda — desktop */}
-          <form onSubmit={handleSearch} className="hidden md:flex items-center gap-2 bg-gray-50 border border-gray-200 rounded-xl px-3 py-2 w-56 lg:w-72 hover:border-gray-300 transition-colors">
+          <form onSubmit={handleSearch} className="hidden xl:flex items-center gap-2 bg-gray-50 border border-gray-200 rounded-xl px-3 py-2 w-56 lg:w-72 hover:border-gray-300 transition-colors">
             <Search className="w-3.5 h-3.5 text-gray-400 shrink-0" />
             <input
               value={searchQuery}
@@ -59,7 +59,7 @@ export default function Navbar() {
               className="bg-transparent text-sm text-gray-700 placeholder-gray-400 outline-none w-full"
             />
           </form>
-                  <nav className="hidden md:flex items-center gap-1" aria-label="Navegación principal">
+                  <nav className="hidden xl:flex items-center gap-1" aria-label="Navegación principal">
           {links.map(l => (
             <Link key={l.href} href={l.href}
               className="px-2 py-2 lg:px-3 rounded-lg text-xs lg:text-sm font-medium text-gray-600 hover:text-primary-700 hover:bg-[#E6FBFB] transition-colors whitespace-nowrap">
@@ -89,7 +89,7 @@ export default function Navbar() {
             )}
           </Link>
           <Link href="/cuenta"
-            className="hidden sm:flex items-center gap-2 px-3 py-2 rounded-xl hover:bg-gray-100 transition-colors text-sm font-medium text-gray-700"
+            className="hidden xl:flex items-center gap-2 px-3 py-2 rounded-xl hover:bg-gray-100 transition-colors text-sm font-medium text-gray-700"
             aria-label="Mi cuenta">
             <User className="w-4 h-4" aria-hidden="true" />
             Mi cuenta
@@ -97,7 +97,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setOpen(!open)}
-            className="md:hidden p-2 rounded-xl hover:bg-gray-100 active:bg-gray-200 min-h-[44px] min-w-[44px] flex items-center justify-center"
+            className="flex xl:hidden p-2 rounded-xl hover:bg-gray-100 active:bg-gray-200 min-h-[44px] min-w-[44px] items-center justify-center"
             aria-label={open ? 'Cerrar menú' : 'Abrir menú'}
             aria-expanded={open}
             aria-controls="mobile-menu">
@@ -108,7 +108,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div id="mobile-menu" className="md:hidden border-t border-gray-100 bg-white px-4 py-3 flex flex-col gap-1"
+        <div id="mobile-menu" className="xl:hidden border-t border-gray-100 bg-white px-4 py-3 flex flex-col gap-1"
           role="navigation" aria-label="Menú móvil">
           {links.map(l => (
             <Link key={l.href} href={l.href} onClick={() => setOpen(false)}
