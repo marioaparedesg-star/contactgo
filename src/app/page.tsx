@@ -118,7 +118,7 @@ export default async function HomePage() {
           <div className="flex items-center justify-between mb-5">
             <h2 className="font-display text-xl md:text-2xl font-bold text-gray-900">Compra por tipo</h2>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 2xl:grid-cols-5 gap-3">
+          <div className="grid grid-cols-3 md:grid-cols-6 gap-3">
             {[
               {
                 label: 'Esféricos', slug: 'esferico',
@@ -199,7 +199,7 @@ export default async function HomePage() {
                 <div className={`w-11 h-11 md:w-16 md:h-16 mx-auto mb-2 rounded-xl border border-slate-200 ${cat.bg} ${cat.fg} flex items-center justify-center`}>
                   <div className="w-7 h-7 md:w-9 md:h-9">{cat.svg}</div>
                 </div>
-                <p className="font-semibold text-gray-900 text-xs md:text-sm whitespace-nowrap">{cat.label}</p>
+                <p className="font-semibold text-gray-900 text-xs md:text-sm">{cat.label}</p>
                 <p className="text-[10px] leading-snug md:text-xs text-slate-500 mt-1">{cat.desc}</p>
               </Link>
             ))}
@@ -208,20 +208,20 @@ export default async function HomePage() {
 
         {/* ── Herramienta para revisar la receta ── */}
         <section className="mx-4 md:mx-8 mb-8 rounded-2xl border border-slate-200 bg-slate-50 relative overflow-hidden">
-          <div className="relative max-w-7xl mx-auto px-6 py-8 md:py-10 xl:py-14 flex flex-col 2xl:flex-row items-start 2xl:items-center justify-between gap-5 2xl:gap-8">
+          <div className="relative max-w-7xl mx-auto px-6 py-10 md:py-14 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
               <div className="flex items-center gap-2 mb-2">
                 <FileSearch className="h-5 w-5 text-[#002455]" aria-hidden="true" />
                 <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Herramienta gratuita</span>
               </div>
-              <h2 className="font-display text-2xl md:text-3xl font-bold text-[#002455] mb-2 max-w-[22ch]">
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-[#002455] mb-2">
                 Revisa tu receta y encuentra opciones
               </h2>
               <p className="text-slate-600 max-w-md text-sm md:text-base">
                 Introduce los datos de tu receta para revisar qué productos del catálogo pueden coincidir con sus parámetros.
               </p>
             </div>
-            <div className="flex flex-col sm:flex-row flex-wrap gap-3 shrink-0 w-full 2xl:w-auto">
+            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
               <Link href="/receta" className="bg-[#002455] text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#001F4A] transition-colors flex items-center gap-2 justify-center">
                 <FileSearch className="w-4 h-4" /> Revisar mi receta
               </Link>
