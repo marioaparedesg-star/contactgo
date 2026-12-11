@@ -15,7 +15,7 @@ import EntregaBadge from '@/components/shop/EntregaBadge'
 import DisclaimerMedico, { DisclaimerData, DISCLAIMER_VERSION } from '@/components/legal/DisclaimerMedico'
 import toast from 'react-hot-toast'
 import Image from 'next/image'
-import { Shield, ShieldCheck, Truck, RotateCcw, Lock, ChevronRight, Tag, Check, MapPin, User, Phone, Mail } from 'lucide-react'
+import { Shield, ShieldCheck, Truck, RotateCcw, Lock, ChevronRight, Tag, Check, MapPin, User, Phone, Mail, CreditCard } from 'lucide-react'
 
 const schema = z.object({
   nombre:               z.string().min(2, 'Nombre requerido'),
@@ -754,7 +754,7 @@ export default function CheckoutPage() {
                 <div className="px-4 sm:px-5 py-3.5 flex items-center justify-between cursor-pointer" onClick={() => step > 1 && setStep(1)} role="button" tabIndex={step > 1 ? 0 : -1} onKeyDown={e => e.key === 'Enter' && step > 1 && setStep(1)} aria-label="Volver al paso 1">
                   <div className="flex items-center gap-3">
                     <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 1 ? 'bg-[#E6FBFB]0 text-white' : step === 1 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>
-                      {step > 1 ? <Check className="w-4 h-4" /> : '1'}
+                      {step > 1 ? <Check className="w-4 h-4" /> : <User className="w-4 h-4" />}
                     </div>
                     <div>
                       <p className="font-bold text-gray-900 text-base">Datos del cliente</p>
@@ -820,7 +820,7 @@ export default function CheckoutPage() {
                 <div className="px-4 sm:px-5 py-3.5 flex items-center justify-between cursor-pointer" onClick={() => step > 2 && setStep(2)} role="button" tabIndex={step > 2 ? 0 : -1} onKeyDown={e => e.key === 'Enter' && step > 2 && setStep(2)} aria-label="Volver al paso 2">
                   <div className="flex items-center gap-3">
                     <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 2 ? 'bg-[#E6FBFB]0 text-white' : step === 2 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>
-                      {step > 2 ? <Check className="w-4 h-4" /> : '2'}
+                      {step > 2 ? <Check className="w-4 h-4" /> : <MapPin className="w-4 h-4" />}
                     </div>
                     <div>
                       <p className="font-bold text-gray-900 text-base">Dirección de entrega</p>
@@ -962,7 +962,7 @@ export default function CheckoutPage() {
               {/* Paso 3 */}
               <div className={`bg-white rounded-3xl border border-slate-200 shadow-sm transition-all duration-200 ${step === 3 ? 'border-[#CCF7F8]' : 'border-slate-200'}`}>
                 <div className="px-4 sm:px-6 py-4 flex items-center gap-3">
-                  <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step === 3 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>3</div>
+                  <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step === 3 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}><CreditCard className="w-4 h-4" /></div>
                   <p className="font-bold text-gray-900 text-base">Resumen del pedido y pago</p>
                 </div>
 
