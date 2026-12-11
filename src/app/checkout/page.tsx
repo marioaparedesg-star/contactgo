@@ -883,7 +883,7 @@ export default function CheckoutPage() {
                         </div>
                         <div className="flex gap-2">
                           {['Casa','Trabajo','Otro'].map(label => (
-                            <button key={label} type="button" onClick={() => setAddressDraft(d => ({ ...d, etiqueta: label }))} className={`flex-1 rounded-lg border px-2 py-2.5 text-sm font-semibold ${addressDraft.etiqueta === label ? 'border-[#01B2B7] bg-[#002455] text-white' : 'border-gray-200 bg-white text-gray-600'}`}>{label}</button>
+                            <button key={label} type="button" onClick={() => setAddressDraft(d => ({ ...d, etiqueta: label }))} className={`flex-1 rounded-lg border px-2 py-2.5 text-sm font-semibold ${addressDraft.etiqueta === label ? 'border-[#01B2B7] bg-[#01B2B7] text-white shadow-sm' : 'border-gray-200 bg-white text-gray-600 hover:border-[#01B2B7] hover:bg-[#E6FBFB]'}`}>{label}</button>
                           ))}
                         </div>
                         <div>
