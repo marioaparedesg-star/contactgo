@@ -124,7 +124,7 @@ export default async function Page() {
               <p className="text-xs text-gray-500 mt-0.5">Para limpiar y guardar tus lentes de contacto</p>
             </div>
             <Link href="/soluciones"
-              className="shrink-0 bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold px-4 py-2.5 rounded-xl text-xs transition-colors">
+              className="shrink-0 bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-4 py-2.5 rounded-xl text-xs transition-colors">
               Ver soluciones →
             </Link>
           </div>

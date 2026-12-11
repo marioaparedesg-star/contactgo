@@ -170,7 +170,7 @@ export default function CatalogoFiltros({
                       onClick={() => setOpen(false)}
                       className={`px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all ${
                         tipoActivo === t.value
-                          ? 'bg-[#E6FBFB]0 text-white border-primary-600'
+                          ? 'bg-[#01B2B7] text-white border-primary-600'
                           : 'bg-gray-50 text-gray-700 border-gray-200 hover:border-primary-400'
                       }`}>
                       {t.label}

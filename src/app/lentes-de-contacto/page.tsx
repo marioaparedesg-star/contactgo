@@ -65,7 +65,7 @@ export default async function LentesContactoPage() {
               Tienda especializada en lentes de contacto en RD. ACUVUE, Air Optix, Biofinity y más marcas. Esféricos: 24 a 72 horas en todo el país. Los demás tipos tienen plazos según su preparación y disponibilidad.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/catalogo" className="bg-[#E6FBFB]0 text-white font-bold px-6 py-3 rounded-2xl hover:bg-[#018E92] transition-all">Ver catálogo completo</Link>
+              <Link href="/catalogo" className="bg-[#01B2B7] text-white font-bold px-6 py-3 rounded-2xl hover:bg-[#018E92] transition-all">Ver catálogo completo</Link>
               <Link href="/receta" className="border-2 border-primary-600 text-primary-600 font-bold px-6 py-3 rounded-2xl hover:bg-[#E6FBFB] transition-all">Buscar con mi receta</Link>
             </div>
           </div>

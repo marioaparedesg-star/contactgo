@@ -469,7 +469,7 @@ export default function EyeFlowSelector({
           <button
             type="button"
             onClick={() => { set({ mismaReceta: true, noEstaSeguro: false }); trackEyeFlow('misma_receta') }}
-            className="bg-[#E6FBFB]0 text-white font-bold py-3 rounded-xl text-sm hover:bg-[#018E92] transition-colors">
+            className="bg-[#01B2B7] text-white font-bold py-3 rounded-xl text-sm hover:bg-[#018E92] transition-colors">
              Son iguales
           </button>
           <button
