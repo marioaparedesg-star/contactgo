@@ -133,11 +133,18 @@ export default function CuentaPage() {
           sb.from('saved_prescriptions').select('*').eq('user_id', user.id).order('created_at', { ascending: false }),
           sb.from('subscriptions').select('*').eq('user_id', user.id).order('created_at', { ascending: false }),
         ]).then(async ([rPerfil, rOrdenes, rDirs, rRecetas, rSubs]) => {
-          if (rPerfil.status === 'fulfilled' && rPerfil.value.data) {
-            const d = rPerfil.value.data
-            setPerfil(d)
-            setForm({ nombre: d.nombre || '', telefono: d.telefono || '' })
+          const perfilDb = rPerfil.status === 'fulfilled' ? rPerfil.value.data : null
+          const nombreSesion = user.user_metadata?.nombre || user.user_metadata?.full_name ||
+            [user.user_metadata?.first_name, user.user_metadata?.last_name].filter(Boolean).join(' ') ||
+            user.email?.split('@')[0] || ''
+          const perfilVisible = {
+            ...(perfilDb || {}),
+            nombre: perfilDb?.nombre || nombreSesion,
+            telefono: perfilDb?.telefono || user.phone || user.user_metadata?.telefono || user.user_metadata?.phone || '',
+            email: perfilDb?.email || user.email || '',
           }
+          setPerfil(perfilVisible)
+          setForm({ nombre: perfilVisible.nombre, telefono: perfilVisible.telefono })
           setPerfilListo(true)
           if (rOrdenes.status === 'fulfilled') {
             const ordenes = rOrdenes.value.data || []
