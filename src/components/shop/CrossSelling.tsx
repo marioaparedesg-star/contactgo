@@ -64,7 +64,7 @@ export default function CrossSelling({ tipo, currentId }: { tipo: string; curren
             </Link>
             <button
               onClick={() => addItem(p as any)}
-              className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.97] text-white text-xs font-bold py-2.5 rounded-xl flex items-center justify-center gap-1.5 transition-all mt-auto">
+              className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.97] text-white text-xs font-bold py-2.5 rounded-xl flex items-center justify-center gap-1.5 transition-all mt-auto">
               <ShoppingCart className="w-3 h-3" /> Agregar
             </button>
           </div>

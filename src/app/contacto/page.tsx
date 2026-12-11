@@ -79,7 +79,7 @@ export default function ContactoPage() {
           </div>
           <h2 className="font-bold text-gray-900 text-xl mb-2">¡Mensaje recibido!</h2>
           <p className="text-gray-600 text-sm mb-6">Te responderemos lo antes posible. Si dejaste tu email, también te enviamos una confirmación.</p>
-          <Link href="/catalogo" className="inline-flex items-center gap-2 bg-[#E6FBFB]0 text-white font-bold px-6 py-3 rounded-xl hover:bg-[#018E92] transition-colors text-sm">Ver catálogo de lentes →</Link>
+          <Link href="/catalogo" className="inline-flex items-center gap-2 bg-[#01B2B7] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#018E92] transition-colors text-sm">Ver catálogo de lentes →</Link>
         </div>
       ) : (
         <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm space-y-4">
@@ -152,7 +152,7 @@ export default function ContactoPage() {
           <button
             onClick={handleSubmit}
             disabled={estado === 'loading' || !form.nombre || !form.mensaje}
-            className="w-full bg-[#E6FBFB]0 text-white font-bold py-3 rounded-xl hover:bg-[#018E92] transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
+            className="w-full bg-[#01B2B7] text-white font-bold py-3 rounded-xl hover:bg-[#018E92] transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
           >
             {estado === 'loading' ? 'Enviando...' : 'Enviar mensaje →'}
           </button>
@@ -165,7 +165,7 @@ export default function ContactoPage() {
       <div className="mt-8 bg-[#F7F9FC] border border-primary-100 rounded-2xl p-6 text-center">
         <p className="font-bold text-gray-900 mb-1">¿Buscas lentes de contacto?</p>
         <p className="text-sm text-gray-500 mb-4">Entrega de esféricos: 24 a 72 horas en todo el país · Pago seguro con AZUL</p>
-        <Link href="/catalogo" className="inline-flex items-center gap-2 bg-[#E6FBFB]0 text-white font-bold px-6 py-3 rounded-xl hover:bg-[#018E92] transition-colors text-sm">Ver catálogo completo →</Link>
+        <Link href="/catalogo" className="inline-flex items-center gap-2 bg-[#01B2B7] text-white font-bold px-6 py-3 rounded-xl hover:bg-[#018E92] transition-colors text-sm">Ver catálogo completo →</Link>
       </div>
 
     </main>

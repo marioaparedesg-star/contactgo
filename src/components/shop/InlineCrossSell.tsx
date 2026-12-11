@@ -73,7 +73,7 @@ export default function InlineCrossSell({ tipo, currentId }: { tipo: string; cur
           </span>
         ) : (
           <button onClick={handleAdd}
-            className="shrink-0 bg-[#E6FBFB]0 hover:bg-[#018E92] text-white rounded-xl p-2.5 transition-colors active:scale-95"
+            className="shrink-0 bg-[#01B2B7] hover:bg-[#018E92] text-white rounded-xl p-2.5 transition-colors active:scale-95"
             aria-label={`Agregar ${product.nombre} al carrito`}>
             <Plus className="w-4 h-4" />
           </button>

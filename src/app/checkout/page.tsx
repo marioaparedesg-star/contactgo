@@ -677,7 +677,7 @@ export default function CheckoutPage() {
               <input type="email" autoComplete="email" placeholder="Email" value={authEmail} onChange={e => setAuthEmail(e.target.value)} className="input w-full" />
               <input type="password" autoComplete="current-password" placeholder="Contraseña" value={authPass} onChange={e => setAuthPass(e.target.value)} className="input w-full" />
               {authMsg && <p className="text-red-500 text-xs">{authMsg}</p>}
-              <button onClick={handleAuth} disabled={authLoading} className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold py-3 rounded-xl transition-colors disabled:opacity-60">
+              <button onClick={handleAuth} disabled={authLoading} className="w-full bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold py-3 rounded-xl transition-colors disabled:opacity-60">
                 {authLoading ? 'Procesando...' : authMode === 'register' ? 'Crear cuenta y continuar' : 'Entrar y continuar'}
               </button>
               {/* Magic Link — F7 UX FIX: sin contraseña para usuarios que no recuerdan */}
@@ -722,7 +722,7 @@ export default function CheckoutPage() {
                 <div key={s.n} className="flex items-center gap-1.5">
                   <button onClick={() => step > s.n && setStep(s.n)}
                     className={`flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-full text-xs font-black transition-all ${
-                      step === s.n ? 'bg-[#E6FBFB]0 text-white shadow-md scale-105' :
+                      step === s.n ? 'bg-[#01B2B7] text-white shadow-md scale-105' :
                       step > s.n ? 'bg-[#E6FBFB] text-[#016A6D] cursor-pointer' :
                       'bg-gray-100 text-gray-400'
                     }`}>
@@ -753,7 +753,7 @@ export default function CheckoutPage() {
               }`}>
                 <div className="px-4 sm:px-5 py-3.5 flex items-center justify-between cursor-pointer" onClick={() => step > 1 && setStep(1)} role="button" tabIndex={step > 1 ? 0 : -1} onKeyDown={e => e.key === 'Enter' && step > 1 && setStep(1)} aria-label="Volver al paso 1">
                   <div className="flex items-center gap-3">
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 1 ? 'bg-[#E6FBFB]0 text-white' : step === 1 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 1 ? 'bg-[#01B2B7] text-white' : step === 1 ? 'bg-[#01B2B7] text-white' : 'bg-gray-100 text-gray-400'}`}>
                       {step > 1 ? <Check className="w-4 h-4" /> : <User className="w-4 h-4" />}
                     </div>
                     <div>
@@ -796,7 +796,7 @@ export default function CheckoutPage() {
                       </div>
                     </div>
                     {step === 1 && <button type="button" onClick={nextStep}
-                      className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
+                      className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
                       Continuar a dirección de entrega <ChevronRight className="w-4 h-4" />
                     </button>}
                   </div>
@@ -819,7 +819,7 @@ export default function CheckoutPage() {
               }`}>
                 <div className="px-4 sm:px-5 py-3.5 flex items-center justify-between cursor-pointer" onClick={() => step > 2 && setStep(2)} role="button" tabIndex={step > 2 ? 0 : -1} onKeyDown={e => e.key === 'Enter' && step > 2 && setStep(2)} aria-label="Volver al paso 2">
                   <div className="flex items-center gap-3">
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 2 ? 'bg-[#E6FBFB]0 text-white' : step === 2 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step > 2 ? 'bg-[#01B2B7] text-white' : step === 2 ? 'bg-[#01B2B7] text-white' : 'bg-gray-100 text-gray-400'}`}>
                       {step > 2 ? <Check className="w-4 h-4" /> : <MapPin className="w-4 h-4" />}
                     </div>
                     <div>
@@ -879,7 +879,7 @@ export default function CheckoutPage() {
                         </div>
                         <div className="flex gap-2">
                           {['Casa','Trabajo','Otro'].map(label => (
-                            <button key={label} type="button" onClick={() => setAddressDraft(d => ({ ...d, etiqueta: label }))} className={`flex-1 rounded-lg border px-2 py-2.5 text-sm font-semibold ${addressDraft.etiqueta === label ? 'border-[#01B2B7] bg-[#E6FBFB]0 text-white' : 'border-gray-200 bg-white text-gray-600'}`}>{label}</button>
+                            <button key={label} type="button" onClick={() => setAddressDraft(d => ({ ...d, etiqueta: label }))} className={`flex-1 rounded-lg border px-2 py-2.5 text-sm font-semibold ${addressDraft.etiqueta === label ? 'border-[#01B2B7] bg-[#01B2B7] text-white' : 'border-gray-200 bg-white text-gray-600'}`}>{label}</button>
                           ))}
                         </div>
                         <div>
@@ -936,7 +936,7 @@ export default function CheckoutPage() {
                         </div>
                         <div className="flex gap-2">
                           <button type="button" onClick={() => setShowAddressEditor(false)} className="flex-1 rounded-xl bg-white border border-gray-200 py-3 text-sm font-semibold">Cancelar</button>
-                          <button type="button" disabled={savingAddress} onClick={guardarDireccionCheckout} className="flex-1 rounded-xl bg-[#E6FBFB]0 hover:bg-[#018E92] text-white py-3 text-sm font-bold disabled:opacity-50">{savingAddress ? 'Guardando…' : 'Guardar dirección y continuar'}</button>
+                          <button type="button" disabled={savingAddress} onClick={guardarDireccionCheckout} className="flex-1 rounded-xl bg-[#01B2B7] hover:bg-[#018E92] text-white py-3 text-sm font-bold disabled:opacity-50">{savingAddress ? 'Guardando…' : 'Guardar dirección y continuar'}</button>
                         </div>
                       </div>
                     )}
@@ -952,7 +952,7 @@ export default function CheckoutPage() {
                     )}
 
                     {step === 2 && <button type="button" onClick={nextStep}
-                      className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
+                      className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.99] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-all">
                       Continuar <ChevronRight className="w-4 h-4" />
                     </button>}
                   </div>
@@ -962,7 +962,7 @@ export default function CheckoutPage() {
               {/* Paso 3 */}
               <div className={`bg-white rounded-3xl border border-slate-200 shadow-sm transition-all duration-200 ${step === 3 ? 'border-[#CCF7F8]' : 'border-slate-200'}`}>
                 <div className="px-4 sm:px-6 py-4 flex items-center gap-3">
-                  <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step === 3 ? 'bg-[#E6FBFB]0 text-white' : 'bg-gray-100 text-gray-400'}`}><CreditCard className="w-4 h-4" /></div>
+                  <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${step === 3 ? 'bg-[#01B2B7] text-white' : 'bg-gray-100 text-gray-400'}`}><CreditCard className="w-4 h-4" /></div>
                   <p className="font-bold text-gray-900 text-base">Resumen del pedido y pago</p>
                 </div>
 
@@ -1051,7 +1051,7 @@ export default function CheckoutPage() {
 
                     {/* T&C */}
                     <div className="flex items-start gap-3 cursor-pointer" onClick={() => setAceptaTerminos(!aceptaTerminos)} role="checkbox" aria-checked={aceptaTerminos} tabIndex={0} onKeyDown={e => e.key === 'Enter' || e.key === ' ' ? setAceptaTerminos(!aceptaTerminos) : null}>
-                      <div className={`w-5 h-5 rounded-lg border-2 shrink-0 mt-0.5 flex items-center justify-center transition-all ${aceptaTerminos ? 'bg-[#E6FBFB]0 border-primary-600' : 'border-gray-300 hover:border-primary-400'}`}>
+                      <div className={`w-5 h-5 rounded-lg border-2 shrink-0 mt-0.5 flex items-center justify-center transition-all ${aceptaTerminos ? 'bg-[#01B2B7] border-primary-600' : 'border-gray-300 hover:border-primary-400'}`}>
                         {aceptaTerminos && <Check className="w-3 h-3 text-white" />}
                       </div>
                       <p className="text-xs text-gray-500 leading-relaxed select-none">
@@ -1069,6 +1069,8 @@ export default function CheckoutPage() {
                       onClick={handleSubmit(data => {
                         if (!aceptaTerminos) { toast.error('Acepta los Términos y Condiciones para continuar'); return }
                         if (!disclaimerAceptado) { setShowDisclaimer(true); return }
+                        // Cada intento de pago requiere su propia aceptación del aviso médico.
+                        setDisclaimerAceptado(false)
                         createOrder(data)
                       })}
                       disabled={loading || !aceptaTerminos}

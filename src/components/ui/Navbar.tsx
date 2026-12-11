@@ -82,7 +82,7 @@ export default function Navbar() {
             aria-label={itemCount > 0 ? `Carrito — ${itemCount} producto${itemCount !== 1 ? 's' : ''}` : 'Carrito de compras'}>
             <ShoppingCart className="w-5 h-5 text-gray-700" aria-hidden="true" />
             {itemCount > 0 && (
-              <span className="absolute -top-0.5 -right-0.5 w-5 h-5 bg-[#E6FBFB]0 text-white text-xs font-bold rounded-full flex items-center justify-center"
+              <span className="absolute -top-0.5 -right-0.5 w-5 h-5 bg-[#01B2B7] text-white text-xs font-bold rounded-full flex items-center justify-center"
                 aria-hidden="true">
                 {itemCount > 9 ? '9+' : itemCount}
               </span>

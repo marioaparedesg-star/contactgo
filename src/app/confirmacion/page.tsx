@@ -282,7 +282,7 @@ function ConfirmacionContent() {
               return (
                 <div key={paso.key} className="flex flex-col items-center gap-2 z-10 flex-1">
                   <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm transition-all shadow-sm
-                    ${done ? 'bg-[#E6FBFB]0 text-white' : current ? 'bg-white border-2 border-[#01B2B7] shadow-green-100' : 'bg-gray-100 text-gray-400'}`}>
+                    ${done ? 'bg-[#01B2B7] text-white' : current ? 'bg-white border-2 border-[#01B2B7] shadow-green-100' : 'bg-gray-100 text-gray-400'}`}>
                     {done ? '' : paso.icon}
                   </div>
                   <p className={`text-[9px] font-bold text-center leading-tight
@@ -421,12 +421,12 @@ function ConfirmacionContent() {
         <div className="space-y-3 pt-1">
           {order?.numero_orden ? (
             <Link href={`/pedido/${order.numero_orden}`}
-              className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
+              className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
               <Package className="w-5 h-5" /> Seguir mi pedido
             </Link>
           ) : (
             <Link href="/cuenta"
-              className="w-full bg-[#E6FBFB]0 hover:bg-[#018E92] active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
+              className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.99] text-white font-black py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-md shadow-teal-100">
               <Package className="w-5 h-5" /> Seguir mi pedido
             </Link>
           )}

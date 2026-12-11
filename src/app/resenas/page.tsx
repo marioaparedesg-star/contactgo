@@ -114,7 +114,7 @@ export default async function ResenasPage() {
             className="bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-6 py-3 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 transition-colors">
             Dejar reseña en Google
           </a>
-          <Link href="/cuenta" className="bg-[#E6FBFB]0 hover:bg-[#018E92] text-white px-6 py-3 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 transition-colors">
+          <Link href="/cuenta" className="bg-[#01B2B7] hover:bg-[#018E92] text-white px-6 py-3 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 transition-colors">
             Ver mis pedidos
           </Link>
         </div>

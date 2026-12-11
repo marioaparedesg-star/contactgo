@@ -474,7 +474,7 @@ export default function CartPage() {
                         setSolucionSugerida(null)
                         toast.success('Solución añadida ')
                       }}
-                      className="shrink-0 bg-[#E6FBFB]0 hover:bg-[#018E92] text-white text-[10px] font-black px-3 py-2 rounded-xl transition-colors active:scale-95">
+                      className="shrink-0 bg-[#01B2B7] hover:bg-[#018E92] text-white text-[10px] font-black px-3 py-2 rounded-xl transition-colors active:scale-95">
                       + Agregar
                     </button>
                   </div>

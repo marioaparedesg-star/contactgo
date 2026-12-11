@@ -283,7 +283,7 @@ export default async function LentesRDPage() {
           </div>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <Link href="/catalogo" className="bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
+            <Link href="/catalogo" className="bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
               Ver catálogo completo
             </Link>
             <Link href="/receta" className="bg-white border border-primary-200 text-primary-700 hover:bg-[#E6FBFB] font-bold px-6 py-3 rounded-xl text-sm text-center transition-colors">
@@ -426,7 +426,7 @@ export default async function LentesRDPage() {
                 { n: '4', t: 'Recibe en casa', d: 'Los plazos dependen del tipo de lente y del destino: esféricos: 24 a 72 horas en todo el país; color: 24 a 48 horas; multifocales: 1 a 5 días; tóricos: elaboración de 25 a 45 días; soluciones y gotas: 24 a 48 horas. Incluye seguimiento del pedido.' },
               ].map((p) => (
                 <div key={p.n} className="p-5 rounded-2xl border border-gray-100">
-                  <div className="w-8 h-8 bg-[#E6FBFB]0 text-white rounded-full flex items-center justify-center font-black text-sm mb-3">{p.n}</div>
+                  <div className="w-8 h-8 bg-[#01B2B7] text-white rounded-full flex items-center justify-center font-black text-sm mb-3">{p.n}</div>
                   <h3 className="font-bold text-gray-900 text-sm mb-1">{p.t}</h3>
                   <p className="text-xs text-gray-500 leading-relaxed">{p.d}</p>
                 </div>
@@ -500,7 +500,7 @@ export default async function LentesRDPage() {
               Sin visitar ninguna óptica.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <Link href="/receta" className="bg-[#E6FBFB]0 hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors">
+              <Link href="/receta" className="bg-[#01B2B7] hover:bg-[#018E92] text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors">
                 Calcular con mi receta →
               </Link>
               <Link href="/catalogo" className="bg-white border border-primary-200 text-primary-700 hover:bg-[#E6FBFB] font-bold px-6 py-3 rounded-xl text-sm transition-colors">
