@@ -1,5 +1,6 @@
 import { createServerSupabaseClient } from '@/lib/supabase-server'
 import { BLOG_SLUGS } from '@/lib/blogSlugs.generated'
+import { BLOG_REDIRIGIDOS } from '@/lib/blog-redirigidos'
 
 export default async function sitemap() {
   const sb = await createServerSupabaseClient()
@@ -62,7 +63,8 @@ export default async function sitemap() {
     priority: 0.85,
   }))
 
-  const blogUrls = blogSlugs.map((slug) => ({
+  const redirigidos = new Set(BLOG_REDIRIGIDOS)
+  const blogUrls = blogSlugs.filter((slug) => !redirigidos.has(slug)).map((slug) => ({
     url: `https://www.contactgo.net/blog/${slug}`,
     changeFrequency: 'monthly' as const,
     priority: 0.70,
