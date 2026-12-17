@@ -454,7 +454,11 @@ export default function ProductoClient({ product, variants }: Props) {
   const inventario = (product as any).stock_map as any[] ?? []
   const hayStockGraduado = inventario.some((v: any) => Number(v.sph) !== 0 && Number(v.stock ?? 0) > 0)
   const varianteSeleccionadaTieneStock = (): boolean => {
-    if (!isLente || !inventario.length) return true // solo excluye no-lentes
+    if (!isLente) return true
+    // Esféricos y color dependen de inventario físico por variante: sin mapa
+    // de stock no se puede asumir disponibilidad (fallo cerrado).
+    if ((tipo === 'esferico' || isColor) && !inventario.length) return false
+    if (!inventario.length) return true // tóricos/multifocales se trabajan bajo pedido
     const sphNum  = sph !== '' ? parseFloat(sph) : null
     const cylNum  = cyl !== '' ? parseFloat(cyl) : null
     const axisNum = axis !== '' ? parseInt(axis, 10) : null
