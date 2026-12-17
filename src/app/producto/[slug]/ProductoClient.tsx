@@ -460,6 +460,10 @@ export default function ProductoClient({ product, variants }: Props) {
     if ((tipo === 'esferico' || isColor) && !inventario.length) return false
     if (!inventario.length) return true // tóricos/multifocales se trabajan bajo pedido
     const sphNum  = sph !== '' ? parseFloat(sph) : null
+    // Para la modalidad sin graduación de AIR OPTIX COLORS, validar explícitamente SPH 0.00.
+    if (isColor && modalidad === 'plano' && sphNum === null) {
+      return inventario.some((v: any) => Number(v.sph) === 0 && String(v.color ?? '') === String(color ?? '') && Number(v.stock ?? 0) > 0)
+    }
     const cylNum  = cyl !== '' ? parseFloat(cyl) : null
     const axisNum = axis !== '' ? parseInt(axis, 10) : null
     const addVal  = add ? normalizeAdd(add) : null
@@ -484,9 +488,7 @@ export default function ProductoClient({ product, variants }: Props) {
   // Lentes de color con opción plano: no se puede comprar sin elegir modalidad
   const faltaModalidad = isColor && precioPlano != null && !modalidad
   const faltaColor = isColor && !color
-  const sinVariante = productOutOfStock || faltaModalidad || faltaColor || isLente && !isToric && !isMulti && sph !== '' && (
-    isColor ? !varianteSeleccionadaTieneStock() : !varianteSeleccionadaTieneStock()
-  )
+  const sinVariante = productOutOfStock || faltaModalidad || faltaColor || isLente && !isToric && !isMulti && (isColor ? (modalidad === 'plano' || sph !== '') : sph !== '') && !varianteSeleccionadaTieneStock()
 
   // Restaurar la configuración exacta del item al volver desde el carrito.
   useEffect(() => {
