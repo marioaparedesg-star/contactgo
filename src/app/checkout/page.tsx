@@ -348,6 +348,85 @@ export default function CheckoutPage() {
       return
     }
 
+    // ─── Revalidar inventario justo antes de crear el pedido ───────────────
+    // El carrito puede haber quedado abierto mientras el inventario cambió.
+    // Nunca crear una orden/pago con un producto pausado o una variante agotada.
+    try {
+      const productIds = [...new Set(items.map((item: any) => String(item.product?.id ?? '')).filter(Boolean))]
+      const { data: liveProducts, error: productsError } = await sb
+        .from('products')
+        .select('id, nombre, tipo, stock, activo, archivado')
+        .in('id', productIds)
+
+      if (productsError) throw productsError
+      const productById = new Map((liveProducts ?? []).map((p: any) => [String(p.id), p]))
+      const availabilityErrors: string[] = []
+
+      const normalizeAddValue = (value: any) => {
+        const raw = String(value ?? '').trim()
+        if (!raw) return null
+        if (/^[+-]?\d/.test(raw)) return raw
+        const match = raw.match(/^([A-Za-z]+)/)
+        return match ? match[1].toUpperCase() : raw
+      }
+
+      const maps = new Map<string, any[]>()
+      for (const productId of productIds) {
+        const { data: stockMap, error: stockError } = await sb.rpc('get_stock_map', { p_product_id: productId })
+        if (stockError) throw stockError
+        maps.set(productId, Array.isArray(stockMap) ? stockMap : [])
+      }
+
+      for (const item of items as any[]) {
+        const productId = String(item.product?.id ?? '')
+        const live = productById.get(productId)
+        if (!live || live.activo !== true || live.archivado === true || Number(live.stock ?? 0) <= 0) {
+          availabilityErrors.push(item.product?.nombre ?? 'Un producto')
+          continue
+        }
+
+        // Tóricos y multifocales se fabrican bajo pedido (plazo publicado);
+        // su disponibilidad general se controla con products.stock.
+        // Esféricos y color sí requieren coincidencia exacta en inventario físico.
+        if (!['esferico', 'color'].includes(String(live.tipo))) continue
+
+        const stockMap = maps.get(productId) ?? []
+        const variants = item.ojo_mode === 'AMBOS' && item.misma_receta === false
+          ? [
+              { sph: item.sph_od, cyl: item.cyl_od, axis: item.axis_od, add: item.add_power },
+              { sph: item.sph_oi, cyl: item.cyl_oi, axis: item.axis_oi, add: item.add_power },
+            ]
+          : [{ sph: item.sph, cyl: item.cyl, axis: item.axis, add: item.add_power }]
+
+        const allVariantsAvailable = variants.every((variant: any) => {
+          if (variant.sph == null || variant.sph === '') return false
+          return stockMap.some((v: any) =>
+            Math.abs(Number(v.sph) - Number(variant.sph)) < 0.001 &&
+            (variant.cyl == null ? v.cyl == null : v.cyl != null && Math.abs(Number(v.cyl) - Number(variant.cyl)) < 0.001) &&
+            (variant.axis == null ? v.axis == null : v.axis != null && Number(v.axis) === Number(variant.axis)) &&
+            (normalizeAddValue(variant.add) == null ? v.add_power == null : normalizeAddValue(v.add_power) === normalizeAddValue(variant.add)) &&
+            (live.tipo !== 'color' || (String(item.color ?? '').trim() !== '' && String(v.color ?? '').trim() === String(item.color).trim())) &&
+            Number(v.stock ?? 0) > 0
+          )
+        })
+
+        if (!allVariantsAvailable) availabilityErrors.push(item.product?.nombre ?? 'Un producto')
+      }
+
+      if (availabilityErrors.length) {
+        const uniqueNames = [...new Set(availabilityErrors)]
+        toast.error('No podemos procesar el pedido: ' + uniqueNames.join(', ') + ' ya no tiene disponibilidad para la selección realizada. Actualiza tu carrito.')
+        setLoading(false)
+        router.push('/cart')
+        return
+      }
+    } catch (inventoryError: any) {
+      console.error('[checkout] No se pudo revalidar inventario:', inventoryError)
+      toast.error('No pudimos confirmar el inventario en este momento. No se creó ningún pedido ni se inició el pago. Inténtalo nuevamente.')
+      setLoading(false)
+      return
+    }
+
     // ─── Crear orden y preparar el pago con AZUL. ──
     {
       // Leer cookies _fbp / _fbc del navegador para pasarlos al CAPI server-side (Purchase)
