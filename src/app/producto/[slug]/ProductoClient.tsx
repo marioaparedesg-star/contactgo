@@ -138,7 +138,7 @@ function ModalidadSelector({
     },
     {
       val: 'graduado' as const,
-      titulo: 'Con graduación',
+      titulo: graduadoDisponible ? 'Con graduación' : 'Agotados',
       sub: 'Según tu receta',
       precio: precioGraduado,
       disponible: graduadoDisponible,
