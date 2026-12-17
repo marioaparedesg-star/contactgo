@@ -70,6 +70,10 @@ export const useCartStore = create<CartStore>()(
       clearCupon: () => set({ cuponCodigo: null, cuponDescuento: 0 }),
 
       addItem: (product, opts = {}) => {
+        if (Number(product.stock ?? 0) <= 0) {
+          toast.error('Este producto está agotado y no se puede agregar al carrito.')
+          return
+        }
         if (product.tipo === 'color' && !opts.color) {
           toast.error('Para agregar este lente, entra al producto y selecciona el color.')
           return

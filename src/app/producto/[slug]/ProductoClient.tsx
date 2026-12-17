@@ -119,12 +119,13 @@ function EyeSelector({ eye, onChange }: { eye: string; onChange: (v: string) => 
  * (plano, sin corrección) o con su graduación. Cambia precio y flujo completo.
  */
 function ModalidadSelector({
-  modalidad, onChange, precioPlano, precioGraduado,
+  modalidad, onChange, precioPlano, precioGraduado, graduadoDisponible,
 }: {
   modalidad: 'plano' | 'graduado' | null
   onChange: (m: 'plano' | 'graduado') => void
   precioPlano: number
   precioGraduado: number
+  graduadoDisponible: boolean
 }) {
   const opts = [
     {
@@ -137,11 +138,11 @@ function ModalidadSelector({
     },
     {
       val: 'graduado' as const,
-      titulo: 'Con graduación',
+      titulo: graduadoDisponible ? 'Con graduación' : 'Agotados',
       sub: 'Según tu receta',
       precio: precioGraduado,
-      
-      nota: 'Corrige tu visión',
+      disponible: graduadoDisponible,
+      nota: graduadoDisponible ? 'Corrige tu visión' : 'No disponible',
     },
   ]
   return (
@@ -156,12 +157,15 @@ function ModalidadSelector({
             <button
               key={o.val}
               type="button"
-              onClick={() => onChange(o.val)}
+              onClick={() => { if (o.val === 'plano' || graduadoDisponible) onChange(o.val) }}
+              disabled={o.val === 'graduado' && !graduadoDisponible}
               aria-pressed={activo}
               className={`relative rounded-2xl border-2 p-3 text-left transition-all ${
                 activo
                   ? 'border-primary-600 bg-teal-50 ring-2 ring-teal-100'
-                  : 'border-gray-200 bg-white hover:border-gray-300'
+                  : o.val === 'graduado' && !graduadoDisponible
+                    ? 'border-gray-200 bg-gray-100 opacity-70 cursor-not-allowed'
+                    : 'border-gray-200 bg-white hover:border-gray-300'
               }`}
               style={{ minHeight: '104px' }}
             >
@@ -171,10 +175,10 @@ function ModalidadSelector({
               
               <span className="block text-[13px] font-black text-gray-900 leading-tight">{o.titulo}</span>
               <span className="block text-[10px] text-gray-500 leading-tight mb-1.5">{o.sub}</span>
-              <span className="block text-sm font-black text-primary-700">
-                RD${o.precio.toLocaleString()}
+              <span className={`block text-sm font-black ${o.val === 'graduado' && !graduadoDisponible ? 'text-red-600' : 'text-primary-700'}`}>
+                {o.val === 'graduado' && !graduadoDisponible ? 'Agotado' : `RD${o.precio.toLocaleString()}`}
               </span>
-              <span className="block text-[9px] text-gray-400 leading-tight">{o.nota}</span>
+              <span className="block text-[9px] text-gray-400 leading-tight">{o.val === 'graduado' && !graduadoDisponible ? 'Sin disponibilidad en inventario' : o.nota}</span>
             </button>
           )
         })}
@@ -427,6 +431,7 @@ export default function ProductoClient({ product, variants }: Props) {
 
   // Normalizamos el tipo como string: la BD mantiene multifocal_torico dentro de tipo multifocal.
   const tipo: string = product.tipo ?? ''
+  const productOutOfStock = Number(product.stock ?? 0) <= 0
   const getEntregaInfo = getEntrega(tipo, product.nombre, eyeFlow.sph)
   const sku        = product.sku ?? ''
   const colors     = (product as any).colores_disponibles ?? []
@@ -447,9 +452,18 @@ export default function ProductoClient({ product, variants }: Props) {
   // stock_map: combos con stock > 0 — solo para habilitar/deshabilitar botón
   // Separado de sph_disponibles (que siempre contiene el rango oficial completo)
   const inventario = (product as any).stock_map as any[] ?? []
+  const hayStockGraduado = inventario.some((v: any) => Number(v.sph) !== 0 && Number(v.stock ?? 0) > 0)
   const varianteSeleccionadaTieneStock = (): boolean => {
-    if (!isLente || !inventario.length) return true // solo excluye no-lentes
+    if (!isLente) return true
+    // Esféricos y color dependen de inventario físico por variante: sin mapa
+    // de stock no se puede asumir disponibilidad (fallo cerrado).
+    if ((tipo === 'esferico' || isColor) && !inventario.length) return false
+    if (!inventario.length) return true // tóricos/multifocales se trabajan bajo pedido
     const sphNum  = sph !== '' ? parseFloat(sph) : null
+    // Para la modalidad sin graduación de AIR OPTIX COLORS, validar explícitamente SPH 0.00.
+    if (isColor && modalidad === 'plano' && sphNum === null) {
+      return inventario.some((v: any) => Number(v.sph) === 0 && String(v.color ?? '') === String(color ?? '') && Number(v.stock ?? 0) > 0)
+    }
     const cylNum  = cyl !== '' ? parseFloat(cyl) : null
     const axisNum = axis !== '' ? parseInt(axis, 10) : null
     const addVal  = add ? normalizeAdd(add) : null
@@ -474,9 +488,7 @@ export default function ProductoClient({ product, variants }: Props) {
   // Lentes de color con opción plano: no se puede comprar sin elegir modalidad
   const faltaModalidad = isColor && precioPlano != null && !modalidad
   const faltaColor = isColor && !color
-  const sinVariante = faltaModalidad || faltaColor || isLente && !isToric && !isMulti && sph !== '' && (
-    isColor ? !varianteSeleccionadaTieneStock() : !varianteSeleccionadaTieneStock()
-  )
+  const sinVariante = productOutOfStock || faltaModalidad || faltaColor || isLente && !isToric && !isMulti && (isColor ? (modalidad === 'plano' || sph !== '') : sph !== '') && !varianteSeleccionadaTieneStock()
 
   // Restaurar la configuración exacta del item al volver desde el carrito.
   useEffect(() => {
@@ -640,6 +652,10 @@ export default function ProductoClient({ product, variants }: Props) {
   }, [size, product.precio, sku, suscripcion, qty, isLente, isColor, modalidad, precioPlano])
 
   const handleAdd = async (redirectToCart = true): Promise<boolean> => {
+    if (productOutOfStock) {
+      toast.error('Este producto está agotado y no se puede agregar al carrito.')
+      return false
+    }
     if (needsToric && !toricPolicyAccepted) {
       toast.error('Confirma que conoces el plazo y la política de cancelación de los lentes tóricos.')
       return false
@@ -943,6 +959,7 @@ export default function ProductoClient({ product, variants }: Props) {
                   onChange={setModalidad}
                   precioPlano={precioPlano}
                   precioGraduado={product.precio ?? 0}
+                  graduadoDisponible={hayStockGraduado}
                 />
               )}
               {isLente && !(isColor && precioPlano != null && !modalidad) && (
@@ -984,14 +1001,14 @@ export default function ProductoClient({ product, variants }: Props) {
                 </label>
               )}
               <EntregaHoy especial={getEntregaInfo.especial} />
-              <button onClick={() => handleAdd()} disabled={product.stock===0||sinVariante}
+              <button onClick={() => handleAdd()} disabled={productOutOfStock||sinVariante}
                 className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.99] disabled:opacity-40 text-white font-semibold py-3.5 rounded-xl text-sm flex items-center justify-center gap-2 shadow-sm transition-colors">
                 <ShoppingCart className="w-5 h-5" />
                 {sinVariante && !isColor ? 'Completa la selección primero' : 'Agregar al carrito'}
               </button>
-              <button onClick={handleBuyNow} disabled={product.stock===0||sinVariante}
+              <button onClick={handleBuyNow} disabled={productOutOfStock||sinVariante}
                 className="w-full bg-white hover:bg-slate-50 active:scale-[0.99] disabled:opacity-30 text-slate-800 border border-slate-300 font-semibold py-3 rounded-xl text-sm transition-colors">
-                {product.stock===0?'Sin stock':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
+                {productOutOfStock?'Agotado':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
               </button>
               <a href={`https://wa.me/18096942268?text=${encodeURIComponent(`Hola, quiero info sobre ${product.nombre}`)}`}
                 target="_blank" rel="noopener"
@@ -1124,7 +1141,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 </div>
               )}
               {isColor && precioPlano != null && (
-                <ModalidadSelector modalidad={modalidad} onChange={setModalidad} precioPlano={precioPlano} precioGraduado={product.precio ?? 0} />
+                <ModalidadSelector modalidad={modalidad} onChange={setModalidad} precioPlano={precioPlano} precioGraduado={product.precio ?? 0} graduadoDisponible={hayStockGraduado} />
               )}
               {isLente && !(isColor && precioPlano != null && !modalidad) && (<EyeFlowSelector state={eyeFlow} onChange={handleColorChange} soloColor={isColor && modalidad === 'plano'} needsCyl={needsToric} needsAdd={isMulti} needsColor={isColor} sphOpts={selectorOpts.sphOpts} cylOpts={selectorOpts.cylOpts} axisOpts={selectorOpts.axisOpts} axisRules={selectorOpts.axisRules} addOpts={selectorOpts.addOpts} colorOpts={selectorOpts.colorOpts} colorImages={imagenesPorColor}
                     sphMin={Number(product.sph_min ?? -20)} sphMax={Number(product.sph_max ?? 8)}
@@ -1196,14 +1213,14 @@ export default function ProductoClient({ product, variants }: Props) {
                       <p className="text-xs text-gray-400">Total</p>
                       <p className="text-xl font-black text-gray-900">RD${(price*(isGota?1:qty)).toLocaleString()}</p>
                     </div>
-                    <button onClick={() => handleAdd()} disabled={product.stock===0||sinVariante}
+                    <button onClick={() => handleAdd()} disabled={productOutOfStock||sinVariante}
                       className="w-full bg-teal-500 hover:bg-teal-600 active:scale-[0.98] disabled:opacity-40 text-white font-black py-3 rounded-xl flex items-center justify-center gap-2 transition-all text-sm shadow-md shadow-teal-100/50">
                       <ShoppingCart className="w-4 h-4" />
-                      {product.stock===0?'Sin stock':sinVariante && !isColor?'Consultar':'Agregar al carrito'}
+                      {productOutOfStock?'Sin stock':sinVariante && !isColor?'Consultar':'Agregar al carrito'}
                     </button>
-                    <button onClick={handleBuyNow} disabled={product.stock===0||sinVariante}
+                    <button onClick={handleBuyNow} disabled={productOutOfStock||sinVariante}
                       className="w-full mt-1.5 bg-gray-900 hover:bg-gray-800 active:scale-[0.98] disabled:opacity-40 text-white font-bold py-2.5 rounded-xl flex items-center justify-center gap-2 transition-all text-sm">
-                      {product.stock===0?'Sin stock':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
+                      {productOutOfStock?'Agotado':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
                     </button>
                     <a href={`https://wa.me/18096942268?text=${encodeURIComponent(`Hola, quiero comprar ${product.nombre}. ¿Está disponible?`)}`}
                       target="_blank" rel="noopener"

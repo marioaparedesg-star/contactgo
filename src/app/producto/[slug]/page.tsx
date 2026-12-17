@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import { getEntrega } from '@/lib/delivery-times'
 import ProductoClient from './ProductoClient'
 import { createClient } from '@supabase/supabase-js'
-export const revalidate = 300
+export const revalidate = 0
 // Regeneración de la ficha: se vuelve a construir al desplegar para tomar la imagen actual del producto.
 
 // ═══════════════════════════════════════════════════════════════════
