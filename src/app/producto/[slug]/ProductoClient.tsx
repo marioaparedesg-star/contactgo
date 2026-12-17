@@ -119,12 +119,13 @@ function EyeSelector({ eye, onChange }: { eye: string; onChange: (v: string) => 
  * (plano, sin corrección) o con su graduación. Cambia precio y flujo completo.
  */
 function ModalidadSelector({
-  modalidad, onChange, precioPlano, precioGraduado,
+  modalidad, onChange, precioPlano, precioGraduado, graduadoDisponible,
 }: {
   modalidad: 'plano' | 'graduado' | null
   onChange: (m: 'plano' | 'graduado') => void
   precioPlano: number
   precioGraduado: number
+  graduadoDisponible: boolean
 }) {
   const opts = [
     {
@@ -140,8 +141,8 @@ function ModalidadSelector({
       titulo: 'Con graduación',
       sub: 'Según tu receta',
       precio: precioGraduado,
-      
-      nota: 'Corrige tu visión',
+      disponible: graduadoDisponible,
+      nota: graduadoDisponible ? 'Corrige tu visión' : 'No disponible',
     },
   ]
   return (
@@ -156,12 +157,15 @@ function ModalidadSelector({
             <button
               key={o.val}
               type="button"
-              onClick={() => onChange(o.val)}
+              onClick={() => { if (o.val === 'plano' || graduadoDisponible) onChange(o.val) }}
+              disabled={o.val === 'graduado' && !graduadoDisponible}
               aria-pressed={activo}
               className={`relative rounded-2xl border-2 p-3 text-left transition-all ${
                 activo
                   ? 'border-primary-600 bg-teal-50 ring-2 ring-teal-100'
-                  : 'border-gray-200 bg-white hover:border-gray-300'
+                  : o.val === 'graduado' && !graduadoDisponible
+                    ? 'border-gray-200 bg-gray-100 opacity-70 cursor-not-allowed'
+                    : 'border-gray-200 bg-white hover:border-gray-300'
               }`}
               style={{ minHeight: '104px' }}
             >
@@ -171,10 +175,10 @@ function ModalidadSelector({
               
               <span className="block text-[13px] font-black text-gray-900 leading-tight">{o.titulo}</span>
               <span className="block text-[10px] text-gray-500 leading-tight mb-1.5">{o.sub}</span>
-              <span className="block text-sm font-black text-primary-700">
-                RD${o.precio.toLocaleString()}
+              <span className={`block text-sm font-black ${o.val === 'graduado' && !graduadoDisponible ? 'text-red-600' : 'text-primary-700'}`}>
+                {o.val === 'graduado' && !graduadoDisponible ? 'Agotado' : `RD${o.precio.toLocaleString()}`}
               </span>
-              <span className="block text-[9px] text-gray-400 leading-tight">{o.nota}</span>
+              <span className="block text-[9px] text-gray-400 leading-tight">{o.val === 'graduado' && !graduadoDisponible ? 'Sin disponibilidad en inventario' : o.nota}</span>
             </button>
           )
         })}
@@ -448,6 +452,7 @@ export default function ProductoClient({ product, variants }: Props) {
   // stock_map: combos con stock > 0 — solo para habilitar/deshabilitar botón
   // Separado de sph_disponibles (que siempre contiene el rango oficial completo)
   const inventario = (product as any).stock_map as any[] ?? []
+  const hayStockGraduado = inventario.some((v: any) => Number(v.sph) !== 0 && Number(v.stock ?? 0) > 0)
   const varianteSeleccionadaTieneStock = (): boolean => {
     if (!isLente || !inventario.length) return true // solo excluye no-lentes
     const sphNum  = sph !== '' ? parseFloat(sph) : null
@@ -948,6 +953,7 @@ export default function ProductoClient({ product, variants }: Props) {
                   onChange={setModalidad}
                   precioPlano={precioPlano}
                   precioGraduado={product.precio ?? 0}
+                  graduadoDisponible={hayStockGraduado}
                 />
               )}
               {isLente && !(isColor && precioPlano != null && !modalidad) && (
@@ -1129,7 +1135,7 @@ export default function ProductoClient({ product, variants }: Props) {
                 </div>
               )}
               {isColor && precioPlano != null && (
-                <ModalidadSelector modalidad={modalidad} onChange={setModalidad} precioPlano={precioPlano} precioGraduado={product.precio ?? 0} />
+                <ModalidadSelector modalidad={modalidad} onChange={setModalidad} precioPlano={precioPlano} precioGraduado={product.precio ?? 0} graduadoDisponible={hayStockGraduado} />
               )}
               {isLente && !(isColor && precioPlano != null && !modalidad) && (<EyeFlowSelector state={eyeFlow} onChange={handleColorChange} soloColor={isColor && modalidad === 'plano'} needsCyl={needsToric} needsAdd={isMulti} needsColor={isColor} sphOpts={selectorOpts.sphOpts} cylOpts={selectorOpts.cylOpts} axisOpts={selectorOpts.axisOpts} axisRules={selectorOpts.axisRules} addOpts={selectorOpts.addOpts} colorOpts={selectorOpts.colorOpts} colorImages={imagenesPorColor}
                     sphMin={Number(product.sph_min ?? -20)} sphMax={Number(product.sph_max ?? 8)}
