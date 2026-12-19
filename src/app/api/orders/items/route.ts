@@ -1,4 +1,5 @@
 import { guardRequest } from '@/lib/api-guard'
+import { bloqueadoEnCierre } from '@/lib/disponibilidad'
 import { createServerSupabaseClient } from '@/lib/supabase-server'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
@@ -48,6 +49,37 @@ export async function POST(req: NextRequest) {
     if (!order || order.user_id !== user.id) {
       return NextResponse.json({ error: 'Pedido no autorizado' }, { status: 403 })
     }
+
+    // Cierre de laboratorios: productos no disponibles se rechazan antes de guardar.
+
+    const ids = [...new Set(items.map((i: any) => i.product_id).filter(Boolean))]
+
+    if (ids.length) {
+
+      const { data: prods } = await adminSb.from('products').select('id,nombre,marca,tipo').in('id', ids)
+
+      const mapa = new Map((prods ?? []).map((p: any) => [p.id, p]))
+
+      for (const it of items as any[]) {
+
+        const p = mapa.get(it.product_id)
+
+        if (p && bloqueadoEnCierre(p, { sph_od: it.sph_od, sph_oi: it.sph_oi })) {
+
+          return NextResponse.json(
+
+            { error: `No disponible en este momento: ${p.nombre}. Volverá a estar disponible después del 9 de enero.` },
+
+            { status: 409 }
+
+          )
+
+        }
+
+      }
+
+    }
+
 
     // La RPC usa service_role (no está concedida a anon/authenticated) y
     // valida estado pendiente, antigüedad, productos, precios y stock.

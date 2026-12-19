@@ -24,6 +24,7 @@ import EntregaHoy from '@/components/shop/EntregaHoy'
 import { buildSPHOptions } from '@/components/shop/SPHPicker'
 import EyeFlowSelector, { type EyeFlowState, initialEyeFlow } from '@/components/shop/EyeFlowSelector'
 import { DESCUENTOS, SOLUTION_SIZES, SOLUTION_PRICES, FRECUENCIAS } from '@/lib/subscription-utils'
+import { bloqueadoEnCierre } from '@/lib/disponibilidad'
 
 const TIPO_LABELS: Record<string, string> = {
   esferico: 'Esférico', torico: 'Tórico', multifocal: 'Multifocal',
@@ -424,6 +425,7 @@ export default function ProductoClient({ product, variants }: Props) {
       ? Number((product as any).variantes.plano.precio)
       : null
   const [modalidad, setModalidad] = useState<'plano' | 'graduado' | null>(null)
+  const bloqueadoHoy = bloqueadoEnCierre(product as any, modalidad === 'graduado' ? { sph_od: 1, sph_oi: 1 } : undefined)
 
   // Normalizamos el tipo como string: la BD mantiene multifocal_torico dentro de tipo multifocal.
   const tipo: string = product.tipo ?? ''
@@ -984,14 +986,15 @@ export default function ProductoClient({ product, variants }: Props) {
                 </label>
               )}
               <EntregaHoy especial={getEntregaInfo.especial} />
-              <button onClick={() => handleAdd()} disabled={product.stock===0||sinVariante}
+              {bloqueadoHoy && <p className="mb-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-900">No disponible en este momento. Volverá a estar disponible después del 9 de enero.</p>}
+              <button onClick={() => handleAdd()} disabled={product.stock===0||sinVariante||bloqueadoHoy}
                 className="w-full bg-[#01B2B7] hover:bg-[#018E92] active:scale-[0.99] disabled:opacity-40 text-white font-semibold py-3.5 rounded-xl text-sm flex items-center justify-center gap-2 shadow-sm transition-colors">
                 <ShoppingCart className="w-5 h-5" />
                 {sinVariante && !isColor ? 'Completa la selección primero' : 'Agregar al carrito'}
               </button>
-              <button onClick={handleBuyNow} disabled={product.stock===0||sinVariante}
+              <button onClick={handleBuyNow} disabled={product.stock===0||sinVariante||bloqueadoHoy}
                 className="w-full bg-white hover:bg-slate-50 active:scale-[0.99] disabled:opacity-30 text-slate-800 border border-slate-300 font-semibold py-3 rounded-xl text-sm transition-colors">
-                {product.stock===0?'Sin stock':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
+                {bloqueadoHoy?'No disponible en este momento':product.stock===0?'Sin stock':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
               </button>
               <a href={`https://wa.me/18096942268?text=${encodeURIComponent(`Hola, quiero info sobre ${product.nombre}`)}`}
                 target="_blank" rel="noopener"
@@ -1196,14 +1199,14 @@ export default function ProductoClient({ product, variants }: Props) {
                       <p className="text-xs text-gray-400">Total</p>
                       <p className="text-xl font-black text-gray-900">RD${(price*(isGota?1:qty)).toLocaleString()}</p>
                     </div>
-                    <button onClick={() => handleAdd()} disabled={product.stock===0||sinVariante}
+                    <button onClick={() => handleAdd()} disabled={product.stock===0||sinVariante||bloqueadoHoy}
                       className="w-full bg-teal-500 hover:bg-teal-600 active:scale-[0.98] disabled:opacity-40 text-white font-black py-3 rounded-xl flex items-center justify-center gap-2 transition-all text-sm shadow-md shadow-teal-100/50">
                       <ShoppingCart className="w-4 h-4" />
-                      {product.stock===0?'Sin stock':sinVariante && !isColor?'Consultar':'Agregar al carrito'}
+                      {bloqueadoHoy?'No disponible en este momento':product.stock===0?'Sin stock':sinVariante && !isColor?'Consultar':'Agregar al carrito'}
                     </button>
-                    <button onClick={handleBuyNow} disabled={product.stock===0||sinVariante}
+                    <button onClick={handleBuyNow} disabled={product.stock===0||sinVariante||bloqueadoHoy}
                       className="w-full mt-1.5 bg-gray-900 hover:bg-gray-800 active:scale-[0.98] disabled:opacity-40 text-white font-bold py-2.5 rounded-xl flex items-center justify-center gap-2 transition-all text-sm">
-                      {product.stock===0?'Sin stock':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
+                      {bloqueadoHoy?'No disponible en este momento':product.stock===0?'Sin stock':faltaColor?'Selecciona un color primero':sinVariante?'Completa la selección primero':'Comprar ahora'}
                     </button>
                     <a href={`https://wa.me/18096942268?text=${encodeURIComponent(`Hola, quiero comprar ${product.nombre}. ¿Está disponible?`)}`}
                       target="_blank" rel="noopener"
