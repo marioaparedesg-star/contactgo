@@ -1,5 +1,5 @@
 // Disponibilidad temporal por cierre de laboratorios (20 dic al 9 ene, hora RD).
-// Regla pedida por el dueño: solo se venden tóricos de Alcon y CooperVision en ese periodo.
+// Regla pedida por el dueño: en ese periodo solo se venden tóricos de Alcon, CooperVision y Bausch+Lomb.
 // Se aplica en el servidor (al guardar artículos del pedido) y en la ficha del producto.
 export const CIERRE_DESDE = '2026-12-20'
 export const CIERRE_HASTA = '2027-01-09'
@@ -30,7 +30,7 @@ export function bloqueadoEnCierre(p: P, g?: G, d: Date = new Date()): boolean {
   // AIR OPTIX COLORS: con graduación no se vende en el cierre
   if (nombre.includes('AIR OPTIX') && nombre.includes('COLORS')) return esGraduada(g)
   // Alcon y CooperVision: esféricos y multifocales no se venden; tóricos sí
-  const esAlconOCooper = marca.includes('ALCON') || marca.includes('COOPER')
+  const esAlconOCooper = marca.includes('ALCON') || marca.includes('COOPER') || marca.includes('BAUSCH')
   const esTorico = tipo === 'torico' || /tor(i|ic)/i.test(p.nombre ?? '')
   if (esAlconOCooper && (tipo === 'esferico' || tipo === 'multifocal') && !esTorico) return true
   // PRECISION1 es esférico de Alcon (cubierto arriba por marca/tipo); por si la marca no viene en la base:

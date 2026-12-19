@@ -19,6 +19,11 @@ describe('disponibilidad en cierre de laboratorios', () => {
     expect(bloqueadoEnCierre(p, { sph_od: -2, sph_oi: -2 }, dentro)).toBe(true)
     expect(bloqueadoEnCierre(p, { sph_od: null, sph_oi: null }, dentro)).toBe(false)
   })
+  it('Bausch+Lomb: esféricos y multifocales bloqueados, tóricos disponibles', () => {
+    expect(bloqueadoEnCierre({ nombre: 'Bausch+Lomb ULTRA®', marca: 'BAUSCH+LOMB', tipo: 'esferico' }, undefined, dentro)).toBe(true)
+    expect(bloqueadoEnCierre({ nombre: 'Bausch+Lomb ULTRA® for Presbyopia', marca: 'BAUSCH+LOMB', tipo: 'multifocal' }, undefined, dentro)).toBe(true)
+    expect(bloqueadoEnCierre({ nombre: 'Bausch+Lomb ULTRA® for Astigmatism', marca: 'BAUSCH+LOMB', tipo: 'torico' }, undefined, dentro)).toBe(false)
+  })
   it('fuera del periodo nada está bloqueado', () => {
     expect(bloqueadoEnCierre({ nombre: 'Biofinity®', marca: 'COOPERVISION', tipo: 'esferico' }, undefined, fuera)).toBe(false)
   })
